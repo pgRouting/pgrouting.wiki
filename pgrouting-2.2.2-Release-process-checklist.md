@@ -58,6 +58,7 @@ git checkout hotFix/issue552
 
 
 | subtask | status
+|---------|---------
 | [Compile](#compile) | PENDING
 | [Run the tests](#run-the-tests) | PENDING
 | [Run the documentation queries](#run-the-documentation-queries) | PENDING
