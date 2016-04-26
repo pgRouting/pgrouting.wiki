@@ -1,0 +1,254 @@
+# Micro release is due to a critical bug. 
+
+
+## 1. Information
+
+Branch: [hotFix/issue552](https://github.com/pgRouting/pgrouting/tree/hotFix/issue552)
+Commit: [bef907e3](https://github.com/pgRouting/pgrouting/commit/bef907e3eccbc973283cc8778c97b12136d3709b)
+
+|Issue |  Status | Comment
+| ------- | ------- | -----
+|[#552](https://github.com/pgRouting/pgrouting/issues/552)    | FIXED | [Here](https://github.com/pgRouting/pgrouting/issues/552#issuecomment-214554594)
+
+| Tests
+|--------
+| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/125659819)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2070/console)
+
+## 1. Merge code changes into develop
+
+```
+git checkout -b develop
+git merge hotFix/issue552
+```
+
+
+## 2. Version Changes
+
+### task 2.1
+**Modifications on the branch that fixes the issue**
+
+* Click to the link for The instructions
+* Status:
+  * PENDING
+  * MODIFIED
+  * COMMITTED
+  * PUSHED
+
+| File | Status
+|-------|----------------
+| [CMakeLists.txt](#cmakeliststxt) | MODIFIED
+| [utilities-any.result](#utilities-anyresult) | MODIFIED
+| [VERSION](#version) | MODIFIED
+| [NEWS](#news) | MODIFIED
+| [2_2_2.rst](#2_2_2rst) | MODIFIED
+| [changelog/index.rst](#changelogindexrst) | MODIFIED
+| [doc/index.rst](#docindexrst) | MODIFIED
+| [signatures](#signatures) | PENDING
+
+### task 2.2
+
+* Click to the link for The instructions
+* Status:
+  * PENDING
+  * DONE
+
+
+| subtask | status
+| [Compile](#compile) | PENDING
+| [Run the tests](#run-the-tests) | PENDING
+| [Run the documentation queries](#run-the-documentation-queries) | PENDING
+
+
+Add new files, commit & push:
+```
+git add doc/src/changelog/2_2_2.rst
+git add tools/sigs/pgrouting--2.2.1.sig
+git commit -a -m 'Preparing release 2.2.2'
+git push
+```
+
+
+
+## Instructions
+
+### CMakeLists.txt
+```
+vi CMakeLists.txt
+```
+Change:
+```
+# PGROUTING version number.
+set(PGROUTING_VERSION_MAJOR "2")
+set(PGROUTING_VERSION_MINOR "2")
+set(PGROUTING_VERSION_PATCH "1")
+```
+To
+```
+# PGROUTING version number.
+set(PGROUTING_VERSION_MAJOR "2")
+set(PGROUTING_VERSION_MINOR "2")
+set(PGROUTING_VERSION_PATCH "2")
+set(PGROUTING_GIT_TAG "pgrouting-2.2.2")
+```
+
+### utilities-any.result
+
+```
+vi doc/test/utilities-any.result
+```
+
+| Change | to
+|--------|-----
+| 2.2.1  | 2.2.2
+
+
+### VERSION
+
+vi VERSION
+
+|Change | To
+| --------- | --------
+|pgrouting-2.2.1-< rest > | pgrouting-2.2.2-< rest >
+
+### NEWS
+```
+vi NEWS
+```
+
+Add on top of the file:
+```
+Changes for 2.2.2
+-------------------------------------------------------------------------------
+
+- Fixed regression error on pgr_drivingDistance
+```
+
+### 2_2_2.rst
+
+Create the log file for the release
+```
+vi 2_2_2.rst
+```
+Insert the following:
+```
+..
+   ****************************************************************************
+    pgRouting Manual
+    Copyright(c) pgRouting Contributors
+
+    This documentation is licensed under a Creative Commons Attribution-Share
+    Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/
+   ****************************************************************************
+
+.. _changelog_2_2_2:
+
+pgRouting 2.2.2 Release Notes
+===============================================================================
+
+With the release of pgRouting 2.2.2 fixes a regression bug.
+
+ - To see the full list of changes check the list of `Git commits <https://github.com/pgRouting/pgrouting/commits>`_ on Github.
+ - To see the issues closed by this release see the `Git closed issues <https://github.com/pgRouting/pgrouting/issues?q=milestone%3ARelease-2.2.2+is%3Aclosed>`_ on Github.
+ - For important changes see the following release notes.
+
+
+Release Notes
+-------------------------------------------------------------------------------
+
+
+Changes for release 2.2.2
+
+* Fixed regression error on pgr_drivingDistance
+```
+
+
+### changelog/index.rst
+
+Modify the change log on Change log file
+```
+vi doc/src/changelog/index.rst
+```
+
+Insert on top of the list. 
+```
+   - :ref:`changelog_2_2_2`
+```
+
+Insert on top of the hidden tag
+```
+   2_2_2
+```
+
+### doc/index.rst
+
+Modify the change log on main page of documentation
+```
+vi doc/index.rst
+\change_log
+```
+
+Insert on top of the list. 
+```
+   - :ref:`changelog_2_2_2`
+```
+
+### Signatures
+We are not allowing signature changes in micro releases, for upgrading from 2.2.1 create the signature file
+
+```
+cp tools/sigs/pgrouting--2.2.0.sig tools/sigs/pgrouting--2.2.1.sig
+```
+On the first line:
+
+| Change | to
+| ---- | -----
+| #VERSION pgrouting 2.2.0 | #VERSION pgrouting 2.2.1
+
+
+### Compile
+```
+cd build/
+rm -rf *
+cmake ..
+make
+sudo make install
+
+```
+
+### Run the tests
+From previous command we are in build
+```
+cd ..
+tools/testers/algorithm-tester.pl
+createdb  ___pgr___test___
+sh ./tools/testers/pg_prove_tests.sh vicky
+dropdb  ___pgr___test___
+
+createdb  ___test_update
+psql  ___test_update  <<EOF
+create extension postgis;
+create extension pgrouting with version '2.2.0';
+select pgr_version();
+alter extension pgrouting update to '2.2.2';
+select pgr_version();
+EOF
+dropdb   ___test_update
+
+createdb  ___test_update
+psql  ___test_update  <<EOF
+create extension postgis;
+create extension pgrouting with version '2.2.1';
+select pgr_version();
+alter extension pgrouting update to '2.2.2';
+select pgr_version();
+EOF
+dropdb   ___test_update
+``` 
+
+### Run the documentation queries
+```
+tools/testers/algorithm-tester.pl -documentation
+```
+
+    
