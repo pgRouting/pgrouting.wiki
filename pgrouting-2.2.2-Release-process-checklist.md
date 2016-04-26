@@ -59,9 +59,9 @@ git checkout hotFix/issue552
 
 | subtask | status
 |---------|---------
-| [Compile](#compile) | PENDING
-| [Run the tests](#run-the-tests) | PENDING
-| [Run the documentation queries](#run-the-documentation-queries) | PENDING
+| [Compile](#compile) | DONE
+| [Run the tests](#run-the-tests) | DONE
+| [Run the documentation queries](#run-the-documentation-queries) | DONE
 
 
 Add new files, commit & push:
