@@ -17,9 +17,12 @@ Commit: [bef907e3](https://github.com/pgRouting/pgrouting/commit/bef907e3eccbc97
 
 ## 1. Merge code changes into develop
 
+Develop has next minor, so only copy source code modifications
+
 ```
-git checkout -b develop
-git merge hotFix/issue552
+git checkout develop
+git checkout hotFix/issue552 src/common/src/basePath_SSEC.hpp
+git checkout hotFix/issue552
 ```
 
 
@@ -37,14 +40,14 @@ git merge hotFix/issue552
 
 | File | Status
 |-------|----------------
-| [CMakeLists.txt](#cmakeliststxt) | MODIFIED
-| [utilities-any.result](#utilities-anyresult) | MODIFIED
-| [VERSION](#version) | MODIFIED
-| [NEWS](#news) | MODIFIED
-| [2_2_2.rst](#2_2_2rst) | MODIFIED
-| [changelog/index.rst](#changelogindexrst) | MODIFIED
-| [doc/index.rst](#docindexrst) | MODIFIED
-| [signatures](#signatures) | PENDING
+| [CMakeLists.txt](#cmakeliststxt) | PUSHED
+| [utilities-any.result](#utilities-anyresult) | PUSHED
+| [VERSION](#version) | PUSHED
+| [NEWS](#news) | PUSHED
+| [2_2_2.rst](#2_2_2rst) | PUSHED
+| [changelog/index.rst](#changelogindexrst) | PUSHED
+| [doc/index.rst](#docindexrst) | PUSHED
+| [signatures](#signatures) | PUSHED
 
 ### task 2.2
 
@@ -65,7 +68,16 @@ Add new files, commit & push:
 git add doc/src/changelog/2_2_2.rst
 git add tools/sigs/pgrouting--2.2.1.sig
 git commit -a -m 'Preparing release 2.2.2'
+
+git checkout develop
+cp build/lib/pgrouting--2.2.2.sig tools/sigs/
+git add tools/sigs/pgrouting--2.2.2.sig
+git checkout hotFix/issue552 doc/src/changelog/2_2_2.rst
+git commit -a -m 'Adding hotFix/issue552 changes'
+
+git checkout hotFix/issue552
 git push
+
 ```
 
 
@@ -75,6 +87,7 @@ git push
 ### CMakeLists.txt
 ```
 vi CMakeLists.txt
+
 ```
 Change:
 ```
@@ -96,6 +109,7 @@ set(PGROUTING_GIT_TAG "pgrouting-2.2.2")
 
 ```
 vi doc/test/utilities-any.result
+
 ```
 
 | Change | to
@@ -104,16 +118,19 @@ vi doc/test/utilities-any.result
 
 
 ### VERSION
-
+```
 vi VERSION
 
-|Change | To
+```
+
+| Change | To
 | --------- | --------
-|pgrouting-2.2.1-< rest > | pgrouting-2.2.2-< rest >
+| pgrouting-2.2.1-< rest > | pgrouting-2.2.2-< rest >
 
 ### NEWS
 ```
 vi NEWS
+
 ```
 
 Add on top of the file:
@@ -129,6 +146,7 @@ Changes for 2.2.2
 Create the log file for the release
 ```
 vi 2_2_2.rst
+
 ```
 Insert the following:
 ```
@@ -168,6 +186,7 @@ Changes for release 2.2.2
 Modify the change log on Change log file
 ```
 vi doc/src/changelog/index.rst
+
 ```
 
 Insert on top of the list. 
@@ -186,6 +205,7 @@ Modify the change log on main page of documentation
 ```
 vi doc/index.rst
 \change_log
+
 ```
 
 Insert on top of the list. 
@@ -244,11 +264,13 @@ alter extension pgrouting update to '2.2.2';
 select pgr_version();
 EOF
 dropdb   ___test_update
+
 ``` 
 
 ### Run the documentation queries
 ```
 tools/testers/algorithm-tester.pl -documentation
+
 ```
 
     
