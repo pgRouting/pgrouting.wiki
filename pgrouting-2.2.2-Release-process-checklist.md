@@ -94,7 +94,7 @@ Commit: [df265ff4](https://github.com/pgRouting/pgrouting/commit/df265ff4f32f925
 
 | Tests
 |--------
-| [Travis]https://travis-ci.org/pgRouting/pgrouting/builds/126253705)
+| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/126253705)
 | [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2073/console)
 
 ### Task 3.2
@@ -117,6 +117,9 @@ Commit: [xxx](xxxx)
 |--------
 | [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/xxxx)
 | [Jenkins](xxxx)
+
+
+
 
 
 ## Instructions
