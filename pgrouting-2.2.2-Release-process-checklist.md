@@ -178,7 +178,25 @@ git push
 
 ## CREATE THE TAG
 
+```
+git tag -a -m "Create the pgrouting-2.2.2 tag" pgrouting-2.2.2
+git push --tags
 
+```
+ Go to website:
+https://github.com/pgRouting/pgrouting/releases/tag/pgrouting-2.2.2
+Edit the tag
+```
+With the release of pgRouting 2.2.2 fixes a regression bug.
+
+ - To see the full list of changes check the list of `Git commits <https://github.com/pgRouting/pgrouting/commits>`_ on Github.
+ - To see the issues closed by this release see the `Git closed issues <https://github.com/pgRouting/pgrouting/issues?q=milestone%3ARelease-2.2.2+is%3Aclosed>`_ on Github.
+ - For important changes see the following release notes.
+
+Changes for release 2.2.2
+* Fixed regression error on pgr_drivingDistance
+* Fixed a documentation error
+```
 
 
 ## Apendix
