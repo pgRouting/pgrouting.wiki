@@ -120,6 +120,8 @@ Commit: [544044b4](https://github.com/pgRouting/pgrouting/commit/544044b4e1807eb
 
 
 ### Task 3.4
+
+1) step 1
 ```
 vi travis
 
@@ -127,23 +129,59 @@ vi travis
 
 delete *hotFix/issue552* from the testing branches, leave only *master* & *develop*
 
+step 2)
+
+The following is necessary because of the pre-commit hook
+```
+vi VERSION
+
+```
+change 2.2.1 to 2.2.2
 
 ## 4. 
 
 Regenerate the documentation.
+
 | subtask | status
 |---------|---------
 | [Compile with doc](#compile-with-doc) | DONE
 | [Run the tests](#run-the-tests) | DONE
-| git commit -a -m 'Changes before tagging pgrouting-2.2.2' | DONE
+
+```
+git commit -a -m 'Changes before tagging pgrouting-2.2.2'
+git stash
+git push
+
+```
+The stash is necessary because of the pre-commit hook
+
+### 4.2 Build the final documentation
+
+```
+cd build
+rm -rf doc
+make doc
+cd ..
+
+```
+
+### 4.3 Copy the documentation to the gh-pages
+
+```
+git checkout gh-pages
+rm -rf 2.2/*
+cp -r build/doc/html/en 2.2
+git commit -a -m 'Updating to 2.2.2 documentation'
+git push
+
+```
+
+## CREATE THE TAG
 
 
 
 
-
-
-
-## Instructions
+## Apendix
 
 ### CMakeLists.txt
 ```
