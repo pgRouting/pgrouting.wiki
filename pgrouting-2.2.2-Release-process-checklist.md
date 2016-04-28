@@ -48,6 +48,7 @@ git checkout hotFix/issue552
 | [changelog/index.rst](#changelogindexrst) | PUSHED
 | [doc/index.rst](#docindexrst) | PUSHED
 | [signatures](#signatures) | PUSHED
+| [README.md](#readmemd) | PUSHED
 
 ### task 2.2
 
@@ -81,6 +82,41 @@ git push
 
 ```
 
+## 3 Merging to master
+
+### Task 3.1
+
+Information:
+Fill with the new commit number & test links
+
+Branch: [hotFix/issue552](https://github.com/pgRouting/pgrouting/tree/hotFix/issue552)
+Commit: [df265ff4](https://github.com/pgRouting/pgrouting/commit/df265ff4f32f92519e165dea63f3e5530a8d7117)
+
+| Tests
+|--------
+| [Travis]https://travis-ci.org/pgRouting/pgrouting/builds/126253705)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2073/console)
+
+### Task 3.2
+
+After all tests passed, from the website:
+
+* Create a pull request
+* Merge to master
+* delete the hotFix/issue552 branch
+
+### Task 3.3
+
+Information:
+Fill with the new commit number & test links
+
+Branch: [master](https://github.com/pgRouting/pgrouting/tree/master)
+Commit: [xxx](xxxx)
+
+| Tests
+|--------
+| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/xxxx)
+| [Jenkins](xxxx)
 
 
 ## Instructions
@@ -219,6 +255,7 @@ We are not allowing signature changes in micro releases, for upgrading from 2.2.
 
 ```
 cp tools/sigs/pgrouting--2.2.0.sig tools/sigs/pgrouting--2.2.1.sig
+
 ```
 On the first line:
 
@@ -226,6 +263,23 @@ On the first line:
 | ---- | -----
 | #VERSION pgrouting 2.2.0 | #VERSION pgrouting 2.2.1
 
+
+### README.md
+
+```
+vi README.md
+
+```
+Change:
+```
+The *master* branch reflects the current 2.2.1 release.
+```
+to
+```
+The *master* branch reflects the current 2.2.2 release.
+```
+
+go back to [Task-2.1](#task-21) before continuing
 
 ### Compile
 ```
@@ -274,4 +328,5 @@ tools/testers/algorithm-tester.pl -documentation
 
 ```
 
+go back to [Task-2.2](#task-22) before continuing
     
