@@ -82,7 +82,7 @@ git push
 
 ```
 
-## 3 Merging to master
+## 3. Merging to master
 
 ### Task 3.1
 
@@ -108,15 +108,36 @@ After all tests passed, from the website:
 ### Task 3.3
 
 Information:
-Fill with the new commit number & test links
+Fill with the last commit number & test links
 
 Branch: [master](https://github.com/pgRouting/pgrouting/tree/master)
-Commit: [xxx](xxxx)
+Commit: [544044b4](https://github.com/pgRouting/pgrouting/commit/544044b4e1807eb965c389fe10ac6b6a305814ca)
 
 | Tests
 |--------
-| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/xxxx)
-| [Jenkins](xxxx)
+| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/126259145)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_master/157/)
+
+
+### Task 3.4
+```
+vi travis
+
+```
+
+delete *hotFix/issue552* from the testing branches, leave only *master* & *develop*
+
+
+## 4. 
+
+Regenerate the documentation.
+| subtask | status
+|---------|---------
+| [Compile with doc](#compile-with-doc) | DONE
+| [Run the tests](#run-the-tests) | DONE
+| git commit -a -m 'Changes before tagging pgrouting-2.2.2' | DONE
+
+
 
 
 
@@ -333,3 +354,13 @@ tools/testers/algorithm-tester.pl -documentation
 
 go back to [Task-2.2](#task-22) before continuing
     
+### Compile with doc
+```
+cd build/
+rm -rf *
+cmake -DWITH_DOC=ON ..
+make
+sudo make install
+make doc
+```
+
