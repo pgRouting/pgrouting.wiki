@@ -12,6 +12,8 @@
 ## Using pgRrouting
 
 * [[Paris]] By [Remi-C](https://github.com/Remi-C)
+* [Pedestrian Routing with Synthesized Footways] (https://github.com/Nathanael-L/pedro)
+
 
 
 ## Development
