@@ -164,7 +164,7 @@ Regenerate the documentation.
 | subtask | status
 |---------|---------
 | [Compile with doc](#compile-with-doc) | DONE
-| [Run the tests](#run-the-tests) | PENDING
+| [Run the tests](#run-the-tests) | DONE
 
 ```
 git commit -a -m 'Changes before tagging pgrouting-2.2.3'
@@ -188,8 +188,11 @@ cd ..
 
 ```
 git checkout gh-pages
+git pull origin
 rm -rf 2.2/*
 cp -r build/doc/html/en 2.2
+git status
+git add <what ever is needed>
 git commit -a -m 'Updating to 2.2.3 documentation'
 git push
 
