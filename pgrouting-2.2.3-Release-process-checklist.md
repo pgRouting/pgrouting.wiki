@@ -4,23 +4,23 @@
 ## 1. Information
 
 Branch: [hotfix/issue549](https://github.com/pgRouting/pgrouting/tree/hotfix/issue552)
-Commit: [--](https://github.com/pgRouting/pgrouting/commit/--)
+Commit: [1b5be4c](https://github.com/cvvergara/pgrouting/tree/1b5be4ca3dd251033c7fd189aafb2b08925d4349)
 
 |Issue |  Status | Comment
 | ------- | ------- | -----
-|[#549](https://github.com/pgRouting/pgrouting/issues/549)    | FIXED | [Here]()
-|[#569](https://github.com/pgRouting/pgrouting/issues/569)    | FIXED | [Here]()
+|[#549](https://github.com/pgRouting/pgrouting/issues/549)    | FIXED | [Here](https://github.com/pgRouting/pgrouting/issues/549#issuecomment-219292002)
+|[#569](https://github.com/pgRouting/pgrouting/issues/569)    | FIXED | [Here](https://github.com/pgRouting/pgrouting/issues/569#issuecomment-219292096)
 
 | Tests
 |--------
-| [Travis]()
-| [Jenkins]()
+| [Travis](https://travis-ci.org/cvvergara/pgrouting/builds/130286021)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2693/)
 
 ## 1. Merge code changes into develop
 
 Develop has next minor, so only copy source code modifications
 
-**marked as fixed on develop**
+**issues already marked as fixed on develop**
 
 ## 2. Version Changes
 
@@ -36,15 +36,15 @@ Develop has next minor, so only copy source code modifications
 
 | File | Status
 |-------|----------------
-| [CMakeLists.txt](#cmakeliststxt) | PENDING
-| [utilities-any.result](#utilities-anyresult) | PENDING
-| [VERSION](#version) | PENDING
-| [NEWS](#news) | PENDING
-| [2_2_2.rst](#2_2_2rst) | PENDING
-| [changelog/index.rst](#changelogindexrst) | PENDING
-| [doc/index.rst](#docindexrst) | PENDING
-| [signatures](#signatures) | PENDING
-| [README.md](#readmemd) | PENDING
+| [CMakeLists.txt](#cmakeliststxt) | MODIFIED
+| [utilities-any.result](#utilities-anyresult) | MODIFIED
+| [VERSION](#version) | MODIFIED
+| [NEWS](#news) | MODIFIED
+| [2_2_2.rst](#2_2_2rst) | MODIFIED
+| [changelog/index.rst](#changelogindexrst) | MODIFIED
+| [doc/index.rst](#docindexrst) | MODIFIED
+| [signatures](#signatures) | MODIFIED
+| [README.md](#readmemd) | MODIFIED
 
 ### task 2.2
 
@@ -258,7 +258,7 @@ Changes for 2.2.3
 
 Create the log file for the release
 ```
-vi 2_2_3.rst
+vi doc/src/changelog/2_2_3.rst
 
 ```
 Insert the following:
@@ -330,7 +330,8 @@ Insert on top of the list.
 We are not allowing signature changes in micro releases, for upgrading from 2.2.2 create the signature file
 
 ```
-cp tools/sigs/pgrouting--2.2.0.sig tools/sigs/pgrouting--2.2.2.sig
+cp tools/sigs/pgrouting--2.2.0.sig tools/sigs/pgrouting--2.2.3.sig
+vi tools/sigs/pgrouting--2.2.3.sig
 
 ```
 On the first line:
