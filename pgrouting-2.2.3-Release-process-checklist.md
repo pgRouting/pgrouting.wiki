@@ -83,8 +83,8 @@ git checkout hotfix/issue549 doc/src/changelog/2_2_3.rst
 ```
 
 Follow the instructions of
-[changelog/index.rst](#changelogindexrst)
-[doc/index.rst](#docindexrst)
+* [changelog/index.rst](#changelogindexrst)
+* [doc/index.rst](#docindexrst)
 
 ```
 git commit -a -m 'Adding hotfix/issue549 changes'
