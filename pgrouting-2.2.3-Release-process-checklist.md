@@ -3,7 +3,7 @@
 
 ## 1. Information
 
-Branch: [hotfix/issue549](https://github.com/pgRouting/pgrouting/tree/hotfix/issue552)
+Branch: [hotfix/issue549](https://github.com/cvvergara/pgrouting/tree/hotfix/issue549)
 Commit: [1b5be4c](https://github.com/cvvergara/pgrouting/tree/1b5be4ca3dd251033c7fd189aafb2b08925d4349)
 
 |Issue |  Status | Comment
@@ -107,7 +107,7 @@ git push
 Information:
 Fill with the new commit number & test links
 
-Branch: [hotfix/issue549](https://github.com/pgRouting/pgrouting/tree/hotfix/issue549)
+Branch: [hotfix/issue549](https://github.com/cvvergara/pgrouting/tree/hotfix/issue549)
 Commit: [645d0c23](https://github.com/cvvergara/pgrouting/tree/645d0c2380344fc7a2d2de76ed94be389e71e048)
 
 | Tests
