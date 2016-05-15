@@ -192,7 +192,8 @@ git pull origin
 rm -rf 2.2/*
 cp -r build/doc/html/en 2.2
 git status
-git add <what ever is needed>
+git add 2.2/en/_sources/doc/src/changelog/2_2_3.txt
+git add 2.2/en/doc/src/changelog/2_2_3.html 
 git commit -a -m 'Updating to 2.2.3 documentation'
 git push
 
