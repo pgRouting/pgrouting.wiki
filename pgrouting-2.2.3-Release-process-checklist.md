@@ -330,8 +330,8 @@ Insert on top of the list.
 We are not allowing signature changes in micro releases, for upgrading from 2.2.2 create the signature file
 
 ```
-cp tools/sigs/pgrouting--2.2.0.sig tools/sigs/pgrouting--2.2.3.sig
-vi tools/sigs/pgrouting--2.2.3.sig
+cp tools/sigs/pgrouting--2.2.0.sig tools/sigs/pgrouting--2.2.2.sig
+vi tools/sigs/pgrouting--2.2.2.sig
 
 ```
 On the first line:
