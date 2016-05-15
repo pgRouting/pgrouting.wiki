@@ -71,7 +71,11 @@ with the following commands
 git add doc/src/changelog/2_2_3.rst
 git add tools/sigs/pgrouting--2.2.2.sig
 git commit -a -m 'Preparing release 2.2.3'
+git stash
+```
+The stash is necessary because of the pre-commit hook
 
+```
 git checkout develop
 cp build/lib/pgrouting--2.2.3.sig tools/sigs/
 git add tools/sigs/pgrouting--2.2.3.sig
@@ -243,7 +247,7 @@ vi VERSION
 
 | Change | To
 | --------- | --------
-| pgrouting-2.2.2-< rest > | pgrouting-2.2.3-< rest >
+| pgrouting-2.2.2-< rest > branch | pgrouting-2.2.3-< rest > master
 
 ### NEWS
 ```
