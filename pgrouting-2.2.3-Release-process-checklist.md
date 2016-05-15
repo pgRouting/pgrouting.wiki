@@ -75,7 +75,7 @@ git commit -a -m 'Preparing release 2.2.3'
 git checkout develop
 cp build/lib/pgrouting--2.2.3.sig tools/sigs/
 git add tools/sigs/pgrouting--2.2.3.sig
-git checkout hotFix/issue552 doc/src/changelog/2_2_3.rst
+git checkout hotfix/issue549 doc/src/changelog/2_2_3.rst
 git commit -a -m 'Adding hotfix/issue549 changes'
 
 git checkout hotfix/issue549
