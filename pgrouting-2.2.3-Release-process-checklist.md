@@ -213,12 +213,11 @@ Edit the tag
 With the release of pgRouting 2.2.3  compatibility issues with PostgreSQL 9.6.
 
  - To see the full list of changes check the list of `Git commits <https://github.com/pgRouting/pgrouting/commits>`_ on Github.
- - To see the issues closed by this release see the `Git closed issues <https://github.com/pgRouting/pgrouting/issues?q=milestone%3ARelease-2.2.2+is%3Aclosed>`_ on Github.
+ - To see the issues closed by this release see the `Git closed issues <https://github.com/pgRouting/pgrouting/issues?q=milestone%3ARelease-2.2.3+is%3Aclosed>`_ on Github.
  - For important changes see the following release notes.
 
 Changes for release 2.2.3
 * Fixed  compatibility issues with PostgreSQL 9.6.
-* Fixed a documentation syntax
 ```
 
 
