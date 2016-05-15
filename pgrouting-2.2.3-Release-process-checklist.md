@@ -112,7 +112,7 @@ Commit: [645d0c23](https://github.com/cvvergara/pgrouting/tree/645d0c2380344fc7a
 
 | Tests
 |--------
-| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/https://travis-ci.org/cvvergara/pgrouting/builds/130400536)
+| [Travis](https://travis-ci.org/cvvergara/pgrouting/builds/130400536)
 | [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2694/console)
 
 ### Task 3.2
