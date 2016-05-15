@@ -88,6 +88,12 @@ Follow the instructions of
 
 ```
 git commit -a -m 'Adding hotfix/issue549 changes'
+git stash
+```
+The stash is necessary because of the pre-commit hook
+
+* going back to working branch
+```
 git checkout hotfix/issue549
 git push
 
