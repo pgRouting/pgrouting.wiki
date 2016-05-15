@@ -108,12 +108,12 @@ Information:
 Fill with the new commit number & test links
 
 Branch: [hotfix/issue549](https://github.com/pgRouting/pgrouting/tree/hotfix/issue552)
-Commit: [--](https://github.com/pgRouting/pgrouting/commit/--)
+Commit: [645d0c23](https://github.com/cvvergara/pgrouting/tree/645d0c2380344fc7a2d2de76ed94be389e71e048)
 
 | Tests
 |--------
-| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/--)
-| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/--/console)
+| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/https://travis-ci.org/cvvergara/pgrouting/builds/130400536)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2694/console)
 
 ### Task 3.2
 
