@@ -210,7 +210,7 @@ git push --tags
 https://github.com/pgRouting/pgrouting/releases/tag/pgrouting-2.2.3
 Edit the tag
 ```
-With the release of pgRouting 2.2.3  compatibility issues with PostgreSQL 9.6.
+With the release of pgRouting 2.2.3 compatibility issues with PostgreSQL 9.6 are fixed.
 
  - To see the full list of changes check the list of `Git commits <https://github.com/pgRouting/pgrouting/commits>`_ on Github.
  - To see the issues closed by this release see the `Git closed issues <https://github.com/pgRouting/pgrouting/issues?q=milestone%3ARelease-2.2.3+is%3Aclosed>`_ on Github.
