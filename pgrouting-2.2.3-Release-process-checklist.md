@@ -62,6 +62,11 @@ Develop has next minor, so only copy source code modifications
 
 
 Add new files, commit & push:
+double check modified files:
+```
+git status
+```
+with the following commands
 ```
 git add doc/src/changelog/2_2_3.rst
 git add tools/sigs/pgrouting--2.2.2.sig
