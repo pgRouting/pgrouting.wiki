@@ -141,6 +141,7 @@ Commit: [e9925eca](https://github.com/pgRouting/pgrouting/tree/e9925ecade64e3999
 
 1) step 1
 ```
+git checkout master
 vi travis
 
 ```
@@ -149,7 +150,7 @@ delete *hotfix/issue549* from the testing branches, leave only *master* & *devel
 
 step 2)
 
-The following is necessary because of the pre-commit hook
+Make sure VERSION has 2.2.3
 ```
 vi VERSION
 
@@ -162,7 +163,7 @@ Regenerate the documentation.
 
 | subtask | status
 |---------|---------
-| [Compile with doc](#compile-with-doc) | PENDING
+| [Compile with doc](#compile-with-doc) | DONE
 | [Run the tests](#run-the-tests) | PENDING
 
 ```
