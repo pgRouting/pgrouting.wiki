@@ -36,15 +36,15 @@ Develop has next minor, so only copy source code modifications
 
 | File | Status
 |-------|----------------
-| [CMakeLists.txt](#cmakeliststxt) | MODIFIED
-| [utilities-any.result](#utilities-anyresult) | MODIFIED
-| [VERSION](#version) | MODIFIED
-| [NEWS](#news) | MODIFIED
-| [2_2_2.rst](#2_2_2rst) | MODIFIED
-| [changelog/index.rst](#changelogindexrst) | MODIFIED
-| [doc/index.rst](#docindexrst) | MODIFIED
-| [signatures](#signatures) | MODIFIED
-| [README.md](#readmemd) | MODIFIED
+| [CMakeLists.txt](#cmakeliststxt) | PUSHED
+| [utilities-any.result](#utilities-anyresult) | PUSHED
+| [VERSION](#version) | PUSHED
+| [NEWS](#news) | PUSHED
+| [2_2_2.rst](#2_2_2rst) | PUSHED
+| [changelog/index.rst](#changelogindexrst) | PUSHED
+| [doc/index.rst](#docindexrst) | PUSHED
+| [signatures](#signatures) | PUSHED
+| [README.md](#readmemd) | PUSHED
 
 ### task 2.2
 
@@ -112,8 +112,8 @@ Commit: [645d0c23](https://github.com/cvvergara/pgrouting/tree/645d0c2380344fc7a
 
 | Tests
 |--------
-| [Travis](https://travis-ci.org/cvvergara/pgrouting/builds/130400536)
-| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2694/console)
+| [Travis](https://travis-ci.org/cvvergara/pgrouting/builds/130421644)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_jenkins/2695/console)
 
 ### Task 3.2
 
@@ -129,12 +129,12 @@ Information:
 Fill with the last commit number & test links
 
 Branch: [master](https://github.com/pgRouting/pgrouting/tree/master)
-Commit: [--](https://github.com/pgRouting/pgrouting/commit/--)
+Commit: [e9925eca](https://github.com/pgRouting/pgrouting/tree/e9925ecade64e39995d9bbfe20748fc88bf8cc4f)
 
 | Tests
 |--------
-| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/--)
-| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_master/--/)
+| [Travis](https://travis-ci.org/pgRouting/pgrouting/builds/130421644)
+| [Jenkins](http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_master/162)
 
 
 ### Task 3.4
