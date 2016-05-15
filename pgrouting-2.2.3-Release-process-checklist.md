@@ -80,8 +80,14 @@ git checkout develop
 cp build/lib/pgrouting--2.2.3.sig tools/sigs/
 git add tools/sigs/pgrouting--2.2.3.sig
 git checkout hotfix/issue549 doc/src/changelog/2_2_3.rst
-git commit -a -m 'Adding hotfix/issue549 changes'
+```
 
+Follow the instructions of
+[changelog/index.rst](#changelogindexrst)
+[doc/index.rst](#docindexrst)
+
+```
+git commit -a -m 'Adding hotfix/issue549 changes'
 git checkout hotfix/issue549
 git push
 
