@@ -22,6 +22,7 @@
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
 * [[Version Update Signatures]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
+* [[2.0 Development Guidelines and Standards]]
 * [[Future Planning and Refactoring]]
 
 ### 2.2
@@ -38,7 +39,6 @@
 
 * [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
 * [[2.0 Development Plan|2.0-Development-Plan]]
-* [[2.0 Development Guidelines and Standards]]
 * [[Revision of return results|Revision-of-return-results]]
 * [[Package Maintainers]]
 
