@@ -1,4 +1,6 @@
 
+* [[Package Maintainers]]
+
 ### 2.2
 
 * [[pgRouting-2.2.3-Release-Process-Checklist]]
@@ -23,5 +25,5 @@
 * [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
 * [[2.0 Development Plan|2.0-Development-Plan]]
 * [[Revision of return results|Revision-of-return-results]]
-* [[Package Maintainers]]
+
 
