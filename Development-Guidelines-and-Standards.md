@@ -1,4 +1,4 @@
-# 2.0 Development Guidelines/Standards
+# Development Guidelines/Standards
 
 The 2.0 Development is being done loosely follow the follow guidelines and standards. The source tree for 2.0 development is in branch **develop**. The source tree has been restructured to modularize each major algorithm or function into its own sub-directory tree with the idea that this will allow multiple developers to work in the tree and add to the tree with minimal global interference with other developers.
 
