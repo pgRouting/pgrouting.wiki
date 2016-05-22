@@ -72,7 +72,7 @@
 
 ### GSoC students
 * Andrea Nardelli ([[GSoC-2016-Flow | https://github.com/Illedran/pgrouting/wiki/GSoC-2016-Flow]])
-* Rohith Reddy ([[GGSoc-2016-Contraction| https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction]])
+* Rohith Reddy ([[GSoc-2016-Contraction| https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction]])
 * Sarthak Agarwal ([[GSoC-2015|GSoC-2015-Sarthak-Agarwal]])
 * Manikanta Kondeti ([[GSoC-2014|GSoC-2014-Manikanta-Kondeti]])
 * Mukul Priya ([[GSoC 2014|GSoc-2014-Mukul-Priya]], [[GSoC 2013|GSoC-2013-Mukul-Priya]])
