@@ -1,20 +1,15 @@
 * [pgRouting Home Page](http://pgrouting.org/)
 * [pgRouting Workshop - Tutorial](http://workshop.pgrouting.org/)
 
-
-[[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
-
-
 ## Learning pgRouting
 
 * [[Writing Functions and user contributed functions - GISTS|Third-Party-Resources-and-Writing-functions]]
+* [[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
 
 ## Using pgRrouting
 
 * [[Paris]] By [Remi-C](https://github.com/Remi-C)
 * [Pedestrian Routing with Synthesized Footways] (https://github.com/Nathanael-L/pedro)
-
-
 
 ## Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
@@ -55,7 +50,6 @@
 * [[RbRouting|https://github.com/jordanderson/rb_routing]] - Ruby wrapper for accessing pgRouting and more.
 
 ## Other topics
-
 
 * [[Create Topology With Z Levels at Intersections|Create-Topology-With-Z-Levels-at-Intersections]]
 * [[Driving Direction Instructions|Driving-Direction-Instructions]]
