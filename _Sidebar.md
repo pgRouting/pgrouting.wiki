@@ -1,5 +1,7 @@
 ### pgRouting Project
 
+![pgRouting Project](http://pgrouting.org/_images/pgrouting.png)
+
 * [Website](http://pgrouting.org)
 * [Workshop](http://workshop.pgrouting.org)
 
