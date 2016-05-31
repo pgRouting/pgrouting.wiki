@@ -7,14 +7,13 @@
 
 ### Quick Links
 
-* Learning & Using
-* Contributing
-* Google Summer of Code
+* [[Learning & Using|Using]]
+* [[Contributing]]
+* [[Google Summer of Code|GSOC]]
 
 ### Upcoming Events
 
-![FOSS4G](http://pgrouting.org/_static/img/foss4g_2016.png)
-[FOSS4G 2016 Bonn](http://2016.foss4g.org/)
+* [FOSS4G 2016 Bonn](http://2016.foss4g.org/)
 
 
 
