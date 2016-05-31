@@ -9,4 +9,8 @@
 * Contributing
 * Google Summer of Code
 
+### Upcoming Events
+
+![FOSS4G](http://pgrouting.org/_static/img/foss4g_2016.png)
+
 
