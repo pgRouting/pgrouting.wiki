@@ -1,6 +1,6 @@
-### pgRouting Project
-
 ![pgRouting Project](http://pgrouting.org/_images/pgrouting.png)
+
+### pgRouting Project
 
 * [Website](http://pgrouting.org)
 * [Workshop](http://workshop.pgrouting.org)
