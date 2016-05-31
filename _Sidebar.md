@@ -7,9 +7,9 @@
 
 ### Quick Links
 
-* [[Learning & Using|Using]]
+* [[Learning & Using]]
 * [[Contributing]]
-* [[Google Summer of Code|GSOC]]
+* [[Google Summer of Code]]
 
 ### Upcoming Events
 
