@@ -12,7 +12,7 @@ pgRouting [Gist](https://gist.github.com/) code examples - list your pgRouting f
 
 * [pgr_graphviz.sql](https://gist.github.com/woodbri/6401471) is a function that will read an edge table and generate output suitable as input to graphviz that can generate graphical plots of your graph.
 
-* [pgrw_routexy.sql](https://gist.github.com/worthlutz/72fce4ba32093754c1d4f819707e595a)  is an example of a wrapper around the pgr_trsp function to allow only x/y inputs for source and target points.  To achieve this result, the details of the specific routing network are hard-coded as constants in the wrapper. Modification to your specific situation should be simple.
+* [pgrw_routexy.sql](https://gist.github.com/worthlutz/72fce4ba32093754c1d4f819707e595a)  is an example of a wrapper around the *pgr_trsp* function to allow only x/y inputs for source and target points.  To achieve this result, the details of the specific routing network are hard-coded as constants in the wrapper. Modification to your specific situation should be simple.
 
 ## Friends of pgRouting
 
