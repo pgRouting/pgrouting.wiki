@@ -26,7 +26,7 @@ for 3D distance between the nodes. This will result in the B(0) and B(1)
 getting assigned different node ids and the related segments will then 
 not be connected.
 
-The following is some old code I have used in the past for handle this. There is not guarantee that htis willl work for anyone, but I hope it will give you a starting lace to get something working. Hopefully we will find some time to integrate this into v2.1.0 whenever that happens.
+The following is some old code I have used in the past for handle this. It is not guaranteed that this will work for anyone, but I hope it will give you a starting place to get something working. Hopefully we will find some time to integrate this into v2.1.0 whenever that happens.
 
 ```
 drop index source_idx;
