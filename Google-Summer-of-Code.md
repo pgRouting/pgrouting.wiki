@@ -4,6 +4,8 @@
 
 ## GSoC students
 
+* Andrea Nardelli ([[GSoC-2016-Flow |GSoC-2016-Flow]])
+
 * Andrea Nardelli ([[GSoC-2016-Flow | https://github.com/Illedran/pgrouting/wiki/GSoC-2016-Flow]])
 * Rohith Reddy ([[GSoc-2016-Contraction| https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction]])
 * Sarthak Agarwal ([[GSoC-2015|GSoC-2015-Sarthak-Agarwal]])
