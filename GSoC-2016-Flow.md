@@ -274,7 +274,7 @@ Nope.
 | Code refactoring | DONE |
 | Create implementation #3 (boykov-kolmogorov) | DONE |
 | Create implementation #2 (edmonds-karp) | DONE |
-| Work on docs... | IN PROGRESS |
+| Work on docs... | DONE |
 | Default maxflow implementation in SQL | DONE |
 | Create tests | DONE |
 
