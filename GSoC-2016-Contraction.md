@@ -111,8 +111,8 @@ And with the additional characteristics:
 
 ###August-9
 * Plan date: 09/08/2016
-* overall STATUS: PENDING
-* Completed Date: 
+* overall STATUS: COMPLETED
+* Completed Date: 14/08/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
