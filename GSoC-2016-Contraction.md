@@ -17,11 +17,11 @@ And with the additional characteristics:
  - The user can decide the order of the operations on a cycle.
 
 ##Links
- - Below is the link to the branch I am working on
+ - Below is the link to the branch containing the code
    https://github.com/pgRouting/pgrouting/tree/gsoc-ch
 
- - Below is the link to my wiki page
-   https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction
+ - Below is the link to the documentation
+   http://docs.pgrouting.org/pre-dev/en/src/contraction/doc/contraction.html#contraction
 
 #Table of Contents
  - [Biography](#biography)
