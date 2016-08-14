@@ -83,11 +83,10 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Add description for dead end contraction with visual examples to the user documentation | --------- |
-| Add description for linear contraction with visual examples to the user documentation | --------- |
-| Add explanations to the additional examples | --------- |
-| Getting familiar with graphviz to generate visual examples | --------- |
-| Add description about the contraction cycle to the user documentation | --------- |
+| Add description for dead end contraction with visual examples to the user documentation | DONE |
+| Add description for linear contraction with visual examples to the user documentation | DONE |
+| Getting familiar with graphviz to generate visual examples | DONE |
+| Add description about the contraction cycle to the user documentation | DONE |
 
 
 
