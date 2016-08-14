@@ -40,12 +40,18 @@ For more info, please contact me!
 
 # Reports
 ## Week 12 
-
-
+The goal of my project focused on adding functionality to solve maximum flow problems to pgRouting library.
+Maximum flow problems involve routing the maximum amount of a commodity from a single source S to a single sink T.
+Previously, there were no such functions in the library.
+With my work this summer, I added three algorithms that solve this problem and example applications that utilize them:
+* Edge disjoint paths
+* Maximum cardinality matching
+* Multiple sources/sinks flow
 
 I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.
 List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/Illedran/pgrouting/commits/gsoc-flow?author=Illedran).
 My work is getting merged into the develop branch for a future release.
+
 If you want to test my code, you can build the library for yourself following the guidelines here:
 http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
 
