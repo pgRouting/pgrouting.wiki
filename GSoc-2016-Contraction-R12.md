@@ -12,7 +12,7 @@ In this project two contraction operations are implemented namely:
 ##State of the project before GSoC
 Previously there is no contraction functionality in the library.
 
-##Functionality
+##Implementation
 I successfully implemented the following during the summer
  - A framework which supports the addition of new contraction algorithms.
  - Implementation of Dead end contraction.
