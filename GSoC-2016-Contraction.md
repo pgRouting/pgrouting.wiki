@@ -20,8 +20,7 @@ And with the additional characteristics:
  - Below is the link to the branch containing the code
    https://github.com/pgRouting/pgrouting/tree/gsoc-ch
 
- - Below is the link to the documentation
-   
+ - Below is the link to the documentation 
    http://docs.pgrouting.org/pre-dev/en/src/contraction/doc/contraction.html
 
 #Table of Contents
