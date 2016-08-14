@@ -11,7 +11,18 @@ For more info, please contact me!
 
 ## Table of Contents
 * [Reports] (#reports)
+    * [August 10](#august-10)
+    * [July 31](#july-31)
+    * [July 12](#july-12)
+    * [June 26](#june-26)
+    * [June 17](#june-17)
+    * [June 5](#june-5)
+    * [May 16](#may-16)
+    * [May 11](#may-11)
+    * [April 29](#april-29)
+    * [Week 1](#week-1)
 * [Plans] (#plans)
+    * [August 10](#august-10)
     * [July 31](#july-31)
     * [July 12](#july-12)
     * [June 26](#june-26)
