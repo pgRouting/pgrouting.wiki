@@ -54,6 +54,22 @@ And with the additional characteristics:
 - [Repository](https://github.com/pgRouting/pgrouting/tree/gsoc-ch)
 
 ##Plans
+###Period-2
+   * [August-9](#august-9)
+   * [August-2](#august-2)
+   * [July-26](#july-26)
+   * [July-19](#july-19)
+   * [July-11](#july-11)
+   * [July-05](#july-05)
+   * [June-28](#june-28)
+
+###Period-1 
+   * [June-21](#june-21)
+   * [June-14](#june-14)
+   * [June-06](#june-06)
+   * [May-30](#may-30)
+   * [May-24](#may-24)
+
 ###Community Bonding
    * [May-17](#may-17)
    * [May-7](#may-7)
@@ -68,21 +84,7 @@ And with the additional characteristics:
 
 
 
-###Period-1 
-   * [June-21](#june-21)
-   * [June-14](#june-14)
-   * [June-06](#june-06)
-   * [May-30](#may-30)
-   * [May-24](#may-24)
 
-###Period-2
-   * [August-9](#august-9)
-   * [August-2](#august-2)
-   * [July-26](#july-26)
-   * [July-19](#july-19)
-   * [July-11](#july-11)
-   * [July-05](#july-05)
-   * [June-28](#june-28)
 
 ##Status Reports
   * [Weekly Report-12](https://github.com/pgrouting/pgrouting/wiki/GSoc-2016-Contraction-R12)
