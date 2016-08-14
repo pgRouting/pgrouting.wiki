@@ -50,10 +50,9 @@ With my work this summer, I added three algorithms that solve this problem and e
 * Multiple sources/sinks flow  
 
 Additionally, tests and documentation was produced for everything that was coded.
-I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.
 
-List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/Illedran/pgrouting/commits/gsoc-flow?author=Illedran).
-
+I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.  
+List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/Illedran/pgrouting/commits/gsoc-flow?author=Illedran).  
 My work is getting merged into the develop branch for a future release.
 
 If you want to test my code, you can build the library for yourself following the guidelines here:
