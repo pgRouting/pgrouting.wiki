@@ -1,4 +1,4 @@
-##Project Description
+##Brief Description
 
 Graph Contraction, when talking about big graphs, like the road graphs, or electric networks, can be used to speed up, some graph algorithms.
 
@@ -13,6 +13,16 @@ And with the additional characteristics:
  - The user can forbid to contract a particular set of nodes or edges.
  - The user can decide how many times the cycle can be done.
  - The user can decide the order of the operations on a cycle.
+
+##State of the project before GSoC
+Previously there is no contraction functionality in the library.
+
+##Functionality
+I successfully implemented the following during the summer
+ - A framework which supports the addition of new contraction algorithms.
+ - Implementation of Dead end contraction.
+ - Implementation of Linear contraction which will be used to refine the framework.
+ - Proper documentation and tests for the above ­mentioned components.
 
 ##Links
  - Below is the link to the branch containing the code
