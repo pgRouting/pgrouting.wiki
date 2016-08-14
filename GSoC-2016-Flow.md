@@ -40,7 +40,14 @@ For more info, please contact me!
 
 # Reports
 ## Week 12 
-List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/pgRouting/pgrouting/commits/gsoc-flow?author=Illedran&page=1).
+
+
+
+I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.
+List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/Illedran/pgrouting/commits/gsoc-flow?author=Illedran).
+My work is getting merged into the develop branch for a future release.
+If you want to test my code, you can build the library for yourself following the guidelines here:
+http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
 
 
 ## Week 11
