@@ -5,7 +5,7 @@ Welcome to the pgrouting wiki for contraction!
 Graph Contraction, when talking about big graphs, like the road graphs, or electric networks, can be used to speed up, some graph algorithms.
 
 The contraction level and contraction operations can become very complex, as the complexity of the graphs grows.
-For this proposal, we are making our contraction algorithm simple as possible so that more contraction operations can be added in the future.
+In this implementation, we are making our contraction algorithm simple as possible so that more contraction operations can be added in the future.
 
 In this project two contraction operations are implemented namely:
  - Dead end contraction
