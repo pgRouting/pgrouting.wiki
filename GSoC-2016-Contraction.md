@@ -18,12 +18,15 @@ And with the additional characteristics:
 
 ##Links
  - Below is the link to the branch containing the code
+
     https://github.com/pgRouting/pgrouting/tree/gsoc-ch
 
  - Below is the link to the documentation 
+
     http://docs.pgrouting.org/pre-dev/en/src/contraction/doc/contraction.html
  
 - Below is the link to all my pull requests
+
     https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed
 
 #Table of Contents
