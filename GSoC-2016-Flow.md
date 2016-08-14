@@ -189,6 +189,18 @@ Clean code, continue the documentation and possibly add different implementation
 Nope.
 
 # Plans
+## August 10
+* Plan date: August 10
+* overall STATUS: 
+* Completed Date: August 13
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Expanded PgTAP tests: type-checking | DONE |
+| Automated example queries for documentation | DONE |
+| Updated documentation | DONE |
+| Getting ready for pgRouting 2.3 | DONE |
+
 ## July 31
 * Plan date: July 31
 * overall STATUS: PENDING
@@ -201,7 +213,7 @@ Nope.
 | Expanded all function signatures with edge_id | DONE |
 | Building on Travis & Appveyor | DONE |
 | Tests on Travis & Appveyor | DONE |
-| Study additional max flow algorithms | ... |
+
 
 ## July 12
 * Plan date: July 12
