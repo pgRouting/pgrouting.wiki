@@ -39,6 +39,10 @@ For more info, please contact me!
 * [Reports] (#reports)
 
 # Reports
+## Week 12 
+List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/pgRouting/pgrouting/commits/gsoc-flow?author=Illedran&page=1).
+
+
 ## Week 11
 
 1) What did you get done this week?
