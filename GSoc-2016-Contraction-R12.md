@@ -38,4 +38,8 @@ I successfully implemented the following during the summer
  
 - Below is the link to all my pull requests
 
-    https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed
+    https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed4
+
+My work is getting merged into the develop branch for a future release.
+
+If you want to test my code, you can build the library for yourself following the guidelines here: http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
