@@ -48,7 +48,7 @@ Previously, there were no such functions in the library.
 With my work this summer, I added three algorithms that solve this problem and example applications that utilize them:
 * Edge disjoint paths
 * Maximum cardinality matching
-* Multiple sources/sinks flow
+* Multiple sources/sinks flow         
 Additionally, tests and documentation was produced for everything that was coded.
 
 I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.
