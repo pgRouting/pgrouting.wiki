@@ -21,6 +21,7 @@ And with the additional characteristics:
    https://github.com/pgRouting/pgrouting/tree/gsoc-ch
 
  - Below is the link to the documentation
+   
    http://docs.pgrouting.org/pre-dev/en/src/contraction/doc/contraction.html
 
 #Table of Contents
