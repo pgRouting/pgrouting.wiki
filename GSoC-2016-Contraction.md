@@ -85,6 +85,7 @@ And with the additional characteristics:
    * [June-28](#june-28)
 
 ##Status Reports
+  * [Weekly Report-12](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R12)
   * [Weekly Report-11](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R11)
   * [Weekly Report-10](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R10)
   * [Weekly Report-9](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R9)
