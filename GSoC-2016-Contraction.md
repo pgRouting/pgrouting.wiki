@@ -1,6 +1,6 @@
 Welcome to the pgrouting wiki for contraction!
 
-#Project Description
+##Project Description
 
 Graph Contraction, when talking about big graphs, like the road graphs, or electric networks, can be used to speed up, some graph algorithms.
 
