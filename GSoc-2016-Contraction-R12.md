@@ -17,7 +17,7 @@ I successfully implemented the following during the summer
  - A framework which supports the addition of new contraction algorithms.
  - Implementation of Dead end contraction.
  - Implementation of Linear contraction which will be used to refine the framework.
- - Additional characteristics:
+ - Additional characteristics where:
    - The user can forbid to contract a particular set of nodes or edges.
    - The user can decide how many times the cycle can be done.
    - The user can decide the order of the operations on a cycle.
