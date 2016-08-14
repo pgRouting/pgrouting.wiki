@@ -50,6 +50,8 @@ With my work this summer, I added three algorithms that solve this problem and e
 * Maximum cardinality matching
 * Multiple sources/sinks flow
 
+Additionally, tests and documentation was produced for everything that was coded.
+
 I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.
 
 List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/Illedran/pgrouting/commits/gsoc-flow?author=Illedran).
