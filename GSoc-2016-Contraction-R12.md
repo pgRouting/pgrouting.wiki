@@ -9,11 +9,6 @@ In this project two contraction operations are implemented namely:
  - Dead end contraction
  - Linear contraction
 
-And with the additional characteristics:
- - The user can forbid to contract a particular set of nodes or edges.
- - The user can decide how many times the cycle can be done.
- - The user can decide the order of the operations on a cycle.
-
 ##State of the project before GSoC
 Previously there is no contraction functionality in the library.
 
@@ -22,6 +17,10 @@ I successfully implemented the following during the summer
  - A framework which supports the addition of new contraction algorithms.
  - Implementation of Dead end contraction.
  - Implementation of Linear contraction which will be used to refine the framework.
+ - Additional characteristics:
+   - The user can forbid to contract a particular set of nodes or edges.
+   - The user can decide how many times the cycle can be done.
+   - The user can decide the order of the operations on a cycle.
  - Proper documentation and tests for the above ­mentioned components.
 
 ##Links
