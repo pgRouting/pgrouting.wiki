@@ -15,7 +15,7 @@ In this project two contraction operations are implemented namely:
 Previously there is no contraction functionality in the library.
 
 ##Implementation
-I successfully implemented the following during the summer
+I implemented the following during the GSoC program
  - A framework which supports the addition of new contraction algorithms.
  - Implementation of Dead end contraction.
  - Implementation of Linear contraction which will be used to refine the framework.
