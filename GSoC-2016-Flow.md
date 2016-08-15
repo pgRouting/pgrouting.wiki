@@ -40,7 +40,7 @@ For more info, please contact me!
 
 # Reports
 ## Week 12 
-The goal of my project focused on adding functionality to solve maximum flow problems to pgRouting library.  
+The goal of my project was adding functionality to solve maximum flow problems to the pgRouting library.  
 Maximum flow problems involve routing the maximum amount of a commodity from a single source S to a single sink T.
 Previously, there were no such functions in the library.
 
