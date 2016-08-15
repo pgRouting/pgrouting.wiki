@@ -30,7 +30,7 @@ I successfully implemented the following during the summer
 
  - Below is the link to the documentation 
 
-    http://docs.pgrouting.org/pre-dev/en/src/contraction/doc/contraction.html
+    http://docs.pgrouting.org/dev/en/src/contraction/doc/contraction.html
 
  - Below is the link to all my commits
   
