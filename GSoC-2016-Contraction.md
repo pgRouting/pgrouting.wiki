@@ -30,9 +30,10 @@ I implemented the following during the GSoC program
 
     https://github.com/pgRouting/pgrouting/tree/gsoc-ch/src/contraction
 
- - Link to the documentation
+ - Links to the documentation
 
     http://docs.pgrouting.org/dev/en/src/contraction/doc/contraction.html
+    http://docs.pgrouting.org/dev/en/src/contraction/doc/pgr_contractGraph.html
 
  - Link that shows all of my commits
   
@@ -42,7 +43,7 @@ I implemented the following during the GSoC program
 
     https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed4
 
-My work is part of the 2.3.0 release of pgrouting. (programmed for september)
+My work is part of the 2.3.0 release of pgrouting. (programmed for September)
 
 If you want to test my code, you can build the library for yourself following the guidelines here: http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
 
