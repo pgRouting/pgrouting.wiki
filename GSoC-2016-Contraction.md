@@ -45,7 +45,7 @@ I implemented the following during the GSoC program
 
 My work is part of the 2.3.0 release of pgrouting. (programmed for September)
 
-If you want to test my code, you can build the library for yourself following the guidelines here: http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
+Please test my code on the pgrouting 2.3.0 release by following the guidelines here: http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
 
 
 #Table of Contents
