@@ -26,19 +26,19 @@ I implemented the following during the GSoC program
  - Proper documentation and tests for the above ­mentioned components.
 
 ##Links
- - Below is the link to the branch containing the code
+ - Link to the branch working branch and directory:
 
-    https://github.com/pgRouting/pgrouting/tree/gsoc-ch
+    https://github.com/pgRouting/pgrouting/tree/gsoc-ch/src/contraction
 
- - Below is the link to the documentation 
+ - Link to the documentation
 
     http://docs.pgrouting.org/dev/en/src/contraction/doc/contraction.html
 
- - Below is the link to all my commits
+ - Link that shows all of my commits
   
    https://github.com/pgRouting/pgrouting/commits/gsoc-ch?author=sankepallyrohithreddy
  
-- Below is the link to all my pull requests
+- Link that shows all of my pull requests
 
     https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed4
 
