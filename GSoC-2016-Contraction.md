@@ -38,7 +38,7 @@ I implemented the following during the GSoC program
   
    https://github.com/pgRouting/pgrouting/commits/gsoc-ch?author=sankepallyrohithreddy
  
-- Link that shows all of my pull requests
+- Link that shows all of my pull requests to the main repository
 
     https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed4
 
