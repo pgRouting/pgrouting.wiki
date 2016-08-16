@@ -2,13 +2,16 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Brief Description
 
-Graph Contraction, when talking about big graphs, like the road graphs, or electric networks, can be used to speed up, some graph algorithms.
+In big graphs, like the road graphs, or electric networks, graph contraction can be used to speed up some graph algorithms. Contraction reduces the size of the graph by removing some of the vertices and edges and, for example, might add edges that represent a sequence of original edges decreasing the total time and space used in graph algorithms.
 
-In this implementation, we are making our contraction algorithm simple as possible so that more contraction operations can be added in the future.
-
-In this project two contraction operations are implemented namely:
+This implementation gives a flexible framework for adding contraction algorithms in the future, currently, it supports two algorithms:
  - Dead end contraction
  - Linear contraction
+
+Allowing the user to:
+ - Forbid contraction on a set of nodes.
+ - Decide the order of the contraction algorithms and set the maximum number of times they are to be executed.
+
 
 ##State of the project before GSoC
 Previously there is no contraction functionality in the library.
