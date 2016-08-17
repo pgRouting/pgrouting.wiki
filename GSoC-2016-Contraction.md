@@ -16,7 +16,7 @@ Allowing the user to:
 ##State of the project before GSoC
 Previously there is no contraction functionality in the library.
 
-##Implementation
+##Addition that my project brought to the software
 I implemented the following during the GSoC program
  - A framework which supports the addition of new contraction algorithms.
  - Implementation of Dead end contraction.
@@ -44,6 +44,9 @@ I implemented the following during the GSoC program
 - Link that shows all of my pull requests to the main repository
 
     https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed4
+
+##Slides
+https://docs.google.com/presentation/d/1CJ6edrKdvKh-daV7fZdxgOkeJUO-_p1N20-rEIq6uU4/pub?start=false&loop=true&delayms=3000&slide=id.g163d2119d3_0_85
 
 My work is part of the 2.3.0 release of pgrouting. (programmed for September)
 
