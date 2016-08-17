@@ -52,7 +52,7 @@ With my work this summer, I added three algorithms that solve this problem and e
 Additionally, tests and documentation was produced for everything that was coded.
 
 I worked on my fork of the repository on the branch gsoc-flow and made pull requests weekly.  
-List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/Illedran/pgrouting/commits/gsoc-flow?author=Illedran).  
+List of [pull requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran) and [commits](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran).  
 My work is part of the 2.3.0 release of pgrouting. 
 
 If you want to test my code, you can build the library for yourself following the guidelines here:
