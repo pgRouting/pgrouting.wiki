@@ -58,6 +58,7 @@ My work is part of the 2.3.0 release of pgrouting.
 If you want to test my code, you can build the library for yourself following the guidelines here:
 http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
 
+Demo slides: [https://docs.google.com/presentation/d/1Gbmfhzixhwit0AcfWEbNhMKQlL3fgdxqoqDzL-xvEE8/pub?start=false&loop=true&delayms=3000](https://docs.google.com/presentation/d/1Gbmfhzixhwit0AcfWEbNhMKQlL3fgdxqoqDzL-xvEE8/pub?start=false&loop=true&delayms=3000)
 
 ## Week 11
 
