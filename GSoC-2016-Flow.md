@@ -10,8 +10,9 @@ Flow algorithms have several other applications in network routing, delivery & t
 For more info, please contact me!
 
 ### Summary
-Scroll down for Week 12 report for more info. Copying links here so that they're immediately available:
-All commits so far: [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
+Scroll down for Week 12 report for more info.  
+Copying links here so that they're immediately available:  
+Commits so far... [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
 
 ## Table of Contents
 * [Reports] (#reports)
