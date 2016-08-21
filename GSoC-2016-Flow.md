@@ -12,7 +12,7 @@ For more info, please contact me!
 ### Summary
 Scroll down for Week 12 report for more info.  
 Copying links here so that they're immediately available:  
-Commits so far... [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
+Commits - [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
 
 ## Table of Contents
 * [Reports] (#reports)
