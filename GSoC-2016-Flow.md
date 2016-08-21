@@ -401,7 +401,6 @@ Other stuff:
 
 # References
 
-* My GSoC application - https://summerofcode.withgoogle.com/serve/4991956757250048/
 * CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
 * Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
 * Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
