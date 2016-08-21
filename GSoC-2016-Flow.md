@@ -12,9 +12,9 @@ For more info, please contact me!
 ### End of work summary
 Scroll down for Week 12 report for more info.  
 Copying links here so that they're immediately available:  
-Commits - [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
-Pull requests - [https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran)
-Demo slides - [https://docs.google.com/presentation/d/1Gbmfhzixhwit0AcfWEbNhMKQlL3fgdxqoqDzL-xvEE8/pub?start=false&loop=true&delayms=3000](https://docs.google.com/presentation/d/1Gbmfhzixhwit0AcfWEbNhMKQlL3fgdxqoqDzL-xvEE8/pub?start=false&loop=true&delayms=3000)
+Commits - [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)  
+Pull requests - [https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3AIlledran)  
+Demo slides - [https://docs.google.com/presentation/d/1Gbmfhzixhwit0AcfWEbNhMKQlL3fgdxqoqDzL-xvEE8/pub?start=false&loop=true&delayms=3000](https://docs.google.com/presentation/d/1Gbmfhzixhwit0AcfWEbNhMKQlL3fgdxqoqDzL-xvEE8/pub?start=false&loop=true&delayms=3000)  
 ## Table of Contents
 * [Reports] (#reports)
     * [Week 12](#week-12)
