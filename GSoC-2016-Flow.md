@@ -1,6 +1,6 @@
 # GSoC 2016: Flow Algorithms
 
-### Abstract
+## Abstract
 This project aims to add functionality in order to solve the maximum flow problem in pgRouting.
 
 A flow network is a directed graph where each edge has a capacity and a flow. The flow through an edge must not exceed the capacity of the edge. Additionally, the incoming and outgoing flow of a node must be equal except the for source which only has outgoing flow, and the destination(sink) which only has incoming flow.
@@ -9,7 +9,9 @@ Flow algorithms have several other applications in network routing, delivery & t
 
 For more info, please contact me!
 
-Link to all work done so far: [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
+### Summary
+Scroll down for Week 12 report for more info. Copying links here so that they're immediately available:
+All commits so far: [https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran](https://github.com/pgrouting/pgrouting/commits/gsoc-flow?author=Illedran)
 
 ## Table of Contents
 * [Reports] (#reports)
