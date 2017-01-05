@@ -1,6 +1,6 @@
 
-* [Introduction](https://github.com/pgRouting/pgrouting/wiki/Notes-on-pgr_trsp--%282.3.2-release%29/#Introduction)
-* [TRSP edges signature](https://github.com/pgRouting/pgrouting/wiki/Notes-on-pgr_trsp--%282.3.2-release%29/#trsp-edges-signature)
+* [Introduction [#Introduction]]
+* [TRSP edges signature [#trsp-edges-signature]]
 
 # Introduction
 
