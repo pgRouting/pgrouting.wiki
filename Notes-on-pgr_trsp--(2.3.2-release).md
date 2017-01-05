@@ -16,7 +16,12 @@
 * [TRSP edges signature](#trsp-edges-signature)
 * [Passing in front of other points](#passing-in-front-of-other-points)
 
-
+## routing from/to the same point
+### passing in front of other points
+# pgr_trspViaVertices
+## pgr_trspViaVertices No path representation differences
+## when a path does not exist on the route
+## from 2 to 3 to 2
 # Introduction
 pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
 
@@ -39,7 +44,7 @@ $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, 32, 33::TEXT AS via_pa
 ```
 therefore the shortest path expected are as if there was no restriction involved
 # The Vertices signature version
-## No path representation differences
+## (Vertices) No path representation differences
 Original code of pgr_trsp throws Error to represent no path found
 ```
 SELECT * FROM _pgr_trsp(
@@ -181,7 +186,7 @@ SELECT * FROM _pgr_trsp(
 (9 rows)
 
 ```
-## Undirected graph
+## (vertices) Undirected graph
 using Dijkstra to verify the shortest path from (2 to 3) on undirected graph
 ```
 SELECT * FROM pgr_dijkstra(
@@ -272,8 +277,8 @@ SELECT * FROM _pgr_trsp(
 (6 rows)
 
 ```
-# TRSP edges signature
-## No path representation differences
+# The Edges signature version
+## (Edges) No path representation differences
 Original code of pgr_trsp throws Error to represent no path found
 ```
 SELECT * FROM _pgr_trsp(
@@ -296,7 +301,7 @@ SELECT * FROM pgr_withPoints(
 (0 rows)
 
 ```
-# Definition of a one edge path
+## Definition of a path
 Remember that one characteristic of a path is that for a path of N edges it has N+1 vertices.
 
 For this example, suppose points, where the pid are different even if the edge and fraction are different.
@@ -415,7 +420,7 @@ SELECT * FROM pgr_trsp(
 (1 row)
 
 ```
-## Undirected graph
+## (Edges) Undirected graph
 the shortest path obtained with *pgr_withPoints*
 ```
 SELECT * FROM pgr_withPoints(
@@ -845,4 +850,3 @@ SELECT * FROM _pgr_trspViaVertices(
 (7 rows)
 
 ```
-
