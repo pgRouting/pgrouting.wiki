@@ -1,4 +1,4 @@
-* [Introduction](#Introduction)
+* [Introduction](#introduction)
   * [The restriction](#the-restriction)
 * [The Vertices Signature Version](#the-vertices-signature-version)
   * [No path representation differences](#vertices no-path-representation-differences)
@@ -16,12 +16,6 @@
 * [TRSP edges signature](#trsp-edges-signature)
 * [Passing in front of other points](#passing-in-front-of-other-points)
 
-## routing from/to the same point
-### passing in front of other points
-# pgr_trspViaVertices
-## pgr_trspViaVertices No path representation differences
-## when a path does not exist on the route
-## from 2 to 3 to 2
 # Introduction
 pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
 
