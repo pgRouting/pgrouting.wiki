@@ -1,6 +1,12 @@
 
-* [Introduction](#Introduction])
+* [Introduction](#Introduction)
+  * [the-restriction](#the-restriction)
+* [The Vertices Signature Version](#the-vertices-signature-version)
+  * [No path representation differences](#no-path-representation-differences)
+  * [Routing from/to same location there should be no path](#routing-fromto-same-location-there-should-be-no-path)
+  * [Undirected graph](#undirected-graph)
 * [TRSP edges signature](#trsp-edges-signature)
+* [Passing in front of other points](#passing-in-front-of-other-points)
 
 # Introduction
 
@@ -17,7 +23,7 @@ For clarity on the queries:
 
 This page intentions is to compare the original code with the wrapped version of the trsp group of functions. 
 
-## the restriction used in the examples
+## The restriction
 The restriction used in the examples does not have to do anything with the graph:
 * No vertex has id: 25, 32 or 33
 * No edge has id: 25, 32 or 33
@@ -170,7 +176,7 @@ SELECT * FROM _pgr_trsp(
 (9 rows)
 
 ```
-## routing from 2 to 3 on undirected graph
+## Undirected graph
 using Dijkstra to verify the shortest path from (2 to 3) on undirected graph
 ```
 SELECT * FROM pgr_dijkstra(
@@ -468,7 +474,7 @@ SELECT * FROM _pgr_trspViaVertices(
 (7 rows)
 
 ```
-???????????????????????????????????????????
+?????????????????????????????
 # TRSP edges signature
 ## No path representation differences
 Original code of pgr_trsp throws Error to represent no path found
@@ -492,13 +498,15 @@ SELECT * FROM pgr_withPoints(
 -----+----------+------+------+------+----------
 (0 rows)
 
+```
 # Definition of a one edge path
-Remember that one characteristic of a path is that for a path of N edges it has N+1 vertices
-Suppose points where the pid are different even if the edge and fraction are different.
+Remember that one characteristic of a path is that for a path of N edges it has N+1 vertices.
+
+For this example, suppose points, where the pid are different even if the edge and fraction are different.
 One point might be on the left side other on the right side, pgr_trsp does not take into account
 the side of the point
 Using the original code (with and without restrictions) it returns a path
-of 1 edge and 1 vertex instead of 1 edge and 2 vertices
+of N edge and N vertex instead of N edge and N+1 vertices
 * with out restrictions
 
 ```
@@ -525,7 +533,7 @@ SELECT * FROM _pgr_trsp(
 (1 row)
 
 ```
-Using the pgr_withPoints it returns a path of 1 edge and 2 vertex
+Using the *pgr_withPoints* it returns a path of N edge and N+1 vertices
 ```
 SELECT * FROM pgr_withPoints(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -541,7 +549,7 @@ SELECT * FROM pgr_withPoints(
 (2 rows)
 
 ```
-The pgr_withPoints is used when there are no restrictions
+The *pgr_withPoints* is used when there are no restrictions
 ```
 SELECT * FROM pgr_TRSP(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -554,9 +562,9 @@ SELECT * FROM pgr_TRSP(
 (2 rows)
 
 ```
-The original code is used when there are restrictions
+The original *_pgr_trsp* code is used when there are restrictions
 ```
-SELECT * FROM pgr_TRSP(
+SELECT * FROM pgr_trsp(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
     1, 0.5, 1, 0.5, true, true,
     $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
@@ -582,11 +590,27 @@ SELECT * FROM pgr_withPoints(
 
 ```
 ## Points on the same edge
-Using the original code it returns a path of 1 edge and 1 vertex instead of 1 edge and 2 vertices
+The *pgr_withPoints* is used when there are no restrictions
+* it returns a path of N edges and N+1 vertices
 ```
-SELECT * FROM _pgr_trsp(
+SELECT * FROM pgr_TRSP(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
     1, 0.5, 1, 0.8, true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |  0.3
+   1 |  -2 |  -1 |    0
+(2 rows)
+
+```
+The original *_pgr_trsp* is used when there are restrictions
+* it returns a path of N edges and N vertex instead of N edge and N+1 vertices
+```
+SELECT * FROM pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 1, 0.8, true, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
 );
  seq | id1 | id2 | cost 
 -----+-----+-----+------
@@ -594,24 +618,8 @@ SELECT * FROM _pgr_trsp(
 (1 row)
 
 ```
-Using the pgr_withPoints it returns a path of 1 edge and 2 vertex
-```
-SELECT * FROM pgr_withPoints(
-    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
-    $$(SELECT 1 as pid, 1 as edge_id, 0.5::float as fraction)
-    UNION
-    (SELECT 2, 1, 0.8)$$,
-    -1, -2
-);
- seq | path_seq | node | edge | cost | agg_cost 
------+----------+------+------+------+----------
-   1 |        1 |   -1 |    1 |  0.3 |        0
-   2 |        2 |   -2 |   -1 |    0 |      0.3
-(2 rows)
-
-```
 ## Undirected graph
-the shortest path obtained with pgr_withPoints
+the shortest path obtained with *pgr_withPoints*
 ```
 SELECT * FROM pgr_withPoints(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -628,26 +636,8 @@ SELECT * FROM pgr_withPoints(
 (3 rows)
 
 ```
-Using the original code
-* it returns a path of N edges and N vertices instead of N edges and N+1 vertices
-* it does not return the shortest path
-```
-SELECT * FROM _pgr_trsp(
-    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
-    4, 0.5, 2, 0.8, false, true
-);
- seq | id1 | id2 | cost 
------+-----+-----+------
-   0 |  -1 |   4 |  0.5
-   1 |   5 |   8 |    1
-   2 |   6 |   9 |    1
-   3 |   9 |  16 |    1
-   4 |   4 |   3 |    1
-   5 |   3 |   2 |  0.2
-(6 rows)
+The original *_pgr_trsp* is used when there are restrictions
 
-```
-when no restrictions *pgr_withPoints* is used internally
 ```
 SELECT * FROM pgr_TRSP(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -662,6 +652,9 @@ SELECT * FROM pgr_TRSP(
 
 ```
 when using restrictions the original *_pgr_trsp* is used internally
+* it returns a path of N edges and N vertex instead of N edge and N+1 vertices
+* it does not return the shortest path.
+
 ```
 SELECT * FROM pgr_trsp(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -694,9 +687,11 @@ SELECT * FROM pointsOfInterest;
 (6 rows)
 
 ```
-pgr_trsp to be able to use the table information each parameter has to be extracted
-explicitly from the table
-and the points pid will allways be -1 for the first point and -2 for the second point
+On *pgr_trsp*, to be able to use the table information:
+* Each parameter has to be extracted explicitly from the table
+* Regardles of the point pid original value
+  * will allways be -1 for the first point
+  * will allways be -2 for the second point
 ```
 SELECT * FROM pgr_TRSP(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -714,8 +709,11 @@ SELECT * FROM pgr_TRSP(
 (3 rows)
 
 ```
-pgr_withPoints use a select statement on the table and select a point using negative sign
-the points pids remain intact
+On *pgr_withPoints*, to be able to use the table information:
+* select statement on the *pointsOfInterest* table
+* *Negative* the id to represent the id is a pid
+* The points pids in the result are not renumbered
+* The points pids in the result are represented with negative sign
 ```
 SELECT * FROM pgr_withPoints(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
@@ -730,7 +728,7 @@ SELECT * FROM pgr_withPoints(
 (3 rows)
 
 ```
-### routing from/to the same point there should not be no path (pid -1 to pid -1)
+## routing from/to the same point there should not be no path (pid -1 to pid -1)
 using pgr_withPoints to check results
 expecting EMPTY SET to represent no path found
 ```
@@ -745,8 +743,9 @@ SELECT * FROM pgr_withPoints(
 
 ```
 This call uses the replacement function because there are no restrictions
-Because the pid is not involved the points are considered different
-it returns a path
+* Because the pid is not involved the points are considered different
+* it returns a path
+
 ```
 SELECT * FROM pgr_TRSP(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
@@ -764,8 +763,8 @@ SELECT * FROM pgr_TRSP(
 
 ```
 pgr_trsp with restrictions use the original code
-In this case the path found laks of a row
-It returns a path with 1 edge 1 vertex instead of 1 edge and 2 vertices
+* it returns a path of N edges and N vertex instead of N edge and N+1 vertices
+
 ```
 SELECT * FROM pgr_trsp(
     $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
@@ -839,4 +838,3 @@ SELECT * FROM pgr_TRSP(
    4 |  -2 |  -1 |    0
 (5 rows)
 
-```
