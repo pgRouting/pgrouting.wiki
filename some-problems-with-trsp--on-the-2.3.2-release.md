@@ -1,3 +1,18 @@
+## Introduction
+
+pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
+
+For clarity on the queries:
+* _pgr_trsp (with underscore) is the original code
+* pgr_trsp (lower case) represents the wrapper calling the original code
+* pgr_TRSP (upper case) represents the wrapper calling the replacement function, depending on the function, it can be:
+  * pgr_dijkstra
+  * pgr_dijkstraVia
+  * pgr_withPoints
+  * _pgr_withPointsVia
+
+This page intentions is to compare the original code with the wrapped version of the trsp group of functions. 
+
 ## the restriction used in the examples
 The restriction used in the examples does not have to do anything with the graph:
 * No vertex has id: 25, 32 or 33
@@ -49,13 +64,7 @@ SELECT * FROM pgr_trsp(
 ERROR:  Error computing path: Path Not Found
 CONTEXT:  PL/pgSQL function pgr_trsp(text,integer,integer,boolean,boolean,text) line 29 at RETURN QUERY
 ```
-for clarity on the queries;
-* pgr_trsp (lower case) represents the wrapper calling the original code
-* pgr_TRSP (upper case) represents the wrapper calling the replacement function:
-  * pgr_dijkstra
-  * pgr_dijkstraVia
-  * pgr_withPoints
-  * _pgr_withPointsVia
+
 
 ## routing from/to same location there should be no path
 using dijkstra to verify (1 to 1)
