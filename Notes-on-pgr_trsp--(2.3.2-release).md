@@ -1,3 +1,7 @@
+
+[Introduction](https://github.com/pgRouting/pgrouting/wiki/Notes-on-pgr_trsp--%282.3.2-release%29/#Introduction)
+[Introduction](https://github.com/pgRouting/pgrouting/wiki/Notes-on-pgr_trsp--%282.3.2-release%29/#trsp-edges-signature)
+
 # Introduction
 
 pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
@@ -462,5 +466,377 @@ SELECT * FROM _pgr_trspViaVertices(
    6 |   2 |   3 |   2 |    1
    7 |   2 |   2 |  -1 |    0
 (7 rows)
+
+```
+???????????????????????????????????????????
+# TRSP edges signature
+## No path representation differences
+Original code of pgr_trsp throws Error to represent no path found
+```
+SELECT * FROM _pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 17, 0.5, true, true
+);
+ERROR:  Error computing path: Path Not Found
+```
+pgr_withPoints returns EMPTY SET to represent no path found
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$(SELECT 1 as pid, 1 as edge_id, 0.5::float as fraction)
+    UNION
+    (SELECT 2, 17, 0.5)$$,
+    -1, -2
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+(0 rows)
+
+# Definition of a one edge path
+Remember that one characteristic of a path is that for a path of N edges it has N+1 vertices
+Suppose points where the pid are different even if the edge and fraction are different.
+One point might be on the left side other on the right side, pgr_trsp does not take into account
+the side of the point
+Using the original code (with and without restrictions) it returns a path
+of 1 edge and 1 vertex instead of 1 edge and 2 vertices
+* with out restrictions
+
+```
+SELECT * FROM _pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 1, 0.5, true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |    0
+(1 row)
+
+```
+* with restrictions
+```
+SELECT * FROM _pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 1, 0.5, true, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |    0
+(1 row)
+
+```
+Using the pgr_withPoints it returns a path of 1 edge and 2 vertex
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$(SELECT 1 as pid, 1 as edge_id, 0.5::float as fraction)
+    UNION
+    (SELECT 2, 1, 0.5)$$,
+    -1, -2
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |   -1 |    1 |    0 |        0
+   2 |        2 |   -2 |   -1 |    0 |        0
+(2 rows)
+
+```
+The pgr_withPoints is used when there are no restrictions
+```
+SELECT * FROM pgr_TRSP(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 1, 0.5, true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |    0
+   1 |  -2 |  -1 |    0
+(2 rows)
+
+```
+The original code is used when there are restrictions
+```
+SELECT * FROM pgr_TRSP(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 1, 0.5, true, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |    0
+(1 row)
+
+```
+note that pgr_withPoints returns an EMPTY SET when the point is the same
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$(SELECT 1 as pid, 1 as edge_id, 0.5::float as fraction)
+    UNION
+    (SELECT 2, 1, 0.5)$$,
+    -1, -1
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+(0 rows)
+
+```
+## Points on the same edge
+Using the original code it returns a path of 1 edge and 1 vertex instead of 1 edge and 2 vertices
+```
+SELECT * FROM _pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    1, 0.5, 1, 0.8, true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |  0.3
+(1 row)
+
+```
+Using the pgr_withPoints it returns a path of 1 edge and 2 vertex
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$(SELECT 1 as pid, 1 as edge_id, 0.5::float as fraction)
+    UNION
+    (SELECT 2, 1, 0.8)$$,
+    -1, -2
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |   -1 |    1 |  0.3 |        0
+   2 |        2 |   -2 |   -1 |    0 |      0.3
+(2 rows)
+
+```
+## Undirected graph
+the shortest path obtained with pgr_withPoints
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$(SELECT 1 as pid, 4 as edge_id, 0.5::float as fraction)
+    UNION
+    (SELECT 2, 2, 0.8)$$,
+    -1, -2, directed:=false
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |   -1 |    4 |  0.5 |        0
+   2 |        2 |    2 |    2 |  0.8 |      0.5
+   3 |        3 |   -2 |   -1 |    0 |      1.3
+(3 rows)
+
+```
+Using the original code
+* it returns a path of N edges and N vertices instead of N edges and N+1 vertices
+* it does not return the shortest path
+```
+SELECT * FROM _pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    4, 0.5, 2, 0.8, false, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   4 |  0.5
+   1 |   5 |   8 |    1
+   2 |   6 |   9 |    1
+   3 |   9 |  16 |    1
+   4 |   4 |   3 |    1
+   5 |   3 |   2 |  0.2
+(6 rows)
+
+```
+when no restrictions *pgr_withPoints* is used internally
+```
+SELECT * FROM pgr_TRSP(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    4, 0.5, 2, 0.8, false, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   4 |  0.5
+   1 |   2 |   2 |  0.8
+   2 |  -2 |  -1 |    0
+(3 rows)
+
+```
+when using restrictions the original *_pgr_trsp* is used internally
+```
+SELECT * FROM pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    4, 0.5, 2, 0.8, false, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   4 |  0.5
+   1 |   5 |   8 |    1
+   2 |   6 |   9 |    1
+   3 |   9 |  16 |    1
+   4 |   4 |   3 |    1
+   5 |   3 |   2 |  0.2
+(6 rows)
+
+```
+## Using a points of interest table
+The points of interest
+```
+SELECT * FROM pointsOfInterest;
+ pid |  x  |  y  | edge_id | side | fraction |                  the_geom                  |                  newpoint                  
+-----+-----+-----+---------+------+----------+--------------------------------------------+--------------------------------------------
+   1 | 1.8 | 0.4 |       1 | l    |      0.4 | 0101000000CDCCCCCCCCCCFC3F9A9999999999D93F | 010100000000000000000000409A9999999999D93F
+   2 | 4.2 | 2.4 |      15 | r    |      0.4 | 0101000000CDCCCCCCCCCC10403333333333330340 | 010100000000000000000010403333333333330340
+   3 | 2.6 | 3.2 |      12 | l    |      0.6 | 0101000000CDCCCCCCCCCC04409A99999999990940 | 0101000000CDCCCCCCCCCC04400000000000000840
+   4 | 0.3 | 1.8 |       6 | r    |      0.3 | 0101000000333333333333D33FCDCCCCCCCCCCFC3F | 0101000000333333333333D33F0000000000000040
+   5 | 2.9 | 1.8 |       5 | l    |      0.8 | 01010000003333333333330740CDCCCCCCCCCCFC3F | 01010000000000000000000840CDCCCCCCCCCCFC3F
+   6 | 2.2 | 1.7 |       4 | b    |      0.7 | 01010000009A99999999990140333333333333FB3F | 01010000000000000000000040333333333333FB3F
+(6 rows)
+
+```
+pgr_trsp to be able to use the table information each parameter has to be extracted
+explicitly from the table
+and the points pid will allways be -1 for the first point and -2 for the second point
+```
+SELECT * FROM pgr_TRSP(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 6),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 6),
+    true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |  0.6
+   1 |   2 |   4 |  0.7
+   2 |  -2 |  -1 |    0
+(3 rows)
+
+```
+pgr_withPoints use a select statement on the table and select a point using negative sign
+the points pids remain intact
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$SELECT pid, edge_id, fraction FROM pointsOfInterest$$,
+    -1, -6
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |   -1 |    1 |  0.6 |        0
+   2 |        2 |    2 |    4 |  0.7 |      0.6
+   3 |        3 |   -6 |   -1 |    0 |      1.3
+(3 rows)
+
+```
+### routing from/to the same point there should not be no path (pid -1 to pid -1)
+using pgr_withPoints to check results
+expecting EMPTY SET to represent no path found
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$SELECT pid, edge_id, fraction FROM pointsOfInterest$$,
+    -1, -1
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+(0 rows)
+
+```
+This call uses the replacement function because there are no restrictions
+Because the pid is not involved the points are considered different
+it returns a path
+```
+SELECT * FROM pgr_TRSP(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |    0
+   1 |  -2 |  -1 |    0
+(2 rows)
+
+```
+pgr_trsp with restrictions use the original code
+In this case the path found laks of a row
+It returns a path with 1 edge 1 vertex instead of 1 edge and 2 vertices
+```
+SELECT * FROM pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    true, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |    0
+(1 row)
+
+```
+### passing in front of other points
+using pgr_withPoints to verify the shortest path from pids (1 to 3)
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$SELECT pid, edge_id, fraction FROM pointsOfInterest$$,
+    -1, -3
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |   -1 |    1 |  0.6 |        0
+   2 |        2 |    2 |    4 |    1 |      0.6
+   3 |        3 |    5 |   10 |    1 |      1.6
+   4 |        4 |   10 |   12 |  0.6 |      2.6
+   5 |        5 |   -3 |   -1 |    0 |      3.2
+(5 rows)
+
+```
+**pgr_withPoints** can be used to see when the route passes in front of other points
+In ths example point pid=6 is passed in front of
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$SELECT pid, edge_id, fraction FROM pointsOfInterest$$,
+    -1, -3, details:=true
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |   -1 |    1 |  0.6 |        0
+   2 |        2 |    2 |    4 |  0.7 |      0.6
+   3 |        3 |   -6 |    4 |  0.3 |      1.3
+   4 |        4 |    5 |   10 |    1 |      1.6
+   5 |        5 |   10 |   12 |  0.6 |      2.6
+   6 |        6 |   -3 |   -1 |    0 |      3.2
+(6 rows)
+
+```
+Can not be used to see if other points are passed in front of.
+The pointsOfInterest table is not part of the parameter
+```
+SELECT * FROM pgr_TRSP(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 3),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 3),
+    true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |  -1 |   1 |  0.6
+   1 |   2 |   4 |    1
+   2 |   5 |  10 |    1
+   3 |  10 |  12 |  0.6
+   4 |  -2 |  -1 |    0
+(5 rows)
 
 ```
