@@ -6,7 +6,7 @@ The restriction used in the examples does not have to do anything with the graph
 $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, 32, 33::TEXT AS via_path$$
 ```
 therefore the shortest path expected are as if there was no restriction involved
-## error handling differences
+## No path representation differences
 Original code of pgr_trsp throws Error to represent no path found
 ```
 SELECT * FROM _pgr_trsp(
