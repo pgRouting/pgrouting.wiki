@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
 
@@ -21,6 +21,7 @@ The restriction used in the examples does not have to do anything with the graph
 $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, 32, 33::TEXT AS via_path$$
 ```
 therefore the shortest path expected are as if there was no restriction involved
+# The Vertices signature version
 ## No path representation differences
 Original code of pgr_trsp throws Error to represent no path found
 ```
