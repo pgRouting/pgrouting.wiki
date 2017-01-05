@@ -5,6 +5,8 @@
   * [No path representation differences](#no-path-representation-differences)
   * [Routing from/to same location there should be no path](#routing-fromto-same-location-there-should-be-no-path)
   * [Undirected graph](#undirected-graph)
+* [pgr_trspViaVertices](#pgr_trspViaVertices)
+  * [pgr_trspViaVertices No path representation differences](#pgr_trspviavertices-no-path-representation-differences)
 * [TRSP edges signature](#trsp-edges-signature)
 * [Passing in front of other points](#passing-in-front-of-other-points)
 
@@ -267,7 +269,8 @@ SELECT * FROM _pgr_trsp(
 (6 rows)
 
 ```
-## from 1 to 1 to 2
+# pgr_trspViaVertices
+## pgr_trspViaVertices No path representation differences
 pgr_trspViaVertices throws error when a path on the route was not found
 this example no path is found (vertex 15 is disconnected) from the big graph
 ```
@@ -332,7 +335,8 @@ SELECT * FROM pgr_dijkstraVia(
 (0 rows)
 
 ```
-pgr_TRSPViaVertices using the replacement function when there are no restrictions.
+## when a path does not exist on the route
+pgr_TRSPViaVertices using the *pgr_dijkstraVia* when there are no restrictions.
 Because there is no path from 1 to 1 then there is no complete route 1 to 1 to 2
 therefore the expected result is EMPTY SET to represent no route was found
 ```
