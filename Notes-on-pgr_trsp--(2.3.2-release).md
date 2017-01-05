@@ -1,6 +1,6 @@
 
-* [Introduction [#Introduction]]
-* [TRSP edges signature [#trsp-edges-signature]]
+* [Introduction](#Introduction])
+* [TRSP edges signature](#trsp-edges-signature)
 
 # Introduction
 
