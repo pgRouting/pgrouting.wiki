@@ -1,13 +1,21 @@
 * [Introduction](#Introduction)
-  * [the-restriction](#the-restriction)
+  * [The restriction](#the-restriction)
 * [The Vertices Signature Version](#the-vertices-signature-version)
-  * [No path representation differences](#no-path-representation-differences)
+  * [No path representation differences](#vertices no-path-representation-differences)
   * [Routing from/to same location there should be no path](#routing-fromto-same-location-there-should-be-no-path)
-  * [Undirected graph](#undirected-graph)
+  * [Undirected graph](#vertices-undirected-graph)
+* [The Edges Signature Version](#the-edges-signature-version)
+  * [No path representation differences](#edges-no-path-representation-differences)
+  * [Definition of a path](#definition-of-a-path)
+  * [Points on the same edge](#points-on-the-same-edge)
+  * [Undirected graph](#edges-undirected-graph)
+  * [Using a points of interest table](#using-a-points-of-interest-table)
+  * [Routing from/to the same point](#routing-fromto-the-same-point)
 * [pgr_trspViaVertices](#pgr_trspViaVertices)
   * [pgr_trspViaVertices No path representation differences](#pgr_trspviavertices-no-path-representation-differences)
 * [TRSP edges signature](#trsp-edges-signature)
 * [Passing in front of other points](#passing-in-front-of-other-points)
+
 
 # Introduction
 pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
