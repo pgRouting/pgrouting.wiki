@@ -14,7 +14,7 @@ Table of contents
   * [Using a points of interest table](#using-a-points-of-interest-table)
   * [Routing from/to the same point](#routing-fromto-the-same-point)
   * [Passing in front of other points](#passing-in-front-of-other-points)
-  * [Routing from a vertex to a point](#Routing from a vertex to a point)
+  * [Routing from a vertex to a point](#edges-routing-from-a-vertex-to-a-point)
 * [pgr_trspViaVertices](#pgr_trspViaVertices)
   * [pgr_trspViaVertices No path representation differences](#pgr_trspviavertices-no-path-representation-differences)
   * [when a path does not exist on the route](#when-a-path-does-not-exist-on-the-route)
