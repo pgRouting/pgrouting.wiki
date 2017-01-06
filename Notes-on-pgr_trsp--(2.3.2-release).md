@@ -1,8 +1,10 @@
+# Notes on pgr_trsp for version 2.3.2
+Table of contents
 * [Introduction](#introduction)
   * [The restriction](#the-restriction)
 * [The Vertices Signature Version](#the-vertices-signature-version)
-  * [No path representation differences](#vertices no-path-representation-differences)
-  * [Routing from/to same location there should be no path](#routing-fromto-same-location-there-should-be-no-path)
+  * [No path representation differences](#vertices-no-path-representation-differences)
+  * [Routing from/to same location](#routing-fromto-same-location)
   * [Undirected graph](#vertices-undirected-graph)
 * [The Edges Signature Version](#the-edges-signature-version)
   * [No path representation differences](#edges-no-path-representation-differences)
@@ -11,10 +13,12 @@
   * [Undirected graph](#edges-undirected-graph)
   * [Using a points of interest table](#using-a-points-of-interest-table)
   * [Routing from/to the same point](#routing-fromto-the-same-point)
+  * [Passing in front of other points](#passing-in-front-of-other-points)
+  * [Routing from a vertex to a point](#Routing from a vertex to a point)
 * [pgr_trspViaVertices](#pgr_trspViaVertices)
   * [pgr_trspViaVertices No path representation differences](#pgr_trspviavertices-no-path-representation-differences)
-* [TRSP edges signature](#trsp-edges-signature)
-* [Passing in front of other points](#passing-in-front-of-other-points)
+  * [when a path does not exist on the route](#when-a-path-does-not-exist-on-the-route)
+  * [from 2 to 3 to 2](#from-2-to-3-to-2)
 
 # Introduction
 pgr_trsp code has issues that are not being fixed yet, but as time passes and new functionality is added to pgRouting with wrappers to **hide** the issues, not to fix them.
@@ -81,7 +85,7 @@ SELECT * FROM pgr_trsp(
 ERROR:  Error computing path: Path Not Found
 CONTEXT:  PL/pgSQL function pgr_trsp(text,integer,integer,boolean,boolean,text) line 29 at RETURN QUERY
 ```
-## routing from/to same location there should be no path
+## routing from/to same location
 using dijkstra to verify (1 to 1)
 ```
 SELECT * FROM pgr_dijkstra(
@@ -524,7 +528,7 @@ SELECT * FROM pgr_withPoints(
 (3 rows)
 
 ```
-## routing from/to the same point there should not be no path (pid -1 to pid -1)
+## routing from/to the same point
 using pgr_withPoints to check results
 expecting EMPTY SET to represent no path found
 ```
@@ -577,7 +581,7 @@ SELECT * FROM pgr_trsp(
 (1 row)
 
 ```
-### passing in front of other points
+## passing in front of other points
 using pgr_withPoints to verify the shortest path from pids (1 to 3)
 ```
 SELECT * FROM pgr_withPoints(
@@ -633,6 +637,57 @@ SELECT * FROM pgr_TRSP(
    3 |  10 |  12 |  0.6
    4 |  -2 |  -1 |    0
 (5 rows)
+
+```
+## (edges) Routing from a vertex to a point
+Showing *pgr_withPoints* results of the shortest path from vid 6 to pid 1
+```
+SELECT * FROM pgr_withPoints(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost  FROM edge_table$$,
+    $$SELECT pid, edge_id, fraction FROM pointsOfInterest$$,
+    6, -1
+);
+ seq | path_seq | node | edge | cost | agg_cost 
+-----+----------+------+------+------+----------
+   1 |        1 |    6 |    8 |    1 |        0
+   2 |        2 |    5 |    4 |    1 |        1
+   3 |        3 |    2 |    1 |  0.6 |        2
+   4 |        4 |   -1 |   -1 |    0 |      2.6
+(4 rows)
+
+```
+* Vertex 6 is on edge 8 at 1 fraction
+* Vertex 6 is also edge 11 at 0 fraction
+* The *_pgr_trsp* is used because at least one of the "points" is an actual vertex
+
+```
+SELECT * FROM pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    8, 1,
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |   6 |   8 |    1
+   1 |   5 |   4 |    1
+   2 |   2 |   1 |  0.6
+(3 rows)
+
+SELECT * FROM pgr_trsp(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    11, 0,
+    (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+    (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+    true, true
+);
+ seq | id1 | id2 | cost 
+-----+-----+-----+------
+   0 |   6 |   8 |    1
+   1 |   5 |   4 |    1
+   2 |   2 |   1 |  0.6
+(3 rows)
 
 ```
 # pgr_trspViaVertices
@@ -842,5 +897,205 @@ SELECT * FROM _pgr_trspViaVertices(
    6 |   2 |   3 |   2 |    1
    7 |   2 |   2 |  -1 |    0
 (7 rows)
+
+```
+# pgr_trspViaEdges
+*pgr_trspViaEdges* will use the original code when
+* There are restrictions
+* A point is a vertex in disguise (with pcts value of 0)
+
+What it returns
+* Error to represent no route
+* the points are renumbered to -1, -2 .. -N
+* if a point is part of a path it will **not** show on the path
+
+Exaple execution
+```
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[1, 2, 1], ARRAY[0.1,0.5,0.5],
+    false, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ seq | id1 | id2 | id3 | cost 
+-----+-----+-----+-----+------
+   1 |   1 |  -1 |   1 |  0.9
+   2 |   1 |   2 |   4 |    1
+   3 |   1 |   5 |   8 |    1
+   4 |   1 |   6 |   9 |    1
+   5 |   1 |   9 |  16 |    1
+   6 |   1 |   4 |   3 |    1
+   7 |   1 |   3 |   2 |    1
+   8 |   2 |   2 |   1 |  0.5
+(8 rows)
+
+```
+A temporay wraper function is used when:
+* There are no restrictions
+* No point is a vertex in disguise (with pcts value of 0)
+
+Internaly:
+* builds a new graph and calls pgr_dijkstraVia
+
+What it returns
+* returns EMTPY SET to represent no route
+* edge = -1 in the result to represent the end of a intermediate path
+* edge = -2 in the result to represent the end of the last path & route
+* the points are renumbered to -1, -2 .. -N
+* if a point is part of a path it will show on the path
+
+Note: I dont mention the wrapper name due to the fact that this is not official documentation
+Note: I will use *_pgr_withPointsVia* as the wrapper name just for sake of this notes
+Example excution
+```
+SELECT * FROM _pgr_withPointsVia(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[1, 2, 1], ARRAY[0.1,0.5,0.5],
+    directed := false
+);
+ seq | path_id | path_seq | start_vid | end_vid | node | edge | cost | agg_cost | route_agg_cost 
+-----+---------+----------+-----------+---------+------+------+------+----------+----------------
+   1 |       1 |        1 |        -1 |      -2 |   -1 |    1 |  0.1 |        0 |              0
+   2 |       1 |        2 |        -1 |      -2 |    2 |    2 |  0.5 |      0.1 |            0.1
+   3 |       1 |        3 |        -1 |      -2 |   -2 |   -1 |    0 |      0.6 |            0.6
+   4 |       2 |        1 |        -2 |      -3 |   -2 |    2 |  0.5 |        0 |            0.6
+   5 |       2 |        2 |        -2 |      -3 |    2 |    1 |  0.5 |      0.5 |            1.1
+   6 |       2 |        3 |        -2 |      -3 |   -3 |   -2 |    0 |        1 |            1.6
+(6 rows)
+
+```
+## pgr_trspViaEdges No path representation differences
+This example no path is found (edge 17 is disconnected) from the big graph.
+* There is a vertex in disguise (fraction 0 or 1)
+* *pgr_trspViaEdges* original code is used
+* throws error to represent no route was not found
+
+```
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[1, 17, 1], ARRAY[0,0.5,0.5],
+    false, 
+    true
+);
+ERROR:  Error computing path: Path Not Found
+CONTEXT:  PL/pgSQL function pgr_trsp(text,integer,double precision,integer,double precision,boolean,boolean,text) line 35 at RETURN QUERY
+PL/pgSQL function pgr_trspviaedges(text,integer[],double precision[],boolean,boolean,text) line 55 at FOR over SELECT rows
+```
+This example no path is found (edge 17 is disconnected) from the big graph.
+* Has a restriction
+* *pgr_trspViaEdges* original code is used
+* throws error to represent no route was not found
+
+```
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[1, 17, 1], ARRAY[0.5,0.5,0.5],
+    false, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ERROR:  Error computing path: Path Not Found
+CONTEXT:  PL/pgSQL function pgr_trsp(text,integer,double precision,integer,double precision,boolean,boolean,text) line 35 at RETURN QUERY
+PL/pgSQL function pgr_trspviaedges(text,integer[],double precision[],boolean,boolean,text) line 55 at FOR over SELECT rows
+```
+This example no path is found (edge 17 is disconnected) from the big graph.
+* *_pgr_withPointsVia* is used
+* returns EMTPY SET to represent no route
+
+```
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[1, 17, 1], ARRAY[0.1,0.5,0.5],
+    false, 
+    true
+);
+ seq | id1 | id2 | id3 | cost 
+-----+-----+-----+-----+------
+(0 rows)
+
+```
+## Using the pointsOfInterest table
+Only routing points
+when *_pgr_withPointsVia* is used
+* the renumbering still takes place
+
+```
+when *_pgr_withPointsVia* is used
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 3),
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 6)],
+    ARRAY[
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 3),
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 6)],
+    false, 
+    true
+);
+ERROR:  syntax error at or near "when"
+LINE 1: when *_pgr_withPointsVia* is used
+        ^
+```
+Only routing points
+when originalcode is used (because there is a restriction)
+
+```
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 3),
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 6)],
+    ARRAY[
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 3),
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 6)],
+    false, true,
+    $$SELECT 100::float AS to_cost, 25::INTEGER AS target_id, '32, 33'::TEXT AS via_path$$
+);
+ seq | id1 | id2 | id3 | cost 
+-----+-----+-----+-----+------
+   1 |   1 |  -1 |   1 |  0.6
+   2 |   1 |   2 |   4 |    1
+   3 |   1 |   5 |  10 |    1
+   4 |   1 |  10 |  12 |    1
+   5 |   2 |  11 |  13 |    1
+   6 |   2 |  12 |  15 |    1
+   7 |   2 |   9 |   9 |    1
+   8 |   2 |   6 |   8 |    1
+   9 |   2 |   5 |   4 |  0.3
+(9 rows)
+
+```
+Routing points & vertices
+* vertex 6 is on edge 11 with fraction 0
+original code is used
+```
+SELECT * FROM pgr_trspViaEdges(
+    $$SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost FROM edge_table$$,
+    ARRAY[
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 1),
+        (SELECT edge_id::INTEGER  FROM pointsOfInterest WHERE pid = 3),
+        11],
+    ARRAY[
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 1),
+        (SELECT fraction  FROM pointsOfInterest WHERE pid = 3),
+        0],
+    false, 
+    true
+);
+ seq | id1 | id2 | id3 | cost 
+-----+-----+-----+-----+------
+   1 |   1 |  -1 |   1 |  0.6
+   2 |   1 |   2 |   4 |    1
+   3 |   1 |   5 |  10 |    1
+   4 |   1 |  10 |  12 |  0.6
+   5 |   2 |  -1 |  12 |  0.4
+   6 |   2 |  11 |  13 |    1
+   7 |   2 |  12 |  15 |    1
+   8 |   2 |   9 |   9 |    1
+   9 |   2 |   6 |  -1 |    0
+(9 rows)
 
 ```
