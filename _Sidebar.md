@@ -11,9 +11,4 @@
 * [[Contributing]]
 * [[Google Summer of Code]]
 
-### Upcoming Events
-
-* [FOSS4G 2016 Bonn](http://2016.foss4g.org/)
-
-
 
