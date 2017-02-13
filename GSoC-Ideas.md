@@ -5,16 +5,26 @@ So you are interested in becoming a Google Summer of Code student, This is great
 * Discuss your ideas on the [pgrouting-dev list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev)
 * The best GSoC idea is **YOUR idea**! something that you are really interested in developing.
 
+pgRouting project related code:
+
+* osm2pgrouting
+* pgRouting
+* pgrouting layers for Qgis
+
 To give you an idea about possible pgRouting GSoC topics:
 
 * Improve osm2pgrouting import tool for OpenStreetMap data
+  - Can it be done using libosmium?? rewrite
+  - How to import restrictions?? currently restrictions are not processed. 
 * Create a pgrouting2osm export tool so data can be moved to OSRM engine
+  - currently there is no such tool!
+
 * Multi-modal path planning (see https://github.com/Ifsttar/Tempus)
 * Implement generic driving directions add-on to pgRouting
-* VRP Algorithms
-  * Vehicle Routing Problem with Pickup and Delivery (VRPPD)
-  * Vehicle Routing Problem with Pickup and Delivery (VRPPD) with LIFO
-  * Vehicle Routing Problem with Multiple Trips (VRPMT)
+* Vehicle Routing Problem Algorithms
+  * Vehicle Routing Problem: Pickup and Delivery
+  * Vehicle Routing Problem: Pickup and Delivery with LIFO
+  * Vehicle Routing Problem with Multiple Trips    
   * Truck & Trailer routing problem
   * Museum visitor routing problem
   * Capacitated location routing problem
@@ -22,18 +32,19 @@ To give you an idea about possible pgRouting GSoC topics:
   * Support for multiple capacities
   * Support for variable priorities (order, vehicle)
 * "Chinese Postman Problem"
-* More Flow Algorithms
 * Asymmetric TSP
+* C++ Boost graph algorithms(http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/table_of_contents.html)
+  * Set up the algorithms to be used with pgRouting
 * Continue work on Contraction Hierarchies
-  * See [OSRM-Tools](https://github.com/woodbri/osrm-tools)
-  * Consider better integration or collaboration with OSRM
+* Consider collaboration with OSRM
 * Other ideas? We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
-### pgRouting's GSoC Mentors
+### pgRouting's GSoC Mentors for 2017
 
 * Stephen Woodbridge: https://github.com/woodbri Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013, 2014
 * Daniel Kastl: https://github.com/dkastl Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
 * Vicky Vergara: https://github.com/cvvergara Mentor/co-mentored in 2015, 2016
+* Rohith Reddy: https://github.com/sankepallyrohithreddy GSoC-student 2016
 
 ## Completed in prior years
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
