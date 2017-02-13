@@ -52,28 +52,33 @@ See a list of projects on [pgRouting's Google Summer of Code site](https://githu
 ## How to get started
 If you're interested, you you should introduce yourself and your project idea on the [pgRouting Developer mailing list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev). Read our wiki pages for developers and debugging and ask for help if you get stuck.
 
-**From GSoC 2017 we require applicants to:
+## For GSoC 2017 we require applicants to:
 
-1. Fork the repository
-2. Create Issue on the fork:
+### Fork the repository
+### Create Issue on the fork:
+
 Title of Issue: Get familiar with C++
-Content of Issue:
-    - [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
-    - [ ] https://www.youtube.com/watch?v=u5senBJUkPc
-    - [ ] https://www.youtube.com/watch?v=YnWhqhNdYyk
-    - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
-    - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
-    - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
 
-2. Create Issue on the fork:
+Content of Issue:
+  - [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
+  - [ ] https://www.youtube.com/watch?v=u5senBJUkPc
+  - [ ] https://www.youtube.com/watch?v=YnWhqhNdYyk
+  - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
+  - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
+  - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
+
+### Create Issue on the fork:
+
 Title of Issue: Get familiar with pgRouting on Github
+
 Currently trsp [compilation](https://travis-ci.org/pgRouting/pgrouting/jobs/201256181#L799) has lots of problems:
-- Files that start with **/usr/include/postgresql/9.6/server/** are not pgRouting files so they can not be modified.
-- Files that start with **home/travis/build/pgRouting/pgrouting/** belong to pgRouting and they can be modified.
-- [ ] Start on develop branch
-- [ ] Choose a compilation warning on a file that belongs to pgRouting
-- [ ] Propose a solution to remove the warning
-- [ ] Submit a pull request to develop.
+  * Files that start with **/usr/include/postgresql/9.6/server/** are not pgRouting files so they can not be modified.
+  * Files that start with **home/travis/build/pgRouting/pgrouting/** belong to pgRouting and they can be modified.
+  - [ ] Start on develop branch
+  - [ ] Choose a compilation warning on a file that belongs to pgRouting
+  - [ ] Propose a solution to remove the warning
+  - [ ] Submit a pull request to develop.
+
 Note: The pull request might not be accepted, it is just for testing your skills using github and on reading/modifying the C++ code
 
 Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017). The [GSoC 2012](http://wiki.osgeo.org/wiki/OpenRouter_2012_SOC_Ideas) Ideas page is outdated but still available.
