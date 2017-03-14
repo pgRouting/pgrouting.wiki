@@ -2,6 +2,8 @@
 
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
+    * [pgr_dijkstra](pgr_dijkstra)
+    * [pgr_createTopology](#pgr_createtopology)
     * [pgr_alphaShape](#pgr_alphashape)
   * [Developers Functions](#developers-functions)
     * [pgr_getColumnName](#pgr_getcolumnname)
@@ -18,6 +20,61 @@
 # Migrating from 2.0 to 2.1
 
 ## pgRouting functions
+
+
+[Top](#table-of-contents)
+
+### pgr_dijkstra
+* Availability: 2.0.0
+* Signature Changed: 2.1.0
+* A parameter was removed
+
+**How to detect that it needs migration**
+
+  *  when the output columns are `(seq, id1, id2, cost)`
+  *  when the` pgr_dijkstra` ends with two boolean values
+  *  when the inner query columns need casting
+
+**What to do**
+
+* Adjust the returning to the new column names `(seq, path_seq, node, edge, cost, agg_cost)`
+  * id1 is now node
+  * id2 is now edge
+* Remove the inner query casting
+* Remove any contradiction
+  * When the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
+  * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
+    Remove the last boolean value
+
+**Example**
+
+```
+SELECT seq, id1, id2, cost FROM pgr_dijkstra(
+    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
+     FROM edge_table',
+    4, 10, true, false);
+```
+migrates to
+```
+SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_dijkstra(
+    'SELECT id, source, target, cost
+     FROM edge_table',
+    4, 10, true);
+```
+
+[Top](#table-of-contents)
+
+### pgr_createTopology
+
+* Availability: 2.0.0
+* Signature Changed: 2.1.0
+* An extra parameter was added
+
+**What to do**
+
+Nothing
+
+[Top](#table-of-contents)
 
 ### pgr_alphaShape
 
