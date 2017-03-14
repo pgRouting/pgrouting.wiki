@@ -3,7 +3,7 @@
   * [All Pair Functions](#all-pair-functions)
     * [pgr_kDijkstra](#pgr_kdijkstra)
     * [pgr_kDijkstraCost](#pgr_kdijkstracost)
-    * [pgr_apspWarshall](#pgr_apspwarshall)
+    * [pgr_apspJohnson](#pgr_apspjohnson)
     * [pgr_apspWarshall](#pgr_apspwarshall)
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
