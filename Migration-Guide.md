@@ -1,24 +1,42 @@
 Table of Contents
 
+* [migrating from 2.0 to 2.1](migrating-from-20-to-21)
+  * [developers-functions](#developers-functions)
+    * [pgr_getColumnName](#pgr_getColumnName)
+    * [pgr_getColumnName](#pgr_getColumnName)
+    * [pgr_isColumnIndexed](#pgr_isColumnIndexed)
+    * [pgr_quote_ident](#pgr_quote_ident)
+    * [pgr_versionless](#pgr_versionless)
+    * [pgr_startPoint](#pgr_startPoint)
+    * [pgr_endPoint](#pgr_endPoint)
+    
+
 
 ## Migrating from 2.0 to 2.1
 
 ## Developers functions
 
-The following functions were deprecated an no longer maintained.
+The following functions are deprecated and no longer maintained.
 
 
 ### pgr_getColumnName
 
 One of the parameters is the column name, return the column name parameter.
+Availability: 2.0.x
+Deprecated: 2.1.0
 
 
-### pgr_getTableName
+### pgr_getColumnName
 
 The parameters is the table name, return the parameter.
+Availability: 2.0.x
+Deprecated: 2.1.0
 
 
 ### pgr_isColumnIndexed
+
+Availability: 2.0.x
+Deprecated: 2.1.0
 
 This SQL lists the indexes on the table
 
@@ -28,18 +46,31 @@ SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 
 ## pgr_quote_ident
 
+Availability: 2.0.x
+Deprecated: 2.1.0
+
 Use postgreSQL function `quote_ident`
 
 ### pgr_versionless
+* Availability: 2.0.x
+* Deprecated: 2.1.0
+
+**what to do**
 
 Here is a link on how to compare versions using postgreSQL
 http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 
 ### pgr_startPoint
 
+* Availability: 2.0.x
+* Deprecated: 2.1.0
+
+**what to do**
 Use postGIS function ST_StartPoint
 
 ### pgr_endPoint
+Availability: 2.0.x
+Deprecated: 2.1.0
 
 Use postGIS function ST_EndPoint
 
