@@ -45,8 +45,8 @@ The parameters is the table name:
 
 ### pgr_isColumnIndexed
 
-Availability: 2.0.x
-Deprecated: 2.1.0
+* Availability: 2.0.x
+* Deprecated: 2.1.0
 
 **what to do**
 
@@ -59,6 +59,11 @@ SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 
 ### pgr_isColumnInTable
 
+* Availability: 2.0.x
+* Deprecated: 2.1.0
+
+**what to do**
+
 To see if `the_column` is in the table `my_table`
 
 ```
@@ -70,8 +75,8 @@ WHERE table_name='my_table' and column_name = 'the_column';
 
 ### pgr_quote_ident
 
-Availability: 2.0.x
-Deprecated: 2.1.0
+* Availability: 2.0.x
+* Deprecated: 2.1.0
 
 **what to do**
 
@@ -100,8 +105,8 @@ http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 
 ### pgr_endPoint
 
-Availability: 2.0.x
-Deprecated: 2.1.0
+* Availability: 2.0.x
+* Deprecated: 2.1.0
 
 **what to do**
 
