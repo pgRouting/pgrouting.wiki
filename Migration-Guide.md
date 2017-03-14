@@ -1,5 +1,7 @@
 #### Table of Contents
-
+* [Migrating from 2.1 to 2.2](#migrating-from-20-to-21)
+  * [All Pair Functions](#all-pair-functions)
+  * [Experimental or Proposed Functions](#experimental-or-proposed-functions)
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
     * [pgr_dijkstra](#pgr_dijkstra)
@@ -17,7 +19,97 @@
     * [pgr_startPoint](#pgr_startpoint)
     * [pgr_endPoint](#pgr_endpoint)
     
+* Migrating from 2.1 to 2.2
 
+[Top](#table-of-contents)
+
+## All Pairs Functions
+### pgr_apspJohnson
+
+* Availability: 2.0.0
+* Name Changed: 2.2.0
+
+**How to detect that it needs migration**
+
+* When the output columns are `(seq, id1, id2, cost)`
+* When it has `apsp` as part of the name.
+* When the inner query columns need casting
+* When the sequence starts with 0
+* Only worked for directed graph
+
+**What to do**
+
+* Change the name to `pgr_johnso`n
+* Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
+  * id1 is now start_vid
+  * id2 is now end_vid
+* Remove the inner query casting
+
+
+**Example**
+
+
+```
+SELECT seq, id1, id2, cost FROM pgr_apspJohnson(
+    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
+     FROM edge_table');
+```
+migrates to
+```
+SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
+    'SELECT id, source, target, cost
+     FROM edge_table');
+```
+### pgr_apspWarshall
+
+* Availability: 2.0.0
+* Name Changed: 2.2.0
+
+**How to detect that it needs migration**
+
+* When the output columns are `(seq, id1, id2, cost)`
+* When it has `apsp` as part of the name.
+* When the inner query columns need casting
+* When the` pgr_apspWarshall` ends with two boolean values
+* When the sequence starts with 0
+* Only worked for directed graph
+
+**What to do**
+
+* Change the name to `pgr_floydWarshall`
+* Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
+  * id1 is now start_vid
+  * id2 is now end_vid
+* Remove the inner query casting
+* Remove any contradiction
+  * When the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
+  * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
+* Remove the last boolean value
+
+
+**Example**
+
+
+```
+SELECT seq, id1, id2, cost FROM pgr_apspWarshall(
+    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
+     FROM edge_table',
+    true, false);
+```
+migrates to
+```
+SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
+    'SELECT id, source, target, cost
+     FROM edge_table',
+    true);
+```
+
+[Top](#table-of-contents)
+
+
+# Experimental or Proposed Functions
+
+***
 
 # Migrating from 2.0 to 2.1
 
