@@ -1,6 +1,8 @@
 Table of Contents
 
 * [Migrating from 2.0 to 2.1](migrating-from-20-to-21)
+  * [pgRouting Functions](#pgrouting-functions)
+    * [pgr_alphaShape](#pgr_alphaShape)
   * [Developers Functions](#developers-functions)
     * [pgr_getColumnName](#pgr_getColumnName)
     * [pgr_getTableName](#pgr_getTableName)
@@ -13,7 +15,19 @@ Table of Contents
     
 
 
-## Migrating from 2.0 to 2.1
+# Migrating from 2.0 to 2.1
+
+## pgRouting functions
+
+### pgr_alphaShape
+
+* Availability: 2.0.0
+* Signature Changed: 2.1.0
+* An extra parameter was added
+
+**What to do**
+
+Nothing
 
 ## Developers functions
 
@@ -21,7 +35,7 @@ The following functions are deprecated and no longer maintained.
 
 ### pgr_getColumnName
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -33,7 +47,7 @@ One of the parameters is the column name
 
 ### pgr_getTableName
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -45,7 +59,7 @@ The parameters is the table name:
 
 ### pgr_isColumnIndexed
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -59,7 +73,7 @@ SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 
 ### pgr_isColumnInTable
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -75,7 +89,7 @@ WHERE table_name='my_table' and column_name = 'the_column';
 
 ### pgr_quote_ident
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -84,7 +98,7 @@ Use postgreSQL function `quote_ident` instead.
 
 ### pgr_versionless
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -96,7 +110,7 @@ http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 
 ### pgr_startPoint
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
@@ -105,7 +119,7 @@ http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 
 ### pgr_endPoint
 
-* Availability: 2.0.x
+* Availability: 2.0.0
 * Deprecated: 2.1.0
 
 **what to do**
