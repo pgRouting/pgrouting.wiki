@@ -3,8 +3,9 @@ Table of Contents
 * [migrating from 2.0 to 2.1](migrating-from-20-to-21)
   * [developers-functions](#developers-functions)
     * [pgr_getColumnName](#pgr_getColumnName)
-    * [pgr_getColumnName](#pgr_getColumnName)
+    * [pgr_getTableName](#pgr_getTableName)
     * [pgr_isColumnIndexed](#pgr_isColumnIndexed)
+    * [pgr_isColumnInTable](#pgr_isColumnInTable)
     * [pgr_quote_ident](#pgr_quote_ident)
     * [pgr_versionless](#pgr_versionless)
     * [pgr_startPoint](#pgr_startPoint)
@@ -18,25 +19,36 @@ Table of Contents
 
 The following functions are deprecated and no longer maintained.
 
+### pgr_getColumnName
+
+* Availability: 2.0.x
+* Deprecated: 2.1.0
+
+**what to do**
+
+One of the parameters is the column name
+* Its like having `f(x,y) returns y`
+* Instead of calling the function, use the second parameter
+
 
 ### pgr_getColumnName
 
-One of the parameters is the column name, return the column name parameter.
-Availability: 2.0.x
-Deprecated: 2.1.0
+* Availability: 2.0.x
+* Deprecated: 2.1.0
 
+**what to do**
 
-### pgr_getColumnName
+One of the parameters is the column name:
 
-The parameters is the table name, return the parameter.
-Availability: 2.0.x
-Deprecated: 2.1.0
-
+* Its like having `f(x) returns x`
+* Instead of calling the function, use the parameter
 
 ### pgr_isColumnIndexed
 
 Availability: 2.0.x
 Deprecated: 2.1.0
+
+**what to do**
 
 This SQL lists the indexes on the table
 
@@ -49,16 +61,20 @@ SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 Availability: 2.0.x
 Deprecated: 2.1.0
 
-Use postgreSQL function `quote_ident`
+**what to do**
+
+Use postgreSQL function `quote_ident` instead.
 
 ### pgr_versionless
+
 * Availability: 2.0.x
 * Deprecated: 2.1.0
 
 **what to do**
 
-Here is a link on how to compare versions using postgreSQL
-http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
+Here is a link on how to [compare versions using postgreSQL](
+http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres)
+*Use the method of your choice
 
 ### pgr_startPoint
 
@@ -66,23 +82,19 @@ http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 * Deprecated: 2.1.0
 
 **what to do**
-Use postGIS function ST_StartPoint
+
+* Use postGIS function `ST_StartPoint` instead
 
 ### pgr_endPoint
+
 Availability: 2.0.x
 Deprecated: 2.1.0
 
-Use postGIS function ST_EndPoint
+**what to do**
+
+Use postGIS function `ST_EndPoint` instead
 
 
-### pgr_pointToId
-
-given 'my_table' with the columns (gid, my_point_geom)
-```
-SELECT gid AS id
-FROM  my_table
-WHERE ST_Equals( my_point_geom, ST_SetSRID(ST_Point(-71.1043443253471, 42.3150676015829),4326))
-```
 
 ### pgr_isColumnInTable
 
