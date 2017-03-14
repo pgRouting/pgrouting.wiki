@@ -1,6 +1,7 @@
 #### Table of Contents
 * [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
   * [TSP Functions](#tsp-functions)
+    * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)
     * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)
 * [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
   * [All Pair Functions](#all-pair-functions)
@@ -27,8 +28,58 @@
 
 # Migrating from 2.3 to 2.4
 # Migrating from 2.2 to 2.3
+[Top](#table-of-contents)
 
 ## TSP Functions
+### pgr_TSP with distance matrix
+
+* Availability: 2.0
+* Deprecated signature: 2.2
+* Has replacement
+
+**How to detect that it needs migration**
+
+* When the first parameter is of type float8[][]
+* When the result columns are `(seq, id)`
+* When a function that return float8 was written to create the first parameter
+  * Suppose that the function `make_matrix(<parameters>, ids::BIGINT[])` was written to create a distance matrix of the `ids` in the array using internally pgr_dijkstra and returning float8[][]
+* start_vid or end_vid are INTEGER
+ 
+**What to do**
+
+* Use pgr_dijkstraCostMatrix
+* Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
+  * `id1` is unused
+  * `id2` is now `node`
+* Remove the inner query casting
+* start_vid or end_vid are BIGINT
+  * a constant has to be casted to BIGINT otherwise it will get the old signature
+  * a variable has to be of type BIGINT
+
+
+
+**Example**
+
+```
+SELECT seq, id
+FROM pgr_tsp(
+    make_matrix(<parameters>),  ARRAY[2,5,7,9]),
+    1);
+```
+Migrates to
+```
+SELECT seq, node, cost, agg_cost FROM pgr_TSP(
+    $$
+    SELECT * FROM pgr_dijkstraCostMatrix(
+        'SELECT id, source, target, cost, reverse_cost FROM edge_table',
+        ARRAY[2,5,7,9],
+        false
+    )
+    $$,
+    1::BIGINT);
+```
+
+[Top](#table-of-contents)
 
 ### pgr_TSP with euclidean distances
 
@@ -66,10 +117,9 @@ FROM pgr_eucledianTSP(
    FROM vertex_table'
 , 6, 5);
 ```
+[Top](#table-of-contents)
 
 # Migrating from 2.1 to 2.2
-
-[Top](#table-of-contents)
 
 ## All Pairs Functions
 
