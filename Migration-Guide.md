@@ -53,8 +53,7 @@ Suppose that the function make_matrix(<parameters>, ids::BIGINT[]) was written t
 
 * Use pgr_dijkstraCostMatrix
 * Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
-  * `id1` is unused
-  * `id2` is now `node`
+  * before `id` was an index to the array, now its not returned
 * Remove the inner query casting
 * start_vid or end_vid are BIGINT
   * a constant has to be casted to BIGINT otherwise it will get the old signature
@@ -81,12 +80,12 @@ SELECT seq, node, cost, agg_cost FROM pgr_TSP(
 **Example 2**
 
 Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and stores the values for a distance matrix of ids (2,5,7,9) and `convert_to_matrix(table::TEXT)` was written to create the distance matrix of the `ids` based on the dmatrix_table information
+
 **What to do**
 
-* Use pgr_dijkstraCostMatrix
+* use an SQL query to select all the values of `dmatrix_table`
 * Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
-  * `id1` is unused
-  * `id2` is now `node`
+  * before `id` was an index to the array, now its not returned
 * Remove the inner query casting
 * start_vid or end_vid are BIGINT
   * a constant has to be casted to BIGINT otherwise it will get the old signature
