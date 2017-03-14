@@ -17,7 +17,7 @@
 
 # Migrating from 2.0 to 2.1
 
-## pgRouting functions [Top](#table-of-contents)
+## pgRouting functions
 
 ### pgr_alphaShape
 
@@ -28,6 +28,8 @@
 **What to do**
 
 Nothing
+
+[Top](#table-of-contents)
 
 ## Developers functions
 
