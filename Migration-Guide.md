@@ -56,6 +56,18 @@ This SQL lists the indexes on the table, Modify to suit your needs
 SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 ```
 
+
+### pgr_isColumnInTable
+
+To see if `the_column` is in the table `my_table`
+
+```
+SELECT count(*) = 1
+FROM information_schema.columns
+WHERE table_name='my_table' and column_name = 'the_column';
+```
+
+
 ### pgr_quote_ident
 
 Availability: 2.0.x
@@ -93,15 +105,4 @@ Deprecated: 2.1.0
 **what to do**
 
 Use postGIS function `ST_EndPoint` instead
-
-
-### pgr_isColumnInTable
-
-To see if `the_column` is in the table `my_table`
-
-```
-SELECT count(*) = 1
-FROM information_schema.columns
-WHERE table_name='my_table' and column_name = 'the_column';
-```
 
