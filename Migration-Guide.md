@@ -1,7 +1,7 @@
 Table of Contents
 
-* [migrating from 2.0 to 2.1](migrating-from-20-to-21)
-  * [developers-functions](#developers-functions)
+* [Migrating from 2.0 to 2.1](migrating-from-20-to-21)
+  * [Developers Functions](#developers-functions)
     * [pgr_getColumnName](#pgr_getColumnName)
     * [pgr_getTableName](#pgr_getTableName)
     * [pgr_isColumnIndexed](#pgr_isColumnIndexed)
