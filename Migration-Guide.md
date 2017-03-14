@@ -2,16 +2,16 @@ Table of Contents
 
 * [Migrating from 2.0 to 2.1](migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
-    * [pgr_alphaShape](#pgr_alphaShape)
+    * [pgr_alphaShape](#pgr_alphashape)
   * [Developers Functions](#developers-functions)
-    * [pgr_getColumnName](#pgr_getColumnName)
-    * [pgr_getTableName](#pgr_getTableName)
-    * [pgr_isColumnIndexed](#pgr_isColumnIndexed)
-    * [pgr_isColumnInTable](#pgr_isColumnInTable)
+    * [pgr_getColumnName](#pgr_getcolumnname)
+    * [pgr_getTableName](#pgr_gettablename)
+    * [pgr_isColumnIndexed](#pgr_iscolumnindexed)
+    * [pgr_isColumnInTable](#pgr_iscolumnintable)
     * [pgr_quote_ident](#pgr_quote_ident)
     * [pgr_versionless](#pgr_versionless)
-    * [pgr_startPoint](#pgr_startPoint)
-    * [pgr_endPoint](#pgr_endPoint)
+    * [pgr_startPoint](#pgr_startpoint)
+    * [pgr_endPoint](#pgr_endpoint)
     
 
 
