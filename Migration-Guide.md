@@ -38,6 +38,7 @@
 
 * Availability: 2.0.0
 * Deprecated: 2.2.0
+* Has a replacement
 
 **How to detect that it needs migration**
 
@@ -83,6 +84,8 @@ SELECT  seq, path_seq, end_vid, node, edge, cost, agg_cost FROM pgr_dijkstra(
 
 * Availability: 2.0.0
 * Deprecated: 2.2.0
+* Has a replacement
+
 
 **How to detect that it needs migration**
 
@@ -122,10 +125,12 @@ SELECT  start_vid, end_vid, agg_cost FROM pgr_dijkstraCost(
 
 
 [Top](#table-of-contents)
+
 ### pgr_apspJohnson
 
 * Availability: 2.0.0
-* Name Changed: 2.2.0
+* Deprecated: 2.2.0
+* Has a replacement
 
 **How to detect that it needs migration**
 
@@ -165,7 +170,9 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
 ### pgr_apspWarshall
 
 * Availability: 2.0.0
-* Name Changed: 2.2.0
+* Deprecated: 2.2.0
+* Has a replacement
+
 
 **How to detect that it needs migration**
 
@@ -209,8 +216,6 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
 
 [Top](#table-of-contents)
 
-
-# Experimental or Proposed Functions
 
 ***
 
