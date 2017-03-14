@@ -21,7 +21,7 @@
     * [pgr_startPoint](#pgr_startpoint)
     * [pgr_endPoint](#pgr_endpoint)
     
-* Migrating from 2.1 to 2.2
+# Migrating from 2.1 to 2.2
 
 [Top](#table-of-contents)
 
