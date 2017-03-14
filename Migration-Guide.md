@@ -3,7 +3,7 @@
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
     * [pgr_dijkstra](#pgr_dijkstra)
-    * [pgr_divingDistance](#pgr_divingdistance)
+    * [pgr_drivingDistance](#pgr_drivingdistance)
     * [pgr_createTopology](#pgr_createtopology)
     * [pgr_alphaShape](#pgr_alphashape)
   * [Developers Functions](#developers-functions)
