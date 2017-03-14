@@ -42,12 +42,11 @@
 * When the first parameter is of type float8[][]
 * When the result columns are `(seq, id)`
 * When a function that return float8 was written to create the first parameter
-* When you have to convert a table to a matrix
-  * Suppose that the function `make_matrix(<parameters>, ids::BIGINT[])` was written to create a distance matrix of the `ids` in the array using internally pgr_dijkstra and returning float8[][]
-  * Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and `convert_to_matrix(table::TEXT, ids::BIGINT[])` was written to create the distance matrix of the `ids` based on the data of the table and returns float8[][]
+* When you have to convert a table to a matrix to get a float8[][]
 * start_vid or end_vid are INTEGER
 
 **Example 1** 
+
 Suppose that the function make_matrix(<parameters>, ids::BIGINT[]) was written to create a distance matrix of the ids in the array using internally pgr_dijkstra and returning float8[][]
 
 **What to do**
@@ -65,7 +64,7 @@ Suppose that the function make_matrix(<parameters>, ids::BIGINT[]) was written t
 SELECT seq, id
 FROM pgr_tsp(
     make_matrix(<parameters>),  ARRAY[2,5,7,9]),
-    1);
+    1); -- the `1` represents the first element of the array, that is the `2`
 ```
 Migrates to
 ```
@@ -77,11 +76,37 @@ SELECT seq, node, cost, agg_cost FROM pgr_TSP(
         false
     )
     $$,
-    1::BIGINT);
+    2::BIGINT);
 ```
 **Example 2**
 
-Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and `convert_to_matrix(table::TEXT, ids::BIGINT[])` was written to create the distance matrix of the `ids` based on the 
+Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and stores the values for a distance matrix of ids (2,5,7,9) and `convert_to_matrix(table::TEXT)` was written to create the distance matrix of the `ids` based on the dmatrix_table information
+**What to do**
+
+* Use pgr_dijkstraCostMatrix
+* Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
+  * `id1` is unused
+  * `id2` is now `node`
+* Remove the inner query casting
+* start_vid or end_vid are BIGINT
+  * a constant has to be casted to BIGINT otherwise it will get the old signature
+  * a variable has to be of type BIGINT
+
+```
+SELECT seq, id
+FROM pgr_tsp(
+    convert_to_matrix('dmatrix_table'),
+    1); -- the `1` represents the first element of the array, that is the id `2`
+```
+Migrates to
+```
+SELECT * FROM pgr_TSP(
+    $$
+    SELECT * FROM dmatrix_table
+    $$,
+2::BIGINT);
+```
+
 [Top](#table-of-contents)
 
 ### pgr_TSP with euclidean distances
