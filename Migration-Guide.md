@@ -1,7 +1,7 @@
 #### Table of Contents
 * [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
   * [TSP Functions](#tsp-functions)
-    * [pgr_TSP with euclidean distances](##pgr_tsp-with-euclidean-distances)
+    * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)
 * [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
   * [All Pair Functions](#all-pair-functions)
     * [pgr_kDijkstraPath](#pgr_kdijkstrapath)
