@@ -1,8 +1,8 @@
 #### Table of Contents
 * [Migrating from 2.1 to 2.2](#migrating-from-20-to-21)
   * [All Pair Functions](#all-pair-functions)
-    * [pgr_apspJohnson](#pgr_apspJohnson)
-    * [pgr_apspWarshall](#pgr_apspWarshall)
+    * [pgr_apspJohnson](#pgr_apspjohnson)
+    * [pgr_apspWarshall](#pgr_apspwarshall)
   * [Experimental or Proposed Functions](#experimental-or-proposed-functions)
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
