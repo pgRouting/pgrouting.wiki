@@ -86,6 +86,7 @@ Use postgreSQL function `quote_ident` instead.
 
 Here is a link on how to [compare versions using postgreSQL](
 http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres)
+
 *Use the method of your choice
 
 ### pgr_startPoint
