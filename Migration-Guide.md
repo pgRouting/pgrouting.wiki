@@ -1,6 +1,6 @@
-Table of Contents
+#### Table of Contents
 
-* [Migrating from 2.0 to 2.1](migrating-from-20-to-21)
+* [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
     * [pgr_alphaShape](#pgr_alphashape)
   * [Developers Functions](#developers-functions)
@@ -17,7 +17,7 @@ Table of Contents
 
 # Migrating from 2.0 to 2.1
 
-## pgRouting functions
+## pgRouting functions [Top](#table-of-contents)
 
 ### pgr_alphaShape
 
