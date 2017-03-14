@@ -1,5 +1,8 @@
 #### Table of Contents
-* [Migrating from 2.1 to 2.2](#migrating-from-20-to-21)
+* [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
+  * [TSP Functions](#tsp-functions)
+    * [pgr_TSP with euclidean distances](##pgr_tsp-with-euclidean-distances)
+* [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
   * [All Pair Functions](#all-pair-functions)
     * [pgr_kDijkstraPath](#pgr_kdijkstrapath)
     * [pgr_kDijkstraCost](#pgr_kdijkstracost)
@@ -24,7 +27,46 @@
 
 # Migrating from 2.3 to 2.4
 # Migrating from 2.2 to 2.3
-    
+
+## TSP Functions
+
+### pgr_TSP with euclidean distances
+
+* Availability: 2.0
+* Deprecated signature: 2.2
+* Has replacement
+
+**How to detect that it needs migration**
+
+* When the first parameter is of type text
+* When the result columns are `(seq, id1, id2, cost)`
+ 
+**What to do**
+
+* Change the name to ` pgr_eucledianTSP`
+* Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
+  * `id1` is unused
+  * `id2` is now `node`
+* Remove the inner query casting
+
+**Example**
+
+```
+SELECT seq, id1, id2, cost 
+FROM pgr_tsp(
+   'SELECT id::INTEGER, x, y
+   FROM vertex_table'
+, 6, 5);
+```
+Migrates to
+```
+SELECT seq, node, cost, agg_cost
+FROM pgr_eucledianTSP(
+   'SELECT id, x, y
+   FROM vertex_table'
+, 6, 5);
+```
+
 # Migrating from 2.1 to 2.2
 
 [Top](#table-of-contents)
@@ -43,7 +85,7 @@
 **How to detect that it needs migration**
 
 * When the name is `pgr_kDijkstraPath`
-* When the output columns are `(seq, id1, id2, id3, cost)`
+* When the result columns are `(seq, id1, id2, id3, cost)`
 
 **What to do**
 
