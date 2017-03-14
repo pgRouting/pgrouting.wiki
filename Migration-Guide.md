@@ -31,14 +31,14 @@ One of the parameters is the column name
 * Instead of calling the function, use the second parameter
 
 
-### pgr_getColumnName
+### pgr_getTableName
 
 * Availability: 2.0.x
 * Deprecated: 2.1.0
 
 **what to do**
 
-One of the parameters is the column name:
+The parameters is the table name:
 
 * Its like having `f(x) returns x`
 * Instead of calling the function, use the parameter
@@ -50,13 +50,13 @@ Deprecated: 2.1.0
 
 **what to do**
 
-This SQL lists the indexes on the table
+This SQL lists the indexes on the table, Modify to suit your needs
 
 ```
 SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 ```
 
-## pgr_quote_ident
+### pgr_quote_ident
 
 Availability: 2.0.x
 Deprecated: 2.1.0
@@ -93,7 +93,6 @@ Deprecated: 2.1.0
 **what to do**
 
 Use postGIS function `ST_EndPoint` instead
-
 
 
 ### pgr_isColumnInTable
