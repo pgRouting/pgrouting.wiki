@@ -42,9 +42,14 @@
 * When the first parameter is of type float8[][]
 * When the result columns are `(seq, id)`
 * When a function that return float8 was written to create the first parameter
+* When you have to convert a table to a matrix
   * Suppose that the function `make_matrix(<parameters>, ids::BIGINT[])` was written to create a distance matrix of the `ids` in the array using internally pgr_dijkstra and returning float8[][]
+  * Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and `convert_to_matrix(table::TEXT, ids::BIGINT[])` was written to create the distance matrix of the `ids` based on the data of the table and returns float8[][]
 * start_vid or end_vid are INTEGER
- 
+
+**Example 1** 
+Suppose that the function make_matrix(<parameters>, ids::BIGINT[]) was written to create a distance matrix of the ids in the array using internally pgr_dijkstra and returning float8[][]
+
 **What to do**
 
 * Use pgr_dijkstraCostMatrix
@@ -55,10 +60,6 @@
 * start_vid or end_vid are BIGINT
   * a constant has to be casted to BIGINT otherwise it will get the old signature
   * a variable has to be of type BIGINT
-
-
-
-**Example**
 
 ```
 SELECT seq, id
@@ -78,7 +79,9 @@ SELECT seq, node, cost, agg_cost FROM pgr_TSP(
     $$,
     1::BIGINT);
 ```
+**Example 2**
 
+Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and `convert_to_matrix(table::TEXT, ids::BIGINT[])` was written to create the distance matrix of the `ids` based on the 
 [Top](#table-of-contents)
 
 ### pgr_TSP with euclidean distances
