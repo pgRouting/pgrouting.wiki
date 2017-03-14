@@ -1,9 +1,10 @@
 #### Table of Contents
 * [Migrating from 2.1 to 2.2](#migrating-from-20-to-21)
   * [All Pair Functions](#all-pair-functions)
-    * [pgr_apspJohnson](#pgr_apspjohnson)
+    * [pgr_kDijkstra](#pgr_kdijkstra)
+    * [pgr_kDijkstraCost](#pgr_kdijkstracost)
     * [pgr_apspWarshall](#pgr_apspwarshall)
-  * [Experimental or Proposed Functions](#experimental-or-proposed-functions)
+    * [pgr_apspWarshall](#pgr_apspwarshall)
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
     * [pgr_dijkstra](#pgr_dijkstra)
@@ -20,12 +21,59 @@
     * [pgr_versionless](#pgr_versionless)
     * [pgr_startPoint](#pgr_startpoint)
     * [pgr_endPoint](#pgr_endpoint)
+
+# Migrating from 2.3 to 2.4
+# Migrating from 2.2 to 2.3
     
 # Migrating from 2.1 to 2.2
 
 [Top](#table-of-contents)
 
 ## All Pairs Functions
+
+### pgr_kDijkstraPath
+
+* Availability: 2.0.0
+* Deprecated: 2.2.0
+
+**How to detect that it needs migration**
+
+* When the name is `pgr_kDijkstraPath`
+* When the output columns are `(seq, id1, id2, cost)`
+
+**What to do**
+
+* Change the name to `pgr_dijkstra`
+* Adjust the returning to the new column names `(seq, path_seq, end_vid, node, edge, cost, agg_cost)`
+  * `id1` is now `end_vid`
+  * `id1` is now `node`
+  * `id2` is now `edge`
+* Remove the inner query casting
+* Remove any contradiction
+  * When the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
+  * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
+* Remove the last boolean value
+* Remove the inner query casting
+
+
+**Example**
+
+
+```
+SELECT seq, id1, id2, id3, cost FROM pgr_kDijkstraPath(
+    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
+     FROM edge_table',
+    10, array[4,12], false, false);
+```
+migrates to
+```
+SELECT  seq, path_seq, end_vid, node, edge, cost, agg_cost FROM pgr_dijkstra(
+    'SELECT id, source, target, cost
+    FROM edge_table',
+    10, array[4,12], false);
+```
+
+
 ### pgr_apspJohnson
 
 * Availability: 2.0.0
@@ -63,6 +111,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
     'SELECT id, source, target, cost
      FROM edge_table');
 ```
+
 ### pgr_apspWarshall
 
 * Availability: 2.0.0
