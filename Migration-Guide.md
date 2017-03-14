@@ -4,6 +4,7 @@
   * [pgRouting Functions](#pgrouting-functions)
     * [pgr_dijkstra](#pgr_dijkstra)
     * [pgr_drivingDistance](#pgr_drivingdistance)
+    * [pgr_KSP](#pgr_ksp) -- TODO
     * [pgr_createTopology](#pgr_createtopology)
     * [pgr_alphaShape](#pgr_alphashape)
   * [Developers Functions](#developers-functions)
