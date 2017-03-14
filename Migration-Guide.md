@@ -3,6 +3,7 @@
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
     * [pgr_dijkstra](pgr_dijkstra)
+    * [pgr_divingDistance](pgr_divingdistance)
     * [pgr_createTopology](#pgr_createtopology)
     * [pgr_alphaShape](#pgr_alphashape)
   * [Developers Functions](#developers-functions)
@@ -44,7 +45,7 @@
 * Remove any contradiction
   * When the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
   * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
-    Remove the last boolean value
+* Remove the last boolean value
 
 **Example**
 
@@ -60,6 +61,47 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_dijkstra(
     'SELECT id, source, target, cost
      FROM edge_table',
     4, 10, true);
+```
+
+[Top](#table-of-contents)
+
+### pgr_drivingDistance
+
+* Availability: 2.0.0
+* Signature Changed: 2.1.0
+* A parameter was removed
+
+**How to detect that it needs migration**
+
+  *  when the output columns are `(seq, id1, id2, cost)`
+  *  when the` pgr_drivingDistance` ends with two boolean values
+  *  when the inner query columns need casting
+
+**What to do**
+
+* Adjust the returning to the new column names `(seq, node, edge, cost, agg_cost)`
+  * id1 is now node
+  * id2 is now edge and was not considered useful, now its part of a spanning tree
+* Remove the inner query casting
+* Remove any contradiction
+  * When the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
+  * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
+* Remove the last boolean value
+
+**Example**
+
+```
+SELECT seq, id1, id2, cost FROM pgr_drivingDistance(
+    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
+     FROM edge_table',
+    4, 3, true, false);
+```
+migrates to
+```
+SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_drivingDistance(
+    'SELECT id, source, target, cost
+     FROM edge_table',
+    4, 3, true);
 ```
 
 [Top](#table-of-contents)
