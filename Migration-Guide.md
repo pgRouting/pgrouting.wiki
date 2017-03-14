@@ -1,6 +1,8 @@
 #### Table of Contents
 * [Migrating from 2.1 to 2.2](#migrating-from-20-to-21)
   * [All Pair Functions](#all-pair-functions)
+    * [pgr_apspJohnson](#pgr_apspJohnson)
+    * [pgr_apspWarshall](#pgr_apspWarshall)
   * [Experimental or Proposed Functions](#experimental-or-proposed-functions)
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
@@ -39,10 +41,11 @@
 
 **What to do**
 
-* Change the name to `pgr_johnso`n
+* Change the name to `pgr_johnson`
 * Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
-  * id1 is now start_vid
-  * id2 is now end_vid
+  * `id1` is now `start_vid`
+  * `id2` is now `end_vid`
+  * `cost` is now `agg_cost`
 * Remove the inner query casting
 
 
@@ -78,8 +81,9 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
 
 * Change the name to `pgr_floydWarshall`
 * Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
-  * id1 is now start_vid
-  * id2 is now end_vid
+  * `id1` is now `start_vid`
+  * `id2` is now `end_vid`
+  * `cost` is now `agg_cost`
 * Remove the inner query casting
 * Remove any contradiction
   * When the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
