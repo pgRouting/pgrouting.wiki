@@ -41,6 +41,8 @@
   * [pgr_endPoint](#pgr_endpoint) - Deprecated
 
 ***
+[Top](#table-of-contents)
+
 ## Migrating from 2.3 to 2.4
 
 ### Bidirectional Functions
@@ -93,8 +95,8 @@ SELECT id AS Vids FROM edge_table_vertices_pgr
 WHERE ST_DWithin(the_geom, ST_Point(-97, 30), 0.001);
 ```
 
-[Top](#table-of-contents)
 ***
+[Top](#table-of-contents)
 
 ## Migrating from 2.2 to 2.3
 
@@ -238,8 +240,8 @@ When migrating `pgr_TSP` use `pgr_dijkstraCost`.
 * Create a postgres object (function/view) that suits the application necessities
 * Read [[How to: Flip Geometries | How-to:-Flip-Geometries]]
 
-[Top](#table-of-contents)
 ***
+[Top](#table-of-contents)
 
 ## Migrating from 2.1 to 2.2
 
@@ -391,8 +393,8 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
     true);
 ```
 
-[Top](#table-of-contents)
 ***
+[Top](#table-of-contents)
 
 ## Migrating from 2.0 to 2.1
 
@@ -605,5 +607,3 @@ Use PostGIS function `ST_StartPoint` instead.
 Use PostGIS function `ST_EndPoint` instead.
 
 [Top](#table-of-contents)
-
-***
