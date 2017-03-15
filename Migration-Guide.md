@@ -3,6 +3,8 @@
   * [TSP Functions](#tsp-functions)
     * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)
     * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)
+  * [Convenience Functions](#convenience-functions)
+    * [pgr_flipGeometries](#pgr_flipgeometries)
 * [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
   * [All Pair Functions](#all-pair-functions)
     * [pgr_kDijkstraPath](#pgr_kdijkstrapath)
@@ -144,6 +146,18 @@ FROM pgr_eucledianTSP(
    FROM vertex_table'
 , 6, 5);
 ```
+[Top](#table-of-contents)
+
+
+## Convenience Functions
+
+### pgr_flipGeometries
+
+** what to do**
+
+* Create a postgres object (function/view) that suits the application necessities
+* Read [[How to: Flip Geometries | How-to:-Flip-Geometries]]
+
 [Top](#table-of-contents)
 
 # Migrating from 2.1 to 2.2
