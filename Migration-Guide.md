@@ -77,7 +77,7 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_bdDijkstra(
     4, 10, false);
 ```
 
-### Convenience Functions 1
+### Convenience Functions
 
 #### pgr_pointsToVids
 * Availability: 2.1.0
