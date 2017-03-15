@@ -151,6 +151,18 @@ FROM pgr_eucledianTSP(
 
 ## Convenience Functions
 
+### pgr_vidsToDMatrix
+
+* Availability: 2.1.0
+* Deprecated: 2.3.0
+* No replacement
+
+**what to do**
+
+* When migrating `pgr_TSP` use `pgr_dijkstraCost`
+
+[Top](#table-of-contents)
+
 ### pgr_flipGeometries
 
 * Availability: 2.1.0
