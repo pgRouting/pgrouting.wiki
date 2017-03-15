@@ -1,33 +1,33 @@
 #### Table of Contents
 * [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
   * [TSP Functions](#tsp-functions)
-    * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)
-    * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)
+    * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)- Deprecated
+    * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)- Deprecated
   * [Convenience Functions](#convenience-functions)
-    * [pgr_vidsToDMatrix](#pgr_vidstodmatrix)
-    * [pgr_flipGeometries](#pgr_flipgeometries)
+    * [pgr_vidsToDMatrix](#pgr_vidstodmatrix)- Deprecated
+    * [pgr_flipGeometries](#pgr_flipgeometries)- Deprecated
 * [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
   * [All Pair Functions](#all-pair-functions)
-    * [pgr_kDijkstraPath](#pgr_kdijkstrapath)
-    * [pgr_kDijkstraCost](#pgr_kdijkstracost)
-    * [pgr_apspJohnson](#pgr_apspjohnson)
-    * [pgr_apspWarshall](#pgr_apspwarshall)
+    * [pgr_kDijkstraPath](#pgr_kdijkstrapath)- Renamed
+    * [pgr_kDijkstraCost](#pgr_kdijkstracost)- Renamed
+    * [pgr_apspJohnson](#pgr_apspjohnson)- Renamed
+    * [pgr_apspWarshall](#pgr_apspwarshall)- Renamed
 * [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
   * [pgRouting Functions](#pgrouting-functions)
-    * [pgr_dijkstra](#pgr_dijkstra)
-    * [pgr_KSP](#pgr_ksp)
-    * [pgr_drivingDistance](#pgr_drivingdistance)
-    * [pgr_createTopology](#pgr_createtopology)
-    * [pgr_alphaShape](#pgr_alphashape)
+    * [pgr_dijkstra](#pgr_dijkstra) - Signature changed
+    * [pgr_KSP](#pgr_ksp)- Signature changed
+    * [pgr_drivingDistance](#pgr_drivingdistance)- Signature changed
+    * [pgr_createTopology](#pgr_createtopology)- Signature changed
+    * [pgr_alphaShape](#pgr_alphashape)- Signature changed
   * [Developers Functions](#developers-functions)
-    * [pgr_getColumnName](#pgr_getcolumnname)
-    * [pgr_getTableName](#pgr_gettablename)
-    * [pgr_isColumnIndexed](#pgr_iscolumnindexed)
-    * [pgr_isColumnInTable](#pgr_iscolumnintable)
-    * [pgr_quote_ident](#pgr_quote_ident)
-    * [pgr_versionless](#pgr_versionless)
-    * [pgr_startPoint](#pgr_startpoint)
-    * [pgr_endPoint](#pgr_endpoint)
+    * [pgr_getColumnName](#pgr_getcolumnname)- Deprecated
+    * [pgr_getTableName](#pgr_gettablename)- Deprecated
+    * [pgr_isColumnIndexed](#pgr_iscolumnindexed)- Deprecated
+    * [pgr_isColumnInTable](#pgr_iscolumnintable)- Deprecated
+    * [pgr_quote_ident](#pgr_quote_ident)- Deprecated
+    * [pgr_versionless](#pgr_versionless)- Deprecated
+    * [pgr_startPoint](#pgr_startpoint)- Deprecated
+    * [pgr_endPoint](#pgr_endpoint) - Deprecated
 
 # Migrating from 2.3 to 2.4
 # Migrating from 2.2 to 2.3
