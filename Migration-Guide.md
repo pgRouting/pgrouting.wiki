@@ -4,6 +4,7 @@
     * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)
     * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)
   * [Convenience Functions](#convenience-functions)
+    * [pgr_vidsToDMatrix](#pgr_vidstodmatrix)
     * [pgr_flipGeometries](#pgr_flipgeometries)
 * [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
   * [All Pair Functions](#all-pair-functions)
