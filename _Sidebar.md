@@ -8,6 +8,7 @@
 ### Quick Links
 
 * [[Learning & Using]]
+* [[Migration Guide]]
 * [[Contributing]]
 * [[Google Summer of Code]]
 
