@@ -1,12 +1,12 @@
 ## Overview
 
-### [Migrating from 2.3 to 2.4](#migrating-from-23-to-24)
+### [Upgrade from 2.3 to 2.4](#migrating-from-23-to-24)
 * [Bidirectional Functions](#bidirectional-functions)
   * [pgr_bdDijkstra](#pgr_bddijkstra)- Signature changed
 * [Convenience Functions](#convenience-functions-1)
   * [pgr_pointsToVids](#pgr_pointstovids)- Deprecated
 
-### [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
+### [Upgrade from 2.2 to 2.3](#migrating-from-22-to-23)
 * [TSP Functions](#tsp-functions)
   * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)- Deprecated
   * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)- Deprecated
@@ -16,14 +16,14 @@
   * [pgr_vidsToDMatrix](#pgr_vidstodmatrix)- Deprecated
   * [pgr_flipGeometries](#pgr_flipgeometries)- Deprecated
 
-### [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
+### [Upgrade from 2.1 to 2.2](#migrating-from-21-to-22)
 * [All Pair Functions](#all-pair-functions)
   * [pgr_kDijkstraPath](#pgr_kdijkstrapath)- Renamed
   * [pgr_kDijkstraCost](#pgr_kdijkstracost)- Renamed
   * [pgr_apspJohnson](#pgr_apspjohnson)- Renamed
   * [pgr_apspWarshall](#pgr_apspwarshall)- Renamed
 
-### [Migrating from 2.0 to 2.1](#migrating-from-20-to-21)
+### [Upgrade from 2.0 to 2.1](#migrating-from-20-to-21)
 * [pgRouting Functions](#pgrouting-functions)
   * [pgr_dijkstra](#pgr_dijkstra) - Signature changed
   * [pgr_KSP](#pgr_ksp)- Signature changed
