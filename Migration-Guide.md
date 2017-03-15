@@ -41,7 +41,7 @@
   * [pgr_endPoint](#pgr_endpoint) - Deprecated
 
 ***
-[Top](#table-of-contents)
+[Top](#overview)
 
 ## Migrating from 2.3 to 2.4
 
@@ -96,7 +96,7 @@ WHERE ST_DWithin(the_geom, ST_Point(-97, 30), 0.001);
 ```
 
 ***
-[Top](#table-of-contents)
+[Top](#overview)
 
 ## Migrating from 2.2 to 2.3
 
@@ -241,7 +241,7 @@ When migrating `pgr_TSP` use `pgr_dijkstraCost`.
 * Read [[How to: Flip Geometries | How-to:-Flip-Geometries]]
 
 ***
-[Top](#table-of-contents)
+[Top](#overview)
 
 ## Migrating from 2.1 to 2.2
 
@@ -394,7 +394,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
 ```
 
 ***
-[Top](#table-of-contents)
+[Top](#overview)
 
 ## Migrating from 2.0 to 2.1
 
@@ -606,4 +606,4 @@ Use PostGIS function `ST_StartPoint` instead.
 ##### -> Resolution
 Use PostGIS function `ST_EndPoint` instead.
 
-[Top](#table-of-contents)
+[Top](#overview)
