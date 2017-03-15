@@ -65,7 +65,7 @@
 
 ```
 SELECT seq, id1, id2, cost FROM pgr_bdDijkstra(
-    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost, x1, y1, x2, y2
+    'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
     4, 10, false, false);
 ```
@@ -74,7 +74,7 @@ migrates to
 
 ```
 SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_bdDijkstra(
-    'SELECT id, source, target, cost, x1, y1, x2, y2
+    'SELECT id, source, target, cost
      FROM edge_table',
     4, 10, false);
 ```
