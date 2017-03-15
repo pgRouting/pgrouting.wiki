@@ -419,9 +419,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
 * Deprecated: 2.2.0
 * Has a replacement
 
-
-**How to detect that it needs migration**
-
+##### -> Who is affected?
 * When the output columns are `(seq, id1, id2, cost)`
 * When it has `apsp` as part of the name.
 * When the inner query columns need casting
@@ -429,8 +427,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
 * When the sequence starts with 0
 * Only worked for directed graph
 
-**What to do**
-
+##### -> Resolution
 * Change the name to `pgr_floydWarshall`
 * Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
   * `id1` is now `start_vid`
@@ -442,10 +439,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
   * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
 * Remove the last boolean value
 
-
-**Example**
-
-
+##### -> Example
 ```
 SELECT seq, id1, id2, cost FROM pgr_apspWarshall(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
@@ -453,7 +447,7 @@ SELECT seq, id1, id2, cost FROM pgr_apspWarshall(
     true, false);
 ```
 migrates to
-```
+```sql
 SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
     'SELECT id, source, target, cost
      FROM edge_table',
@@ -467,24 +461,18 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
 
 ### pgRouting functions
 
-
-[Top](#table-of-contents)
-
 #### pgr_dijkstra
-
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
 * A parameter was removed
 
-**How to detect that it needs migration**
+##### -> Who is affected?
+* When the output columns are `(seq, id1, id2, cost)`
+* When the` pgr_dijkstra` ends with two boolean values
+* When the inner query columns need casting
+* When the sequence starts with 0
 
-  * When the output columns are `(seq, id1, id2, cost)`
-  * When the` pgr_dijkstra` ends with two boolean values
-  * When the inner query columns need casting
-  * When the sequence starts with 0
-
-**What to do**
-
+##### -> Resolution
 * Adjust the returning to the new column names `(seq, path_seq, node, edge, cost, agg_cost)`
   * id1 is now node
   * id2 is now edge
@@ -495,40 +483,35 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
 * Remove the last boolean value
 * The sequence starts with 1, adjust any cycle to this value
 
-**Example**
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, cost FROM pgr_dijkstra(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
     4, 10, true, false);
 ```
 migrates to
-```
+```sql
 SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_dijkstra(
     'SELECT id, source, target, cost
      FROM edge_table',
     4, 10, true);
 ```
-[Top](#table-of-contents)
 
 #### pgr_KSP
-
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
 * A parameter was renamed
 * Functionality of the renamed parameter changed
 
-**How to detect that it needs migration**
+##### -> Who is affected?
+* When the output columns are `(seq, id1, id2, id3, cost)`
+* When the `pgr_KSP` ends with one boolean value (`has_rcost`)
+* When the inner query columns need casting
+* When the sequence starts with 0
+* Only worked for directed graphs
 
-  * When the output columns are `(seq, id1, id2, id3, cost)`
-  * When the `pgr_KSP` ends with one boolean value (`has_rcost`)
-  * When the inner query columns need casting
-  * When the sequence starts with 0
-  * Only worked for directed graphs
-
-**What to do**
-
+##### -> Resolution
 * Adjust the returning to the new column names `seq, path_id, path_seq, node, edge, cost, agg_cost)`
   * id1 is now path_id
   * id2 is now node
@@ -540,8 +523,7 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_dijkstra(
 * Substitute the boolean value to be `directed := true`
 * The sequence starts with 1, adjust any cycle to this value
 
-**Example**
-
+##### -> Example
 ```
 SELECT seq, id1, id2, id3, cost FROM pgr_KSP(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
@@ -549,30 +531,25 @@ SELECT seq, id1, id2, id3, cost FROM pgr_KSP(
     2, 11, 2, false);
 ```
 migrates to
-```
+```sql
 SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_KSP(
     'SELECT id, source, target, cost
      FROM edge_table',
     2, 11, 2, directed := true);
 ```
 
-[Top](#table-of-contents)
-
 #### pgr_drivingDistance
-
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
 * A parameter was removed
 
-**How to detect that it needs migration**
+##### -> Who is affected?
+* When the output columns are `(seq, id1, id2, cost)`
+* When the` pgr_drivingDistance` ends with two boolean values
+* When the inner query columns need casting
+* When the sequence starts with 0
 
-  * When the output columns are `(seq, id1, id2, cost)`
-  * When the` pgr_drivingDistance` ends with two boolean values
-  * When the inner query columns need casting
-  * When the sequence starts with 0
-
-**What to do**
-
+##### -> Resolution
 * Adjust the returning to the new column names `(seq, node, edge, cost, agg_cost)`
   * id1 is now node
   * id2 is now edge and was not considered useful, now its part of a spanning tree
@@ -583,162 +560,113 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_KSP(
 * Remove the last boolean value
 * The sequence starts with 1, adjust any cycle to this value
 
-**Example**
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, cost FROM pgr_drivingDistance(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
     4, 3, true, false);
 ```
 migrates to
-```
+```sql
 SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_drivingDistance(
     'SELECT id, source, target, cost
      FROM edge_table',
     4, 3, true);
 ```
 
-[Top](#table-of-contents)
-
 #### pgr_createTopology
-
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
 * An extra parameter was added
 
-**What to do**
-
+##### -> Resolution
 Nothing
-
-[Top](#table-of-contents)
 
 #### pgr_alphaShape
-
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
 * An extra parameter was added
 
-**What to do**
-
+##### -> Resolution
 Nothing
-
-[Top](#table-of-contents)
 
 ### Developers functions
 
 The following functions are deprecated and no longer maintained.
 
 #### pgr_getColumnName
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
+##### -> Resolution
 One of the parameters is the column name
 * Its like having `f(x,y) returns y`
 * Instead of calling the function, use the second parameter
 
-[Top](#table-of-contents)
-
-
-
 #### pgr_getTableName
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
+##### -> Resolution
 The parameters is the table name:
-
 * Its like having `f(x) returns x`
 * Instead of calling the function, use the parameter
 
-[Top](#table-of-contents)
-
-
 #### pgr_isColumnIndexed
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
+##### -> Resolution
 This SQL lists the indexes on the table, Modify to suit your needs
 
-```
+```sql
 SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 ```
 
-[Top](#table-of-contents)
-
-
 #### pgr_isColumnInTable
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
+##### -> Resolution
 To see if `the_column` is in the table `my_table`
 
-```
+```sql
 SELECT count(*) = 1
-FROM information_schema.columns
-WHERE table_name='my_table' and column_name = 'the_column';
+    FROM information_schema.columns
+    WHERE table_name='my_table' AND column_name = 'the_column';
 ```
-
-[Top](#table-of-contents)
 
 #### pgr_quote_ident
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
-Use postgreSQL function `quote_ident` instead.
-
-[Top](#table-of-contents)
-
+##### -> Resolution
+Use PostgreSQL function `quote_ident` instead.
 
 #### pgr_versionless
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
-Here is a link on how to [compare versions using postgreSQL](
-http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres)
-
-* Use the method of your choice
-
-[Top](#table-of-contents)
-
+##### -> Resolution
+Use the method of your choice.
+Here is a link on how to [compare versions using PostgreSQL](
+http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres).
 
 #### pgr_startPoint
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
-* Use postGIS function `ST_StartPoint` instead
-
-[Top](#table-of-contents)
-
+##### -> Resolution
+Use PostGIS function `ST_StartPoint` instead.
 
 #### pgr_endPoint
-
 * Availability: 2.0.0
 * Deprecated: 2.1.0
 
-**what to do**
-
-Use postGIS function `ST_EndPoint` instead
+##### -> Resolution
+Use PostGIS function `ST_EndPoint` instead.
 
 [Top](#table-of-contents)
 
+***
