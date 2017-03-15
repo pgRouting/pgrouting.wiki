@@ -1,4 +1,7 @@
 #### Table of Contents
+* [Migrating from 2.3 to 2.4](#migrating-from-23-to-24)
+  * [Convenience Functions](#convenience-functions)
+    * [pgr_pointsToVids](#pgr_pointsToVids)- Deprecated
 * [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
   * [TSP Functions](#tsp-functions)
     * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)- Deprecated
@@ -32,8 +35,26 @@
     * [pgr_endPoint](#pgr_endpoint) - Deprecated
 
 # Migrating from 2.3 to 2.4
-# Migrating from 2.2 to 2.3
+
+### pgr_pointsToVids
+
+* Availability: 2.1.0
+* Deprecated: 2.3.0
+* No replacement
+
+**what to do**
+
+* postGIS has ST_DWithin
+
+```
+SELECT id AS Vids FROM edge_table_vertices_pgr
+WHERE ST_DWithin(the_geom, ST_Point(-97, 30), 0.001);
+```
+
 [Top](#table-of-contents)
+
+# Migrating from 2.2 to 2.3
+
 
 ## TSP Functions
 
