@@ -1,7 +1,7 @@
 #### Table of Contents
 * [Migrating from 2.3 to 2.4](#migrating-from-23-to-24)
-  * [Bidirectional Functions](#Bidirectional Functions)
-    * [pgr_bdDijkstra](#pgr_bdDijkstra)
+  * [Bidirectional Functions](#bidirectional-functions)
+    * [pgr_bdDijkstra](#pgr_bddijkstra)- Signature changed
   * [Convenience Functions](#convenience-functions-1)
     * [pgr_pointsToVids](#pgr_pointstovids)- Deprecated
 * [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
@@ -40,7 +40,7 @@
 
 ## Bidirectional Functions
 
-### pgr_bdDijstra
+### pgr_bdDijkstra
 
 
 **How to detect that it needs migration**
@@ -78,8 +78,10 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_bdDijkstra(
      FROM edge_table',
     4, 10, false);
 ```
+[Top](#table-of-contents)
 
 ## Convenience Functions 1
+
 ### pgr_pointsToVids
 
 * Availability: 2.1.0
