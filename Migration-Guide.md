@@ -47,14 +47,12 @@
 
 #### pgr_bdDijkstra
 
-##### How to detect that it needs migration**
-
+##### -> Who is affected?
 * when the output columns are `(seq, id1, id2, cost)`
 * when the `pgr_bdAstar` ends with two boolean values
 * when the inner query columns need casting
 
-**What to do**
-
+##### -> Resolution
 * Adjust the returning to the new column names `(seq, path_seq, node, edge, cost, agg_cost)`
   * `id1` is now `node`
   * `id2` is now `edge`
@@ -64,69 +62,60 @@
    * when the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
 * Remove the last boolean value
 
-**Example**
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, cost FROM pgr_bdDijkstra(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
     4, 10, false, false);
 ```
-
 migrates to
-
-```
+```sql
 SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_bdDijkstra(
     'SELECT id, source, target, cost
      FROM edge_table',
     4, 10, false);
 ```
-[Top](#table-of-contents)
 
 ### Convenience Functions 1
 
 #### pgr_pointsToVids
-
 * Availability: 2.1.0
 * Deprecated: 2.3.0
 * No replacement
 
-**what to do**
+##### -> Resolution
+PostGIS has `ST_DWithin`.
 
-* postGIS has ST_DWithin
-
+##### -> Example
 ```
 SELECT id AS Vids FROM edge_table_vertices_pgr
 WHERE ST_DWithin(the_geom, ST_Point(-97, 30), 0.001);
 ```
 
-***
 [Top](#table-of-contents)
+***
 
 ## Migrating from 2.2 to 2.3
 
 ### TSP Functions
 
 #### pgr_TSP with distance matrix
-
 * Availability: 2.0
 * Deprecated signature: 2.2
 * Has replacement
 
-**How to detect that it needs migration**
-
+##### -> Who is affected?
 * When the first parameter is of type float8[][]
 * When the result columns are `(seq, id)`
 * When a function that return float8 was written to create the first parameter
 * When you have to convert a table to a matrix to get a float8[][]
 * start_vid or end_vid are INTEGER
 
-**Example 1** 
-
+##### -> Example 1
 Suppose that the function make_matrix(<parameters>, ids::BIGINT[]) was written to create a distance matrix of the ids in the array using internally pgr_dijkstra and returning float8[][]
 
-**What to do**
-
+##### -> Resolution
 * Use pgr_dijkstraCostMatrix
 * Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
   * before `id` was an index to the array, now its not returned
@@ -135,14 +124,14 @@ Suppose that the function make_matrix(<parameters>, ids::BIGINT[]) was written t
   * a constant has to be casted to BIGINT otherwise it will get the old signature
   * a variable has to be of type BIGINT
 
-```
+```sql
 SELECT seq, id
 FROM pgr_tsp(
     make_matrix(<parameters>),  ARRAY[2,5,7,9]),
     1); -- the `1` represents the first element of the array, that is the `2`
 ```
-Migrates to
-```
+migrates to
+```sql
 SELECT seq, node, cost, agg_cost FROM pgr_TSP(
     $$
     SELECT * FROM pgr_dijkstraCostMatrix(
@@ -153,12 +142,11 @@ SELECT seq, node, cost, agg_cost FROM pgr_TSP(
     $$,
     2::BIGINT);
 ```
-**Example 2**
 
+##### -> Example 2
 Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)` and stores the values for a distance matrix of ids (2,5,7,9) and `convert_to_matrix(table::TEXT)` was written to create the distance matrix of the `ids` based on the dmatrix_table information
 
-**What to do**
-
+##### -> Resolution
 * use an SQL query to select all the values of `dmatrix_table`
 * Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
   * before `id` was an index to the array, now its not returned
@@ -167,14 +155,14 @@ Suppose that the table dmatrix_table has columns `(start_vid, end_vid, agg_cost)
   * a constant has to be casted to BIGINT otherwise it will get the old signature
   * a variable has to be of type BIGINT
 
-```
+```sql
 SELECT seq, id
 FROM pgr_tsp(
     convert_to_matrix('dmatrix_table'),
     1); -- the `1` represents the first element of the array, that is the id `2`
 ```
-Migrates to
-```
+migrates to
+```sql
 SELECT * FROM pgr_TSP(
     $$
     SELECT * FROM dmatrix_table
@@ -182,38 +170,32 @@ SELECT * FROM pgr_TSP(
 2::BIGINT);
 ```
 
-[Top](#table-of-contents)
-
 ### pgr_TSP with euclidean distances
-
 * Availability: 2.0
 * Deprecated signature: 2.2
 * Has replacement
 
-**How to detect that it needs migration**
-
+##### -> Who is affected?
 * When the first parameter is of type text
 * When the result columns are `(seq, id1, id2, cost)`
  
-**What to do**
-
+##### -> Resolution
 * Change the name to ` pgr_eucledianTSP`
 * Adjust the returning columns to the new column names `(seq, node, cost, agg_cost)`
   * `id1` is unused
   * `id2` is now `node`
 * Remove the inner query casting
 
-**Example**
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, cost 
 FROM pgr_tsp(
    'SELECT id::INTEGER, x, y
    FROM vertex_table'
 , 6, 5);
 ```
-Migrates to
-```
+migrates to
+```sql
 SELECT seq, node, cost, agg_cost
 FROM pgr_eucledianTSP(
    'SELECT id, x, y
@@ -221,78 +203,58 @@ FROM pgr_eucledianTSP(
 , 6, 5);
 ```
 
-[Top](#table-of-contents)
-
 ### Convenience Functions
 
 #### pgr_textToPoints
-
 * Availability: 2.1.0
 * Deprecated: 2.3.0
 * No replacement
 
-**what to do**
-
-PostGIS has `ST_GeomFromText`
-
-Nothing
+##### -> Resolution
+Nothing, PostGIS has `ST_GeomFromText`.
 
 #### pgr_pointsToDMatrix
-
 * Availability: 2.1.0
 * Deprecated: 2.3.0
 * No replacement
 
-**what to do**
-
-* When migrating `pgr_TSP` use `pgr_eucledianTSP`
+##### -> Resolution
+When migrating `pgr_TSP` use `pgr_eucledianTSP`.
 
 #### pgr_vidsToDMatrix
-
 * Availability: 2.1.0
 * Deprecated: 2.3.0
 * No replacement
 
-**what to do**
-
-* When migrating `pgr_TSP` use `pgr_dijkstraCost`
-
-[Top](#table-of-contents)
+##### -> Resolution
+When migrating `pgr_TSP` use `pgr_dijkstraCost`.
 
 #### pgr_flipGeometries
-
 * Availability: 2.1.0
 * Deprecated: 2.3.0
 * No replacement
 
-
-**what to do**
-
+##### -> Resolution
 * Create a postgres object (function/view) that suits the application necessities
 * Read [[How to: Flip Geometries | How-to:-Flip-Geometries]]
 
-***
 [Top](#table-of-contents)
+***
 
 ## Migrating from 2.1 to 2.2
 
 ### All Pairs Functions
 
-[Top](#table-of-contents)
-
 #### pgr_kDijkstraPath
-
 * Availability: 2.0.0
 * Deprecated: 2.2.0
 * Has a replacement
 
-**How to detect that it needs migration**
-
+##### -> Who is affected?
 * When the name is `pgr_kDijkstraPath`
 * When the result columns are `(seq, id1, id2, id3, cost)`
 
-**What to do**
-
+##### -> Resolution
 * Change the name to `pgr_dijkstra`
 * Adjust the returning to the new column names `(seq, path_seq, end_vid, node, edge, cost, agg_cost)`
   * `id1` is now `end_vid`
@@ -305,41 +267,31 @@ Nothing
 * Remove the last boolean value
 * Remove the inner query casting
 
-
-**Example**
-
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, id3, cost FROM pgr_kDijkstraPath(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
     10, array[4,12], false, false);
 ```
 migrates to
-```
+```sql
 SELECT  seq, path_seq, end_vid, node, edge, cost, agg_cost FROM pgr_dijkstra(
     'SELECT id, source, target, cost
     FROM edge_table',
     10, array[4,12], false);
 ```
 
-
-[Top](#table-of-contents)
-
 #### pgr_kDijkstraCost
-
 * Availability: 2.0.0
 * Deprecated: 2.2.0
 * Has a replacement
 
-
-**How to detect that it needs migration**
-
+##### -> Who is affected?
 * When the name is `pgr_kDijkstraCost`
 * When the output columns are `(seq, id1, id2, cost)`
 
-**What to do**
-
+##### -> Resolution
 * Change the name to `pgr_dijkstraCost`
 * Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
   * `id1` is now `start_vid`
@@ -351,43 +303,34 @@ SELECT  seq, path_seq, end_vid, node, edge, cost, agg_cost FROM pgr_dijkstra(
   * When the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
 * Remove the last boolean value
 
-
-**Example**
-
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, cost FROM pgr_kDijkstraCost(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
     10, array[4,12], false, false);
 ```
 migrates to
-```
+```sql
 SELECT  start_vid, end_vid, agg_cost FROM pgr_dijkstraCost(
     'SELECT id, source, target, cost
     FROM edge_table',
     10, array[4,12], false);
 ```
 
-
-[Top](#table-of-contents)
-
 #### pgr_apspJohnson
-
 * Availability: 2.0.0
 * Deprecated: 2.2.0
 * Has a replacement
 
-**How to detect that it needs migration**
-
+##### -> Who is affected?
 * When the output columns are `(seq, id1, id2, cost)`
 * When it has `apsp` as part of the name.
 * When the inner query columns need casting
 * When the sequence starts with 0
 * Only worked for directed graph
 
-**What to do**
-
+##### -> Resolution
 * Change the name to `pgr_johnson`
 * Adjust the returning to the new column names `(start_vid, end_vid, agg_cost)`
   * `id1` is now `start_vid`
@@ -395,26 +338,20 @@ SELECT  start_vid, end_vid, agg_cost FROM pgr_dijkstraCost(
   * `cost` is now `agg_cost`
 * Remove the inner query casting
 
-
-**Example**
-
-
-```
+##### -> Example
+```sql
 SELECT seq, id1, id2, cost FROM pgr_apspJohnson(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table');
 ```
 migrates to
-```
+```sql
 SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
     'SELECT id, source, target, cost
      FROM edge_table');
 ```
 
-[Top](#table-of-contents)
-
 #### pgr_apspWarshall
-
 * Availability: 2.0.0
 * Deprecated: 2.2.0
 * Has a replacement
@@ -440,7 +377,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
 * Remove the last boolean value
 
 ##### -> Example
-```
+```sql
 SELECT seq, id1, id2, cost FROM pgr_apspWarshall(
     'SELECT id::INTEGER, source::INTEGER, target::INTEGER, cost, reverse_cost
      FROM edge_table',
@@ -455,8 +392,8 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
 ```
 
 [Top](#table-of-contents)
-
 ***
+
 ## Migrating from 2.0 to 2.1
 
 ### pgRouting functions
