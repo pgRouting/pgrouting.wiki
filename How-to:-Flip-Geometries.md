@@ -1,4 +1,5 @@
 Problem:
+
 After making a query and getting a path, when the application needs the geometries, sometimes there is a need to flip some geometries when the edge used is in the opposite direction of the original LINESTRING geometry, for example when using arrows.
 
 For example:
