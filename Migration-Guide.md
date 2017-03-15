@@ -1,7 +1,7 @@
 #### Table of Contents
 * [Migrating from 2.3 to 2.4](#migrating-from-23-to-24)
   * [Convenience Functions](#convenience-functions)
-    * [pgr_pointsToVids](#pgr_pointsToVids)- Deprecated
+    * [pgr_pointsToVids](#pgr_pointstovids)- Deprecated
 * [Migrating from 2.2 to 2.3](#migrating-from-22-to-23)
   * [TSP Functions](#tsp-functions)
     * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)- Deprecated
