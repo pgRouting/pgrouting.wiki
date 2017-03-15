@@ -153,7 +153,12 @@ FROM pgr_eucledianTSP(
 
 ### pgr_flipGeometries
 
-** what to do**
+* Availability: 2.1.0
+* Deprecated: 2.3.0
+* No replacement
+
+
+**what to do**
 
 * Create a postgres object (function/view) that suits the application necessities
 * Read [[How to: Flip Geometries | How-to:-Flip-Geometries]]
