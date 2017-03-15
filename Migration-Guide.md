@@ -1,4 +1,5 @@
 #### Table of Contents
+
 * [Migrating from 2.3 to 2.4](#migrating-from-23-to-24)
   * [Bidirectional Functions](#bidirectional-functions)
     * [pgr_bdDijkstra](#pgr_bddijkstra)- Signature changed
@@ -36,12 +37,12 @@
     * [pgr_startPoint](#pgr_startpoint)- Deprecated
     * [pgr_endPoint](#pgr_endpoint) - Deprecated
 
-# Migrating from 2.3 to 2.4
+***
+## Migrating from 2.3 to 2.4
 
-## Bidirectional Functions
+### Bidirectional Functions
 
-### pgr_bdDijkstra
-
+#### pgr_bdDijkstra
 
 **How to detect that it needs migration**
 
@@ -59,7 +60,6 @@
    * when the last boolean value has a value false: physically the column `reverse_cost` must **not** exist in the inner query
    * when the last boolean value has a value true: physically the column `reverse_cost` must exist in the inner query
 * Remove the last boolean value
-
 
 **Example**
 
@@ -80,9 +80,9 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_bdDijkstra(
 ```
 [Top](#table-of-contents)
 
-## Convenience Functions 1
+### Convenience Functions 1
 
-### pgr_pointsToVids
+#### pgr_pointsToVids
 
 * Availability: 2.1.0
 * Deprecated: 2.3.0
@@ -97,14 +97,14 @@ SELECT id AS Vids FROM edge_table_vertices_pgr
 WHERE ST_DWithin(the_geom, ST_Point(-97, 30), 0.001);
 ```
 
+***
 [Top](#table-of-contents)
 
-# Migrating from 2.2 to 2.3
+## Migrating from 2.2 to 2.3
 
+### TSP Functions
 
-## TSP Functions
-
-### pgr_TSP with distance matrix
+#### pgr_TSP with distance matrix
 
 * Availability: 2.0
 * Deprecated signature: 2.2
@@ -217,12 +217,12 @@ FROM pgr_eucledianTSP(
    FROM vertex_table'
 , 6, 5);
 ```
+
 [Top](#table-of-contents)
 
+### Convenience Functions
 
-## Convenience Functions
-
-### pgr_textToPoints
+#### pgr_textToPoints
 
 * Availability: 2.1.0
 * Deprecated: 2.3.0
@@ -234,7 +234,7 @@ PostGIS has `ST_GeomFromText`
 
 Nothing
 
-### pgr_pointsToDMatrix
+#### pgr_pointsToDMatrix
 
 * Availability: 2.1.0
 * Deprecated: 2.3.0
@@ -244,7 +244,7 @@ Nothing
 
 * When migrating `pgr_TSP` use `pgr_eucledianTSP`
 
-### pgr_vidsToDMatrix
+#### pgr_vidsToDMatrix
 
 * Availability: 2.1.0
 * Deprecated: 2.3.0
@@ -256,7 +256,7 @@ Nothing
 
 [Top](#table-of-contents)
 
-### pgr_flipGeometries
+#### pgr_flipGeometries
 
 * Availability: 2.1.0
 * Deprecated: 2.3.0
@@ -268,16 +268,16 @@ Nothing
 * Create a postgres object (function/view) that suits the application necessities
 * Read [[How to: Flip Geometries | How-to:-Flip-Geometries]]
 
+***
 [Top](#table-of-contents)
 
-# Migrating from 2.1 to 2.2
+## Migrating from 2.1 to 2.2
 
-## All Pairs Functions
-
+### All Pairs Functions
 
 [Top](#table-of-contents)
 
-### pgr_kDijkstraPath
+#### pgr_kDijkstraPath
 
 * Availability: 2.0.0
 * Deprecated: 2.2.0
@@ -323,7 +323,7 @@ SELECT  seq, path_seq, end_vid, node, edge, cost, agg_cost FROM pgr_dijkstra(
 
 [Top](#table-of-contents)
 
-### pgr_kDijkstraCost
+#### pgr_kDijkstraCost
 
 * Availability: 2.0.0
 * Deprecated: 2.2.0
@@ -369,7 +369,7 @@ SELECT  start_vid, end_vid, agg_cost FROM pgr_dijkstraCost(
 
 [Top](#table-of-contents)
 
-### pgr_apspJohnson
+#### pgr_apspJohnson
 
 * Availability: 2.0.0
 * Deprecated: 2.2.0
@@ -410,7 +410,7 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_johnson(
 
 [Top](#table-of-contents)
 
-### pgr_apspWarshall
+#### pgr_apspWarshall
 
 * Availability: 2.0.0
 * Deprecated: 2.2.0
@@ -459,17 +459,15 @@ SELECT start_vid, end_vid, agg_cost FROM pgr_floydWarshall(
 
 [Top](#table-of-contents)
 
-
 ***
+## Migrating from 2.0 to 2.1
 
-# Migrating from 2.0 to 2.1
-
-## pgRouting functions
+### pgRouting functions
 
 
 [Top](#table-of-contents)
 
-### pgr_dijkstra
+#### pgr_dijkstra
 
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
@@ -511,7 +509,7 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_dijkstra(
 ```
 [Top](#table-of-contents)
 
-### pgr_KSP
+#### pgr_KSP
 
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
@@ -554,9 +552,10 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_KSP(
      FROM edge_table',
     2, 11, 2, directed := true);
 ```
+
 [Top](#table-of-contents)
 
-### pgr_drivingDistance
+#### pgr_drivingDistance
 
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
@@ -599,7 +598,7 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_drivingDistance(
 
 [Top](#table-of-contents)
 
-### pgr_createTopology
+#### pgr_createTopology
 
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
@@ -611,7 +610,7 @@ Nothing
 
 [Top](#table-of-contents)
 
-### pgr_alphaShape
+#### pgr_alphaShape
 
 * Availability: 2.0.0
 * Signature Changed: 2.1.0
@@ -623,11 +622,11 @@ Nothing
 
 [Top](#table-of-contents)
 
-## Developers functions
+### Developers functions
 
 The following functions are deprecated and no longer maintained.
 
-### pgr_getColumnName
+#### pgr_getColumnName
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -642,7 +641,7 @@ One of the parameters is the column name
 
 
 
-### pgr_getTableName
+#### pgr_getTableName
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -657,7 +656,7 @@ The parameters is the table name:
 [Top](#table-of-contents)
 
 
-### pgr_isColumnIndexed
+#### pgr_isColumnIndexed
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -673,8 +672,7 @@ SELECT * FROM pg_indexes WHERE tablename = 'edge_table';
 [Top](#table-of-contents)
 
 
-
-### pgr_isColumnInTable
+#### pgr_isColumnInTable
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -691,9 +689,7 @@ WHERE table_name='my_table' and column_name = 'the_column';
 
 [Top](#table-of-contents)
 
-
-
-### pgr_quote_ident
+#### pgr_quote_ident
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -705,7 +701,7 @@ Use postgreSQL function `quote_ident` instead.
 [Top](#table-of-contents)
 
 
-### pgr_versionless
+#### pgr_versionless
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -720,7 +716,7 @@ http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 [Top](#table-of-contents)
 
 
-### pgr_startPoint
+#### pgr_startPoint
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
@@ -732,7 +728,7 @@ http://stackoverflow.com/questions/24223729/compare-software-version-in-postgres
 [Top](#table-of-contents)
 
 
-### pgr_endPoint
+#### pgr_endPoint
 
 * Availability: 2.0.0
 * Deprecated: 2.1.0
