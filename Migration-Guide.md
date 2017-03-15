@@ -4,6 +4,7 @@
     * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)- Deprecated
     * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)- Deprecated
   * [Convenience Functions](#convenience-functions)
+    * [pgr_textToPoints](#pgr_texttopoints)- Deprecated
     * [pgr_pointsToDMatrix](#pgr_pointstodmatrix)- Deprecated
     * [pgr_vidsToDMatrix](#pgr_vidstodmatrix)- Deprecated
     * [pgr_flipGeometries](#pgr_flipgeometries)- Deprecated
@@ -153,6 +154,18 @@ FROM pgr_eucledianTSP(
 
 
 ## Convenience Functions
+
+### pgr_textToPoints
+
+* Availability: 2.1.0
+* Deprecated: 2.3.0
+* No replacement
+
+**what to do**
+
+PostGIS has `ST_GeomFromText`
+
+Nothing
 
 ### pgr_pointsToDMatrix
 
