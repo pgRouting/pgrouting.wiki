@@ -4,6 +4,7 @@
     * [pgr_TSP with distance matrix](#pgr_tsp-with-distance-matrix)- Deprecated
     * [pgr_TSP with euclidean distances](#pgr_tsp-with-euclidean-distances)- Deprecated
   * [Convenience Functions](#convenience-functions)
+    * [pgr_pointsToDMatrix](#pgr_pointstodmatrix)- Deprecated
     * [pgr_vidsToDMatrix](#pgr_vidstodmatrix)- Deprecated
     * [pgr_flipGeometries](#pgr_flipgeometries)- Deprecated
 * [Migrating from 2.1 to 2.2](#migrating-from-21-to-22)
@@ -34,6 +35,7 @@
 [Top](#table-of-contents)
 
 ## TSP Functions
+
 ### pgr_TSP with distance matrix
 
 * Availability: 2.0
@@ -151,6 +153,16 @@ FROM pgr_eucledianTSP(
 
 
 ## Convenience Functions
+
+### pgr_pointsToDMatrix
+
+* Availability: 2.1.0
+* Deprecated: 2.3.0
+* No replacement
+
+**what to do**
+
+* When migrating `pgr_TSP` use `pgr_eucledianTSP`
 
 ### pgr_vidsToDMatrix
 
