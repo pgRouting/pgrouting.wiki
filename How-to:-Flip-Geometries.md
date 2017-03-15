@@ -1,8 +1,12 @@
-Problem:
+## Problem:
 
-After making a query and getting a path, when the application needs the geometries, sometimes there is a need to flip some geometries when the edge used is in the opposite direction of the original LINESTRING geometry, for example when using arrows.
+After making a query and getting a path, when the application needs the geometries, sometimes there is a need to flip some geometries.
 
-For example:
+For example, for visualization, arrows are to be displayed based on the geometry and the edge used has the opposite direction of the original LINESTRING geometry.
+
+## Example:
+
+This query retrieves the original geometry, if this is what the application requires, then there is no need to flip geometries.
 
 ```
 CREATE VIEW route_from2To3_1 AS
@@ -19,9 +23,11 @@ SELECT seq, the_geom AS route_geom FROM dijkstra
 
 ![No arrows](https://github.com/cvvergara/presentations/blob/gh-pages/howto/flipGeometries/flipgeometries2.jpg)
 
-Adding arrows to the lines there is a mismatch on some edges
+When adding arrows to the lines there is a mismatch on some edges:
 
 ![Before flipping the geometry](https://github.com/cvvergara/presentations/blob/gh-pages/howto/flipGeometries/flipgeometries3.jpg)
+
+This query flips the geometries that have the arrows in the "wrong" direction 
 
 ```
 CREATE VIEW route_from2To3_2 AS
@@ -42,7 +48,10 @@ FROM dijkstra
 
 ![After flipping the geometry](https://github.com/cvvergara/presentations/blob/gh-pages/howto/flipGeometries/flipgeometries4.jpg)
 
-Within the same query you can add more information.
+Within the same query you can add more information. Maybe for displaying purposes.
+
+The following query gets the id, renames it as "name" and the column "name" is used as a display value.
+
 ```
 CREATE VIEW route_from2To3_3 AS
 WITH
