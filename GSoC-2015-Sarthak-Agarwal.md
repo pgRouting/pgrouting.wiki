@@ -29,11 +29,132 @@
 * [Week 4](#report-4)
 * [Week 5](#report-5)
 * [Week 6](#report-6)
-* [Week 7 & 8](#report-7)
-* [Week 9](#report-8)
-* [Week 10](#report-9)
-* [Week 11](#report-10)
-* [Week 12](#report-11)
+* [Week 7 & 8](#report-7-8)
+* [Week 9](#report-9)
+* [Week 10](#report-10)
+* [Week 11](#report-11)
+* [Week 12](#report-112)
+
+
+# Report 12
+
+## My initial plan: 
+
+* Read the documentation manual
+* Start Documenting the code
+* Validate the documentationw
+
+## What did i do this week?
+* Pull the current code and stated documenting it.
+* Start reading ```doxygen``` manual for documentation.
+* Documenting was done using Doxygen and every ```.cpp``` and ```.h``` were separatly documented and pushed to my fork[link](https://github.com/sarthak-0415/osm2pgrouting/tree/fn-documentation)
+* Fix some branching issues
+
+## What will I be working on next week? 
+* Wrap up the work and discuss future strategy with the mentor
+
+## Did I meet with any stumbling blocks?
+* Nope
+
+# Report 11
+
+## My initial plan: 
+
+* Clean the code 
+* Read the documentation manual
+* Start the documentation
+
+## What did i do this week?
+* Pull the current code and stated cleaning it.
+* Cleaning was done using cpplint.py and every ```.cpp``` and ```.h``` were separatly branched out and merged
+* Start reading ```doxygen``` manual for documentation.
+* Fix some branching issues
+
+## What will I be working on next week? 
+* Work on documenting the code
+
+## Did I meet with any stumbling blocks?
+* Nope
+
+# Report 10
+
+## My initial plan: 
+
+* Work on existing task.
+* Work on issues on the page.
+* Work on other tasks as instructed by the mentor.
+
+## What did i do this week?
+* Compiled and merged the code on master branch.
+* Read the task given by mentor on cost column bug.[link](https://github.com/sarthak-0415/osm2pgrouting/tree/modify-cost-column/src)
+* Read the code and marked all possible places which could have caused the bug.
+* Tried working on it and ask my doubts.
+* Coded and merged to the upstream branch.
+
+## What will I be working on next week? 
+* I have got chicken pox so I might not able to work a lot , but I will work on the same task.
+
+## Did I meet with any stumbling blocks?
+* Yes, I am diagnosed with chicken pox so couldnt work much this week, The infection is travelling down my throat, so the condition could get worsen this week
+
+# Report 9
+
+## My initial plan: 
+
+* Merge the code with the master branch
+* Read and understand the tasks by the mentor.
+* Complete the tasks and pass the evaluation
+
+## What did i do this week?
+* Compiled and merged the code on master branch.
+* Read the documentation of boost.geomtery.
+* Read the task given by my mentor
+* Tried working on it and ask my doubts
+
+## What will I be working on next week? 
+* Work on existing task.
+* Work on issues on the page.
+* Work on other tasks as instructed by the mentor.
+
+## Did I meet with any stumbling blocks?
+* Yes, the communication channel had some issues due to which there was some misunderstanding which is resolved now.
+
+
+# Report 7 8
+
+## My initial plan: 
+
+  *   Much better wiki for tags, creating tables for each profile
+  *   add issue on issues page regarding cordinate system.
+  *   Clean the gsoc challenge code
+  *   Meeting with the mentor
+  *   Sync the code with the main repo.
+  *   Integrate boost.geometry within the code.
+  *   Comment on exsisitng issues.
+
+## What did i do this week?
+* Cleaned the code for gsoc-challenge and mentors
+* Added issue on [github] (https://github.com/pgRouting/osm2pgrouting/issues/70)
+* Read the osm tags wiki page and Lua config files for various profiles.
+* Prepared a [table](https://github.com/pgRouting/osm2pgrouting/wiki/Tags-speed) of tags and their value for different profiles
+* Added support for boost.geometry at places required in the code.
+* Compiled and pushed the code but there were issues merging with the main repo.
+* Read github tutorials and tried rebasing the code upstream.
+* Completed 7 tasks as instructed by the mentor and tried pushing the code again. 
+* Failure and tried cloning the code again
+* Clone the code again and re-did the tasks.
+* Read and commented on other issues.
+* Pushed the final code and all branches are upto date now.
+* Constant meeting with the mentor on mails,skype and gitter.
+
+## What will I be working on next week? 
+* Code cleaning
+* Work on current issues.
+* Mail boost mailing list for coordinate support.
+* As instructed by the mentor
+
+## Did I meet with any stumbling blocks?
+* I had problem with github for which my mentor helped me out.
 
 # Report 6
 
