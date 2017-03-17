@@ -8,7 +8,7 @@
 ## GSoC project
 * [Project Proposal](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2014/mukul_priya/5662278724616192)
 * Repository [branch "gsoc-cvrptw"](https://github.com/mukulpriya/pgrouting/tree/gsoc-cvrptw/src/cvrptw)
-* [[How to: guide for pgr_vrpOneDepot]]
+* [[Users guide: pgr_vrpOneDepot]]
 * [Revised Goals And TimeLine](#revised-goals)
 
 
