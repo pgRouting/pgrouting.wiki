@@ -594,3 +594,326 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 | putting the correct names and putting them in the contraction directory | DONE |
 | add funnyDijkstra to the repo while we work | DONE |
 | but after all movements are finish you delete it from the repo | DONE |
+
+
+
+# Report 13
+
+
+
+
+
+
+# Report 12
+
+
+
+##My initial plan
+* Update the user and developer documentation of contraction class.
+
+##What did I do this week?
+* Discussion with the mentor regarding user documentation of contraction function on 10/07/2016.
+* Getting familiar with graphviz to generate visual examples.
+* Add description for dead end contraction, linear contraction and contraction cycle along with visual examples to the user documentation.
+
+##What will I be working on next week?
+* Preparing the final report.
+
+##Did I meet with any stumbling blocks?
+* At the moment I’m not blocked.
+
+
+# Report 11
+
+
+
+##My initial plan
+* Update the user and developer documentation of contraction class.
+
+##What did I do this week?
+* Discussion with the mentor regarding user documentation of contraction function on 04/07/2016.
+* Discussion with the mentor regarding developer documentation of contraction function on 05/07/2016.
+* Removed unwanted code and unused files.
+* Worked on pgRouting workshop.
+* Updated the user documentation.
+* Updated the developer documentation.
+
+##What will I be working on next week?
+* Update the developers and users documentation.
+
+##Did I meet with any stumbling blocks?
+* At the moment I’m not blocked.
+
+
+# Report 10
+
+
+
+##My initial plan
+* Update the user and developer documentation of contraction class.
+
+##What did I do this week?
+* Discussion with the mentor regarding change in the output of contraction function on 27/07/2016.
+* Discussion with the mentor regarding signature change of contraction function on 29/07/2016.
+* Changed the output of contraction function.
+* Signature change of contraction function.
+* Modify the result files according to the latest signature.
+* Modify the pgTap tests according to the latest signature.
+* Fixed memory leak.
+* Linting the code according to the standard code [guideline](https://google.github.io/styleguide/cppguide.html).
+
+##What will I be working on next week?
+* Write the developers and users documentation.
+
+##Did I meet with any stumbling blocks?
+* I faced a difficulty in identifying the memory leak. My mentor Vicky Vergara helped me solve it. 
+* At the moment I’m not blocked.
+
+
+# Report 9
+
+
+
+##My initial plan
+* Update the user and developer documentation of contraction class.
+
+##What did I do this week?
+* Discussion with the mentor regarding bugs in appveyor build on 20/07/2016.
+* Solved bugs due to data types.
+* Updated the user documentation of contraction. 
+* Updated code files to ensure a successful build in 
+  - Travis
+  - Appveyor
+  - Jenkins
+  - Ubuntu(precise and trusty)
+
+##What will I be working on next week?
+* Write the developers and users documentation.
+
+##Did I meet with any stumbling blocks?
+* I faced a difficulty in identifying the bug due to data types which caused the appveor build to crash. My mentor Vicky Vergara helped me solve it. 
+* At the moment I’m not blocked.
+
+
+# Report 8
+
+
+
+#My initial plan
+* Write the user documentation of contraction class.
+
+##What did I do this week?
+* Discussion with the mentor regarding documentation on 13/07/2016.
+* Update the pgTap tests using sample graph	
+* Getting familiar with how query results can be used in documentation.
+* Updated the documentation and eliminated doxygen errors of the following classes
+  - Identifiers class
+  - Contraction class
+  - Contraction Graph class
+* Wrote user documentation of contraction class.
+
+##What will I be working on next week?
+* Write the developers and users documentation.
+
+##Did I meet with any stumbling blocks?
+* No. 
+* At the moment I’m not blocked.
+
+
+# Report 7
+
+
+
+##My initial plan
+* Design and implement a function to expand the contracted graph, for testing purpose.
+
+##What did I do this week?
+* Discussion with the mentor about graph expansion on 05/07/2016.
+* Discussion with the mentor about updating the pgTap test on 08/07/2016.
+* Getting familiar with pl/pgsql.
+* Signature change of the contraction function.
+  - Storing contracted vertices in an array instead of a string.
+  - Addition of cost column to the output of the contraction query.
+* Wrote a pl/pgsql script which expands the contracted graph.
+* Update the pgTap tests due to change in the function signature.
+
+##What will I be working on next week?
+* Write the user documentation of the classes implemented so far.
+
+##Did I meet with any stumbling blocks?
+* I faced an issue in comparing arrays while adjusting the pgTap tests to the latest signature. My mentor Vicky Vergara helped me resolve the issue. 
+* At the moment I’m not blocked.
+
+
+# Report 6
+
+
+
+##My initial plan
+* Testing the contraction cycle.
+* Documenting the classes implemented so far.
+
+##What did I do this week?
+* Discussion with the mentor about the contraction cycle on 28/06/2016.
+* Wrote unit tests for contraction cycle for directed and undirected graphs.
+* Analyse the contraction graph class and remove unwanted functions.
+* Documented the contraction graph class.
+* Documented the Identifiers class.
+
+##What will I be working on next week?
+* Design and implement a function to expand the contracted graph.
+
+##Did I meet with any stumbling blocks?
+* No
+* At the moment I’m not blocked.
+
+
+# Report 5
+
+
+
+##My initial plan
+* Implement and test dead end contraction for undirected graphs.
+* Implement and test linear contraction for undirected graphs.
+
+##What did I do this week?
+* Discussion with the mentor about the dead end and linear contraction for undirected graphs on 21/06/2016.
+* Designed conditions for dead end contraction in undirected graphs.
+* Designed conditions for linear contraction in undirected graphs.
+* Implemented dead end contraction for undirected graphs.
+* Implemented linear contraction for undirected graphs.
+* Generated sample graph data for testing dead end and linear contraction.
+* Wrote unit tests for dead end contraction for directed and undirected graphs.
+* Wrote unit tests for linear contraction for directed and undirected graphs.
+
+##What will I be working on next week?
+* Further analysis on dead end and linear contraction.
+* Design the structures and functions based on analysis for the framework.
+
+##Did I meet with any stumbling blocks?
+* I had a problem in figuring out a bug while implementing linear contraction for undirected graph. My mentor Vicky Vergara helped me solve it.
+* I also had an issue in writing pgtap tests. My mentor guided me on how to write pgtap tests.
+* At the moment I’m not blocked.
+
+
+# Report 4
+
+
+
+##My initial plan
+* Analysis of dead end contraction.
+* Analysis of linear contraction.
+
+##What did I do this week?
+* Discussion with the mentor about the dead end and linear contraction on  16/06/2016 and 14/06/2016.
+* Added more functionality to the identifiers class
+  - Implemented index operator.
+* Added more functionality to the contraction graph class.
+ - Implemented function which returns out degree to a vertex.
+ - Implemented function which returns in degree from a vertex.
+* Identified that the dead end and linear contraction conditions are different for directed and undirected graphs with the help of hand drawings.
+* Modification and addition of conditions for dead end contraction.
+* Modification and addition of conditions for linear contraction.
+* Wrote demo sql file to display the contraction results of dead end contraction.
+* Wrote demo sql file to display the contraction results of linear contraction.
+* Modified the output of contraction query by only returning the changes due to contraction.
+* Completed reading a [paper](http://www.classes.cec.wustl.edu/~cse341/web/handouts/lecture14.pdf) on graph contraction given by mentor Vicky Vergara.
+
+##What will I be working on next week?
+* Adding extra conditions of dead end and linear contraction for an undirected graph.
+* Writing tests for dead end and linear contraction for an undirected graph.
+* Design the structures and functions for the framework.
+
+##Did I meet with any stumbling blocks?
+* I had a problem in figuring out some conditions for dead end and linear contraction. After discussion with my mentor, my issue was resolved.
+* At the moment I’m not blocked.
+
+
+# Report 3
+
+
+
+##My initial plan
+* Analysis of dead end contraction.
+* Implementing Linear contraction to analyse and design structures required for the framework.
+
+##What did I do this week?
+* Discussion with the mentor about the implementation of the contraction framework.
+* Implement a new function pgr_get_bigIntArray_allowEmpty() which can read an empty array.
+* Added more functionality to the Edge class
+  - Implemented constructors.
+* Added more functionality to the contraction graph class.
+ - Implemented function which returns added edges during contraction.
+ - Updated the function that inserts data into the graph.
+* Implemented a class for linear contraction to understand and design the contraction framework.
+* Wrote unit tests for linear contraction.
+* Wrote unit tests for proper functioning of the cycle of contraction operations.
+
+##What will I be working on next week?
+* Analyse the linear contraction class to implement the contraction framework.
+* Design and implement the structures and functions for the framework.
+
+##Did I meet with any stumbling blocks?
+* No
+* At the moment I’m not blocked.
+
+
+# Report 2
+
+
+
+##My initial plan
+* Design a generic template model for contraction, which supports the addition of new
+  contraction techniques.
+
+##What did I do this week?
+* Discussion with the mentor about the implementation of the contraction framework.
+* Implemented a contraction graph class which inherits the base graph class.
+ - Added functions and attributes to this class which are used in contraction.
+ - This class represents the contracted graph.
+* Formulated the inputs and outputs of the contraction query.
+* Implemented functions which validate the inputs and notify the user about the invalid inputs.
+* Added more functionality to the Identifiers class
+  - Implemented iterators.
+  - Implemented size() function.
+* Implemented a class for dead end contraction to understand and design the contraction framework.
+* Wrote unit tests for dead end contraction.
+
+##What will I be working on next week?
+* Analyse the dead end contraction class to implement the contraction framework.
+* Design and implement the structures and functions for the framework.
+
+##Did I meet with any stumbling blocks?
+* I had a problem in identifying the code that lead to server crash. After discussion with my mentor Vicky Vergara, I learned to identify the code responsible for server crash.
+* I had a problem in testing the functionality of dead end contraction which was solved my making unit tests as suggested by my mentor Vicky Vergara.
+* At the moment I’m not blocked.
+
+
+
+# Report 1
+
+
+
+##My initial plan
+* Analyse and design the structures used for contraction
+* Design of the query result for contraction 
+
+##What did I do this week?
+* Setup a personal wiki or blog for weekly updates, TODO lists and project discussions.
+* Read about different storage types in postgresql.
+* Read and understood the changes done to the base graph class.
+* Identified a bug in the base graph class implementation.
+* Designed the vertex structure for contraction.
+* Designed the edge structure for contraction.
+* Designed a structure for performing set operations(Identifers class) which is used for contraction.
+* Wrote unit tests for the Identifiers class .
+* Implemented a pl/pgsql function to return results of contraction query.
+
+##What will I be working on next week?
+* Design a generic template model for contraction, which supports the addition of new
+  contraction techniques.
+
+##Did I meet with any stumbling blocks?
+* I had a problem in writing functions for the vertex class which had to be passed to the base graph as a template. My mentor Vicky Vergara helped me to solve it.
+* At the moment I’m not blocked.
+   
