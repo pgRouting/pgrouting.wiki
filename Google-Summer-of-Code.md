@@ -1,6 +1,6 @@
 ## General Information
 
-* [[GSoC-Ideas]]
+* [[GSoC Ideas]]
 
 ## GSoC students
 
