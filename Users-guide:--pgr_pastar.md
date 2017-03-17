@@ -1,4 +1,4 @@
-# pgr_pastar Users guide 
+# pgr_pastar 
 
 ## Overview
 
