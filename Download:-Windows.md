@@ -27,3 +27,4 @@ For PostgreSQL 64-bit VC++ builds, there is an issue with trsp giving the wrong 
 To get the dependencies, you can use the following script:
 [makepgRoutingDependencies.sh](https://gist.github.com/robe2/5935101#file-makepgroutingdependencies-sh)
 
+[[Back to Downloads |Notes on Download, Installation and building pgRouting]]
