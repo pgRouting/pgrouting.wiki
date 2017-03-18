@@ -1,4 +1,6 @@
-Downloading pgRouting binaries depends on your operative system
+
+More information can be found in:
+https://wiki.postgresql.org/wiki/Apt
 
 ## Linux
 
