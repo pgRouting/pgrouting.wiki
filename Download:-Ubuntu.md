@@ -1,13 +1,5 @@
 Downloading pgRouting binaries depends on your operative system
 
-* [CentOS](#centos)
-* [Ubuntu](#ubuntu)
-* [Windows](#windows)
-
-## CentOS 7/RHEL
-
-
-
 ## Ubuntu
 
 pgRouting on Ubuntu can be installed using packages from a PostgreSQL repository:
@@ -41,15 +33,4 @@ This will also install all required packages such as PostgreSQL and PostGIS if n
 
 sudo apt-get update & sudo apt-get upgrade
 
-
-## Windows
-
-Winnie Bot Builds:
-
-  * [Winnie Bot Builds](http://postgis.net/windows_downloads/)
-
-Production Builds:
-
-   * Production builds are part of the Spatial Extensions/PostGIS Bundle available via Application StackBuilder
-   * Can also get PostGIS Bundle from http://download.osgeo.org/postgis/windows/
 
