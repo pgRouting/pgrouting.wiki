@@ -2,7 +2,7 @@
 
 # Download
 
-* [[Download: Ubuntu]]
+* [[Download: Debian and Ubuntu]]
 * [[Download: Windows]]
 
 ## Windows
