@@ -1,6 +1,6 @@
 Downloading pgRouting binaries depends on your operative system
 
-## Ubuntu
+## Linux
 
 pgRouting on Ubuntu can be installed using packages from a PostgreSQL repository:
 
