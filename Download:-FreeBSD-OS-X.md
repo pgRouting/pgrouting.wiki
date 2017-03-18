@@ -9,7 +9,8 @@ make install clean
 
 # OS X
 
-    Homebrew
+Homebrew
+
 ```
 brew install pgrouting
 ```
