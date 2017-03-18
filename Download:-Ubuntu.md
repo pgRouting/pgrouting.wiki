@@ -1,7 +1,11 @@
 Downloading pgRouting binaries depends on your operative system
 
+* [CentOS](#centos)
 * [Ubuntu](#ubuntu)
 * [Windows](#windows)
+
+## CentOS 7/RHEL
+
 
 
 ## Ubuntu
