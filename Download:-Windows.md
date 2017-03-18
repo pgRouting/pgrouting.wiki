@@ -3,7 +3,7 @@
 
 ## Winnie Bot Builds:
 
-* [Winnie Bot Builds](http://postgis.net/windows_downloads/)
+http://postgis.net/windows_downloads/
 
 ## Production Builds:
 
