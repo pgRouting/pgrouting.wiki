@@ -1,4 +1,4 @@
-# Notes on Download, Installation and building
+
 
 # Download
 
@@ -6,41 +6,6 @@
 * [[Download: Windows]]
 * [[Download: RedHat/Fedora/CentOS]]
 
+# Installation notes not included in the documentation
 
-## FreeBSD
-- Downloading
-
-  No note has being added
-
-- Installing
-
-  - Installing from binaries
-
-    No note has being added
-
-  - Installing from source
-
-    No note has being added
-
-- Building from source
-
-    No note has being added
-
-## OS X
-- Downloading
-
-  No note has being added
-
-- Installing
-
-  - Installing from binaries
-
-    No note has being added
-
-  - Installing from source
-
-    No note has being added
-
-- Building from source
-
-    No note has being added
+Currently no notes.
