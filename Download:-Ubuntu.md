@@ -35,6 +35,7 @@ This will also install all required packages such as PostgreSQL and PostGIS if n
 
 * To be up-to-date with changes and improvements
 
+```
 sudo apt-get update & sudo apt-get upgrade
-
+```
 
