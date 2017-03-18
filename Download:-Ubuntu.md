@@ -6,10 +6,15 @@ pgRouting on Ubuntu can be installed using packages from a PostgreSQL repository
 
 Using a terminal window:
 
-* Create `/etc/apt/sources.list.d/pgdg.list`. The distributions are called codename-pgdg.
-
+The distributions are called codename-pgdg. The codename can be obtained with:
 ```
-sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
+$(lsb_release -cs)
+```
+
+Create `/etc/apt/sources.list.d/pgdg.list`. 
+```
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ \
+     $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 ```
 
 * Import the repository key, update the package lists
