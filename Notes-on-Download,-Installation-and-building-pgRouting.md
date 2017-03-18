@@ -1,5 +1,10 @@
 # Notes on Download, Installation and building
 
+# Download
+
+* [[Download: Ubuntu]]
+* [[Download: Windows]]
+
 ## Windows
 
 - Downloading
