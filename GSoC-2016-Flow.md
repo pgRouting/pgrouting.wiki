@@ -1,5 +1,7 @@
 # GSoC 2016: Flow Algorithms
 
+tag: https://github.com/pgRouting/pgrouting/releases/tag/gsoc%2Fflow-lw
+
 ## Abstract
 This project aims to add functionality in order to solve the maximum flow problem in pgRouting.
 
