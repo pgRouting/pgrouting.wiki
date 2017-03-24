@@ -15,4 +15,6 @@ Homebrew
 brew install pgrouting
 ```
 
+The installation command in  is pretty much all one needs to do on macOS if homebrew is installed. The requirements can be installed via brew as well and are configured here: https://github.com/Homebrew/homebrew-core/blob/master/Formula/pgrouting.rb. Specific versions for pgrouting can't be chosen at the moment. The version defined in the formulas file will be installed. If specific versions are need to be, there is https://github.com/Homebrew/homebrew-versions.
+
 [[Back to Downloads |Notes on Download, Installation and building pgRouting]]
