@@ -11,7 +11,7 @@ Tag: https://github.com/pgRouting/pgrouting/releases/tag/gsoc%2Fcontraction-lw
 * [Report 8](#report-8)
 * [Report 7](#report-7)
 * [Report 6](#report-6)
-* [Report 5](#Report-5)
+* [Report 5](#report-5)
 * [Report 4](#report-4)
 * [Report 3](#report-3)
 * [Report 2](#report-2)
