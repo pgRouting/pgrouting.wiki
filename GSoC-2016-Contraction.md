@@ -94,8 +94,8 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
 - [Project Proposal](https://drive.google.com/open?id=0B0vIo-BqJfVyZWx1M2labnQ4RGs)
 - [Repository](https://github.com/pgRouting/pgrouting/tree/gsoc-ch)
 
-##Plans
-###Period-2
+## Plans
+### Period-2
    * [August-9](#august-9)
    * [August-2](#august-2)
    * [July-26](#july-26)
@@ -104,19 +104,19 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
    * [July-05](#july-05)
    * [June-28](#june-28)
 
-###Period-1 
+### Period-1 
    * [June-21](#june-21)
    * [June-14](#june-14)
    * [June-06](#june-06)
    * [May-30](#may-30)
    * [May-24](#may-24)
 
-###Community Bonding
+### Community Bonding
    * [May-17](#may-17)
    * [May-7](#may-7)
    * [April-24](#april-24)
 
-###Before Community Bonding
+### Before Community Bonding
    * [March-29](#march-29)
    * [March-3](#march-3)
    * [Feb-9](#feb-9)  
@@ -127,7 +127,7 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
 
 
 
-##Status Reports
+## Status Reports
   * [Weekly Report-12](https://github.com/pgrouting/pgrouting/wiki/GSoc-2016-Contraction-R12)
   * [Weekly Report-11](https://github.com/pgrouting/pgrouting/wiki/GSoc-2016-Contraction-R11)
   * [Weekly Report-10](https://github.com/pgrouting/pgrouting/wiki/GSoc-2016-Contraction-R10)
@@ -141,19 +141,19 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
   * [Weekly Report-2](https://github.com/pgrouting/pgrouting/wiki/GSoc-2016-Contraction-R2)
   * [Weekly Report-1](https://github.com/pgrouting/pgrouting/wiki/GSoc-2016-Contraction-R1)
 
-##Related Work
+## Related Work
   - I studied the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) and also implemented some of the algorithms explained in the video with the help of code samples in a [repository](https://github.com/sankepallyrohithreddy/StlAlgorithms)  
 
-##References
+## References
  - CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
  - Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
  - Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
  - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
 
 
-##Detailed Plans
+## Detailed Plans
 
-###August-9
+### August-9
 * Plan date: 09/08/2016
 * overall STATUS: COMPLETED
 * Completed Date: 14/08/2016
@@ -167,7 +167,7 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
 
 
 
-###August-2
+### August-2
 * Plan date: 02/08/2016
 * overall STATUS: COMPLETED
 * Completed Date: 07/08/2016
@@ -178,7 +178,7 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
 | Updating the user documentation | DONE |
 | Updating the developer documentation | DONE |
 
-###July-26
+### July-26
 * Plan date: 26/07/2016
 * overall STATUS: COMPLETED
 * Completed Date: 31/07/2016
@@ -215,7 +215,7 @@ please before you work on the documentation stuff, make the changes of the signa
 
 
 
-###July-19
+### July-19
 * Plan date: 19/07/2016
 * overall STATUS: COMPLETED
 * Completed Date: 24/07/2016
@@ -229,7 +229,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Update the user documentation | DONE |
 
 
-###July-11
+### July-11
 * Plan date: 11/07/2016
 * overall STATUS: COMPLETED
 * Completed Date: 17/07/2016
@@ -244,7 +244,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Wrote user documentation of contraction class | DONE |
 
 
-###July-05
+### July-05
 * Plan date: 05/07/2016
 * overall STATUS: COMPLETED
 * Completed Date: 09/07/2016
@@ -264,17 +264,17 @@ please before you work on the documentation stuff, make the changes of the signa
 
 
 ### STEPS
-####Returning contracted vertices as an array:
+#### Returning contracted vertices as an array:
 - Read the discussion in the [link](http://postgresql.nabble.com/C-Function-returning-a-tuple-with-a-float4-array-as-column-td3293099.html).
 - Follow the discussion with the mentor in gitter on 06/07/2016.
 
-####Updating pgTap tests:
+#### Updating pgTap tests:
 - Adjust pgtap tests of dead end contraction in directed graph to latest signature.
 - Adjust pgtap tests of dead end contraction in undirected graph to latest signature.
 - Adjust pgtap tests of linear contraction in directed graph to latest signature.
 - Adjust pgtap tests of linear contraction in undirected graph to latest signature.
 
-###June-28
+### June-28
 * Plan date: 28/06/2016
 * overall STATUS: COMPLETED
 * Completed Date: 02/07/2016
@@ -288,14 +288,14 @@ please before you work on the documentation stuff, make the changes of the signa
 | Write pgtap tests to test contraction cycle for undirected graphs| DONE |
 
 ### STEPS
-####Testing contraction cycle:
+#### Testing contraction cycle:
 - Run the contraction cycle twice on dead end contraction.
   * Assert that in the second cycle of dead end contraction there is no dead end vertex.
 - Run the contraction cycle twice on linear contraction.
   * Assert that in the second cycle of linear contraction there is no linear vertex.
 - Similarly run the contraction cycle for different combinations of dead end and linear contraction.
 
-###June-21
+### June-21
 * Plan date: 21/06/2016
 * overall STATUS: COMPLETED
 * Completed Date: 25/06/2016
@@ -313,7 +313,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Write pgtap tests for checking argument types for the function | DONE |
 | Meeting with mentor on 21/06/2016| DONE |
 
-###June-14
+### June-14
 * Plan date: 14/06/2016
 * overall STATUS: COMPLETED
 * Completed Date: 20/06/2016
@@ -339,7 +339,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Cleaning up unwanted files and directories| DONE |
 
 
-###June-06
+### June-06
 * Plan date: 06/06/2016
 * overall STATUS: COMPLETED
 * Completed Date: 12/06/2016
@@ -360,7 +360,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Meeting with my mentor on 06/06/2016 | DONE |
 
 
-###May-30
+### May-30
 * Plan date: 30/05/2016
 * overall STATUS: COMPLETED
 * Completed Date: 05/06/2016
@@ -383,7 +383,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Make unit tests for the proper functioning of the Edge class | DONE |
 
 
-###May-24
+### May-24
 * Plan date: 24/05/2016
 * overall STATUS: COMPLETED
 * Completed Date: 30/05/2016
@@ -403,7 +403,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Make a new branch from the gsoc-ch branch | DONE |
 | Read about different ways of storage in postgresql | DONE |
 
-###May-17
+### May-17
 * Plan date: 17/05/2016
 * overall STATUS: COMPLETED
 * Completed Date: 23/05/2016
@@ -420,7 +420,7 @@ please before you work on the documentation stuff, make the changes of the signa
     * Make new vertex and edge class.
     * Pass them as templates to the base graph class and see how it works.
 
-###May-7
+### May-7
 * Plan date: 07/05/2016
 * overall STATUS: COMPLETED
 * Completed Date: 16/05/2016
@@ -432,7 +432,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | GITTER Discussion on Base Graph  | DONE |
 | Working on Issue #555  | TRANSFERRED BY REQUEST TO OTHER DEVELOPER (@cvvergara) |
 
-###April-24
+### April-24
 * Plan date: 24/04/2016
 * overall STATUS: COMPLETED
 * Completed Date: 06/05/2016
@@ -444,7 +444,7 @@ please before you work on the documentation stuff, make the changes of the signa
 | Add links to the codes described in the videos  | DONE |
 
 
-###March-29
+### March-29
 * Plan date: 29/03/2016 
 * overall STATUS: COMPLETED
 * Completed Date: 23/04/2016
@@ -498,7 +498,7 @@ Edge_c {
 id,removed_vertices = {}
 }
 
-###March-3
+### March-3
 * Plan Date: 03/03/2016
 * overall STATUS: COMPLETED
 * Completed Date: 29/03/2016
@@ -512,7 +512,7 @@ id,removed_vertices = {}
 | C++ Surround  the functions used for linear contraction with #if 0  #endif  | DONE |
 | C++ Implement "<<" operator for the base graph  | DONE |
 
-###STEPS
+### STEPS
   contract(v1,v2): v2 is being contracted to v1
 
 - Preconditions of contraction:
@@ -526,7 +526,7 @@ id,removed_vertices = {}
     * debugVertex = v1.removedVertices;
     * assert(v2.hasAllRemovedVerticesof(debugVertex));
 
-###Feb-9
+### Feb-9
 * overall STATUS:__________ 
 * Completed Date:
 
@@ -540,7 +540,7 @@ id,removed_vertices = {}
 | Add a new class which serves as a baseGraph for contraction | DONE |
 
 
-###STEPS
+### STEPS
 
 - Add a new class which serves as a baseGraph for contraction:
     * make a fresh copy of baseGraph into pgr_contractionGraph.hpp.
@@ -553,7 +553,7 @@ id,removed_vertices = {}
     * do it by hand and verify it with the output of the algorithm.
     * Do the same with the four graphs(graph #1,graph #2,graph #3,graph #4) of the sample data and verify the     same
 
-###Feb-4
+### Feb-4
 * Plan Date: 04/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 09/02/2016
@@ -570,7 +570,7 @@ id,removed_vertices = {}
 | Check the style: contractGraph_driver.cpp | DONE |
 | https://github.com/pgRouting/pgrouting/pull/483/files | DONE |
 
-###STEPS
+### STEPS
 
  - Cleanup includes
     * delete unused includes in contractGraph_driver.cpp
@@ -593,7 +593,7 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 
 
 
-###Feb-2
+### Feb-2
 * Plan Date: 02/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 03/02/2016
