@@ -21,7 +21,7 @@ Tag: https://github.com/pgRouting/pgrouting/releases/tag/gsoc%2Fcontraction-lw
 
 Welcome to the pgrouting wiki for contraction!
 
-##Brief Description
+## Brief Description
 
 In big graphs, like the road graphs, or electric networks, graph contraction can be used to speed up some graph algorithms. Contraction reduces the size of the graph by removing some of the vertices and edges and, for example, might add edges that represent a sequence of original edges decreasing the total time and space used in graph algorithms.
 
@@ -34,10 +34,10 @@ Allowing the user to:
  - Decide the order of the contraction algorithms and set the maximum number of times they are to be executed.
 
 
-##State of the project before GSoC
+## State of the project before GSoC
 Previously there is no contraction functionality in the library.
 
-##Addition that my project brought to the software
+## Addition that my project brought to the software
 I implemented the following during the GSoC program
  - A framework which supports the addition of new contraction algorithms.
  - Implementation of Dead end contraction.
@@ -48,7 +48,7 @@ I implemented the following during the GSoC program
    - The user can decide the order of the operations on a cycle.
  - Proper documentation and tests for the above ­mentioned components.
 
-##Links
+## Links
  - Link to the branch working branch and directory:
 
     https://github.com/pgRouting/pgrouting/tree/gsoc-ch/src/contraction
@@ -66,7 +66,7 @@ I implemented the following during the GSoC program
 
     https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asankepallyrohithreddy+is%3Aclosed4
 
-##Slides
+## Slides
 https://docs.google.com/presentation/d/1CJ6edrKdvKh-daV7fZdxgOkeJUO-_p1N20-rEIq6uU4/pub?start=false&loop=true&delayms=3000&slide=id.g163d2119d3_0_85
 
 My work is part of the 2.3.0 release of pgrouting. (programmed for September)
@@ -74,7 +74,7 @@ My work is part of the 2.3.0 release of pgrouting. (programmed for September)
 Please test my code on the pgrouting 2.3.0 release by following the guidelines here: http://docs.pgrouting.org/dev/en/doc/src/installation/build.html
 
 
-#Table of Contents
+# Table of Contents
  - [Biography](#biography)
  - [Project](#project)
  - [Plans](#plans)
@@ -83,14 +83,14 @@ Please test my code on the pgrouting 2.3.0 release by following the guidelines h
  - [References](#references)
 
 
-##Biography
+## Biography
 * Name:​ Rohith Reddy
 * Country: ​India
 * School: International Institute Of Information Technology, Hyderabad
 * Degree: B.Tech in CSE and MS by Research in CSE
 * Email: ​rohithreddy2219@gmail.com
 
-##Project
+## Project
 - [Project Proposal](https://drive.google.com/open?id=0B0vIo-BqJfVyZWx1M2labnQ4RGs)
 - [Repository](https://github.com/pgRouting/pgrouting/tree/gsoc-ch)
 
