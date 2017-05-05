@@ -1,1 +1,1 @@
-# gsoc-2017-areacontraction
+# GSoC 2017 Area Contraction
