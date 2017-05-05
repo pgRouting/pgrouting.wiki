@@ -1,1 +1,0 @@
-# GSoC 2017 Connect Components
