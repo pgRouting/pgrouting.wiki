@@ -5,7 +5,7 @@
 ## GSoC students
 
 
-* Maoguang Wang ([[GSoC-2017-Connect-Components |GSoC-2017-Connect-Components]]) Xi'an Jiaotong University
+* Maoguang Wang ([[GSoC-2017-Connected-Components |GSoC-2017-Connected-Components]]) Xi'an Jiaotong University
 * Ankur Shukla ([[GSoC-2017-Area-Contraction |GSoC-2017-Area-Contraction]]) IIT Bombay
 * Vidhan Jain ([[GSoC-2017-Rewrite-TRSP |GSoC-2017-Rewrite-TRSP]]) The LNM Institute of Information Technology
 * Andrea Nardelli ([[GSoC-2016-Flow |GSoC-2016-Flow]])
