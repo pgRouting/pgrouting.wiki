@@ -34,3 +34,9 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 ## Project
 
 + [Project Proposal](https://github.com/vidhan13j07/GSOC17-Proposal/blob/master/proposal.pdf)
+
+## Plans
+
+### Community Bonding
+
+## Reports
