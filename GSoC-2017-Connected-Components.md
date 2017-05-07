@@ -2,7 +2,7 @@
  * [Brief Description](#brief-description)
  * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Proposal](#proposal)
- * [Slides](#Slides)
+ * [Slides](#slides)
  * [Weekly Reports](#weekly-reports)
      * [Week 1](#week-1)
      * [Week 2](#week-2)
