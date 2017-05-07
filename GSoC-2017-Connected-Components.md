@@ -34,7 +34,7 @@ Previously there is no contraction functionality in the library.
 
 # Proposal
 
-[xjtumg.me/2017/04/Final-GSoC-Proposal-Submitted/](xjtumg.me/2017/04/Final-GSoC-Proposal-Submitted/)
+[Project proposal](http://www.xjtumg.me/2017/04/Final-GSoC-Proposal-Submitted/)
 
 # Slides
 
