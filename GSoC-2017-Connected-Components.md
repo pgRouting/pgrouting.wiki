@@ -2,20 +2,20 @@
  * [Brief Description](#brief-description)
  * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Proposal](#proposal)
- * [Slides](#slides)
+ * [Slides](#Slides)
  * [Weekly Reports](#weekly-reports)
-     * [Week 1](#week-1)
-     * [Week 2](#week-2)
-     * [Week 3](#week-3)
-     * [Week 4](#week-4)
-     * [Week 5](#week-5)
-     * [Week 6](#week-6)
-     * [Week 7](#week-7)
-     * [Week 8](#week-8)
-     * [Week 9](#week-9)
-     * [Week 10](#week-10)
-     * [Week 11](#week-11)
      * [Week 12](#week-12)
+     * [Week 11](#week-11)
+     * [Week 10](#week-10)
+     * [Week 9](#week-9)
+     * [Week 8](#week-8)
+     * [Week 7](#week-7)
+     * [Week 6](#week-6)
+     * [Week 5](#week-5)
+     * [Week 4](#week-4)
+     * [Week 3](#week-3)
+     * [Week 2](#week-2)
+     * [Week 1](#week-1)
  * [References](#references)
 
 # Brief Description
@@ -34,7 +34,7 @@ Previously there is no contraction functionality in the library.
 
 # Proposal
 
-[Project proposal](http://www.xjtumg.me/2017/04/Final-GSoC-Proposal-Submitted/)
+[Project proposal](xjtumg.me/2017/04/Final-GSoC-Proposal-Submitted/)
 
 # Slides
 
@@ -44,28 +44,28 @@ Previously there is no contraction functionality in the library.
 
 # Weekly Reports
 
- ## Week 1
-
- ## Week 2
-
- ## Week 3
-
- ## Week 4
-
- ## Week 5
-
- ## Week 6
-
- ## Week 7
-
- ## Week 8
-
- ## Week 9
-
- ## Week 10
+ ## Week 12
 
  ## Week 11
 
- ## Week 12
+ ## Week 10
+
+ ## Week 9
+
+ ## Week 8
+
+ ## Week 7
+
+ ## Week 6
+
+ ## Week 5
+
+ ## Week 4
+
+ ## Week 3
+
+ ## Week 2
+
+ ## Week 1
 
 # References
