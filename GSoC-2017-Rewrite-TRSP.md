@@ -3,7 +3,7 @@
 Welcome to the PgRouting wiki for TRSP.
 
 # Contents of the Wiki
- * [Abstract](#Abstract)
+ * [Abstract](#abstract)
  * [State of the project before GSoC](#State-of-the-project-before-GSoC)
  * [Biography](#Biography)
    * [Name](#Name)
