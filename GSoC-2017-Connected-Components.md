@@ -2,7 +2,8 @@
  * [Brief Description](#brief-description)
  * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Proposal](#proposal)
- * [Slides](#Slides)
+ * [Slides](#slides)
+ * [Branch](#branch)
  * [Weekly Reports](#weekly-reports)
      * [Week 12](#week-12)
      * [Week 11](#week-11)
@@ -41,6 +42,10 @@ Previously there is no contraction functionality in the library.
  - [Connected components](https://docs.google.com/presentation/d/1MVKQR8DkmqhwaP57WSFStvU_kGuYzVUUcJPrhPjNRqg/present#slide=id.g1ee22e81a9_0_58)
  - [Strongly connected components](https://docs.google.com/presentation/d/1lbhAmmRm-a3IAZ3VahQOsA6SaH29ddOnFsoNTOHkGcE/present#slide=id.p)
  - [Biconnected components](https://docs.google.com/presentation/d/1XjL5RvCXbLozcczPv6_laEmjLx6xFGi1kWQQ_q-bXTo/present?slide=id.p)
+
+# Branch
+
+[https://github.com/pgRouting/pgrouting/tree/gsoc/connectComponent](https://github.com/pgRouting/pgrouting/tree/gsoc/connectComponent)
 
 # Weekly Reports
 
