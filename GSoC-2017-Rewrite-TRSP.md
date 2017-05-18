@@ -22,6 +22,7 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 3](#week-3)
    * [Week 2](#week-2)
    * [Week 1](#week-1) 
+ * [Important Links](#important-links)
  * [References](#references)
 
 ## Abstract
@@ -86,6 +87,9 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
  ### Week 2
 
  ### Week 1
+
+# Important Links
+1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
 
 # References
 1. "Shortest path problem - Wikipedia." https://en.wikipedia.org/wiki/Shortest_path_problem.
