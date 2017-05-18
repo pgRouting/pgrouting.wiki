@@ -90,6 +90,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
+2. [https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html](https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html)
+3. [https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf](https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf)
 
 # References
 1. "Shortest path problem - Wikipedia." https://en.wikipedia.org/wiki/Shortest_path_problem.
