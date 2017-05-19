@@ -74,5 +74,15 @@ Previously there is no contraction functionality in the library.
  ## Week 1
 
 # References
+ 
+ 1. "Boost Graph Library: Connected Components - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/connected_components.html
 
-[https://github.com/xjtumg/pgrouting](https://github.com/xjtumg/pgrouting)  
+ 2. "Boost Graph Library: Strongly Connected Components - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/strong_components.html
+
+ 3. "Boost Graph Library: Biconnected Components and Articulation Points - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/biconnected_components.html
+
+ 4. "Boost Graph Library: Incremental Connected Components - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/incremental_components.html
+
+ 5. "Tarjan's strongly connected components algorithm - Wikipedia", https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm
+
+ 6. "Disjoint sets - Wikipedia", https://en.wikipedia.org/wiki/Disjoint_sets
