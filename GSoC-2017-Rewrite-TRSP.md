@@ -7,8 +7,7 @@ Welcome to the PgRouting wiki for TRSP.
  * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Biography](#biography)
  * [Project](#project)
- * [Plans](#plans)
-   * [Community Bonding](#community-bonding)
+ * [Pull Requests](#pull-requests)
  * [Reports](#reports)
    * [Week 12](#week-12)
    * [Week 11](#week-11)
@@ -58,9 +57,18 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 + [Project Proposal](https://github.com/vidhan13j07/GSOC17-Proposal/blob/master/proposal.pdf)
 
-## Plans
++ [Github Branch](https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp)
 
-### Community Bonding
++ [Github Project](https://github.com/pgRouting/pgrouting/projects/1)
+
+## Pull Requests
+
+Pull Request | Description | Date | Status 
+--- | --- | --- | ---
+[#136](https://github.com/cvvergara/pgrouting/pull/136) | Adding `pgr_vidhanDijkstra` | May 20, 2017 | `Open`
+[#792](https://github.com/pgRouting/pgrouting/pull/792) | Deleting `pgr_path_t` structure from `pgr_types.h` file | May 19, 2017 | `Merged`
+[#787](https://github.com/pgRouting/pgrouting/pull/787) | Linting the code for TRSP based on the C and C++ google guidelines. | May 16, 2017 | `Merged`
+[#740](https://github.com/pgRouting/pgrouting/pull/740) | Fix warning in TRSP | March 1, 2017 | `Merged`
 
 ## Reports
 
@@ -92,6 +100,9 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
 2. [https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html](https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html)
 3. [https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf](https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf)
+4. [Git Tutorials](https://github.com/vidhan13j07/pgrouting/issues/4)
+5. [C++ Tutorials](https://github.com/vidhan13j07/pgrouting/issues/1)
+6. [Imp. PgRouting Tutorial](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)
 
 # References
 1. "Shortest path problem - Wikipedia." https://en.wikipedia.org/wiki/Shortest_path_problem.
