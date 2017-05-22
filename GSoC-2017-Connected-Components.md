@@ -21,7 +21,7 @@
      * [Pre Bonding](#pre-bonding)
          * [Get familiar with C++](#get-familiar-with-c++)
          * [Improve proposal](#improve-proposal)
-         * [Study git braching model & commands](#study-git-braching-model--commands)
+         * [Study git branching model & commands](#study-git-branching-model--commands)
          * [Fix warning](#fix-warning)
          * [Get familiar with pgRouting on Github](#get-familiar-with-pgrouting-on-github)
          * [Initial tasks](#initial-tasks)
