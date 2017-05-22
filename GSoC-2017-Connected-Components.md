@@ -4,7 +4,7 @@
  * [Proposal](#proposal)
  * [Slides](#slides)
  * [Branch](#branch)
- * [Weekly Reports](#weekly-reports)
+ * [Reports](#reports)
      * [Week 12](#week-12)
      * [Week 11](#week-11)
      * [Week 10](#week-10)
@@ -17,6 +17,8 @@
      * [Week 3](#week-3)
      * [Week 2](#week-2)
      * [Week 1](#week-1)
+     * [Bonding](#Bonding)
+     * [Pre Bonding](#Pre-Bonding)
  * [References](#references)
 
 # Brief Description
@@ -47,7 +49,7 @@ Previously there is no contraction functionality in the library.
 
 [https://github.com/pgRouting/pgrouting/tree/gsoc/connectComponent](https://github.com/pgRouting/pgrouting/tree/gsoc/connectComponent)
 
-# Weekly Reports
+# Reports
 
  ## Week 12
 
@@ -72,6 +74,25 @@ Previously there is no contraction functionality in the library.
  ## Week 2
 
  ## Week 1
+
+ ## Bonding
+
+ Task                                                                                         |  Status
+ ---------------------------------------------------------------------------------------------|----------
+ Get familiar with C++ [Issue](https://github.com/xjtumg/pgrouting/issues/1)                  |  DOING
+ GSoC practice linting [Issue](https://github.com/XJTUmg/pgrouting/issues/8)                  |  DONE
+ Set up my wiki page [Issue](https://github.com/XJTUmg/pgrouting/issues/7)                    |  DONE
+ Practice teamwork [PR](https://github.com/cvvergara/pgrouting/pull/137)                      |  DONE
+
+ ## Pre Bonding
+
+ Task                                                                                         |  Status
+ ---------------------------------------------------------------------------------------------|----------
+ Get familiar with pgRouting on Github [Issue](https://github.com/xjtumg/pgrouting/issues/2)  |  DONE
+ Proposal [Issue](https://github.com/xjtumg/pgrouting/issues/3)                               |  DONE
+ Fix Warning [Issue](https://github.com/XJTUmg/pgrouting/issues/4)                            |  DONE
+ Study git branching model & commands [Issue](https://github.com/XJTUmg/pgrouting/issues/5)   |  DONE
+ Improve Proposal [Issue](https://github.com/XJTUmg/pgrouting/issues/6)                       |  DONE
 
 # References
  
