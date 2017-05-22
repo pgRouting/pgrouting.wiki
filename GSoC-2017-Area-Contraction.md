@@ -5,6 +5,8 @@
  * [Project](#project)
    * [Proposal](#proposal)
    * [Slides](#slides)
+   * [Project Branch](#project-branch)
+   * [My pgRouting fork](#my-pgrouting-fork)
  * [Biography](#biography)
  * [References](#references)
  * [Weekly Reports](#weekly-reports)
@@ -43,6 +45,8 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
  - [Proposal](https://drive.google.com/open?id=0Bwu9ahpsJNG3WGlXQ0dlSVRTSjQ)
  - [Slides for Example of Area Contraction]()
+ - [Project Branch](https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction)
+ - [My pgRouting fork](https://github.com/daas-ankur-shukla/pgrouting)
 
 # Biography
 
