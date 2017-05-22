@@ -69,9 +69,9 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  
 # References
 
- - CppCon 2015: Michael VanLoon [“STL Algorithms in Action”](https://www.youtube.com/watch?v=eidEEmGLQcU)
- - Code Linting [C++ Coding Style Guide](https://google.github.io/styleguide/cppguide.html)
- - [PgRouting Developer's Documentation](http://docs.pgrouting.org/doxy/2.5/index.html)
+ 1. CppCon 2015: Michael VanLoon [“STL Algorithms in Action”](https://www.youtube.com/watch?v=eidEEmGLQcU)
+ 2. Code Linting [C++ Coding Style Guide](https://google.github.io/styleguide/cppguide.html)
+ 3. [PgRouting Developer's Documentation](http://docs.pgrouting.org/doxy/2.5/index.html)
 
 
 
