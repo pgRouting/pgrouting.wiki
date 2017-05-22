@@ -77,6 +77,13 @@ Previously there is no contraction functionality in the library.
 
  ## Bonding
 
+**Watch videos about C++:**
+
+(Suppose you finish watching this video)
+
+- [x]  https://www.youtube.com/watch?v=u5senBJUkPc
+
+
  Task                                                                                         |  Status
  ---------------------------------------------------------------------------------------------|----------
  Get familiar with C++ [Issue](https://github.com/xjtumg/pgrouting/issues/1)                  |  DOING
@@ -85,6 +92,25 @@ Previously there is no contraction functionality in the library.
  Practice teamwork [PR](https://github.com/cvvergara/pgrouting/pull/137)                      |  DONE
 
  ## Pre Bonding
+
+**Watch videos about C++:**
+
+- [x]    https://www.youtube.com/watch?v=eidEEmGLQcU
+
+**Initial tasks**
+
+- [x]    Install Ubuntu 16.04.2 LTS Desktop
+- [x]    Dependencies Installation
+- [x]    Compiling pgRouting
+- [x]    Create an account on Travis and on AppVeyor
+- [x]    Be familiar with git
+- [x]    Read carefully pgRouting Developer's Documentation
+- [x]    Read carefully https://summerofcode.withgoogle.com/terms/student
+- [x]        Write a proposal
+- [x]        Click “I agree to this Participant Agreement”
+- [x]    Read carefully http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/
+- [x]    Read carefully https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
+
 
  Task                                                                                         |  Status
  ---------------------------------------------------------------------------------------------|----------
@@ -107,3 +133,7 @@ Previously there is no contraction functionality in the library.
  5. "Tarjan's strongly connected components algorithm - Wikipedia", https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm
 
  6. "Disjoint sets - Wikipedia", https://en.wikipedia.org/wiki/Disjoint_sets
+
+### link
+
+PUT ALL THE VIDEO LINKS HERE
