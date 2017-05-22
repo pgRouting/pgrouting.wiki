@@ -104,6 +104,22 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
  ## Community Bonding Period
 
+   - **Week B (11-17 May)**
+     - Learn about pgRouting organization
+       - 
+     - An Experiment
+       - [ ] Update fork
+       - [ ] Compile locally
+       - [ ] Time local compilation
+   - **Week A (4-10 May)**
+     - [ ] Add issues to milestones
+     - [ ] Create Milestones on my fork 
+       - [My Milestones](https://github.com/daas-ankur-shukla/pgrouting/milestones) 
+     - [ ] Get added to pgRouting
+     - [ ] Get acquainted with other GSoc wikis
+     - [ ] Set up Wiki at main repo
+     - [ ] Proposal Accepted
+
  ## Pre-Community Bonding Period
   
    - Prepare and Improve Proposal
