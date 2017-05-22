@@ -1,5 +1,3 @@
-# GSoC 2017 Rewrite TRSP
-
 Welcome to the PgRouting wiki for TRSP.
 
 # Contents of the Wiki
