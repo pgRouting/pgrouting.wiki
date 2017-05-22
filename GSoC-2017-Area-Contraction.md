@@ -3,10 +3,12 @@
  * [State of Project Before GSoC 2017](#state-of-project-before-gsoc-2017)
  * [Additions Proposed in GSoc 2017](#additions-proposed-in-gsoc-2017)
  * [Project](#project)
-   * [Proposal](#proposal)
-   * [Slides](#slides)
-   * [Project Branch](#project-branch)
-   * [My pgRouting fork](#my-pgrouting-fork)
+   * Proposal
+   * Slides
+ * [My Contributions](#my-contributions)
+   * Project Branch
+   * My pgRouting fork
+   * My Pull Requests
  * [Biography](#biography)
  * [References](#references)
  * [Weekly Reports](#weekly-reports)
@@ -45,8 +47,12 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
  - [Proposal](https://drive.google.com/open?id=0Bwu9ahpsJNG3WGlXQ0dlSVRTSjQ)
  - [Slides for Example of Area Contraction]()
- - [Project Branch](https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction)
- - [My pgRouting fork](https://github.com/daas-ankur-shukla/pgrouting)
+
+# My Contributions
+
+ - Project Branch    - https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction
+ - My pgRouting fork - https://github.com/daas-ankur-shukla/pgrouting
+ - My Pull Requests  - https://github.com/pgRouting/pgrouting/pulls/daas-ankur-shukla
 
 # Biography
 
