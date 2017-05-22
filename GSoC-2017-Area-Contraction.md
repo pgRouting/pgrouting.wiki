@@ -73,6 +73,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  1. CppCon 2015: Michael VanLoon [“STL Algorithms in Action”](https://www.youtube.com/watch?v=eidEEmGLQcU)
  2. Code Linting [C++ Coding Style Guide](https://google.github.io/styleguide/cppguide.html)
  3. [PgRouting Developer's Documentation](http://docs.pgrouting.org/doxy/2.5/index.html)
+ 4. [CPPReference](http://en.cppreference.com/w/)
 
 
 # Weekly Reports
@@ -104,7 +105,15 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  ## Community Bonding Period
 
  ## Pre-Community Bonding Period
-   
+  
+   - Prepare and Improve Proposal
+     - [ ] Share a draft with the community
+     - [ ] Follow OSGeo template
+     - [ ] Consider timeline, improve plan
+     - [ ] Prepare example demo of area contraction using pgRouting sample data
+       - [Issue #7](https://github.com/daas-ankur-shukla/pgrouting/issues/7)
+     - [ ] Integrate demo in proposal
+     - [ ] Finalize proposal
    - Rectify Warning Messages for Travis Tests
      - [ ] [Issue #4](https://github.com/daas-ankur-shukla/pgrouting/issues/4)
        - Solved in [PR #743](https://github.com/pgRouting/pgrouting/pull/743)
@@ -152,21 +161,3 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
    - [ ] Install Ubuntu 16.04 LTS Desktop
    - [ ] Introduce yourself
    - [ ] Approach the community 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
