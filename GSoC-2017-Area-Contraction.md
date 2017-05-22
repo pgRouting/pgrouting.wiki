@@ -107,57 +107,57 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  ## Pre-Community Bonding Period
   
    - Prepare and Improve Proposal
-     - [ ] Share a draft with the community
-     - [ ] Follow OSGeo template
-     - [ ] Consider timeline, improve plan
-     - [ ] Prepare example demo of area contraction using pgRouting sample data
+     - [x] Share a draft with the community
+     - [x] Follow OSGeo template
+     - [x] Consider timeline, improve plan
+     - [x] Prepare example demo of area contraction using pgRouting sample data
        - [Issue #7](https://github.com/daas-ankur-shukla/pgrouting/issues/7)
-     - [ ] Integrate demo in proposal
-     - [ ] Finalize proposal
+     - [x] Integrate demo in proposal
+     - [x] Finalize proposal
    - Rectify Warning Messages for Travis Tests
-     - [ ] [Issue #4](https://github.com/daas-ankur-shukla/pgrouting/issues/4)
+     - [x] [Issue #4](https://github.com/daas-ankur-shukla/pgrouting/issues/4)
        - Solved in [PR #743](https://github.com/pgRouting/pgrouting/pull/743)
    - Develop familiarity with git branching model and commands
-     - [ ] [Issue #6](https://github.com/daas-ankur-shukla/pgrouting/issues/6)
+     - [x] [Issue #6](https://github.com/daas-ankur-shukla/pgrouting/issues/6)
        - http://nvie.com/posts/a-successful-git-branching-model/
        - https://git-scm.com/doc
    - Develop familiarity with instructions for students and start with project proposal
-     - [ ] [Issue #3](https://github.com/daas-ankur-shukla/pgrouting/issues/3)
+     - [x] [Issue #3](https://github.com/daas-ankur-shukla/pgrouting/issues/3)
        - Read GSoc Student Manual
        - Read FLOSS Manual for students
        - Read OSGeo Manual for students
        - Post proposal link
    - Get Familiar with C++
-     - [ ] [Issue #2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
+     - [x] [Issue #2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
        - Watch C++ and STL Videos
          - [x] https://www.youtube.com/watch?v=Vc1RyqWFbiA&list=PL5jc9xFGsL8G3y3ywuFSvOuNm3GjBwdkb&index=1
          - [x] https://www.youtube.com/watch?v=ltBdTiRgSaw&list=PL5jc9xFGsL8G3y3ywuFSvOuNm3GjBwdkb&index=2
          - [x] https://www.youtube.com/watch?v=gxZJ5JNuWMY&list=PL5jc9xFGsL8G3y3ywuFSvOuNm3GjBwdkb&index=3
    - Get familiar with pgRouting
-     - [ ] [Issue #1](https://github.com/daas-ankur-shukla/pgrouting/issues/1)
+     - [x] [Issue #1](https://github.com/daas-ankur-shukla/pgrouting/issues/1)
        - Start on develop branch
        - Choose a compilation warning on a file that belongs to pgRouting
        - Propose a solution to remove the warning
        - Submit a pull request to develop.
    - Create Travis and Appveyor accounts
-       - [ ] [Travis](https://travis-ci.org/profile/daas-ankur-shukla)
-       - [ ] [Appveyor](https://ci.appveyor.com/projects)
+       - [x] [Travis](https://travis-ci.org/profile/daas-ankur-shukla)
+       - [x] [Appveyor](https://ci.appveyor.com/projects)
 
  ## Acquaintance with pgRouting and the Community
 
-   - [ ] Make starting issues on my fork
-   - [ ] Enable Issues on fork
-   - [ ] Fork pgRouting
-   - [ ] Compile pgRouting
-   - [ ] Install pgRouting Dependencies 
-     - [ ] cmake     -    3.5.1
-     - [ ] C++ compiler    -    5.4.0
-     - [ ] postgreSQL    -    9.5
-     - [ ] postGIS    -    2.2
-     - [ ] Boost graph library    -    1.58
-     - [ ] CGAL    -    4.7-4
-     - [ ] perl    -    5.22.1-9
-     - [ ] pgtap    -    3.31-2
-   - [ ] Install Ubuntu 16.04 LTS Desktop
-   - [ ] Introduce yourself
-   - [ ] Approach the community 
+   - [x] Make starting issues on my fork
+   - [x] Enable Issues on fork
+   - [x] Fork pgRouting
+   - [x] Compile pgRouting
+   - [x] Install pgRouting Dependencies 
+     - [x] cmake     -    3.5.1
+     - [x] C++ compiler    -    5.4.0
+     - [x] postgreSQL    -    9.5
+     - [x] postGIS    -    2.2
+     - [x] Boost graph library    -    1.58
+     - [x] CGAL    -    4.7-4
+     - [x] perl    -    5.22.1-9
+     - [x] pgtap    -    3.31-2
+   - [x] Install Ubuntu 16.04 LTS Desktop
+   - [x] Introduce yourself
+   - [x] Approach the community 
