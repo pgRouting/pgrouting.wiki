@@ -65,7 +65,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 Pull Request | Description | Date | Status 
 --- | --- | --- | ---
-[#136](https://github.com/cvvergara/pgrouting/pull/136) | Adding `pgr_vidhanDijkstra` | May 20, 2017 | `Open`
+[#136](https://github.com/cvvergara/pgrouting/pull/136) | Adding `pgr_vidhanDijkstra` for practice | May 20, 2017 | `Open`
 [#792](https://github.com/pgRouting/pgrouting/pull/792) | Deleting `pgr_path_t` structure from `pgr_types.h` file | May 19, 2017 | `Merged`
 [#787](https://github.com/pgRouting/pgrouting/pull/787) | Linting the code for TRSP based on the C and C++ google guidelines. | May 16, 2017 | `Merged`
 [#740](https://github.com/pgRouting/pgrouting/pull/740) | Fix warning in TRSP | March 1, 2017 | `Merged`
