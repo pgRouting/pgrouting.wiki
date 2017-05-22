@@ -18,6 +18,9 @@
      * [Week 2](#week-2)
      * [Week 1](#week-1)
      * [Bonding](#bonding)
+         * [Practice teamwork](#practice-teamwork)
+         * [Set up my wiki page](#set-up-my-wiki-page)
+         * [GSoC practice linting](#gsoc-practice-linting)
      * [Pre Bonding](#pre-bonding)
          * [Get familiar with C++](#get-familiar-with-c++)
          * [Improve proposal](#improve-proposal)
@@ -83,12 +86,58 @@ Previously there is no functionality which analyzes connected components in the 
 
  ## Bonding
 
- Task                                                                                         |  Status
- ---------------------------------------------------------------------------------------------|----------
- Get familiar with C++ [Issue](https://github.com/xjtumg/pgrouting/issues/1)                  |  DOING
- GSoC practice linting [Issue](https://github.com/XJTUmg/pgrouting/issues/8)                  |  DONE
- Set up my wiki page [Issue](https://github.com/XJTUmg/pgrouting/issues/7)                    |  DONE
- Practice teamwork [PR](https://github.com/cvvergara/pgrouting/pull/137)                      |  DONE
+  ### Practice teamwork
+   
+   - [x] use ```create.sh``` to create my dijkstra
+   - [x] make a PR to Vicky's fork 
+   - [x] fix appvoyer
+
+  ### Set up my wiki page
+
+   A wiki page contains
+
+   - [x] A brief introduction about your project
+   - [x] Plan for the week
+   - [x] A detailed list of tasks you need to accomplish during the week
+   - [x] Links to your weekly reports
+
+   Table of contents
+
+   **Links, don't open a page, must be in the same page**.
+
+   - [x] Have a look at 
+     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Contraction#table-of-contents
+     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Flow#table-of-contents
+
+   Weekly reports
+
+   **Send a report to the mailing list and copy it to wiki page weekly**.
+   **Do mention about my meetings with the mentors in the weekly reports**.
+
+   - [x] Have a section which has the links to all the weekly report. For example, 
+     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Contraction#status-reports
+     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Flow#table-of-contents
+
+  ### GSoC practice linting
+
+   Learning the basics of linting code
+
+   depart from develop: (updated the fork)
+   ```
+   git checkout develop
+   git checkout -b lint/trsp
+   git push
+   ```
+   do the linting
+   ```
+   git push
+   ```
+   and make a pull request to main repo's develop
+   lint ```src/trsp/src/GraphDefinition.h```
+   - [x] update my fork
+   - [x] depart from develop
+   - [x] linting
+   - [x] make a pull request
 
  ## Pre Bonding
 
