@@ -17,8 +17,14 @@
      * [Week 3](#week-3)
      * [Week 2](#week-2)
      * [Week 1](#week-1)
-     * [Bonding](#Bonding)
-     * [Pre Bonding](#Pre-Bonding)
+     * [Bonding](#bonding)
+     * [Pre Bonding](#pre-bonding)
+         * [Get familiar with C++](#get-familiar-with-c++)
+	 * [Improve proposal](#improve-proposal)
+	 * [Study git braching model & commands](#study-git-braching-model-&-commands)
+	 * [Fix warning](#fix-warning)
+	 * [Get familiar with pgRouting on Github](#get-familiar-with-pgrouting-on-github)
+	 * [Initial tasks](#initial-tasks)
  * [References](#references)
 
 # Brief Description
@@ -77,13 +83,6 @@ Previously there is no contraction functionality in the library.
 
  ## Bonding
 
-**Watch videos about C++:**
-
-(Suppose you finish watching this video)
-
-- [x]  https://www.youtube.com/watch?v=u5senBJUkPc
-
-
  Task                                                                                         |  Status
  ---------------------------------------------------------------------------------------------|----------
  Get familiar with C++ [Issue](https://github.com/xjtumg/pgrouting/issues/1)                  |  DOING
@@ -93,32 +92,99 @@ Previously there is no contraction functionality in the library.
 
  ## Pre Bonding
 
-**Watch videos about C++:**
+  ### Get familiar with C++
+   
+   Watch videos about C++:
 
-- [x]    https://www.youtube.com/watch?v=eidEEmGLQcU
+   - [x] [https://www.youtube.com/watch?v=eidEEmGLQcU](https://www.youtube.com/watch?v=eidEEmGLQcU)
 
-**Initial tasks**
+  ### Improve proposal
 
-- [x]    Install Ubuntu 16.04.2 LTS Desktop
-- [x]    Dependencies Installation
-- [x]    Compiling pgRouting
-- [x]    Create an account on Travis and on AppVeyor
-- [x]    Be familiar with git
-- [x]    Read carefully pgRouting Developer's Documentation
-- [x]    Read carefully https://summerofcode.withgoogle.com/terms/student
-- [x]        Write a proposal
-- [x]        Click “I agree to this Participant Agreement”
-- [x]    Read carefully http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/
-- [x]    Read carefully https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
+   - [x] write and commit sample sql code for demo slides to repo "ExampleCode".
+   - [x] find more applications of connected components algorithms.
+   - [x] reconsider timeline, try to make it better.
+   - [x] complete references.
+   - [x] recheck code.
+   - [x] format text with a standard font size.
+   - [x] remove references, add footnotes.
+   - [x] remove 'link', add link to the text.
+   - [x] enhance timeline to reflect <a target="_blank" href="https://www.google.com/url?q=https://lists.osgeo.org/pipermail/soc/2017-March/003556.html&sa=D&ust=1490333573218000&usg=AFQjCNEpCTJJJwn-3QyIsmkN0yl3YGmJKA"> these </a> needs.
+   - [x] fix a link error in 'Benefits to Community' ('Read more')
+   - [x] fix grammer mistakes.
+   - [x] add ```cost``` and ```reverse_cost``` parameters to those three proposed functions.
+   - [x] add new reference (<a target="_blank" href="http://docs.pgrouting.org/2.4/en/sampledata.html"> pgRouting sample data </a>)
+   - [x] investigate ```pgr_labelGraph```. If it can be replaced with one of those three proposed functions, write about it in proposal.
+   - [x] add a new line to 'Attention' which has descriptions of the proposed sql queries. (use <a target="_blank" href="http://docs.pgrouting.org/2.4/en/pgRouting-concepts.html#inner-queries"> dijkstra like inner queries </a>).
+   - [x] analyze pgRouting Sample Data.
+
+  ### Study git branching model & commands
+
+   links to study:
+
+   - [x] [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
+   - [x] [https://git-scm.com/doc](https://git-scm.com/doc)
 
 
- Task                                                                                         |  Status
- ---------------------------------------------------------------------------------------------|----------
- Get familiar with pgRouting on Github [Issue](https://github.com/xjtumg/pgrouting/issues/2)  |  DONE
- Proposal [Issue](https://github.com/xjtumg/pgrouting/issues/3)                               |  DONE
- Fix Warning [Issue](https://github.com/XJTUmg/pgrouting/issues/4)                            |  DONE
- Study git branching model & commands [Issue](https://github.com/XJTUmg/pgrouting/issues/5)   |  DONE
- Improve Proposal [Issue](https://github.com/XJTUmg/pgrouting/issues/6)                       |  DONE
+  ### Fix warning
+
+   **for loops to range loops(dont forget the &)**
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L116
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L160
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L317
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L506
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L600
+
+   **using _auto_**
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L107
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L114
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L119
+
+   **more**
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L135
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L349
+   - [x] https://github.com/pgRouting/pgrouting/blob/develop/src/trsp/src/GraphDefinition.cpp#L635
+
+   **example of a commit(with a _meaningful message_)**
+   ```
+   git commit -a -m 'fixing a for loop to range loop'
+   ```
+   **meaningful examples**
+   ```
+    for(ruleIndex = 0; ruleIndex < totalRule; ruleIndex++) 
+   	bool flag = true;
+   	int total_edge = vecRules[ruleIndex].precedencelist.size();
+   ```
+   to
+   ```
+    for (const auto &rule : vecRules ) 
+   	bool flag = true;
+   	auto total_edge = rule.precedencelist.size();
+   ```
+
+  ### Get familiar with pgRouting on Github
+   Currently trsp <a target="_blank" href="https://travis-ci.org/pgRouting/pgrouting/jobs/201256181#L799"> compilation</a> has lots of problems:
+
+   - Files that start with **/usr/include/postgresql/9.6/server/** are not pgRouting files so they can not be modified.
+   - Files that start with **home/travis/build/pgRouting/pgrouting/** belong to pgRouting and they can be modified.
+   - [x] Start on develop branch
+   - [x] Choose a compilation warning on a file that belongs to pgRouting
+   - [x] Propose a solution to remove the warning
+   - [x] Submit a pull request to develop.
+ 
+  ### Initial tasks
+   - [x] Install Ubuntu 16.04.2 LTS Desktop
+   - [x] Dependencies Installation
+   - [x] Compiling pgRouting
+   - [x] Create an account on <a target="_blank" href="https://travis-ci.org"> Travis </a> and on <a target="_blank" href="https://ci.appveyor.com"> AppVeyor </a>
+   - [x] Be familiar with git
+   - [x] Read carefully <a target="_blank" href="http://docs.pgrouting.org/doxy/2.4/index.html"> pgRouting Developer's Documentation </a>
+   - [x] Read carefully [https://summerofcode.withgoogle.com/terms/student](https://summerofcode.withgoogle.com/terms/student)
+     - [x] Write a [proposal](https://docs.google.com/document/d/1UAbERsM32ZaAaz1gjGeMVgi_PDB-bl5rFYtooU0V5WI/edit?usp=sharing)
+     - [x] Click “I agree to this Participant Agreement”
+   - [x] Read carefully [http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/)
+   - [x] Read carefully [https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students)
+
+
 
 # References
  
@@ -133,7 +199,3 @@ Previously there is no contraction functionality in the library.
  5. "Tarjan's strongly connected components algorithm - Wikipedia", https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm
 
  6. "Disjoint sets - Wikipedia", https://en.wikipedia.org/wiki/Disjoint_sets
-
-### link
-
-PUT ALL THE VIDEO LINKS HERE
