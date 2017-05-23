@@ -25,6 +25,7 @@
    * [Week 2](#week-2)
    * [Week 1](#week-1)
    * [Community Bonding Period](#community-bonding-period)
+   * [Pre-Community Bonding Period](#pre-community-bonding-period)
 
 
 # Brief Idea of Area Contraction
