@@ -19,6 +19,9 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 3](#week-3)
    * [Week 2](#week-2)
    * [Week 1](#week-1) 
+ * [Bonding Period](#bonding-period)
+ * [Pre-Bonding Period](#pre-bonding-period)
+ * [Meetings](#meetings) 
  * [Important Links](#important-links)
  * [References](#references)
 
@@ -97,6 +100,15 @@ Pull Request | Description | Date | Status
  ## Bonding Period
 
 * _**May 18 - May 24**_
+   - [x] The file `include/pgr_types.h` has `pgr_path_t` structure that needs to be in a separate file.
+   - [x] The structure `pgr_path_t` is not being used anywhere so remove that structure.
+   - [x] Create `pgr_vidhanDijkstra` for practice.
+   - [ ] Pull changes and Fix conflicts.
+   - [ ] Fix Appveyor build that is failing.
+   * Watch Videos for better understanding of C++ and STL.
+     - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
+     - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
+     - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
 
 * _**May 11 - May 17**_
    - [x] Added the project wiki and the github project link on the [OSGeo Wiki Page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Accepted).
@@ -141,9 +153,6 @@ Pull Request | Description | Date | Status
        - [x] https://www.youtube.com/watch?v=eidEEmGLQcU
        - [x] https://www.youtube.com/watch?v=u5senBJUkPc
        - [x] https://www.youtube.com/watch?v=YnWhqhNdYyk
-       - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
-       - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
-       - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
 
  * _**Get familiar with pgRouting**_([Issue #2](https://github.com/vidhan13j07/pgrouting/issues/2))
      
@@ -171,6 +180,7 @@ Pull Request | Description | Date | Status
 1. [Meeting regarding the administration of code and wiki](https://gitter.im/pgRouting/pgrouting/archives/2017/05/04)_**(May 4)**_
 2. [Meeting to perform a guided experiment for understanding good design principles](https://gitter.im/pgRouting/pgrouting/archives/2017/05/12)_**(May 12)**_
 3. [Meeting regarding the organization of files in pgRouting](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)_**(May 13)**_
+4. [Tutorial for creating a new function](https://gitter.im/pgRouting/pgrouting/archives/2017/05/19)_**(May19)**_
 
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
