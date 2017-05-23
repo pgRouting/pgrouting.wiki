@@ -102,7 +102,8 @@ Pull Request | Description | Date | Status
 * _**May 18 - May 24**_
    - [x] The file `include/pgr_types.h` has `pgr_path_t` structure that needs to be in a separate file.
    - [x] The structure `pgr_path_t` is not being used anywhere so remove that structure.
-   - [x] Create `pgr_vidhanDijkstra` for practice.
+   - [x] Create `pgr_vidhanDijkstra` for practice using `mycreate.sh`.
+   - [x] Send in a PR to Vicky's fork.
    - [ ] Pull changes and Fix conflicts.
    - [ ] Fix Appveyor build that is failing.
    * Watch Videos for better understanding of C++ and STL.
