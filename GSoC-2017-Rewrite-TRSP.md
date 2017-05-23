@@ -32,10 +32,10 @@ the turning movement is posted as illegal (no left turns).
 ## State of the project before GSoC
 
 TRSP is implemented in PgRouting but the code has issues which are not fixed as yet. Wrappers are added to the codebase that enhance the functionality of TRSP but fail to fix the issues. The following functionality is added through the use of wrappers:-
-+ pgr_dijkstraTRSP(one to one) (aka pgr_trsp)
-+ pgr_withPointsTRSP(one to one) (aka pgr_trsp)
-+ pgr_dijkstraViaTRSP() (aka pgr_trspViaVertices)
-+ pgr_withPointsViaTRSP() (aka pgr_trspViaEdges)
++ `pgr_dijkstraTRSP(one to one) (aka pgr_trsp)`
++ `pgr_withPointsTRSP(one to one) (aka pgr_trsp)`
++ `pgr_dijkstraViaTRSP() (aka pgr_trspViaVertices)`
++ `pgr_withPointsViaTRSP() (aka pgr_trspViaEdges)`
 
 [Here](https://github.com/pgRouting/pgrouting/wiki/Notes-on-pgr_trsp--(2.3.2-release))​ is the link to a wiki page that describes the issues associated with the current implementation of the pgr_trsp code in PgRouting.
 
@@ -94,6 +94,39 @@ Pull Request | Description | Date | Status
 
  ### Week 1
 
+ ## Bonding Period
+
+* _**May 18 - May 24**_
+
+* _**May 11 - May 17**_
+   - [x] Added the project wiki and the github project link on the [OSGeo Wiki Page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Accepted).
+   - [x] Compiled pgRouting. [Here](https://pastebin.com/qXK8StN1) is the full compilation log.
+   - [x] Perform experiment to analyze the difference in time for compilation of the pgRouting Library after adding a blank line in `pgr_contracted_blob` in `pgr_types.h` file.
+
+    **Here is the result that i got:-**
+   ```python
+    206.20s user 13.22s system 70% cpu 5:11.07 total
+    210.77s user 15.15s system 70% cpu 5:18.35 total # After addition of blank line.
+   ```
+   * Learn the basics of linting. Lint the following files based on the C/C++ standards by Google:-
+     - [x] `src/trsp/src/trsp.c`
+     - [x] `src/trsp/src/GraphDefinition.cpp`
+     - [x] `src/trsp/src/trsp_core.cpp`
+     - [x] `src/trsp/src/trsp.h`
+     - [x] `src/trsp/src/utils.h`
+
+
+ * _**May 4 - May 10**_
+   - [x] Accept invitation to be part of the pgRouting organization on the github.
+   * Set Up a wiki page with the following details:-
+     - [x] A brief introduction about your project.
+     - [x] Plan for the week.
+     - [x] A detailed list of tasks you need to accomplish during the week
+     - [x] Links to your weekly reports
+   - [x] Create Milestones.
+   - [x] Add current issues to the Bonding Period Milestone.
+   - [x] Introduced myself and my GSoc project to the OSGeo Community.
+
  ## Pre Bonding Period
 
  * _**Study git branching model & commands**_([Issue #4](https://github.com/vidhan13j07/pgrouting/issues/4))
@@ -134,13 +167,18 @@ Pull Request | Description | Date | Status
      - [x] Read [https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students] (https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students)
      - [x] Write [Proposal](https://docs.google.com/document/d/1pU6J6nzo33hFUU6w3zT2bJ5DuHC1x6tNeURw0RiejrE/edit?usp=sharing)
 
+# Meetings
+1. [Meeting regarding the administration of code and wiki](https://gitter.im/pgRouting/pgrouting/archives/2017/05/04)_**(May 4)**_
+2. [Meeting to perform a guided experiment for understanding good design principles](https://gitter.im/pgRouting/pgrouting/archives/2017/05/12)_**(May 12)**_
+3. [Meeting regarding the organization of files in pgRouting](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)_**(May 13)**_
+
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
 2. [https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html](https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html)
 3. [https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf](https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf)
 4. [Git Tutorials](https://github.com/vidhan13j07/pgrouting/issues/4)
 5. [C++ Tutorials](https://github.com/vidhan13j07/pgrouting/issues/1)
-6. [Imp. PgRouting Tutorial](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)
+6. [C++ coding style standard](https://google.github.io/styleguide/cppguide.html)
 
 # References
 1. "Shortest path problem - Wikipedia." https://en.wikipedia.org/wiki/Shortest_path_problem.
