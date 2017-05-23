@@ -61,7 +61,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 + [Github Project](https://github.com/pgRouting/pgrouting/projects/1)
 
-+ [Pull Requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Avidhan13j07%20
++ [Pull Requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Avidhan13j07%20)
 
 ## Reports
 
