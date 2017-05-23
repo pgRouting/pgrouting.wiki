@@ -96,8 +96,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
    - [x] The structure `pgr_path_t` is not being used anywhere so remove that structure.
    - [x] Create `pgr_vidhanDijkstra` for practice using `mycreate.sh`.
    - [x] Send in a PR to Vicky's fork.
-   - [ ] Pull changes and Fix conflicts.
-   - [ ] Fix Appveyor build that is failing.
+   - [x] Pull changes and Fix conflicts.
+   - [x] Fix Appveyor build that is failing.
    * Watch Videos for better understanding of C++ and STL.
      - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
      - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
