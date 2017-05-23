@@ -94,6 +94,46 @@ Pull Request | Description | Date | Status
 
  ### Week 1
 
+ ## Pre Bonding Period
+
+ * _**Study git branching model & commands**_([Issue #4](https://github.com/vidhan13j07/pgrouting/issues/4))
+
+     - Study:-
+       - [x] Go through [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
+       - [x] Go through [https://git-scm.com/doc](https://git-scm.com/doc)
+
+ * _**Get Familiar with C++ and STL**_([Issue #1](https://github.com/vidhan13j07/pgrouting/issues/1))
+    
+     - Watch Videos related to C++:-
+       - [x] https://www.youtube.com/watch?v=eidEEmGLQcU
+       - [x] https://www.youtube.com/watch?v=u5senBJUkPc
+       - [x] https://www.youtube.com/watch?v=YnWhqhNdYyk
+       - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
+       - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
+       - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
+
+ * _**Get familiar with pgRouting**_([Issue #2](https://github.com/vidhan13j07/pgrouting/issues/2))
+     
+   - Currently TRSP [compilation](https://travis-ci.org/pgRouting/pgrouting/jobs/201256181#L799) has lots of problems:-
+     - Files that start with **/usr/include/postgresql/9.6/server/** are not pgRouting files so they can not be modified.
+     - Files that start with **home/travis/build/pgRouting/pgrouting/** belong to pgRouting and they can be modified.
+       - [x] Start on develop branch          
+       - [x] Choose a compilation warning on a file that belongs to pgRouting          
+       - [x] Propose a solution to remove the warning          
+       - [x] Submit a pull request to develop.
+
+ * _**Initial Tasks**_([Issue #3](https://github.com/vidhan13j07/pgrouting/issues/3))
+     - [x] Fork pgRouting
+     - [x] Install Dependencies
+     - [x] Build and Compile pgRouting
+     - [x] Create an account on [Travis](https://travis-ci.org/)
+     - [x] Create an account on [AppVeyor](https://ci.appveyor.com/projects)
+     - [x] Read [pgRouting's Developer Documentation](http://docs.pgrouting.org/doxy/2.4/index.html)
+     - [x] Read [https://summerofcode.withgoogle.com/terms/student](https://summerofcode.withgoogle.com/terms/student)
+     - [x] Read [http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/ (http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/)
+     - [x] Read [https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students] (https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students)
+     - [x] Write [Proposal](https://docs.google.com/document/d/1pU6J6nzo33hFUU6w3zT2bJ5DuHC1x6tNeURw0RiejrE/edit?usp=sharing)
+
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
 2. [https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html](https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html)
