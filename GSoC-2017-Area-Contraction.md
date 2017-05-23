@@ -103,22 +103,45 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  ## Week 1
 
  ## Community Bonding Period
+   - **Week D (25-31 May)**
 
+   - **Week C (18-24 May)**
+     - Updated my [Wiki](https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Area-Contraction)
+     - Special Task
+       - [Issue #11](https://github.com/daas-ankur-shukla/pgrouting/issues/11)
+         - Change pgr_contracted_blob to Contracted_rt
+       - Solved by adding [commit](https://github.com/pgRouting/pgrouting/pull/793/commits/431c326d0ff6ab3e991285e7fb9bca3c163117b7) to [PR #783](https://github.com/pgRouting/pgrouting/pull/793)
+     - Create a new fuction
+       - [Issue #10](https://github.com/daas-ankur-shukla/pgrouting/issues/10)
+         - Create the include/c_types/pgr_contracted_blob.h using `create.sh`
+         - Copy pgr_contracted_blob structure from pgr_types.h to the new file
+         - Code passed locally
+         - Lint the header
+         - sh tools/scripts/code_checker.sh h
+         - Make PR
+       - Solved in [PR #783](https://github.com/pgRouting/pgrouting/pull/793)
    - **Week B (11-17 May)**
-     - Learn about pgRouting organization
-       - 
+     - Practice Code Linting
+       - [Issue #8](https://github.com/daas-ankur-shukla/pgrouting/issues/8) derived from [instructions](https://github.com/cvvergara/pgrouting/issues/132)
+         - Lint `src/trsp/src/trsp_driver.h`
+         - Create PR
+       - Solved in [PR #789](https://github.com/pgRouting/pgrouting/pull/789)
+     - Update [OSGeo GSoC](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Accepted)
+       - [x] Create OSGeo Login
+       - [x] Update Wiki and Github Repo details on OSGeo GSoC page
+     - Learn about current organization pgRouting
      - An Experiment
-       - [ ] Update fork
-       - [ ] Compile locally
-       - [ ] Time local compilation
+       - [x] Update fork
+       - [x] Compile locally
+       - [x] Time local compilation
    - **Week A (4-10 May)**
-     - [ ] Add issues to milestones
-     - [ ] Create Milestones on my fork 
+     - [x] Add issues to milestones
+     - [x] Create Milestones on my fork 
        - [My Milestones](https://github.com/daas-ankur-shukla/pgrouting/milestones) 
-     - [ ] Get added to pgRouting
-     - [ ] Get acquainted with other GSoc wikis
-     - [ ] Set up Wiki at main repo
-     - [ ] Proposal Accepted
+     - [x] Get added to pgRouting
+     - [x] Get acquainted with other GSoc wikis
+     - [x] Set up Wiki at main repo
+     - [x] Proposal Accepted
 
  ## Pre-Community Bonding Period
   
@@ -132,7 +155,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
      - [x] Finalize proposal
    - Rectify Warning Messages for Travis Tests
      - [x] [Issue #4](https://github.com/daas-ankur-shukla/pgrouting/issues/4)
-       - Solved in [PR #743](https://github.com/pgRouting/pgrouting/pull/743)
+     - Solved in [PR #743](https://github.com/pgRouting/pgrouting/pull/743)
    - Develop familiarity with git branching model and commands
      - [x] [Issue #6](https://github.com/daas-ankur-shukla/pgrouting/issues/6)
        - http://nvie.com/posts/a-successful-git-branching-model/
