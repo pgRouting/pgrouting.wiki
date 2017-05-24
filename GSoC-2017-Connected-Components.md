@@ -46,7 +46,7 @@ Previously there is no functionality which analyzes connected components in the 
 
 # Proposal
 
-[Project proposal](xjtumg.me/2017/04/Final-GSoC-Proposal-Submitted/)
+[Project proposal](https://drive.google.com/open?id=1UAbERsM32ZaAaz1gjGeMVgi_PDB-bl5rFYtooU0V5WI)
 
 # Slides
 
