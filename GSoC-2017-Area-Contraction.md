@@ -68,12 +68,12 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  - **Name**   : Ankur Shukla
  - **Country**: India
  - **Schools & Degrees** : 
-   - **Bachelors** : *Electrical Engineering*
-     - **School**    : [Kamla Nehru Institute of Technology, Sultanpur](http://knit.ac.in/)
-     - **Department**: Department of Electrical Engineering
    - **Masters**   : *Geoinformatics and Natural Resources Engineering*
      - **School**    : [Indian Institute of Technology, Bombay](http://iitb.ac.in/)
      - **Department**: [Centre of Studies in Resources Engineering](http://www.csre.iitb.ac.in/)
+   - **Bachelors** : *Electrical Engineering*
+     - **School**    : [Kamla Nehru Institute of Technology, Sultanpur](http://knit.ac.in/)
+     - **Department**: Department of Electrical Engineering
  - **Contacts** : 
    - **Email**     : work.ankurshukla@gmail.com
    - **Linkedin**  : [Profile](https://www.linkedin.com/in/ankur-shukla-8b73b266/)
