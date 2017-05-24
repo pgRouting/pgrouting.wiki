@@ -34,7 +34,7 @@ Area contraction refers to contracting the graph of an area (defined by a set of
 
 # State of Project Before GSoC 2017
 
-Before GSoc 2017, Mr. Sankepally Rohith Reddy added a contraction framework to pgRouting along with dead contraction and linear contraction algorithms. The framework supports addition of new contraction algorithms to pgRouting. This work was undertaken as GSoC 2016 work for pgRouting. Details of his work can be found in his [wiki](https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Contraction#report-13).
+Before GSoc 2017, Mr. Sankepally Rohith Reddy added a contraction framework to pgRouting along with dead contraction and linear contraction algorithms. The framework supports addition of new contraction algorithms to pgRouting. This work was undertaken as GSoC 2016 work for pgRouting. Details of his work can be found in his [wiki](https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Contraction).
 
 # Additions Proposed in GSoc 2017
 
@@ -145,8 +145,8 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
      - [x] Add issues to milestones
      - [x] Create Milestones on my fork 
        - [My Milestones](https://github.com/daas-ankur-shukla/pgrouting/milestones) 
-     - [x] Get added to pgRouting
-     - [x] Get acquainted with other GSoc wikis
+     - [x] Get added to [pgRouting](https://github.com/pgRouting) on Github
+     - [x] Get acquainted with other GSoC wikis
      - [x] Set up Wiki at main repo
      - [x] Proposal Accepted
 
