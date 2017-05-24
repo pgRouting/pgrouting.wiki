@@ -1,8 +1,9 @@
 # Table of Contents
- * [Brief Description](#brief-description)
- * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Proposal](#proposal)
- * [Slides](#slides)
+     * [Brief Description](#brief-description)
+     * [State of the project before GSoC](#state-of-the-project-before-gsoc)
+     * [Proposal pdf](#proposal-pdf)
+     * [Slides](#slides)
  * [Branch](#branch)
  * [Reports](#reports)
      * [Week 12](#week-12)
@@ -30,7 +31,9 @@
          * [Initial tasks](#initial-tasks)
  * [References](#references)
 
-# Brief Description
+# Proposal
+
+## Brief Description
 
 Connected components algorithms are used to analyze graph and solve problems (like 2-satisfiability problem). There are three parts of connected components algorithms in the Boost Graph Library (BGL), 
 
@@ -40,15 +43,15 @@ Connected components algorithms are used to analyze graph and solve problems (li
 
 This project aims to add those functionalities to pgRouting.
 
-# State of the project before GSoC
+## State of the project before GSoC
 
 Previously there is no functionality which analyzes connected components in the library.
 
-# Proposal
+## Proposal pdf
 
 [Project proposal](https://drive.google.com/open?id=1UAbERsM32ZaAaz1gjGeMVgi_PDB-bl5rFYtooU0V5WI)
 
-# Slides
+## Slides
 
  - [Connected components](https://docs.google.com/presentation/d/1MVKQR8DkmqhwaP57WSFStvU_kGuYzVUUcJPrhPjNRqg/present#slide=id.g1ee22e81a9_0_58)
  - [Strongly connected components](https://docs.google.com/presentation/d/1lbhAmmRm-a3IAZ3VahQOsA6SaH29ddOnFsoNTOHkGcE/present#slide=id.p)
