@@ -26,7 +26,7 @@
    * [Week 1](#week-1)
    * [Community Bonding Period](#community-bonding-period)
    * [Pre-Community Bonding Period](#pre-community-bonding-period)
-   * [Acquaintance with pgRouting and the Community](#acquaintance-with-pgRouting-and-the-community)
+   * [Acquaintance with pgRouting and the Community](#acquaintance-with-pgrouting-and-the-community)
 
 
 # Brief Idea of Area Contraction
