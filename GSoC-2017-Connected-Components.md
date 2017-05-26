@@ -24,7 +24,7 @@
          * [Set up my wiki page](#set-up-my-wiki-page)
          * [GSoC practice linting](#gsoc-practice-linting)
      * [Pre Bonding](#pre-bonding)
-         * [Get familiar with C++](#get-familiar-with-c)
+         * [Get familiar with C++](#get-familiar-with-c-1)
          * [Improve proposal](#improve-proposal)
          * [Study git branching model & commands](#study-git-branching-model--commands)
          * [Fix warning](#fix-warning)
