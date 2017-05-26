@@ -180,7 +180,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 2. [Meeting to perform a guided experiment for understanding good design principles](https://gitter.im/pgRouting/pgrouting/archives/2017/05/12)_**(May 12)**_
 3. [Meeting regarding the organization of files in pgRouting](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)_**(May 13)**_
 4. [Tutorial for creating a new function](https://gitter.im/pgRouting/pgrouting/archives/2017/05/19)_**(May 19)**_
-5. [Meeting regarding designing of Potgresql signature](https://gitter.im/pgRouting/pgrouting/archives/2017/05/26)_**(May 26)**_
+5. [Meeting regarding keeping branch up to date](https://gitter.im/pgRouting/pgrouting/archives/2017/05/26)_**(May 26)**_
 
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
