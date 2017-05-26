@@ -92,6 +92,10 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
  ## Bonding Period
 * _**May 25 - May 30**_
    - [x] Read tutorial on removing outdated branch in git.
+   - [x] Fix appveyor for branch `gsoc/rewritetrsp`([Issue #7](https://github.com/vidhan13j07/pgrouting/issues/7))
+   - [x] Complete exercise to learn how to read/fix code.
+   - [x] Update branch `gsoc/rewritetrsp` with `develop`.
+   - [x] Make `gsoc/rewritetrsp` as the default branch.
    * Watch Videos for better understanding of C++ and STL.
       - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
       - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
