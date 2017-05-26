@@ -19,6 +19,7 @@
      * [Week 2](#week-2)
      * [Week 1](#week-1)
      * [Bonding](#bonding)
+         * [Fix the installation of PostGIS on AppVoyer](#fix-the-installation-of-postgis-on-appvoyer)
          * [Get familiar with C++](#get-familiar-with-c)
          * [Practice teamwork](#practice-teamwork)
          * [Set up my wiki page](#set-up-my-wiki-page)
@@ -89,6 +90,12 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 1
 
  ## Bonding
+
+  ### Fix the installation of PostGIS on AppVoyer
+
+   - [x] AppVeyor: changed ```PG_VERSION``` to ```2.3.2``` in the build because ```2.3.1``` is no longer availabe.
+Here is the contents of the site where it gets the binaires http://winnie.postgis.net/download/windows/pg94/buildbot/
+   - [x] updated to latest changes on develop
 
   ### Get familiar with C++
    
