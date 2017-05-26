@@ -90,6 +90,12 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
  ### Week 1
 
  ## Bonding Period
+* _**May 25 - May 30**_
+   - [ ] Read tutorial on removing outdated branch in git.
+   * Watch Videos for better understanding of C++ and STL.
+      - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
+      - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
+      - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
 
 * _**May 18 - May 24**_
    - [x] The file `include/pgr_types.h` has `pgr_path_t` structure that needs to be in a separate file.
@@ -98,10 +104,6 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
    - [x] Send in a PR to Vicky's fork.
    - [x] Pull changes and Fix conflicts.
    - [x] Fix Appveyor build that is failing.
-   * Watch Videos for better understanding of C++ and STL.
-     - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
-     - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
-     - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
 
 * _**May 11 - May 17**_
    - [x] Added the project wiki and the github project link on the [OSGeo Wiki Page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Accepted).
@@ -173,7 +175,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 1. [Meeting regarding the administration of code and wiki](https://gitter.im/pgRouting/pgrouting/archives/2017/05/04)_**(May 4)**_
 2. [Meeting to perform a guided experiment for understanding good design principles](https://gitter.im/pgRouting/pgrouting/archives/2017/05/12)_**(May 12)**_
 3. [Meeting regarding the organization of files in pgRouting](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)_**(May 13)**_
-4. [Tutorial for creating a new function](https://gitter.im/pgRouting/pgrouting/archives/2017/05/19)_**(May19)**_
+4. [Tutorial for creating a new function](https://gitter.im/pgRouting/pgrouting/archives/2017/05/19)_**(May 19)**_
+5. [Meeting regarding designing of Potgresql signature](https://gitter.im/pgRouting/pgrouting/archives/2017/05/26)_**(May 26)**_
 
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
@@ -182,6 +185,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 4. [Git Tutorials](https://github.com/vidhan13j07/pgrouting/issues/4)
 5. [C++ Tutorials](https://github.com/vidhan13j07/pgrouting/issues/1)
 6. [C++ coding style standard](https://google.github.io/styleguide/cppguide.html)
+7. [Git cleanup outdated branch tutorial](http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/)
 
 # References
 1. "Shortest path problem - Wikipedia." https://en.wikipedia.org/wiki/Shortest_path_problem.
