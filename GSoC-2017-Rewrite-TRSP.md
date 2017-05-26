@@ -91,7 +91,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
  ## Bonding Period
 * _**May 25 - May 30**_
-   - [ ] Read tutorial on removing outdated branch in git.
+   - [x] Read tutorial on removing outdated branch in git.
    * Watch Videos for better understanding of C++ and STL.
       - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
       - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
