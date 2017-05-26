@@ -19,6 +19,7 @@
      * [Week 2](#week-2)
      * [Week 1](#week-1)
      * [Bonding](#bonding)
+         * [Get familiar with C++](#get-familiar-with-c++)
          * [Practice teamwork](#practice-teamwork)
          * [Set up my wiki page](#set-up-my-wiki-page)
          * [GSoC practice linting](#gsoc-practice-linting)
@@ -88,6 +89,14 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 1
 
  ## Bonding
+
+  ### Get familiar with C++
+   
+   Watch videos about C++:
+
+   - [x] [https://www.youtube.com/watch?v=1OEu9C51K2A](https://www.youtube.com/watch?v=1OEu9C51K2A)
+   - [x] [https://www.youtube.com/watch?v=YnWhqhNdYyk](https://www.youtube.com/watch?v=YnWhqhNdYyk)
+   - [x] [https://www.youtube.com/watch?v=u5senBJUkPc](https://www.youtube.com/watch?v=u5senBJUkPc)
 
   ### Practice teamwork
    
