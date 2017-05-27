@@ -115,7 +115,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  ## Community Bonding Period
    - **Week D (25-31 May)**
      - Fix PostGIS installation on Appveyor for gsoc/areaContraction branch
-       - Issue [#14](https://github.com/daas-ankur-shukla/pgrouting/issues/14)
+       - [Issue #14](https://github.com/daas-ankur-shukla/pgrouting/issues/14)
          - [x] Appveyor: Changed PG_VERSION to 2.3.2 in the build because 2.3.1 is no longer available
          - [x] Updated to latest changes on develop
        - Solved in [PR #803](https://github.com/pgRouting/pgrouting/pull/803)
