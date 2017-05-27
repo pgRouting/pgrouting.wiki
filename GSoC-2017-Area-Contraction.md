@@ -116,22 +116,22 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
    - **Week D (25-31 May)**
      - Fix PostGIS installation on Appveyor for gsoc/areaContraction branch
        - Issue [#14](https://github.com/daas-ankur-shukla/pgrouting/issues/14)
-         - [ ] Appveyor: Changed PG_VERSION to 2.3.2 in the build because 2.3.1 is no longer available
-         - [ ] Updated to latest changes on develop
+         - [x] Appveyor: Changed PG_VERSION to 2.3.2 in the build because 2.3.1 is no longer available
+         - [x] Updated to latest changes on develop
        - Solved in [PR #803](https://github.com/pgRouting/pgrouting/pull/803)
      - Publish GSoC branches and make gsoc/areaContraction as default
-       - [ ] Publish a the GSoC branches on my fork
-       - [ ] Make gsoc/areaContraction my default branch 
+       - [x] Publish a the GSoC branches on my fork
+       - [x] Make gsoc/areaContraction my default branch 
      - Deleting Stale Branches from Clone and Fork
-       - [ ] fix/forloops
-       - [ ] gsocprac2
-       - [ ] practice/mydijkstra
-       - [ ] fixes
+       - [x] fix/forloops
+       - [x] gsocprac2
+       - [x] practice/mydijkstra
+       - [x] fixes
      - Keeping Upto Date with the Latest Changes
        - Issue [#13](https://github.com/daas-ankur-shukla/pgrouting/issues/13)
-         - [ ] git fetch upstream
-         - [ ] git checkout branch
-         - [ ] git merge upstream/branch
+         - [x] git fetch upstream
+         - [x] git checkout branch
+         - [x] git merge upstream/branch
    - **Week C (18-24 May)**
      - Updated my [Wiki](https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Area-Contraction)
      - Special Task
