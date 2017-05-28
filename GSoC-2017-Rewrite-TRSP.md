@@ -97,9 +97,9 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
    - [x] Update branch `gsoc/rewritetrsp` with `develop`.
    - [x] Make `gsoc/rewritetrsp` as the default branch.
    * Watch Videos for better understanding of C++ and STL.
-      - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
-      - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
-      - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
+      - [x] https://www.youtube.com/watch?v=1OEu9C51K2A
+      - [x] https://www.youtube.com/watch?v=xnqTKD8uD64
+      - [x] https://www.youtube.com/watch?v=86xWVb4XIyE
 
 * _**May 18 - May 24**_
    - [x] The file `include/pgr_types.h` has `pgr_path_t` structure that needs to be in a separate file.
