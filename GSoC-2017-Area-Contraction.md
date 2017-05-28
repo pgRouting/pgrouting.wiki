@@ -128,6 +128,8 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
        - [x] gsocprac2
        - [x] practice/mydijkstra
        - [x] fixes
+       - [Issue #12](https://github.com/daas-ankur-shukla/pgrouting/issues/12)
+         - [x] Read http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
      - Keeping Upto Date with the Latest Changes
        - [Issue #13](https://github.com/daas-ankur-shukla/pgrouting/issues/13)
          - git fetch upstream
