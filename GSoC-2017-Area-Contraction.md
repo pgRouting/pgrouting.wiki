@@ -128,7 +128,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
        - [x] practice/mydijkstra
        - [x] fixes
      - Keeping Upto Date with the Latest Changes
-       - Issue [#13](https://github.com/daas-ankur-shukla/pgrouting/issues/13)
+       - [Issue #13](https://github.com/daas-ankur-shukla/pgrouting/issues/13)
          - git fetch upstream
          - git checkout branch
          - git merge upstream/branch
