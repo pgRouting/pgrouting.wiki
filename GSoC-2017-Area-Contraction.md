@@ -181,26 +181,26 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
      - [x] Integrate demo in proposal
      - [x] Finalize proposal
    - Rectify Warning Messages for Travis Tests
-     - [x] [Issue #4](https://github.com/daas-ankur-shukla/pgrouting/issues/4)
+     - [Issue #4](https://github.com/daas-ankur-shukla/pgrouting/issues/4)
      - Solved in [PR #743](https://github.com/pgRouting/pgrouting/pull/743)
    - Develop familiarity with git branching model and commands
-     - [x] [Issue #6](https://github.com/daas-ankur-shukla/pgrouting/issues/6)
+     - [Issue #6](https://github.com/daas-ankur-shukla/pgrouting/issues/6)
        - http://nvie.com/posts/a-successful-git-branching-model/
        - https://git-scm.com/doc
    - Develop familiarity with instructions for students and start with project proposal
-     - [x] [Issue #3](https://github.com/daas-ankur-shukla/pgrouting/issues/3)
+     - [Issue #3](https://github.com/daas-ankur-shukla/pgrouting/issues/3)
        - Read GSoc Student Manual
        - Read FLOSS Manual for students
        - Read OSGeo Manual for students
        - Post proposal link
    - Get Familiar with C++
-     - [x] [Issue #2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
+     - [Issue #2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
        - Watch C++ and STL Videos
          - [x] https://www.youtube.com/watch?v=Vc1RyqWFbiA&list=PL5jc9xFGsL8G3y3ywuFSvOuNm3GjBwdkb&index=1
          - [x] https://www.youtube.com/watch?v=ltBdTiRgSaw&list=PL5jc9xFGsL8G3y3ywuFSvOuNm3GjBwdkb&index=2
          - [x] https://www.youtube.com/watch?v=gxZJ5JNuWMY&list=PL5jc9xFGsL8G3y3ywuFSvOuNm3GjBwdkb&index=3
    - Get familiar with pgRouting
-     - [x] [Issue #1](https://github.com/daas-ankur-shukla/pgrouting/issues/1)
+     - [Issue #1](https://github.com/daas-ankur-shukla/pgrouting/issues/1)
        - Start on develop branch
        - Choose a compilation warning on a file that belongs to pgRouting
        - Propose a solution to remove the warning
