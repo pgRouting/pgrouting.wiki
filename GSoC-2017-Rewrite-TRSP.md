@@ -20,6 +20,15 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 1](#week-1) 
  * [Bonding Period](#bonding-period)
  * [Pre-Bonding Period](#pre-bonding-period)
+ * [Timeline](#timeline)
+   * [Community Bonding Period](#community-bonding-periodmay-5---may-30)
+   * [Official Coding Period](#official-coding-periodmay-30---august-21)
+     * [Official Coding Period Phase1](#official-coding-period-phase-1may-30---june-26)
+     * [First Evaluation Period](#first-evaluation-periodjune-26---june-30)
+     * [Official Coding Period Phase2](#official-coding-period-phase-2june-27---july-24)
+     * [Second Evaluation Period](#second-evaluation-periodjuly-24---july-28)
+     * [Official Coding Period Phase3](#official-coding-period-phase-3july-25---august-21)
+     * [Final Evaluation Period](#final-evaluation-periodaugust-21---august-29)
  * [Meetings](#meetings) 
  * [Important Links](#important-links)
  * [References](#references)
@@ -54,6 +63,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 + **Email**: vidhanj1307@gmail.com
 
 ## Project
+
++ [Project in GSoC Website](https://summerofcode.withgoogle.com/projects/#6450726403309568)
 
 + [Project Proposal](https://github.com/vidhan13j07/GSOC17-Proposal/blob/master/proposal.pdf)
 
@@ -90,12 +101,13 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
  ### Week 1
 
  ## Bonding Period
-* _**May 25 - May 30**_
+* _**May 25 - May 29**_
    - [x] Read tutorial on removing outdated branch in git.
    - [x] Fix appveyor for branch `gsoc/rewritetrsp`([Issue #7](https://github.com/vidhan13j07/pgrouting/issues/7))
    - [x] Complete exercise to learn how to read/fix code.
    - [x] Update branch `gsoc/rewritetrsp` with `develop`.
    - [x] Make `gsoc/rewritetrsp` as the default branch.
+   - [x] Understand and play with the template generation code(`tools/template/create.sh`).
    * Watch Videos for better understanding of C++ and STL.
       - [x] https://www.youtube.com/watch?v=1OEu9C51K2A
       - [x] https://www.youtube.com/watch?v=xnqTKD8uD64
@@ -174,6 +186,84 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
      - [x] Read [http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/ (http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/)
      - [x] Read [https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students] (https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students)
      - [x] Write [Proposal](https://docs.google.com/document/d/1pU6J6nzo33hFUU6w3zT2bJ5DuHC1x6tNeURw0RiejrE/edit?usp=sharing)
+
+# Timeline
+  ## Community Bonding Period(May 5 - May 29)
+   + Create a wiki page for TODO tasks and weekly reports.
+   + Look into the currently implemented code of TRSP.
+   + Discuss the design and functionality of pgr_trsp with the mentors.
+   + Get familiar with the PgRouting architecture.
+   + Go through pgTap for creating unit tests for PostgreSQL.
+   + Watch C++ videos for better understanding of C++ and STL.
+   + Investigate the handling of costs while conversion of original graph to Line graph.
+   + Discuss the design of restriction table with the mentors.
+
+  ## Official Coding Period(May 30 - August 21)
+   ### Official Coding Period Phase 1(May 30 - June 26)
+***
+   * _**Week 1(May 30 - June 5)**_
+     + Implement the basic code required for connecting the pgr_dijkstraTRSP function to the postgreSQL.
+ 
+   * _**Week 2(June 6 - June 12)**_
+     + Implement the C code that reads and executes the queries from PostgreSQL.
+ 
+   * _**Week 3(June 13 - June 19)**_
+     + Design and implement the function that transforms a given graph into its corresponding Line graph.
+ 
+   * _**Week 4(June 20 - June 26)**_
+     + Create unit tests to test the transformed Line graph.
+     + Implement a testing function that tests the graph transformation.
+     + Fix bugs found in the implementation of the above function.
+     + Work on the submissions required as part of the first evaluation.
+*** 
+   ### First evaluation period(June 26 - June 30)
+   * Mentors evaluate me and I evaluate the mentors of Coding Period Phase 1.
+   * Deliver a working implementation of the transformation function into the Line Graph.
+*** 
+   ### Official Coding Period Phase 2(June 27 - July 24)
+***
+   * _**Week 5-6(June 27 - July 10)**_
+     + Work on the feedback as provided after the first evaluation.
+     + Implement the dijkstra algorithm on the transformed Line Graph where some possibilities can be:-
+       - Using the simplified version of pgRouting dijkstra directly.
+       - Using boost library’s dijkstra directly.
+       - Add additional functionality to the pgRouting simplified dijkstra. 
+ 
+   * _**Week 7-8(July 11 - July 24)**_
+     + Implement unit tests to verify the result of the dijkstra algorithm on the transformed Line Graph.
+     + Fix bugs found in the implementation of the dijkstra algorithm on the transformed Line graph.
+     + Work on the submissions required as part of the second evaluation.
+*** 
+   ### Second evaluation period(July 24 - July 28)
+   * Mentors evaluate me and I evaluate the mentors of coding period phase 2.
+   * Deliver a working implementation of the dijkstra on the Line graph.
+***
+   ### Official Coding Period Phase 3(July 25 - August 21)
+***
+   * _**Week 9(July 25 - July 31)**_
+     + Work on the feedback as provided after the second evaluation.
+     + Implement the functionality that extracts the relevant result after applying dijkstra on the transformed Line graph.
+ 
+   * _**Week 10(August 1 - August 7)**_
+     + Create tests and rigorously test the above functions and fix bugs if found any.
+ 
+   * _**Week 11(August 8 - August 14)**_
+     + Create developer and user documentations.
+     + Create documentation tests.
+ 
+   * _**Week 12(August 15 - August 21)**_
+     + Work on the final submission report.
+     + Prepare for the final delivery.
+*** 
+   ### Final evaluation period(August 21 - August 29)
+   * Wrap up the project and submit final evaluation of my mentors of Coding Period Phase 3.
+   * Deliver a working implementation of pgr_dijkstraTRSP.
+***
+ 
+**And if time permits, implement:-**
+* `pgr_dijkstraTRSP(one to many)`
+* `pgr_dijkstraTRSP(many to one)`
+* `pgr_dijkstraTRSP(many to many)`
 
 # Meetings
 1. [Meeting regarding the administration of code and wiki](https://gitter.im/pgRouting/pgrouting/archives/2017/05/04)_**(May 4)**_
