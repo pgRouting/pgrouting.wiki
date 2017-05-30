@@ -98,7 +98,20 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
  ### Week 2
 
- ### Week 1
+ ### Week 1(May 30 - June 5)
+   1. What did I do this week?
+       - [x] Create database sample data.
+       - [x] Generated initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code.
+       - [x] Fix documentation tests.
+       - [x] Create pgpass file.
+       - [ ] Fix pgtap tests.
+
+   2. What did I complete this week?
+
+   3. What am I going to achieve for next week?
+
+   4. Is there any blocking issue?
+
 
  ## Bonding Period
 * _**May 25 - May 29**_
