@@ -115,6 +115,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
  ## Community Bonding Period
    - **Week D (25-31 May)**
+     - 
      - Fix PostGIS installation on Appveyor for gsoc/areaContraction branch
        - [Issue #14](https://github.com/daas-ankur-shukla/pgrouting/issues/14)
          - Appveyor: Changed PG_VERSION to 2.3.2 in the build because 2.3.1 is no longer available
@@ -130,18 +131,28 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
        - [x] fixes
        - [Issue #12](https://github.com/daas-ankur-shukla/pgrouting/issues/12)
          - [x] Read http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
-     - Keeping Upto Date with the Latest Changes
+     - Keeping Up to Date with the Latest Changes
        - [Issue #13](https://github.com/daas-ankur-shukla/pgrouting/issues/13)
          - git fetch upstream
          - git checkout branch
          - git merge upstream/branch
    - **Week C (18-24 May)**
      - Updated my [Wiki](https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Area-Contraction)
+     - Create a new function pgr_ankurDijkstra as team work practice task
+       - [Issue #18](https://github.com/daas-ankur-shukla/pgrouting/issues/18)
+         - Make a copy of create.sh as mycreate.sh
+         - Execute mycreate.sh to create function directories - src/ankurDijkstra
+         - Change template code to match new function code
+         - Add pgr_ankurDijkstra to CmakeLists.txt
+         - Fix pgTap tests
+         - Fix Appveyor build fail
+         - Make a pull request to cvvergara' [fork](https://github.com/cvvergara/pgrouting)
+       - Solved in [PR #138](https://github.com/cvvergara/pgrouting/pull/138)
      - Special Task
        - [Issue #11](https://github.com/daas-ankur-shukla/pgrouting/issues/11)
          - Change pgr_contracted_blob to Contracted_rt
        - Solved by adding [commit](https://github.com/pgRouting/pgrouting/pull/793/commits/431c326d0ff6ab3e991285e7fb9bca3c163117b7) to [PR #783](https://github.com/pgRouting/pgrouting/pull/793)
-     - Create a new fuction
+     - Create a new structure
        - [Issue #10](https://github.com/daas-ankur-shukla/pgrouting/issues/10)
          - Create the include/c_types/pgr_contracted_blob.h using `create.sh`
          - Copy pgr_contracted_blob structure from pgr_types.h to the new file
