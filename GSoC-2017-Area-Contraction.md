@@ -84,6 +84,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
 The following issues contain the gist of my meetings with my mentors and fellow GSoC students. The meetings have been in the form of [gitter chats](https://gitter.im/pgRouting/pgrouting/archives/all) as well as chats on google hangouts. These meetings have served as concepts building sessions, doubt clearing sessions and most importantly bonding sessions for the community:
 
+- [June 2](https://github.com/daas-ankur-shukla/pgrouting/issues/23) - New Documentation Structure Discussion
 - [June 1](https://github.com/daas-ankur-shukla/pgrouting/issues/22) -  Implement Changes in Template Code and Standardize Array Variable Names
 - [May 31](https://github.com/daas-ankur-shukla/pgrouting/issues/20) - About flow of control in pgRouting
 - [May 30](https://github.com/daas-ankur-shukla/pgrouting/issues/21) - Discussion on pgr_areaContraction
