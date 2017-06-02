@@ -18,6 +18,8 @@
      * [Week 3](#week-3)
      * [Week 2](#week-2)
      * [Week 1](#week-1)
+         * [Created new structure named pgr_componentV_t](#created-new-structure-named-pgrcomponentVt)
+         * [Created initial Template code](#created-initial-template-code)
      * [Bonding](#bonding)
          * [Fix the installation of PostGIS on AppVoyer](#fix-the-installation-of-postgis-on-appvoyer)
          * [Get familiar with C++](#get-familiar-with-c)
@@ -88,6 +90,22 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 2
 
  ## Week 1
+
+  ### Created new structure named pgr_componentV_t
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/805](https://github.com/pgRouting/pgrouting/pull/805)
+   - [x] created pgr_componentV_t
+   - [x] modified C & C++ files using the new structure
+   - [x] deleted the line that compiler argues & added TODO
+
+  ### Created initial Template code
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/804](https://github.com/pgRouting/pgrouting/pull/804)
+   - [x]  Added initial code for ```pgr_connectedComponentsV```
+   - [x]  fixed parameters
+   - [x]  wrote comments & TODO
+   - [x]  fixed fn_dijkstra.dijkstra
+   - [x]  modified ```test.conf``` to remove tests
 
  ## Bonding
 
