@@ -10,6 +10,7 @@
    * My pgRouting fork
    * My Pull Requests
  * [Biography](#biography)
+ * [Meetings](#meetings)
  * [References](#references)
  * [Weekly Reports](#weekly-reports)
    * [Week 12](#week-12)
@@ -78,6 +79,16 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  - **Contacts** : 
    - **Email**     : work.ankurshukla@gmail.com
    - **Linkedin**  : [Profile](https://www.linkedin.com/in/ankur-shukla-8b73b266/)
+
+# Meetings
+
+The following issues contain the gist of my meetings with my mentors and fellow GSoC students. The meetings have been in the form of [gitter chats](https://gitter.im/pgRouting/pgrouting/archives/all) as well as chats on google hangouts:
+
+- [June 1](https://github.com/daas-ankur-shukla/pgrouting/issues/22) -  Implement Changes in Template Code and Standardize Array Variable Names
+- [May 31](https://github.com/daas-ankur-shukla/pgrouting/issues/20) - About flow of control in pgRouting
+- [May 30](https://github.com/daas-ankur-shukla/pgrouting/issues/21) - Discussion on pgr_areaContraction
+- [May 28](https://github.com/daas-ankur-shukla/pgrouting/issues/15) - Creating PR when in Doubt
+- [May 26](https://github.com/daas-ankur-shukla/pgrouting/issues/13) - Keeping Upto Date
  
 # References
 
@@ -112,25 +123,26 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  ## Week 2
 
  ## Week 1
-   - **(1-7 June)**
+   - **(30 May-5 June)**
+     - Modify areaContraction file according to the new naming standard for array and array size variables
+       - Vicky Vergara's Fork [Issue #150](https://github.com/cvvergara/pgrouting/issues/150)
+       - [x] Modify the files according to the new standard
+     - Learn about the flow of control in pgRouting via template excercise
+       - [Issue #20](https://github.com/daas-ankur-shukla/pgrouting/issues/20)
      - Create template function for pgr_areaContraction
        - [Issue #19](https://github.com/daas-ankur-shukla/pgrouting/issues/19)
          - Modify generated template files to suit the needs of the desired function
-           - [ ] Modify `sql\areaContraction\areaContraction.sql` file 
-           - [ ] Modify `src\areaContraction\src\areaContraction.c` file
-           - [ ] Modify `drivers\areaContraction\areaContraction_driver.h` file
-           - [ ] Modify `src\areaContraction\src\areaContraction_driver.cpp` file
-       - Solving by [PR #151](https://github.com/cvvergara/pgrouting/pull/151)
-
- ## Community Bonding Period
-   - **Week D (25-31 May)**
-     - Create template function for pgr_areaContraction
-       - [Issue #19](https://github.com/daas-ankur-shukla/pgrouting/issues/19)
+           - [x] Modify `sql\areaContraction\areaContraction.sql` file 
+           - [x] Modify `src\areaContraction\src\areaContraction.c` file
+           - [x] Modify `drivers\areaContraction\areaContraction_driver.h` file
+           - [x] Modify `src\areaContraction\src\areaContraction_driver.cpp` file
          - Make a copy of create.sh as `mycreate.sh`
          - Change the new script to suit the function signature desired for pgr_areaContraction
-         - `pgr_areaContraction(sql, borderVerticesArray)`
          - Generate new function directories using the modified script
-       - Solving by [PR #151](https://github.com/cvvergara/pgrouting/pull/151)
+       - Solving by [PR #151](https://github.com/cvvergara/pgrouting/pull/151)  
+
+ ## Community Bonding Period
+   - **Week D (25-29 May)**
      - Fix PostGIS installation on Appveyor for gsoc/areaContraction branch
        - [Issue #14](https://github.com/daas-ankur-shukla/pgrouting/issues/14)
          - Appveyor: Changed PG_VERSION to 2.3.2 in the build because 2.3.1 is no longer available
