@@ -96,7 +96,7 @@ Previously there is no functionality which analyzes connected components in the 
    PR: [https://github.com/pgRouting/pgrouting/pull/805](https://github.com/pgRouting/pgrouting/pull/805)
    - [x] created pgr_componentV_t
    - [x] modified C & C++ files using the new structure
-   - [x] deleted the line that compiler argues & added TODO
+   - [x] deleted the line that compiler complains & added TODO
 
   ### Created initial Template code
 
