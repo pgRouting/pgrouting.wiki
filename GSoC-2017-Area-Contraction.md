@@ -112,10 +112,25 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  ## Week 2
 
  ## Week 1
+   - **(1-7 June)**
+     - Create template function for pgr_areaContraction
+       - [Issue #19](https://github.com/daas-ankur-shukla/pgrouting/issues/19)
+         - Modify generated template files to suit the needs of the desired function
+           - [ ] Modify `sql\areaContraction\areaContraction.sql` file 
+           - [ ] Modify `src\areaContraction\src\areaContraction.c` file
+           - [ ] Modify `drivers\areaContraction\areaContraction_driver.h` file
+           - [ ] Modify `src\areaContraction\src\areaContraction_driver.cpp` file
+       - Solving by [PR #151](https://github.com/cvvergara/pgrouting/pull/151)
 
  ## Community Bonding Period
    - **Week D (25-31 May)**
-     - 
+     - Create template function for pgr_areaContraction
+       - [Issue #19](https://github.com/daas-ankur-shukla/pgrouting/issues/19)
+         - Make a copy of create.sh as `mycreate.sh`
+         - Change the new script to suit the function signature desired for pgr_areaContraction
+         - `pgr_areaContraction(sql, borderVerticesArray)`
+         - Generate new function directories using the modified script
+       - Solving by [PR #151](https://github.com/cvvergara/pgrouting/pull/151)
      - Fix PostGIS installation on Appveyor for gsoc/areaContraction branch
        - [Issue #14](https://github.com/daas-ankur-shukla/pgrouting/issues/14)
          - Appveyor: Changed PG_VERSION to 2.3.2 in the build because 2.3.1 is no longer available
