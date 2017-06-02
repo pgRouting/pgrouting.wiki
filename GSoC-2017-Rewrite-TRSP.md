@@ -97,14 +97,16 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
  ### Week 3
 
  ### Week 2
-
+---
  ### Week 1(May 30 - June 5)
    1. What did I do this week?
        - [x] Create database sample data.
        - [x] Generated initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code.
        - [x] Fix documentation tests.
-       - [x] Create pgpass file.
+       - [x] Create .pgpass file.
        - [ ] Fix pgtap tests.
+       - [ ] Look into the turn restriction data of osm.
+       - [ ] Design contents for the restrictions table.
 
    2. What did I complete this week?
 
@@ -112,7 +114,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
    4. Is there any blocking issue?
 
-
+---
  ## Bonding Period
 * _**May 25 - May 29**_
    - [x] Read tutorial on removing outdated branch in git.
@@ -284,6 +286,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 3. [Meeting regarding the organization of files in pgRouting](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)_**(May 13)**_
 4. [Tutorial for creating a new function](https://gitter.im/pgRouting/pgrouting/archives/2017/05/19)_**(May 19)**_
 5. [Meeting regarding keeping branch up to date](https://gitter.im/pgRouting/pgrouting/archives/2017/05/26)_**(May 26)**_
+6. [Meeting regarding the documentation structure](https://gitter.im/pgRouting/pgrouting/archives/2017/06/02)_**(June 2)**_
 
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
