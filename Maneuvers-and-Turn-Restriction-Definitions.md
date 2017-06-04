@@ -32,6 +32,27 @@ OSM supports both edge-node-edge and edge[-node-edge]+ restrictions. (correct?)
 
 **TODO**
 
-## Others?
+
+## INEGI restrictions
 
 **TODO**
+
+- Note: Spanish language used
+- Website: http://www.inegi.org.mx/
+- Download service: **TODO**
+
+
+## **digiroad** Restirctions
+
+**TODO**
+
+- Note: Digital road map data of Finland. is available as Open Data and it's supposed to contain turn restriction information. The latter is rare with open data, so I thought it might worth to see, how turn restrictions look like in this dataset.
+- Website: http://www.liikennevirasto.fi/web/en/open-data/digiroad
+- Download Service: https://extranet.liikennevirasto.fi/extranet/web/public/latauspalvelu
+    Spec "Description of Data Objects": http://www.liikennevirasto.fi/documents/20473/236203/Data_Object_Description_1_2017_ENG.pdf/52901604-c8c5-446c-9348-324eeb15a76c
+    Spec "Readme": http://www.liikennevirasto.fi/documents/20473/236203/ReadMe_1_2017.pdf/12dc587a-a9c3-49cb-86a2-0b3664ac3205
+
+## oters?
+
+**TODO**
+
