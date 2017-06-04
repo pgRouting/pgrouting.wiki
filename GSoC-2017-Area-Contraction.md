@@ -26,18 +26,18 @@
    * [Week 2](#week-2)
    * [Week 1](#week-1)
  * [Weekly Tasks Reports](#weekly-reports)
-   * [Week 12](#week-12)
-   * [Week 11](#week-11)
-   * [Week 10](#week-10)
-   * [Week 9](#week-9)
-   * [Week 8](#week-8)
-   * [Week 7](#week-7)
-   * [Week 6](#week-6)
-   * [Week 5](#week-5)
-   * [Week 4](#week-4)
-   * [Week 3](#week-3)
-   * [Week 2](#week-2)
-   * [Week 1](#week-1)
+   * [Week 12 Tasks](#week-12-tasks)
+   * [Week 11 Tasks](#week-11-tasks)
+   * [Week 10 Tasks](#week-10-tasks)
+   * [Week 9 Tasks](#week-9-tasks)
+   * [Week 8 Tasks](#week-8-tasks)
+   * [Week 7 Tasks](#week-7-tasks)
+   * [Week 6 Tasks](#week-6-tasks)
+   * [Week 5 Tasks](#week-5-tasks)
+   * [Week 4 Tasks](#week-4-tasks)
+   * [Week 3 Tasks](#week-3-tasks)
+   * [Week 2 Tasks](#week-2-tasks)
+   * [Week 1 Tasks](#week-1-tasks)
    * [Community Bonding Period](#community-bonding-period)
    * [Pre-Community Bonding Period](#pre-community-bonding-period)
    * [Acquaintance with pgRouting and the Community](#acquaintance-with-pgrouting-and-the-community)
@@ -172,29 +172,29 @@ The following issues contain the gist of my meetings with my mentors and fellow 
 
 # Weekly Reports
 
- ## Week 12
+ ## Week 12 Tasks
 
- ## Week 11
+ ## Week 11 Tasks
 
- ## Week 10
+ ## Week 10 Tasks
 
- ## Week 9
+ ## Week 9 Tasks
 
- ## Week 8
+ ## Week 8 Tasks
 
- ## Week 7
+ ## Week 7 Tasks
 
- ## Week 6
+ ## Week 6 Tasks
 
- ## Week 5
+ ## Week 5 Tasks
 
- ## Week 4
+ ## Week 4 Tasks
 
- ## Week 3
+ ## Week 3 Tasks
 
- ## Week 2
+ ## Week 2 Tasks
 
- ## Week 1
+ ## Week 1 Tasks
    - **(30 May-5 June)**
      - Modify areaContraction file according to the new naming standard for array and array size variables
        - Vicky Vergara's Fork [Issue #150](https://github.com/cvvergara/pgrouting/issues/150)
