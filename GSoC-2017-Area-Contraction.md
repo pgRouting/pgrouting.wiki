@@ -12,7 +12,20 @@
  * [Biography](#biography)
  * [Meetings](#meetings)
  * [References](#references)
- * [Weekly Reports](#weekly-reports)
+ * [Weekly Consolidated Reports](#weekly-consolidated-reports)
+   * [Week 12](#week-12)
+   * [Week 11](#week-11)
+   * [Week 10](#week-10)
+   * [Week 9](#week-9)
+   * [Week 8](#week-8)
+   * [Week 7](#week-7)
+   * [Week 6](#week-6)
+   * [Week 5](#week-5)
+   * [Week 4](#week-4)
+   * [Week 3](#week-3)
+   * [Week 2](#week-2)
+   * [Week 1](#week-1)
+ * [Weekly Tasks Reports](#weekly-reports)
    * [Week 12](#week-12)
    * [Week 11](#week-11)
    * [Week 10](#week-10)
@@ -50,13 +63,14 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 # Project
 
  - [Proposal](https://drive.google.com/open?id=0Bwu9ahpsJNG3WGlXQ0dlSVRTSjQ)
- - [Slides for Example of Area Contraction]()
 
 # My Contributions
 
  - Project Branch    - https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction
  - My pgRouting fork - https://github.com/daas-ankur-shukla/pgrouting
  - My Pull Requests  - https://github.com/pgRouting/pgrouting/pulls/daas-ankur-shukla
+   - [#808](https://github.com/pgRouting/pgrouting/pull/808)
+   - [#807](https://github.com/pgRouting/pgrouting/pull/807)
    - [#803](https://github.com/pgRouting/pgrouting/pull/803)
    - [#793](https://github.com/pgRouting/pgrouting/pull/793)
    - [#789](https://github.com/pgRouting/pgrouting/pull/789)
@@ -84,6 +98,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
 The following issues contain the gist of my meetings with my mentors and fellow GSoC students. The meetings have been in the form of [gitter chats](https://gitter.im/pgRouting/pgrouting/archives/all) as well as chats on google hangouts. These meetings have served as concepts building sessions, doubt clearing sessions and most importantly bonding sessions for the community:
 
+- [June 3](https://github.com/daas-ankur-shukla/pgrouting/issues/24) - Code Structure
 - [June 2](https://github.com/daas-ankur-shukla/pgrouting/issues/23) - New Documentation Structure Discussion
 - [June 1](https://github.com/daas-ankur-shukla/pgrouting/issues/22) -  Implement Changes in Template Code and Standardize Array Variable Names
 - [May 31](https://github.com/daas-ankur-shukla/pgrouting/issues/20) - About flow of control in pgRouting
@@ -98,6 +113,62 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  3. [PgRouting Developer's Documentation](http://docs.pgrouting.org/doxy/2.5/index.html)
  4. [CPPReference](http://en.cppreference.com/w/)
 
+# Weekly Consolidated Reports
+
+## Week 12
+
+ ## Week 11
+
+ ## Week 10
+
+ ## Week 9
+
+ ## Week 8
+
+ ## Week 7
+
+ ## Week 6
+
+ ## Week 5
+
+ ## Week 4
+
+ ## Week 3
+
+ ## Week 2
+
+ ## Week 1
+       May 30 - June 4
+   - **What did I plan to do this week?**
+     - Understand the flow of control in pgRouting code for a new function
+     - Compare the signatures of [pgr_contractGraph](http://docs.pgrouting.org/2.4/en/pgr_contractGraph.html) and [pgr_dijkstra_many_to_many](http://docs.pgrouting.org/2.4/en/pgr_dijkstra.html#pgr-dijkstra-many-to-many)
+     - Draw conclusions weather the difference is trivial or not, based on the comparison
+     - Design signature for pgr_areaContraction
+     - Create template code for pgr_areaContraction from create.sh script
+     - Modify the template code for pgr_areaContraction to suit the new signature
+     - Fix Travis and Appveyor warnings
+     - Create relevant issues for tasks and meetings
+   - **What did I achieve this week?**
+     - [x] Understood the flow of control of code by extensive discussion on the topic with my mentors
+           - Created relevant issues with notes of the discussion. They can come handy for me and others -> Issue [#20](https://github.com/daas-ankur-shukla/pgrouting/issues/20) & Issue [#24](https://github.com/daas-ankur-shukla/pgrouting/issues/24)
+     - [x] Compared the signatures of pgr_contractGraph and pgr_dijkstra
+     - [x] Designed the input signature of pgr_areaContraction -> `pgr_areaContraction(sql, borderVerticesArray)`
+     - [x] Created template code for pgr_areaContraction using that of pgr_dijkstra by modifying create.sh script -> Issue [#19](https://github.com/daas-ankur-shukla/pgrouting/issues/19) & Issue [#21](https://github.com/daas-ankur-shukla/pgrouting/issues/21)
+     - [x] Modified the template code for pgr_areaContraction to suit the new signature -> Issue [#22](https://github.com/daas-ankur-shukla/pgrouting/issues/22)
+     - [x] Implemented new standard of array names in template code
+     - [x] Fixed Travis and Appveyor warnings by removing tests from `tests.conf` file
+     - [x] Created relevant issues for tasks and meetings
+   - **What do I plan to do next week?**
+     - Study the signature of [pgr_contractGraph](http://docs.pgrouting.org/2.4/en/pgr_contractGraph.html) designed by Rohith
+     - Work on output parameters of pgr_areaContraction
+     - Learn to use tests in pgRouting (pgTap)
+     - Use pgTap to create unit tests for pgr_areaContraction 
+     - Generate documentation tests
+     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
+     - Complete remaining C++ videos
+   - **Impediments?**
+     - Initially I was confused regarding the flow of control. But now I have gained clarity on the same.
+     - My less knowledge about the STL and C++ is slowing me down. I plan to overcome this in the coming week.
 
 # Weekly Reports
 
