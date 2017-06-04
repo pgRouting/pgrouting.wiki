@@ -320,7 +320,7 @@ The following issues contain the gist of my meetings with my mentors and fellow 
        - Submit a pull request to develop.
    - Create Travis and Appveyor accounts
        - [x] [Travis](https://travis-ci.org/profile/daas-ankur-shukla)
-       - [x] [Appveyor](https://ci.appveyor.com/projects)
+       - [x] [Appveyor](https://ci.appveyor.com/project/daas-ankur-shukla/pgrouting)
 
  ## Acquaintance with pgRouting and the Community
 
