@@ -17,7 +17,8 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 4](#week-4)
    * [Week 3](#week-3)
    * [Week 2](#week-2)
-   * [Week 1](#week-1may-30---june-5) 
+   * [Week 1](#week-1)
+ * [First Evaluation period](#first-evaluation-period) 
  * [Bonding Period](#bonding-period)
  * [Pre-Bonding Period](#pre-bonding-period)
  * [Timeline](#timeline)
@@ -73,6 +74,11 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 + [Github Project](https://github.com/pgRouting/pgrouting/projects/1)
 
 + [Pull Requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Avidhan13j07%20)
+   * [#806](https://github.com/pgRouting/pgrouting/pull/806)
+   * [#802](https://github.com/pgRouting/pgrouting/pull/802)
+   * [#792](https://github.com/pgRouting/pgrouting/pull/792)
+   * [#787](https://github.com/pgRouting/pgrouting/pull/787)
+   * [#740](https://github.com/pgRouting/pgrouting/pull/740)
 
 ## Reports
 
@@ -98,30 +104,47 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
  ### Week 2
 ---
- ### Week 1(May 30 - June 5)
-   1. **What did I do this week?**
-       - [x] Create database sample data.
-       - [x] Generated initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code.
-       - [x] Fix documentation tests.
-       - [x] Create .pgpass file.
-       - [x] Fix tests resulting in failing of travis and appveyor.
-       - [x] Learn to integrate tests using pgtap in pgRouting.
-       - [x] Implement automated tests using pgplsql.
-       - [ ] Look into the turn restriction data of osm.
-       - [ ] Design contents for the restrictions table.
+ ### Week 1
+   1. **What did you get done this week?**
 
-   2. **What did I complete this week?**
+      I generated the initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code. I also learnt about the testing mechanism used in pgRouting. I learnt to use pgtap to create unit tests and also implemented pgtap tests for the `pgr_dijkstraTRSP` function.
+       * Details can be found in [1]
+       * Set of pull requests can be found in [2]
 
-      I generated the initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code. I also learnt about the testing mechanism used in pgRouting. I learnt to use pgtap to create unit tests and also implemented automated test generation with pgplsql using which I generated `500` additional tests.  
-
-   3. **What am I going to achieve for next week?**
+   2. **What am I going to achieve for next week?**
 
       I hope to complete the design of the restrictions table and implement the `C` code that reads and executes the queries from Postgresql.
 
-   4. **Is there any blocking issue?**
+   3. **Is there any blocking issue?**
 
       I am currently blocked on designing the restrictions table since that needs to be as generic as possible.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/_edit#first-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/_edit#project
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/_edit#official-coding-period-phase-1may-30---june-26
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
+
+
 ---
+ ## First Evaluation Period
+* _**May 30 - June 5**_
+   - [x] Create database sample data.
+   - [x] Generated initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code.
+   - [x] Fix documentation tests.
+   - [x] Create .pgpass file.
+   - [x] Fix tests resulting in failing of travis and appveyor.
+   - [x] Learn to integrate tests using pgtap in pgRouting.
+   - [x] Implement automated tests using pgplsql.
+   - [ ] Look into the turn restriction data of osm.
+   - [ ] Design contents for the restrictions table.
+
  ## Bonding Period
 * _**May 25 - May 29**_
    - [x] Read tutorial on removing outdated branch in git.
