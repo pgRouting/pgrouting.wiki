@@ -25,7 +25,7 @@
    * [Week 3](#week-3)
    * [Week 2](#week-2)
    * [Week 1](#week-1)
- * [Weekly Tasks](#weekly-reports)
+ * [Weekly Tasks](#weekly-tasks)
    * [Week 12 Tasks](#week-12-tasks)
    * [Week 11 Tasks](#week-11-tasks)
    * [Week 10 Tasks](#week-10-tasks)
@@ -170,7 +170,7 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Initially I was confused regarding the flow of control. But now I have gained clarity on the same.
      - My less knowledge about the STL and C++ is slowing me down. I plan to overcome this in the coming week.
 
-# Weekly Reports
+# Weekly Tasks
 
  ## Week 12 Tasks
 
