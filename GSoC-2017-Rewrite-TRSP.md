@@ -99,21 +99,28 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
  ### Week 2
 ---
  ### Week 1(May 30 - June 5)
-   1. What did I do this week?
+   1. **What did I do this week?**
        - [x] Create database sample data.
        - [x] Generated initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code.
        - [x] Fix documentation tests.
        - [x] Create .pgpass file.
-       - [ ] Fix pgtap tests.
+       - [x] Fix tests resulting in failing of travis and appveyor.
+       - [x] Learn to integrate tests using pgtap in pgRouting.
+       - [x] Implement automated tests using pgplsql.
        - [ ] Look into the turn restriction data of osm.
        - [ ] Design contents for the restrictions table.
 
-   2. What did I complete this week?
+   2. **What did I complete this week?**
 
-   3. What am I going to achieve for next week?
+      I generated the initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code. I also learnt about the testing mechanism used in pgRouting. I learnt to use pgtap to create unit tests and also implemented automated test generation with pgplsql using which I generated `500` additional tests.  
 
-   4. Is there any blocking issue?
+   3. **What am I going to achieve for next week?**
 
+      I hope to complete the design of the restrictions table and implement the `C` code that reads and executes the queries from Postgresql.
+
+   4. **Is there any blocking issue?**
+
+      I am currently blocked on designing the restrictions table since that needs to be as generic as possible.
 ---
  ## Bonding Period
 * _**May 25 - May 29**_
