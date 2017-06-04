@@ -196,6 +196,10 @@ The following issues contain the gist of my meetings with my mentors and fellow 
 
  ## Week 1 Tasks
    - **(30 May-5 June)**
+     - Fix Travis and Appveyor Warnings by modifying the code
+       - [Issue #22](https://github.com/daas-ankur-shukla/pgrouting/issues/22)
+       - [Issue #21](https://github.com/daas-ankur-shukla/pgrouting/issues/21)
+       - Fixed by [PR #807](https://github.com/pgRouting/pgrouting/pull/807) & [PR #808](https://github.com/pgRouting/pgrouting/pull/808)
      - Modify areaContraction file according to the new naming standard for array and array size variables
        - Vicky Vergara's Fork [Issue #150](https://github.com/cvvergara/pgrouting/issues/150)
        - [x] Modify the files according to the new standard
