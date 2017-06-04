@@ -25,7 +25,7 @@
    * [Week 3](#week-3)
    * [Week 2](#week-2)
    * [Week 1](#week-1)
- * [Weekly Tasks Reports](#weekly-reports)
+ * [Weekly Tasks](#weekly-reports)
    * [Week 12 Tasks](#week-12-tasks)
    * [Week 11 Tasks](#week-11-tasks)
    * [Week 10 Tasks](#week-10-tasks)
