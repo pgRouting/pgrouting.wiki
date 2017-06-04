@@ -17,7 +17,7 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 4](#week-4)
    * [Week 3](#week-3)
    * [Week 2](#week-2)
-   * [Week 1](#week-1) 
+   * [Week 1](#week-1may-30---june-5) 
  * [Bonding Period](#bonding-period)
  * [Pre-Bonding Period](#pre-bonding-period)
  * [Timeline](#timeline)
