@@ -30,6 +30,18 @@ OSM supports both edge-node-edge and edge[-node-edge]+ restrictions. (correct?)
 
 ## Ordinance Survey restrictions
 
+The open source data does not include turn restrictions
+* https://www.ordnancesurvey.co.uk/opendatadownload/products.html
+Documentation is here:
+* https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-open-roads.html
+* https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-roads-technical-specification.pdf
+
+See a feature comparison between "Roads" and "Routing and Asset Management" products here:
+* https://www.ordnancesurvey.co.uk/business-and-government/products/os-mastermap-highways-network.html
+Documentation is here:
+* https://www.ordnancesurvey.co.uk/business-and-government/help-and-support/products/os-mastermap-highways-network.html
+* https://www.ordnancesurvey.co.uk/docs/technical-specifications/os-mastermap-highways-network-routing-and-asset-management-technical-specification.pdf (see chap. 4, Rights and Restrictions)
+
 **TODO**
 
 
