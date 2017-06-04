@@ -114,6 +114,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
    2. **What am I going to achieve for next week?**
 
       I hope to complete the design of the restrictions table and implement the `C` code that reads and executes the queries from Postgresql.
+      
+      Details of possible sub tasks can be found in [3]
 
    3. **Is there any blocking issue?**
 
