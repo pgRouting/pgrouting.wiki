@@ -123,11 +123,11 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
        * The wiki page can be found in [4]
        * The repository can be found in [5]
     
-        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/_edit#first-evaluation-period
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#first-evaluation-period
 
-        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/_edit#project
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#project
 
-        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/_edit#official-coding-period-phase-1may-30---june-26
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#official-coding-period-phase-1may-30---june-26
 
         [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
 
