@@ -199,10 +199,10 @@ The following issues contain the gist of my meetings with my mentors and fellow 
          - Create new branch from gsoc/areaContraction
          - Fetch upstream changes and merge to the new branch
          - Create the directory `areaContraction` inside doc directory
-         - Move documentation to new directory -> `git mv src/<directory>/doc/*   doc/<directory>`
-         - Move query files to the doc/queries directory -> `git mv doc/<directory>/*.queries doc/queries`
+         - Move documentation to new directory -> `git mv src/areaContraction/doc/*   doc/areaContraction`
+         - Move query files to the doc/queries directory -> `git mv doc/areaContraction/*.queries doc/queries`
          - Edit doc/queries/CMakeLists.txt to include `doc-pgr_areaContraction.queries`
-         - Create CMakeLists.txt in doc/<directory> -> `cp doc/allpairs/CMakeLists.txt doc/<directory>`
+         - Create CMakeLists.txt in doc/areaContraction -> `cp doc/allpairs/CMakeLists.txt doc/areaContraction`
          - Edit the new CMakeLists.txt file to include areaContraction documentation file `pgr_areaContraction.rst`
          - Uncomment the areaContraction line new configuration.conf file 
          - Commit and Push
