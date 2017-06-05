@@ -193,7 +193,21 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 3 Tasks
 
  ## Week 2 Tasks
-
+   - **(6 June-12 June)**
+     - Move files around
+       - [Issue #26](https://github.com/daas-ankur-shukla/pgrouting/issues/26)
+         - Create new branch from gsoc/areaContraction
+         - Fetch upstream changes and merge to the new branch
+         - Create the directory `areaContraction` inside doc directory
+         - Move documentation to new directory -> `git mv src/<directory>/doc/*   doc/<directory>`
+         - Move query files to the doc/queries directory -> `git mv doc/<directory>/*.queries doc/queries`
+         - Edit doc/queries/CMakeLists.txt to include `doc-pgr_areaContraction.queries`
+         - Create CMakeLists.txt in doc/<directory> -> `cp doc/allpairs/CMakeLists.txt doc/<directory>`
+         - Edit the new CMakeLists.txt file to include areaContraction documentation file `pgr_areaContraction.rst`
+         - Uncomment the areaContraction line new configuration.conf file 
+         - Commit and Push
+         - Merge in gsoc/areaContraction
+       - Solved by [PR #810](https://github.com/pgRouting/pgrouting/pull/810)
  ## Week 1 Tasks
    - **(30 May-5 June)**
      - Fix Travis and Appveyor Warnings by modifying the code
