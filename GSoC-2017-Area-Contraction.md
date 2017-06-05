@@ -66,9 +66,9 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 
 # My Contributions
 
- - Project Branch    - https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction
- - My pgRouting fork - https://github.com/daas-ankur-shukla/pgrouting
- - My Pull Requests  - https://github.com/pgRouting/pgrouting/pulls?utf8=✓&q=is%3Apr%20author%3Adaas-ankur-shukla%20
+ - Project Branch    - [gsoc/areaContraction](https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction)
+ - My pgRouting fork - [daas-ankur-shukla/pgrouting](https://github.com/daas-ankur-shukla/pgrouting)
+ - My Pull Requests  - [All PRs to pgRouting main repo](https://github.com/pgRouting/pgrouting/pulls?utf8=✓&q=is%3Apr%20author%3Adaas-ankur-shukla%20)
    - [#808](https://github.com/pgRouting/pgrouting/pull/808)
    - [#807](https://github.com/pgRouting/pgrouting/pull/807)
    - [#803](https://github.com/pgRouting/pgrouting/pull/803)
