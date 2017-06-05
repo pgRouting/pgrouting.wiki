@@ -220,6 +220,9 @@ The following issues contain the gist of my meetings with my mentors and fellow 
        - [x] Modify the files according to the new standard
      - Learn about the flow of control in pgRouting via template excercise
        - [Issue #20](https://github.com/daas-ankur-shukla/pgrouting/issues/20)
+     - Create a sample database with pgRouting sample data
+       - [Sampledata](http://docs.pgrouting.org/latest/en/sampledata.html)
+       - [Issue #16](https://github.com/daas-ankur-shukla/pgrouting/issues/16)
      - Create template function for pgr_areaContraction
        - [Issue #19](https://github.com/daas-ankur-shukla/pgrouting/issues/19)
          - Modify generated template files to suit the needs of the desired function
