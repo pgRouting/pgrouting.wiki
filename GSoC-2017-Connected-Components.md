@@ -17,6 +17,8 @@
      * [Week 4](#week-4)
      * [Week 3](#week-3)
      * [Week 2](#week-2)
+         * [Kept up-to-date with develop](#kept-up-to-date-with-develop)
+         * [Created new header file for components](#created-new-header-file-for-components)
      * [Week 1](#week-1)
          * [Created new structure named pgr_componentV_t](#created-new-structure-named-pgr_componentv_t)
          * [Created initial Template code](#created-initial-template-code)
@@ -88,6 +90,25 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 3
 
  ## Week 2
+
+  ### Kept up-to-date with develop
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/812](https://github.com/pgRouting/pgrouting/pull/812)
+   - [x] created new branch (test/merge), and worked on that branch
+   - [x] moved documentation files to new location
+   - [x] moved queies file to new location
+   - [x] changed the name of this object to shorter name (connectedComponentsV -> components)
+   - [x] fixed directory name
+   - [x] fixed CMakeLists.txt
+
+  ### Created new header file for components
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/812](https://github.com/pgRouting/pgrouting/pull/812)
+   - [x] copied from dijkstra
+   - [x] modified class names & author info
+   - [x] modified C/C++ files to use ```pgr_components.hpp```
+   - [x] wrapped the unused code
+   - [x] deleted the unused code
 
  ## Week 1
 
