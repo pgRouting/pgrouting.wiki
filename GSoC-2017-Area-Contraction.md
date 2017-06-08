@@ -206,7 +206,7 @@ The following issues contain the gist of my meetings with my mentors and fellow 
          - Edit areaContraction.c file
        - [Issue #22](https://github.com/daas-ankur-shukla/pgrouting/issues/22)
          - Change General_path_t structure to contract_rt
-       - Solved in [PR #816] (https://github.com/pgRouting/pgrouting/pull/816)
+       - Solved in [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
      - Move files around
        - [Issue #26](https://github.com/daas-ankur-shukla/pgrouting/issues/26)
          - Create new branch from gsoc/areaContraction
