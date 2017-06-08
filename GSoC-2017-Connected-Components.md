@@ -17,6 +17,7 @@
      * [Week 4](#week-4)
      * [Week 3](#week-3)
      * [Week 2](#week-2)
+         * [Implemented pgr_connectedCompoentsV](#implemented-pgrconnectedcompoentsv)
          * [Kept up-to-date with develop](#kept-up-to-date-with-develop)
          * [Created new header file for components](#created-new-header-file-for-components)
      * [Week 1](#week-1)
@@ -90,6 +91,18 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 3
 
  ## Week 2
+  
+  ### Implemented pgr_connectedCompoentsV
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/815](https://github.com/pgRouting/pgrouting/pull/815)
+   - [x] implemented pgr_connectedComponentsV by BGL
+   - [x] created std::map (V_to_id) for mapping
+   - [x] made node number be correct
+   - [x] made component number be correct
+   - [x] sorted results
+   - [x] made n_seq number be correct
+   - [x] changed function names and variable names
+   - [x] linted the code
 
   ### Kept up-to-date with develop
 
