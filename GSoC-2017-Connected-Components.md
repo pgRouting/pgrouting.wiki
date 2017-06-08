@@ -17,7 +17,7 @@
      * [Week 4](#week-4)
      * [Week 3](#week-3)
      * [Week 2](#week-2)
-         * [Implemented pgr_connectedCompoentsV](#implemented-pgrconnectedcompoentsv)
+         * [Implemented pgr_connectedCompoentsV](#implemented-pgr_connectedcompoentsv)
          * [Kept up-to-date with develop](#kept-up-to-date-with-develop)
          * [Created new header file for components](#created-new-header-file-for-components)
      * [Week 1](#week-1)
