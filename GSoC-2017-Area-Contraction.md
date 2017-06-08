@@ -69,6 +69,8 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  - Project Branch    - [gsoc/areaContraction](https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction)
  - My pgRouting fork - [daas-ankur-shukla/pgrouting](https://github.com/daas-ankur-shukla/pgrouting)
  - My Pull Requests  - [All PRs to pgRouting main repo](https://github.com/pgRouting/pgrouting/pulls?utf8=✓&q=is%3Apr%20author%3Adaas-ankur-shukla%20)
+   - [#817](https://github.com/pgRouting/pgrouting/pull/817)
+   - [#816](https://github.com/pgRouting/pgrouting/pull/816)
    - [#810](https://github.com/pgRouting/pgrouting/pull/810)
    - [#808](https://github.com/pgRouting/pgrouting/pull/808)
    - [#807](https://github.com/pgRouting/pgrouting/pull/807)
@@ -196,6 +198,15 @@ The following issues contain the gist of my meetings with my mentors and fellow 
 
  ## Week 2 Tasks
    - **(6 June-12 June)**
+     - Solved a petite bug in contractGraph.c
+       - Solved in [PR #817](https://github.com/pgRouting/pgrouting/pull/817)
+     - Fitting pgr_areaContraction to the output of contract_rt
+       - [Issue #28](https://github.com/daas-ankur-shukla/pgrouting/issues/28)
+         - Edit the areaContraction.sql file 
+         - Edit areaContraction.c file
+       - [Issue #22](https://github.com/daas-ankur-shukla/pgrouting/issues/22)
+         - Change General_path_t structure to contract_rt
+       - Solved in [PR #816] (https://github.com/pgRouting/pgrouting/pull/816)
      - Move files around
        - [Issue #26](https://github.com/daas-ankur-shukla/pgrouting/issues/26)
          - Create new branch from gsoc/areaContraction
