@@ -136,6 +136,31 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 ---
  ## First Evaluation Period
+* _**June 6 - June 12**_
+   - [x] Move Documentation files([#811](https://github.com/pgRouting/pgrouting/pull/811))
+     - [x] Create new branch `test/merge` from `gsoc/rewriteTRSP`
+     - [x] Fetch upstream changes and merge to the new branch
+     - [x] Create the directory `dijkstraTRSP` inside doc directory
+     - [x] Move documentation to new directory -> `mv src/<directory>/doc/*   doc/<directory>`
+     - [x] Move query files to the doc/queries directory -> `mv doc/<directory>/*.queries doc/queries`
+     - [x] Edit doc/queries/CMakeLists.txt to include `doc-pgr_dijkstraTRSP.queries`
+     - [x] Create CMakeLists.txt in doc/<directory> -> `cp doc/allpairs/CMakeLists.txt doc/<directory>`
+     - [x] Edit the new CMakeLists.txt file to include dijkstraTRSP documentation file `pgr_dijkstraTRSP.rst`
+     - [x] Uncomment the dijkstraTRSP line `new configuration.conf` file 
+     - [x] Commit and Push
+     - [x] Merge in `gsoc/dijkstraTRSP`
+     - [x] Send PR to the `upstream/gsoc/rewriteTRSP`
+   - [x] Implement pgtap tests from empty set([#8](https://github.com/vidhan13j07/pgrouting/issues/8))
+     - [x] Add tests from an non-existing starting vertex to a non-existing destination in directed graph with and without restriction.
+     - [x] Add tests from an non-existing starting vertex to a non-existing destination in undirected graph with and without restriction.
+     - [x] Add tests from an existing starting vertex to the same destination in directed graph with and without restriction.
+     - [x] Add tests from an existing starting vertex to the same destination in undirected graph with and without restriction.
+     - [x] Add tests from an existing starting vertex in one component to an existing destination in another component in directed graph with and without restriction.
+     - [x] Add tests from an existing starting vertex in one component to an existing destination in another component in undirected graph with and without restriction.
+   - [x] Add strict column in the restrictions table
+   - [x] Create an issue in the pgRouting repository for the discussion on the strict parameter([#813](https://github.com/pgRouting/pgrouting/issues/813))
+   - [ ] Design contents for the restrictions table.
+
 * _**May 30 - June 5**_
    - [x] Create database sample data.
    - [x] Generated initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code.
@@ -144,8 +169,7 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
    - [x] Fix tests resulting in failing of travis and appveyor.
    - [x] Learn to integrate tests using pgtap in pgRouting.
    - [x] Implement automated tests using pgplsql.
-   - [ ] Look into the turn restriction data of osm.
-   - [ ] Design contents for the restrictions table.
+   - [x] Look into the turn restriction data of osm.
 
  ## Bonding Period
 * _**May 25 - May 29**_
