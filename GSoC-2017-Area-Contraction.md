@@ -151,13 +151,12 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
      - Complete remaining C++ videos
    - **What did I achieve this week?**
-     - [x] Made changes to areaContraction_driver.cpp file to fix Travis warning, change to C++ structures -> Issue [#30](https://github.com/daas-ankur-shukla/pgrouting/issues/30) & PR [#820](https://github.com/pgRouting/pgrouting/pull/820),
- [#816](https://github.com/pgRouting/pgrouting/pull/816)
-     - [x] Watched C++ videos -> Issue [#2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
-     - [x] Fixed a petite bug in contractGraph.c -> PR [#817](https://github.com/pgRouting/pgrouting/pull/817)
-     - [x] Learned about contractGraph.c code -> Issue [#29](https://github.com/daas-ankur-shukla/pgrouting/issues/29)
-     - [x] Fitted areaContraction to contract_rt by modifying output parameters and C code -> Issue [#28](https://github.com/daas-ankur-shukla/pgrouting/issues/28) & PR [#816](https://github.com/pgRouting/pgrouting/pull/816)
-     - [x] Updated my fork and clone with latest documentation structure changes in develop branch. Moved documentation files in areaContraction directory to get in sync in with the new structure -> Issue [#26](https://github.com/daas-ankur-shukla/pgrouting/issues/26) & PR [#810](https://github.com/pgRouting/pgrouting/issues/810)
+     - [x] Made changes to areaContraction_driver.cpp file to fix Travis warning, change to C++ structures -> [Issue #30](https://github.com/daas-ankur-shukla/pgrouting/issues/30) & [PR #820](https://github.com/pgRouting/pgrouting/pull/820) & [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
+     - [x] Watched C++ videos -> [Issue #2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
+     - [x] Fixed a petite bug in contractGraph.c -> [PR #817](https://github.com/pgRouting/pgrouting/pull/817)
+     - [x] Learned about contractGraph.c code -> [Issue #29](https://github.com/daas-ankur-shukla/pgrouting/issues/29)
+     - [x] Fitted areaContraction to contract_rt by modifying output parameters and C code -> [Issue #28](https://github.com/daas-ankur-shukla/pgrouting/issues/28) & [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
+     - [x] Updated my fork and clone with latest documentation structure changes in develop branch. Moved documentation files in areaContraction directory to get in sync in with the new structure -> [Issue #26](https://github.com/daas-ankur-shukla/pgrouting/issues/26) & [PR #810](https://github.com/pgRouting/pgrouting/issues/810)
      - [x] Started discussion on Contraction code. Opened an issue for Q & A on the code for doubt resolution -> Issue [#25](https://github.com/daas-ankur-shukla/pgrouting/issues/25)
    - **What do I plan to do next week?**
      - Learn to use tests in pgRouting (pgTap)
@@ -180,11 +179,11 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Create relevant issues for tasks and meetings
    - **What did I achieve this week?**
      - [x] Understood the flow of control of code by extensive discussion on the topic with my mentors
-           - Created relevant issues with notes of the discussion. They can come handy for me and others -> Issue [#20](https://github.com/daas-ankur-shukla/pgrouting/issues/20) & Issue [#24](https://github.com/daas-ankur-shukla/pgrouting/issues/24)
+           - Created relevant issues with notes of the discussion. They can come handy for me and others -> [Issue #20](https://github.com/daas-ankur-shukla/pgrouting/issues/20) & [Issue #24](https://github.com/daas-ankur-shukla/pgrouting/issues/24)
      - [x] Compared the signatures of pgr_contractGraph and pgr_dijkstra
      - [x] Designed the input signature of pgr_areaContraction -> `pgr_areaContraction(sql, borderVerticesArray)`
-     - [x] Created template code for pgr_areaContraction using that of pgr_dijkstra by modifying create.sh script -> Issue [#19](https://github.com/daas-ankur-shukla/pgrouting/issues/19) & Issue [#21](https://github.com/daas-ankur-shukla/pgrouting/issues/21)
-     - [x] Modified the template code for pgr_areaContraction to suit the new signature -> Issue [#22](https://github.com/daas-ankur-shukla/pgrouting/issues/22)
+     - [x] Created template code for pgr_areaContraction using that of pgr_dijkstra by modifying create.sh script -> [Issue #19](https://github.com/daas-ankur-shukla/pgrouting/issues/19) & [Issue #21](https://github.com/daas-ankur-shukla/pgrouting/issues/21)
+     - [x] Modified the template code for pgr_areaContraction to suit the new signature -> [Issue #22](https://github.com/daas-ankur-shukla/pgrouting/issues/22)
      - [x] Implemented new standard of array names in template code
      - [x] Fixed Travis and Appveyor warnings by removing tests from `tests.conf` file
      - [x] Created relevant issues for tasks and meetings
@@ -230,7 +229,7 @@ The following issues contain the gist of my meetings with my mentors and fellow 
          - [x] Add required header files
          - [x] Remove input parameters which are not required
          - [x] Convert to C++ structures
-       - Solved in [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
+       - Solved in [PR #820](https://github.com/pgRouting/pgrouting/pull/820) & [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
      - Solved a petite bug in contractGraph.c
        - Solved in [PR #817](https://github.com/pgRouting/pgrouting/pull/817)
      - Watched C++ for improving language understanding
