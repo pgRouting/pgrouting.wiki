@@ -140,6 +140,19 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 3
 
  ## Week 2
+       June 6 - June 12
+   - **What did I plan to do this week?**
+     - Study the signature of [pgr_contractGraph](http://docs.pgrouting.org/2.4/en/pgr_contractGraph.html) designed by Rohith
+     - Work on output parameters of pgr_areaContraction
+     - Started working on areaContraction_driver.cpp
+     - Completed remaining C++ videos
+   - **What do I plan to do next week?**
+     - Learn to use tests in pgRouting (pgTap)
+     - Use pgTap to create unit tests for pgr_areaContraction 
+     - Generate documentation tests
+     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
+   - **Impediments?**
+     - No impediments this week.
 
  ## Week 1
        May 30 - June 4
@@ -204,9 +217,16 @@ The following issues contain the gist of my meetings with my mentors and fellow 
          - [x] Add required header files
          - [x] Remove input parameters which are not required
          - [x] Convert to C++ structures
-     - Solved in [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
+       - Solved in [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
      - Solved a petite bug in contractGraph.c
        - Solved in [PR #817](https://github.com/pgRouting/pgrouting/pull/817)
+     - Watched C++ for improving language understanding
+       - [x] https://www.youtube.com/watch?v=eidEEmGLQcU
+       - [x] https://www.youtube.com/watch?v=u5senBJUkPc
+       - [x] https://www.youtube.com/watch?v=YnWhqhNdYyk
+       - [x] https://www.youtube.com/watch?v=1OEu9C51K2A
+       - [x] https://www.youtube.com/watch?v=xnqTKD8uD64
+       - [x] https://www.youtube.com/watch?v=86xWVb4XIyE
      - Fitting pgr_areaContraction to the output of contract_rt
        - [Issue #28](https://github.com/daas-ankur-shukla/pgrouting/issues/28)
          - Edit the areaContraction.sql file 
