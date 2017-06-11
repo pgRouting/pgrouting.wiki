@@ -159,7 +159,13 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
      - [x] Add tests from an existing starting vertex in one component to an existing destination in another component in undirected graph with and without restriction.
    - [x] Add strict column in the restrictions table
    - [x] Create an issue in the pgRouting repository for the discussion on the strict parameter([#813](https://github.com/pgRouting/pgrouting/issues/813))
-   - [ ] Design contents for the restrictions table.
+   - [x] Design contents for the restrictions table([#9](https://github.com/vidhan13j07/pgrouting/issues/9)).
+     * Serial Id
+     * Array of Restricted edges in order
+     * Turn Cost
+   - [x] Change `restriction` to `restrict` in all the queries.
+   - [x] Create `style_dijkstraTRSP` fixing all the errors that arise due to `style_dijkstra` in Travis.
+   - [x] Fix `dijkstraTRSP-compare-dijkstra.sql` file for comparison of results with `Dijkstra` in case of no restriction.
 
 * _**May 30 - June 5**_
    - [x] Create database sample data.
