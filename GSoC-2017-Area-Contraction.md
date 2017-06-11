@@ -198,6 +198,13 @@ The following issues contain the gist of my meetings with my mentors and fellow 
 
  ## Week 2 Tasks
    - **(6 June-12 June)**
+     - Adapt areaContraction_driver.cpp code according to contractGraph_driver.cpp
+       - Analyse the code in [contractGraph_driver.cpp](https://github.com/daas-ankur-shukla/pgrouting/blob/gsoc/areaContraction/src/contraction/src/contractGraph_driver.cpp) file and adapt areaContraction_driver.cpp file 
+         - [x] Remove code which is not required
+         - [x] Add required header files
+         - [x] Remove input parameters which are not required
+         - [x] Convert to C++ structures
+     - Solved in [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
      - Solved a petite bug in contractGraph.c
        - Solved in [PR #817](https://github.com/pgRouting/pgrouting/pull/817)
      - Fitting pgr_areaContraction to the output of contract_rt
