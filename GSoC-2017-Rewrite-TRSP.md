@@ -112,12 +112,40 @@ Pull request | Description | Date | Status
  ### Week 4
 
  ### Week 3
-
+---
  ### Week 2
+   1. **What did you get done this week?**
+
+      I created the restrict table to store the restrictions in Postgresql. I also implemented a lot of pgtap tests that returned empty result in various scenarios. 
+
+       * Details can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      I hope to implement the functionality to convert a given graph into its corresponding Line graph alongwith some unit tests in the coming week.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      Currently, I am not blocked on anything.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#first-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#official-coding-period-phase-1may-30---june-26
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
+
 ---
  ### Week 1
    1. **What did you get done this week?**
-
       I generated the initial code for `pgr_dijkstraTRSP` using the template `pgr_dijkstra` code. I also learnt about the testing mechanism used in pgRouting. I learnt to use pgtap to create unit tests and also implemented pgtap tests for the `pgr_dijkstraTRSP` function.
        * Details can be found in [1]
        * Set of pull requests can be found in [2]
@@ -143,7 +171,6 @@ Pull request | Description | Date | Status
         [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
 
         [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
-
 
 ---
  ## First Evaluation Period
