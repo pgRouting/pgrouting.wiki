@@ -151,7 +151,7 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
      - Complete remaining C++ videos
    - **What did I achieve this week?**
-     - [x] Made changes to areaContraction_driver.cpp file to fix Travis warning, change to C++ structures -> [Issue #30](https://github.com/daas-ankur-shukla/pgrouting/issues/30) & [PR #820](https://github.com/pgRouting/pgrouting/pull/820) & [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
+     - [x] Made changes to areaContraction_driver.cpp file to fix Travis warning, change to C++ structures -> [Issue #30](https://github.com/daas-ankur-shukla/pgrouting/issues/30) & [PR #820](https://github.com/pgRouting/pgrouting/pull/820), [PR #816](https://github.com/pgRouting/pgrouting/pull/816)
      - [x] Watched C++ videos -> [Issue #2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
      - [x] Fixed a petite bug in contractGraph.c -> [PR #817](https://github.com/pgRouting/pgrouting/pull/817)
      - [x] Learned about contractGraph.c code -> [Issue #29](https://github.com/daas-ankur-shukla/pgrouting/issues/29)
