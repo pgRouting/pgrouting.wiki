@@ -5,6 +5,7 @@ Welcome to the PgRouting wiki for TRSP.
  * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Biography](#biography)
  * [Project](#project)
+ * [Log of Pull Requests](#log-of-pull-requests)
  * [Reports](#reports)
    * [Week 12](#week-12)
    * [Week 11](#week-11)
@@ -73,12 +74,22 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 + [Github Project](https://github.com/pgRouting/pgrouting/projects/1)
 
-+ [Pull Requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Avidhan13j07%20)
-   * [#806](https://github.com/pgRouting/pgrouting/pull/806)
-   * [#802](https://github.com/pgRouting/pgrouting/pull/802)
-   * [#792](https://github.com/pgRouting/pgrouting/pull/792)
-   * [#787](https://github.com/pgRouting/pgrouting/pull/787)
-   * [#740](https://github.com/pgRouting/pgrouting/pull/740)
++ [All Pull Requests](https://github.com/pgRouting/pgrouting/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Avidhan13j07%20)
+
+## Log Of Pull Requests
+
+Pull request | Description | Date | Status
+--- | --- | --- | ---
+[#827](https://github.com/pgRouting/pgrouting/pull/827) | Updating the upstream `gsoc/rewriteTRSP` branch | June 11, 2017 | `Merged` 
+[#826](https://github.com/pgRouting/pgrouting/pull/826) | Fixing the lost CMakeLists.txt file | June 11, 2017 | `Open`
+[#822](https://github.com/pgRouting/pgrouting/pull/822) | Merging `pgr_dijkstraTRSP` code in `GsocDoc` branch for documentation purposes | June 9, 2017 | `Merged`
+[#811](https://github.com/pgRouting/pgrouting/pull/811) | Relocating Documentation Files | June 6, 2017 | `Merged`
+[#806](https://github.com/pgRouting/pgrouting/pull/806) | Template code for `pgr_dijkstraTRSP` | June 3, 2017 | `Merged`
+[#802](https://github.com/pgRouting/pgrouting/pull/802) | Fixing the installation of POSTGIS on AppVeyor | May 27, 2017 | `Merged`
+[#136](https://github.com/cvvergara/pgrouting/pull/136) | Adding `pgr_dijkstra` for practice | May 20, 2017 | `Merged`
+[#792](https://github.com/pgRouting/pgrouting/pull/792) | Deleting `pgr_path_t` structure from `pgr_types.h` file | May 19, 2017 | `Merged`
+[#787](https://github.com/pgRouting/pgrouting/pull/787) | Linting the code for TRSP based on the C and C++ google guidelines. | May 16, 2017 | `Merged`
+[#740](https://github.com/pgRouting/pgrouting/pull/740) | Fix Warning in TRSP | March 1, 2017 | `Merged` 
 
 ## Reports
 
