@@ -144,6 +144,14 @@ The following issues contain the gist of my meetings with my mentors and fellow 
    - **What did I plan to do this week?**
      - Study the signature of [pgr_contractGraph](http://docs.pgrouting.org/2.4/en/pgr_contractGraph.html) designed by Rohith
      - Work on output parameters of pgr_areaContraction
+     - Learn to use tests in pgRouting (pgTap)
+     - Use pgTap to create unit tests for pgr_areaContraction 
+     - Generate documentation tests
+     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
+     - Complete remaining C++ videos
+   - **What did I achieve this week?**
+     - Studied the signature of [pgr_contractGraph](http://docs.pgrouting.org/2.4/en/pgr_contractGraph.html) designed by Rohith
+     - Work on output parameters of pgr_areaContraction
      - Started working on areaContraction_driver.cpp
      - Completed remaining C++ videos
    - **What do I plan to do next week?**
