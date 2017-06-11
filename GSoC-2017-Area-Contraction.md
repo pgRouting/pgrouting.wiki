@@ -69,6 +69,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  - Project Branch    - [gsoc/areaContraction](https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction)
  - My pgRouting fork - [daas-ankur-shukla/pgrouting](https://github.com/daas-ankur-shukla/pgrouting)
  - My Pull Requests  - [All PRs to pgRouting main repo](https://github.com/pgRouting/pgrouting/pulls?utf8=✓&q=is%3Apr%20author%3Adaas-ankur-shukla%20)
+   - [#820](https://github.com/pgRouting/pgrouting/pull/820)
    - [#817](https://github.com/pgRouting/pgrouting/pull/817)
    - [#816](https://github.com/pgRouting/pgrouting/pull/816)
    - [#810](https://github.com/pgRouting/pgrouting/pull/810)
@@ -150,10 +151,14 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
      - Complete remaining C++ videos
    - **What did I achieve this week?**
-     - Studied the signature of [pgr_contractGraph](http://docs.pgrouting.org/2.4/en/pgr_contractGraph.html) designed by Rohith
-     - Work on output parameters of pgr_areaContraction
-     - Started working on areaContraction_driver.cpp
-     - Completed remaining C++ videos
+     - [x] Made changes to areaContraction_driver.cpp file to fix Travis warning, change to C++ structures -> Issue [#30](https://github.com/daas-ankur-shukla/pgrouting/issues/30) & PR [#820](https://github.com/pgRouting/pgrouting/pull/820),
+ [#816](https://github.com/pgRouting/pgrouting/pull/816)
+     - [x] Watched C++ videos -> Issue [#2](https://github.com/daas-ankur-shukla/pgrouting/issues/2)
+     - [x] Fixed a petite bug in contractGraph.c -> PR [#817](https://github.com/pgRouting/pgrouting/pull/817)
+     - [x] Learned about contractGraph.c code -> Issue [#29](https://github.com/daas-ankur-shukla/pgrouting/issues/29)
+     - [x] Fitted areaContraction to contract_rt by modifying output parameters and C code -> Issue [#28](https://github.com/daas-ankur-shukla/pgrouting/issues/28) & PR [#816](https://github.com/pgRouting/pgrouting/pull/816)
+     - [x] Updated my fork and clone with latest documentation structure changes in develop branch. Moved documentation files in areaContraction directory to get in sync in with the new structure -> Issue [#26](https://github.com/daas-ankur-shukla/pgrouting/issues/26) & PR [#810](https://github.com/pgRouting/pgrouting/issues/810)
+     - [x] Started discussion on Contraction code. Opened an issue for Q & A on the code for doubt resolution -> Issue [#25](https://github.com/daas-ankur-shukla/pgrouting/issues/25)
    - **What do I plan to do next week?**
      - Learn to use tests in pgRouting (pgTap)
      - Use pgTap to create unit tests for pgr_areaContraction 
