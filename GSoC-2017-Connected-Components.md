@@ -66,7 +66,7 @@ Previously there is no functionality which analyzes connected components in the 
 
 # Branch
 
-[https://github.com/pgRouting/pgrouting/tree/gsoc/connectComponent](https://github.com/pgRouting/pgrouting/tree/gsoc/connectComponent)
+[https://github.com/pgRouting/pgrouting/tree/gsoc-component](https://github.com/pgRouting/pgrouting/tree/gsoc-component)
 
 # Reports
 
