@@ -224,6 +224,15 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 4 Tasks
 
  ## Week 3 Tasks
+   - **(13 June-19 June)**
+     - Documentation for pgr_areaContraction
+       - [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32)
+         - [x] Change the pgr_areaContraction.rst to correct areaContraction documentation
+       - Solved in [PR #850](https://github.com/pgRouting/pgrouting/pull/850), [#851](https://github.com/pgRouting/pgrouting/pull/851) & [#852](https://github.com/pgRouting/pgrouting/pull/852)
+     - Tests for pgr_areaContraction
+       - [Issue #34](https://github.com/daas-ankur-shukla/pgrouting/issues/34)
+         - [x] Modify the signature of the existing template test for pgr_areaContraction
+       - Solved in [PR #828](https://github.com/pgRouting/pgrouting/pull/828) 
 
  ## Week 2 Tasks
    - **(6 June-12 June)**
