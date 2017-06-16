@@ -18,12 +18,12 @@
      * [Week 3](#week-3)
          * [Implement pgr_strongComponentsV](#implement-pgr_strongcomponentsv)
      * [Week 2](#week-2)
-         * [Implemented pgr_connectedCompoentsV](#implemented-pgr_connectedcompoentsv)
-         * [Kept up-to-date with develop](#kept-up-to-date-with-develop)
-         * [Created new header file for components](#created-new-header-file-for-components)
+         * [Implement pgr_connectedCompoentsV](#implement-pgr_connectedcompoentsv)
+         * [Keep up-to-date with develop](#keep-up-to-date-with-develop)
+         * [Create new header file for components](#create-new-header-file-for-components)
      * [Week 1](#week-1)
-         * [Created new structure named pgr_componentV_t](#created-new-structure-named-pgr_componentv_t)
-         * [Created initial Template code](#created-initial-template-code)
+         * [Create new structure named pgr_componentV_t](#create-new-structure-named-pgr_componentv_t)
+         * [Create initial Template code](#create-initial-template-code)
      * [Bonding](#bonding)
          * [Fix the installation of PostGIS on AppVoyer](#fix-the-installation-of-postgis-on-appvoyer)
          * [Get familiar with C++](#get-familiar-with-c)
@@ -123,7 +123,7 @@ Previously there is no functionality which analyzes connected components in the 
    - [x] moved queies file to new location
    - [x] changed the name of this object to shorter name (connectedComponentsV -> components)
    - [x] fixed directory name
-   - [x] fixed CMakeLists.txt
+   - [x] fixed ```CMakeLists.txt```
 
   ### Create new header file for components
 
