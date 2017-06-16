@@ -16,6 +16,7 @@
      * [Week 5](#week-5)
      * [Week 4](#week-4)
      * [Week 3](#week-3)
+         * [Implement pgr_strongComponentsV](#implement-pgr_strongcomponentsv)
      * [Week 2](#week-2)
          * [Implemented pgr_connectedCompoentsV](#implemented-pgr_connectedcompoentsv)
          * [Kept up-to-date with develop](#kept-up-to-date-with-develop)
@@ -90,21 +91,31 @@ Previously there is no functionality which analyzes connected components in the 
 
  ## Week 3
 
+  ### Implement pgr_strongComponentsV
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/853](https://github.com/pgRouting/pgrouting/pull/853)
+   - [x] copied code from ```pgr_connectedComponentsV```
+   - [x] modified C/C++ files (including header)
+   - [x] changed undirected graph to directed graph
+   - [x] added ```pgr_strongComponentsV``` to CMakeLists
+   - [x] created sql file
+   - [x] fixed compile errors
+
  ## Week 2
   
-  ### Implemented pgr_connectedCompoentsV
+  ### Implement pgr_connectedCompoentsV
 
    PR: [https://github.com/pgRouting/pgrouting/pull/815](https://github.com/pgRouting/pgrouting/pull/815)
-   - [x] implemented pgr_connectedComponentsV by BGL
-   - [x] created std::map (V_to_id) for mapping
+   - [x] implemented ```pgr_connectedComponentsV``` by BGL
+   - [x] created ```std::map``` (V_to_id) for mapping
    - [x] made node number be correct
    - [x] made component number be correct
    - [x] sorted results
-   - [x] made n_seq number be correct
+   - [x] made ```n_seq``` number be correct
    - [x] changed function names and variable names
    - [x] linted the code
 
-  ### Kept up-to-date with develop
+  ### Keep up-to-date with develop
 
    PR: [https://github.com/pgRouting/pgrouting/pull/812](https://github.com/pgRouting/pgrouting/pull/812)
    - [x] created new branch (test/merge), and worked on that branch
@@ -114,7 +125,7 @@ Previously there is no functionality which analyzes connected components in the 
    - [x] fixed directory name
    - [x] fixed CMakeLists.txt
 
-  ### Created new header file for components
+  ### Create new header file for components
 
    PR: [https://github.com/pgRouting/pgrouting/pull/812](https://github.com/pgRouting/pgrouting/pull/812)
    - [x] copied from dijkstra
@@ -125,20 +136,20 @@ Previously there is no functionality which analyzes connected components in the 
 
  ## Week 1
 
-  ### Created new structure named pgr_componentV_t
+  ### Create new structure named pgr_componentV_t
 
    PR: [https://github.com/pgRouting/pgrouting/pull/805](https://github.com/pgRouting/pgrouting/pull/805)
-   - [x] created pgr_componentV_t
+   - [x] created ```pgr_componentV_t```
    - [x] modified C & C++ files using the new structure
    - [x] deleted the line that compiler complains & added TODO
 
-  ### Created initial Template code
+  ### Create initial Template code
 
    PR: [https://github.com/pgRouting/pgrouting/pull/804](https://github.com/pgRouting/pgrouting/pull/804)
    - [x]  Added initial code for ```pgr_connectedComponentsV```
    - [x]  fixed parameters
    - [x]  wrote comments & TODO
-   - [x]  fixed fn_dijkstra.dijkstra
+   - [x]  fixed ```fn_dijkstra.dijkstra```
    - [x]  modified ```test.conf``` to remove tests
 
  ## Bonding
