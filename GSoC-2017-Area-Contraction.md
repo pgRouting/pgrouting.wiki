@@ -69,6 +69,7 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
  - Project Branch    - [gsoc/areaContraction](https://github.com/pgRouting/pgrouting/tree/gsoc/areaContraction)
  - My pgRouting fork - [daas-ankur-shukla/pgrouting](https://github.com/daas-ankur-shukla/pgrouting)
  - My Pull Requests  - [All PRs to pgRouting main repo](https://github.com/pgRouting/pgrouting/pulls?utf8=✓&q=is%3Apr%20author%3Adaas-ankur-shukla%20)
+   - [#854](https://github.com/pgRouting/pgrouting/pull/854)
    - [#852](https://github.com/pgRouting/pgrouting/pull/852)
    - [#851](https://github.com/pgRouting/pgrouting/pull/851)
    - [#850](https://github.com/pgRouting/pgrouting/pull/850)
@@ -105,6 +106,8 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 # Meetings
 
 The following issues contain the gist of my meetings with my mentors and fellow GSoC students. The meetings have been in the form of [gitter chats](https://gitter.im/pgRouting/pgrouting/archives/all) as well as chats on google hangouts. These meetings have served as concepts building sessions, doubt clearing sessions and most importantly bonding sessions for the community:
+- [June 13](https://github.com/daas-ankur-shukla/pgrouting/issues/31) - No Circular Merges
+- [June 9 & 12](https://github.com/daas-ankur-shukla/pgrouting/issues/33) - Preparing Tests & Documentation
 - [June 7](https://github.com/daas-ankur-shukla/pgrouting/issues/29) - contractGraph.c file Code
 - [June 6](https://github.com/daas-ankur-shukla/pgrouting/issues/27) - Issues
 - [June 3](https://github.com/daas-ankur-shukla/pgrouting/issues/24) - Code Structure
@@ -225,6 +228,23 @@ The following issues contain the gist of my meetings with my mentors and fellow 
 
  ## Week 3 Tasks
    - **(13 June-19 June)**
+     - Skeleton Code in pgr_areaContract.hpp
+       - [Issue #35](https://github.com/daas-ankur-shukla/pgrouting/issues/35)
+         - [x] Create `pgr_areaContract.hpp` file
+         - [x] Add skeletal code to `pgr_areaContract.hpp`
+         - [ ] Add `pgr_areaContraction.hpp`
+         - [ ] Define template class and functions for areaContraction logic
+         - [ ] Code for calling one to many dijkstra
+         - [ ] Code for areaContraction logic
+         - [ ] Make calling function in `pgr_areaContract.hpp`
+         - [ ] Make function for populating results
+       - Solving in [PR #852](https://github.com/pgRouting/pgrouting/pull/852)
+     - Proposal Documentation
+       - [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32)
+         - [x] Add proposal documentation file `areaContraction.rst`
+         - [x] Add proposal documentation images
+         - [ ] Add queries related to proposal documentation
+       - Solving in [PR #854](https://github.com/pgRouting/pgrouting/pull/854)
      - Documentation for pgr_areaContraction
        - [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32)
          - [x] Change the pgr_areaContraction.rst to correct areaContraction documentation
