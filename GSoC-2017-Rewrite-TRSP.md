@@ -113,8 +113,39 @@ Pull request | Description | Date | Status
  ### Week 5
 
  ### Week 4
-
+---
  ### Week 3
+
+I had been busy this week due to certain family issues so I couldn't achieve the desired goal for this week.
+
+   1. **What did you get done this week?**
+
+      I implemented the functionality to input the data from the restriction table implemented in postgresql into C/C++ data structures.
+
+       * Details can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      I hope to implement the functionality to convert a given graph into its corresponding Line graph alongwith some unit tests in the coming week.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      Currently, I am not blocked on anything.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#first-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#official-coding-period-phase-1may-30---june-26
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 ---
  ### Week 2
    1. **What did you get done this week?**
