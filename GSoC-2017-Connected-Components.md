@@ -16,6 +16,7 @@
      * [Week 5](#week-5)
      * [Week 4](#week-4)
      * [Week 3](#week-3)
+         * [Create documentation tests for pgr_strongComponentsV](#create-documentation-tests-for-pgr_strongcomponentsv)
          * [Implement pgr_strongComponentsV](#implement-pgr_strongcomponentsv)
      * [Week 2](#week-2)
          * [Implement pgr_connectedCompoentsV](#implement-pgr_connectedcompoentsv)
@@ -90,6 +91,13 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 4
 
  ## Week 3
+
+  ### Create documentation tests for pgr_strongComponentsV
+
+   PR: [https://github.com/pgRouting/pgrouting/pull/855](https://github.com/pgRouting/pgrouting/pull/855)
+   - [x] created ```.test.sql``` file and ```.result``` file
+   - [x] modified ```test.conf```
+   - [x] generated ```.queries``` file by ```algorithm-tester.pl```
 
   ### Implement pgr_strongComponentsV
 
