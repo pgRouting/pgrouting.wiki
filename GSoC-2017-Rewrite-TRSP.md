@@ -174,6 +174,12 @@ Pull request | Description | Date | Status
 
 ---
  ## First Evaluation Period
+* _**June 13 - June 19**_
+   - [x] Add `pgr_dijkstraTRSP` to proposed function list.
+   - [x] Created `Restrict_t` container to input data from restriction table.
+   - [x] Created `pgr_get_restriction_data` function.
+   - [x] Hardcode the sample data into the restrictions array.
+   - [x] Create `ANY_INTEGER_ARRAY` column for `restricted_edges` column.
 * _**June 6 - June 12**_
    - [x] Move Documentation files([#811](https://github.com/pgRouting/pgrouting/pull/811))
      - [x] Create new branch `test/merge` from `gsoc/rewriteTRSP`
