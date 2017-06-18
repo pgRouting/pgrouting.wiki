@@ -146,6 +146,25 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 4
 
  ## Week 3
+       June 13 - June 19
+   - **What did I plan to achieve this week?**
+     - Learn to use tests in pgRouting
+     - Use pgTap to create unit tests for pgr_areaContraction 
+     - Generate documentation tests
+     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
+   - **What did I achieve this week?**
+     - [x] Added Skeleton Code for pgr_areaContraction logic -> [Issue #35](https://github.com/daas-ankur-shukla/pgrouting/issues/35) & [PR #852](https://github.com/pgRouting/pgrouting/pull/852)
+     - [x] Started with Proposal Documentation -> [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32) & [PR #854](https://github.com/pgRouting/pgrouting/pull/854)
+     - [x] Prepared documentation for pgr_areaContraction signature -> [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32) & [PR #850](https://github.com/pgRouting/pgrouting/pull/850), [#851](https://github.com/pgRouting/pgrouting/pull/851) & [#852](https://github.com/pgRouting/pgrouting/pull/852)
+     - [x] Generated tests for pgr_areaContraction by modifying the template test -> [Issue #34](https://github.com/daas-ankur-shukla/pgrouting/issues/34) & [PR #828](https://github.com/pgRouting/pgrouting/pull/828)
+   - **What do I plan to do next week?**
+     - Finish coding `pgr_areaContraction`
+     - Write tests for function logic
+     - Finish documentation for `pgr_areaContraction`
+     - Finish proposal documentation
+     - Prepare work for Phase 1 submission 
+   - **Impediments?**
+     - No impediments this week.
 
  ## Week 2
        June 6 - June 12
@@ -232,18 +251,13 @@ The following issues contain the gist of my meetings with my mentors and fellow 
        - [Issue #35](https://github.com/daas-ankur-shukla/pgrouting/issues/35)
          - [x] Create `pgr_areaContract.hpp` file
          - [x] Add skeletal code to `pgr_areaContract.hpp`
-         - [ ] Add `pgr_areaContraction.hpp`
-         - [ ] Define template class and functions for areaContraction logic
-         - [ ] Code for calling one to many dijkstra
-         - [ ] Code for areaContraction logic
-         - [ ] Make calling function in `pgr_areaContract.hpp`
-         - [ ] Make function for populating results
+         - [x] Add `pgr_areaContraction.hpp`
+         - [x] Define template class and functions for areaContraction logic
        - Solving in [PR #852](https://github.com/pgRouting/pgrouting/pull/852)
      - Proposal Documentation
        - [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32)
          - [x] Add proposal documentation file `areaContraction.rst`
          - [x] Add proposal documentation images
-         - [ ] Add queries related to proposal documentation
        - Solving in [PR #854](https://github.com/pgRouting/pgrouting/pull/854)
      - Documentation for pgr_areaContraction
        - [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32)
