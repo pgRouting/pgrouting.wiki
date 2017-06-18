@@ -151,7 +151,6 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Learn to use tests in pgRouting
      - Use pgTap to create unit tests for pgr_areaContraction 
      - Generate documentation tests
-     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
    - **What did I achieve this week?**
      - [x] Added Skeleton Code for pgr_areaContraction logic -> [Issue #35](https://github.com/daas-ankur-shukla/pgrouting/issues/35) & [PR #852](https://github.com/pgRouting/pgrouting/pull/852)
      - [x] Started with Proposal Documentation -> [Issue #32](https://github.com/daas-ankur-shukla/pgrouting/issues/32) & [PR #854](https://github.com/pgRouting/pgrouting/pull/854)
@@ -188,7 +187,6 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Learn to use tests in pgRouting (pgTap)
      - Use pgTap to create unit tests for pgr_areaContraction 
      - Generate documentation tests
-     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
    - **Impediments?**
      - No impediments this week.
 
@@ -219,7 +217,6 @@ The following issues contain the gist of my meetings with my mentors and fellow 
      - Learn to use tests in pgRouting (pgTap)
      - Use pgTap to create unit tests for pgr_areaContraction 
      - Generate documentation tests
-     - Prepare a brief write up about my conclusions for my comparisons between the signatures of pgr_contractGraph and pgr_dijkstra and study of pgr_contractGraph
      - Complete remaining C++ videos
    - **Impediments?**
      - Initially I was confused regarding the flow of control. But now I have gained clarity on the same.
