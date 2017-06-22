@@ -106,6 +106,8 @@ I propose to implement the area contraction algorithm in this GSoC. The detailed
 # Meetings
 
 The following issues contain the gist of my meetings with my mentors and fellow GSoC students. The meetings have been in the form of [gitter chats](https://gitter.im/pgRouting/pgrouting/archives/all) as well as chats on google hangouts. These meetings have served as concepts building sessions, doubt clearing sessions and most importantly bonding sessions for the community: [Meeting Issues](https://github.com/daas-ankur-shukla/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3AMeeting%20)
+- [June 22](https://github.com/daas-ankur-shukla/pgrouting/issues/37) - Graphs, Vertices and Edges in pgRouting
+- [June 21](https://github.com/daas-ankur-shukla/pgrouting/issues/38) - Psuedo Code for Area Contraction
 - [June 13](https://github.com/daas-ankur-shukla/pgrouting/issues/31) - No Circular Merges
 - [June 9 & 12](https://github.com/daas-ankur-shukla/pgrouting/issues/33) - Preparing Tests & Documentation
 - [June 7](https://github.com/daas-ankur-shukla/pgrouting/issues/29) - contractGraph.c file Code
