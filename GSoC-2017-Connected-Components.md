@@ -15,6 +15,8 @@
      * [Week 6](#week-6)
      * [Week 5](#week-5)
      * [Week 4](#week-4)
+         * [Improve code of connected components and strongly connected components](#improve-code-of-connected-components-and-strongly-connected-components)
+         * [Implement pgr_biconnectedComponents](#implement-pgr_biconnectedcomponents)
      * [Week 3](#week-3)
          * [Create documentation tests for pgr_strongComponentsV](#create-documentation-tests-for-pgr_strongcomponentsv)
          * [Implement pgr_strongComponentsV](#implement-pgr_strongcomponentsv)
@@ -89,6 +91,24 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 5
 
  ## Week 4
+
+  ### Implement pgr_biconnectedComponents
+   PR: [https://github.com/pgRouting/pgrouting/pull/862](https://github.com/pgRouting/pgrouting/pull/862)
+   - [x] generated ```.c``` & ```_driver.cpp``` files
+   - [x] modified ```.c``` & ```_driver.cpp``` files
+   - [x] created ```_rt.h``` file
+   - [x] created ```_driver.h``` and ```.sql``` files
+   - [x] used ```identifier``` instead of ```node``` and ```edge```
+   - [x] implemented biconnected components by BGL
+
+  ### Improve code of connected components and strongly connected components
+   PR: [https://github.com/pgRouting/pgrouting/pull/858](https://github.com/pgRouting/pgrouting/pull/858)
+   - [x] changed to ```pgr_componentsV_rt```
+   - [x] removed ```V_to_id```
+   - [x] removed ```sort_cmp``` & used lamda
+   - [x] changed to ```sort``` and ```stable_sort```
+   - [x] changed to range loop
+   - [x] fixed appvoyer
 
  ## Week 3
 
