@@ -210,6 +210,20 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 
 ---
  ## First Evaluation Period
+* _**June 20 - June 26**_
+   - [x] Create `pgr_dijkstraTRSP.hpp` file([#860](https://github.com/pgRouting/pgrouting/pull/860/files))
+     - [x] Create the file `pgr_dijkstraTRSP.hpp` using template `pgr_ksp.hpp`.
+     - [x] Modify function and constructor names to suit `dijkstraTRSP`.
+     - [x] Comment out unnecessary code.
+     - [x] Remove `K` parameter and fix the return type of the function.
+     - [x] Remove the irrelavant and commented out code.
+     - [x] Pass strict parameter to the function.
+     - [x] Convert restriction from pointer array to a C++ vector.
+     - [x] Pass restriction parameter to the function.
+     - [x] Create private variables such as `m_restriction` and `m_strict`.
+     - [x] Fix the function such that it returns the dijkstra result from the source and the destination.
+   - [x] Remove unnecessary comments and code from `dijkstraTRSP.c`.
+   - [x] Pass restrictions parameter from `dijkstraTRSP.c` to `dijkstraTRSP_driver.h` using `do_pgr_dijkstraTRSP`.([#859](https://github.com/pgRouting/pgrouting/pull/859))
 * _**June 13 - June 19**_
    - [x] Add `pgr_dijkstraTRSP` to proposed function list.
    - [x] Created `Restrict_t` container to input data from restriction table.
