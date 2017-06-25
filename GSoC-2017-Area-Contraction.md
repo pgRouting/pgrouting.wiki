@@ -146,7 +146,7 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 5
 
  ## Week 4
-       June 13 - June 19
+       June 20 - June 26
    - **What did I plan to achieve this week?**
      - Finish coding `pgr_areaContraction`
      - Write tests for function logic
