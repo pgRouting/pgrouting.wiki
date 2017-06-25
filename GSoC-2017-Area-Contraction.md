@@ -4,7 +4,6 @@
  * [Additions Proposed in GSoc 2017](#additions-proposed-in-gsoc-2017)
  * [Project](#project)
    * Proposal
-   * Slides
  * [My Contributions](#my-contributions)
    * Project Branch
    * My pgRouting fork
