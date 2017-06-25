@@ -146,6 +146,25 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 5
 
  ## Week 4
+       June 13 - June 19
+   - **What did I plan to achieve this week?**
+     - Finish coding `pgr_areaContraction`
+     - Write tests for function logic
+     - Finish documentation for `pgr_areaContraction`
+     - Finish proposal documentation
+     - Prepare work for Phase 1 submission 
+   - **What did I achieve this week?**
+     - Added code for calling many many Dijkstra function -> [Commit To #852](https://github.com/pgRouting/pgrouting/pull/852/commits/f4d20da86bd05b4ae19c511a967d84b83a40bfad) & [Commit To #852](https://github.com/pgRouting/pgrouting/pull/852/commits/213dce60f94c58e269e5818ec7b434639ca42913)
+     - Added code for handling duplicate values in border vertices input -> [Commit To #852](https://github.com/pgRouting/pgrouting/pull/852/commits/77d46f4b5db5491e2ac7f7f1687f8396fb13b0a5)
+     - Added proof of concept 1 -> [Commit To #852](https://github.com/pgRouting/pgrouting/pull/852/commits/990eff1836979a78633e641514f4ae51a4c0a2e8)
+   - **What do I plan to do next week?**
+     - Finish coding `pgr_areaContraction` logic
+     - Write tests for function logic
+     - Finish documentation for `pgr_areaContraction`
+     - Finish proposal documentation
+     - Prepare work for Phase 1 submission 
+   - **Impediments?**
+     - No impediments this week
 
  ## Week 3
        June 13 - June 19
@@ -243,6 +262,13 @@ The following issues contain the gist of my meetings with my mentors and fellow 
  ## Week 5 Tasks
 
  ## Week 4 Tasks
+   - **(20 June-26 June)**
+     - Added code to pgr_areaContraction code
+       - [Issue #35](https://github.com/daas-ankur-shukla/pgrouting/issues/35)
+         - [x] Added code for calling Many Many Dijkstra
+         - [x] Added code for handling duplicate values in border vertices input
+         - [x] Started with Proof of Concept 1 Documentation
+       - Solved by adding commits to [PR #852](https://github.com/pgRouting/pgrouting/pull/852)
 
  ## Week 3 Tasks
    - **(13 June-19 June)**
