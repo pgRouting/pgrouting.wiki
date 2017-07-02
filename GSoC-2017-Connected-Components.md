@@ -14,6 +14,8 @@
      * [Week 7](#week-7)
      * [Week 6](#week-6)
      * [Week 5](#week-5)
+         * [Write documentation for components functions](#write-documentation-for-components-functions)
+         * [Extend Pgr_base_graph to fix duplicates](#extend-pgr_base_graph-to-fix-duplicates)
      * [Week 4](#week-4)
          * [Implement pgr_biconnectedComponents](#implement-pgr_biconnectedcomponents)
          * [Improve code of connected components and strongly connected components](#improve-code-of-connected-components-and-strongly-connected-components)
@@ -89,6 +91,21 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 6
 
  ## Week 5
+
+  ### Write documentation for components functions
+   PR: [https://github.com/pgRouting/pgrouting/pull/866](https://github.com/pgRouting/pgrouting/pull/866)
+   - [x] added components functions to ```release_notes.rst``` and ```proposed.rst```
+   - [x] wrote Synopsis & Characteristics & Signatures & See also (cc)
+   - [x] made family page
+   - [x] wrote documentation of scc
+   - [x] wrote documentation of bcc
+
+  ### Extend Pgr_base_graph to fix duplicates
+   PR: [https://github.com/pgRouting/pgrouting/pull/865](https://github.com/pgRouting/pgrouting/pull/865)
+   - [x] created ```pgr_componentsGraph.hpp``` file and extended ```Pgr_base_graph``` in it
+   - [x] fixed duplicates
+   - [x] modified ```_driver.cpp``` (connected and biconnected)
+   - [x] created documentation tests for biconnected components
 
  ## Week 4
 
