@@ -19,6 +19,7 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 3](#week-3)
    * [Week 2](#week-2)
    * [Week 1](#week-1)
+ * [Second Evaluation Period](#second-evaluation-period)
  * [First Evaluation period](#first-evaluation-period) 
  * [Bonding Period](#bonding-period)
  * [Pre-Bonding Period](#pre-bonding-period)
@@ -238,6 +239,12 @@ I had been busy this week due to certain family issues so I couldn't achieve the
         [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 
 ---
+ ## Second Evaluation Period
+* _**June 27 - July 2**_
+   - [x] Create a `Restriction` class in C++ that will act as a container to store the contents of the `Restrict_t` class.
+   - [x] Create `has_restrictions` and `has_a_restriction` functions.
+   - [x] Debug the logic implemented to verify the dijkstra solution whether that contains the restricted edges.
+   - [x] Create pgtap tests to verify the above logic.
  ## First Evaluation Period
 * _**June 20 - June 26**_
    - [x] Create `pgr_dijkstraTRSP.hpp` file([#860](https://github.com/pgRouting/pgrouting/pull/860/files))
