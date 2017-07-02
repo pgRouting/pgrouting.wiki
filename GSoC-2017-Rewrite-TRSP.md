@@ -113,8 +113,37 @@ Pull request | Description | Date | Status
  ### Week 7
 
  ### Week 6
-
+---
  ### Week 5
+ 
+   1. **What did you get done this week?**
+
+      This week, I debugged the logic that I created last week to verify the result of `pgr_dijkstra` of turn restrictions using unit tests. I also created a `Restriction` class in C++ that will act as a container to store the values of `Restrict_t` in C.
+
+       * Details can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      I'll be implementing the main functionality to calculate the valid path in case `pgr_dijkstra` fails to find that.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      I have had issues with my laptop screen and I couldn't work for the past 2-3 days due to that. I think it will take 2-3 more days to fix that, so I am blocked due to that.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#second-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-2june-27---july-24
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 ---
  ### Week 4
 
