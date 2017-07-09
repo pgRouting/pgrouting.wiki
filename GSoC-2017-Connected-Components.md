@@ -13,6 +13,8 @@
      * [Week 8](#week-8)
      * [Week 7](#week-7)
      * [Week 6](#week-6)
+         * [Fix mapbender chinese images](#fix-mapbender-chinese-images)
+         * [Improve code and documentation](#improve-code-and-documentation)
      * [Week 5](#week-5)
          * [Write documentation for components functions](#write-documentation-for-components-functions)
          * [Extend Pgr_base_graph to fix duplicates](#extend-pgr_base_graph-to-fix-duplicates)
@@ -89,6 +91,20 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 7
 
  ## Week 6
+
+  ### Fix mapbender chinese images
+   PR: [https://github.com/OSGeo/OSGeoLive-doc/pull/258](https://github.com/OSGeo/OSGeoLive-doc/pull/258)
+   - [x] fixed some of the images names of mapbender in the Chinese translation
+  
+  ### Improve code and documentation
+   PR 1: [https://github.com/pgRouting/pgrouting/pull/870)](https://github.com/pgRouting/pgrouting/pull/870)  
+   PR 2: [https://github.com/pgRouting/pgrouting/pull/875](https://github.com/pgRouting/pgrouting/pull/875)
+   - [x] lint the code of components
+   - [x] fix code warnings
+   - [x] fix documentation warnings
+   - [x] add examples to family page
+   - [x] add images for examples in family page
+
 
  ## Week 5
 
