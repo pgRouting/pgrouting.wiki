@@ -272,6 +272,18 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 
 ---
  ## Second Evaluation Period
+* _**July 3 - July 9**_
+   - [x] Create pgtap tests([#868](https://github.com/pgRouting/pgrouting/pull/868))
+     - [x] Add pgtap test from source 2 to target 8 in the sample graph when turn restriction is from `edge 4 - > edge 7`([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/bfdc4961dcfdd3243b806bfe49fc8fa857655d00)).
+     - [x] Add comments to the sql query as well as indent it.([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/8e8e645ff68eeec1729814680e037eaebb74ea21)).
+     - [x] Add `id = 1` to all the current pgtap queries so that the tests only consider restriction with `id 1` from `edge 4 - > edge 7`([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/0abe7d925158132da4d3facf362c464368f29eec)).
+     - [x] Implement more non-empty pgtap tests and update the sample graph network.([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/7f50c60163f793edadce1747ed451d3e392d942e)).
+     - [x] Add test to compare the result returned by `dijkstra` with that of `dijkstratrsp` from all sources to all targets([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/b180fb47678128b0c7018ea477519007d198f2d5)).
+     - [x] Modify the sql query so as to include the whole graph([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/8834359b3d1840dd81223b0f6dab0b51a46985a2)).
+     - [x] Add `todo_start()` and `todo_end()` to all the newly created pgtap tests([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/70dc1c74158e3de0adf6397da559eeb22110cbfc)).
+   - [x] Update the `gsoc/rewritetrsp` branch with the latest code changes introduced in the `develop` branch([#869](https://github.com/pgRouting/pgrouting/pull/869)).
+   - [x] Modify the sample graph after applying the following sql query:- `UPDATE edge_table SET cost = cost + 0.001 * id * id, reverse_cost = reverse_cost + 0.001 * id * id`([Issue](https://github.com/vidhan13j07/pgrouting/issues/14)).
+   - [x] Write about `Line Graph Approach` issues([Issue](https://github.com/vidhan13j07/pgrouting/issues/15)).
 * _**June 27 - July 2**_
    - [x] Create a `Restriction` class in C++ that will act as a container to store the contents of the `Restrict_t` class.
    - [x] Create `has_restrictions` and `has_a_restriction` functions.
