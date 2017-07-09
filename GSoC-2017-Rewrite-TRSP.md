@@ -113,8 +113,37 @@ Pull request | Description | Date | Status
  ### Week 8
 
  ### Week 7
-
+---
  ### Week 6
+
+   1. **What did you get done this week?**
+
+      This week, I designed the pgtap tests using the sample test graph to test the `dijkstraTRSP` functionality.
+
+       * Details along with the commit log can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      I hope to overcome the blockade and implement the `Line graph` conversion functionality.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      Currently I am blocked with [this](https://github.com/pgRouting/pgrouting/issues/873) issue.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#second-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-2june-27---july-24
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 ---
  ### Week 5
  
