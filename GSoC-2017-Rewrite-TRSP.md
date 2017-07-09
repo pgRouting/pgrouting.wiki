@@ -81,6 +81,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 Pull request | Description | Date | Status
 --- | --- | --- | ---
+[#869](https://github.com/pgRouting/pgrouting/pull/869) | Update the `gsoc/rewritetrsp` branch with the `develop` branch code | July 5, 2017 | `Merged`
+[#868](https://github.com/pgRouting/pgrouting/pull/868) | Add pgtap tests | July 5, 2017 | `Merged`
 [#863](https://github.com/pgRouting/pgrouting/pull/863) | Logic to test whether graph conversion is required added | June 26, 2017 | `Merged`
 [#860](https://github.com/pgRouting/pgrouting/pull/860) | Create `pgr_dijkstraTRSP.hpp` file | June 22, 2017 | `Merged`
 [#859](https://github.com/pgRouting/pgrouting/pull/859) | Pass restriction parameter to `dijkstraTRSP_driver.cpp` | June 22, 2017 | `Merged`
