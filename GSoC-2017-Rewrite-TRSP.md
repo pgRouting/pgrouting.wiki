@@ -311,6 +311,7 @@ I had been busy this week due to certain family issues so I couldn't achieve the
      - [x] Edit `pg_prove_tests.sh` to run the pgtap tests of `pgr_lineGraph`([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/85d01fbec85698795d0a9089f24d0778d60361ae)).
      - [x] Remove `lineGraph-compare-dijkstra.sql` from pgtap tests directory([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/b436ccddc3282cc9538180db06e2f0eeb2eb797f)).
      - [x] Fix tests resulting in error in `lineGraph-innerQuery.sql`([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/c6d2cbacc689e9bd4b3ab589234de3a43d289020)). 
+     - [x] Added accidently deleted file `doc-pgr_lineGraph.queries`([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/1818655f04417c187d186a4153cd99908afb9c3b)).
 * _**July 3 - July 9**_
    - [x] Create pgtap tests([#868](https://github.com/pgRouting/pgrouting/pull/868))
      - [x] Add pgtap test from source 2 to target 8 in the sample graph when turn restriction is from `edge 4 - > edge 7`([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/bfdc4961dcfdd3243b806bfe49fc8fa857655d00)).
