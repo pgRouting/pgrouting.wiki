@@ -391,3 +391,7 @@ Here is the contents of the site where it gets the binaires http://winnie.postgi
  5. "Tarjan's strongly connected components algorithm - Wikipedia", https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm
 
  6. "Disjoint sets - Wikipedia", https://en.wikipedia.org/wiki/Disjoint_sets
+
+ 7. "Bridge (graph theory) - Wikipedia", https://en.wikipedia.org/wiki/Bridge_(graph_theory)
+
+ 8. "Biconnected component - Wikipedia", https://en.wikipedia.org/wiki/Biconnected_component
