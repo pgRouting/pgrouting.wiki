@@ -12,6 +12,7 @@
      * [Week 9](#week-9)
      * [Week 8](#week-8)
      * [Week 7](#week-7)
+         * [Implement pgr_articulationPoints](#implement-pgr_articulationpoints)
      * [Week 6](#week-6)
          * [Fix mapbender chinese images](#fix-mapbender-chinese-images)
          * [Improve code and documentation](#improve-code-and-documentation)
@@ -89,6 +90,17 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 8
 
  ## Week 7
+
+  ### Implement pgr_articulationPoints
+   PR: [https://github.com/pgRouting/pgrouting/pull/877](https://github.com/pgRouting/pgrouting/pull/877)
+   - [x] created & modified ```.c``` & ```_driver.cpp``` files
+   - [x] created ```_driver.h``` and ```.sql``` files
+   - [x] modified ```CMakeLists.txt```
+   - [x] implemented articulation points by BGL
+   - [x] fixed compile errors
+   - [x] created documentation tests
+   - [x] wrote documentation (including modified family page)
+   - [x] fixed images
 
  ## Week 6
 
