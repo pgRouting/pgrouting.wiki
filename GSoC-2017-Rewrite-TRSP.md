@@ -81,7 +81,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 Pull request | Description | Date | Status
 --- | --- | --- | ---
-[#876](https://github.com/pgRouting/pgrouting/pull/876) | Implement `pgr_lineGraph` | July 10, 2017 | `Open`
+[#878](https://github.com/pgRouting/pgrouting/pull/878) | Implementation of `pgr_lineGraph` continued | July 16, 2017 | `Open`
+[#876](https://github.com/pgRouting/pgrouting/pull/876) | Implement `pgr_lineGraph` | July 10, 2017 | `Merged`
 [#869](https://github.com/pgRouting/pgrouting/pull/869) | Update the `gsoc/rewritetrsp` branch with the `develop` branch code | July 5, 2017 | `Merged`
 [#868](https://github.com/pgRouting/pgrouting/pull/868) | Add pgtap tests | July 5, 2017 | `Merged`
 [#863](https://github.com/pgRouting/pgrouting/pull/863) | Logic to test whether graph conversion is required added | June 26, 2017 | `Merged`
@@ -313,6 +314,8 @@ I had been busy this week due to certain family issues so I couldn't achieve the
      - [x] Fix tests resulting in error in `lineGraph-innerQuery.sql`([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/c6d2cbacc689e9bd4b3ab589234de3a43d289020)). 
      - [x] Added accidently deleted file `doc-pgr_lineGraph.queries`([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/1818655f04417c187d186a4153cd99908afb9c3b)).
      - [x] Create `Line_graph_element_t` structure to store output of Line graph([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/fb3216896647269c1dd5779b1b7c3337f01eb57c)).
+     - [x] Added `Pgr_lineGraph` class by extending `Pgr_base_graph` class([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/2fe97d5f40ea12a93168183d8daf976c8329d340)).
+     - [x] Added logic for graph transformation([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/4ab6fb12442ee4d2a43af4d855af2c251e565f29)).
 * _**July 3 - July 9**_
    - [x] Create pgtap tests([#868](https://github.com/pgRouting/pgrouting/pull/868))
      - [x] Add pgtap test from source 2 to target 8 in the sample graph when turn restriction is from `edge 4 - > edge 7`([Commit](https://github.com/pgRouting/pgrouting/pull/868/commits/bfdc4961dcfdd3243b806bfe49fc8fa857655d00)).
