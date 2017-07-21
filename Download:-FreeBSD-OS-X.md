@@ -6,6 +6,10 @@ pgRouting can be installed via ports:
 cd /usr/ports/databases/pgRouting
 make install clean
 ```
+or package:
+```
+pkg install pgrouting
+```
 
 # OS X
 
