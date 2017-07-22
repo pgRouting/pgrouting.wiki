@@ -11,6 +11,9 @@
      * [Week 10](#week-10)
      * [Week 9](#week-9)
      * [Week 8](#week-8)
+         * [Graph partition](#graph-partition)
+         * [Connected-component labeling](#connected-component-labeling)
+         * [Bridge](#bridge)
      * [Week 7](#week-7)
          * [Implement pgr_articulationPoints](#implement-pgr_articulationpoints)
      * [Week 6](#week-6)
@@ -88,6 +91,30 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 9
 
  ## Week 8
+
+ **Report for three possible options for more functionality in pgRouting using the connected components functions.**
+
+ ### Graph partition
+
+  A k-way partition divides the vertex set into k smaller components. A good partition is defined as one in which the number (capacity) of edges running between separated components is small. The graph partition problem finds the best partition of a graph.
+
+   Unfortunately, the graph partition problem is one of the NP-hard problems. And methods of this problem are complicated. In my opinion, this implementation would be very hard.
+
+ ### Connected-component labeling
+
+  Connected-component labeling divides vertices into connected subsets and labels each subset to one color. Connected-component labeling is widely used in computer vision (I think this application maybe is not suitable with pgRouting).
+
+  There are two algorithms: One component at a time, Two-pass. The first algorithm is similar with connected_components in Boost. And the second one only works on 2-dimensional (images).
+
+  The implementation of Two-pass algorithm would be hard.
+
+ ### Bridge
+
+  In graph theory, a bridge is an edge of a graph whose deletion increases its number of connected components.
+
+  Tarjan's Bridge-Finding algorithm is a linear time algorithm for finding bridges in a graph. Unfortunately I didn't find a function for bridge in Boost. But I'm familiar with this algorithm.
+
+  The difficulty of this implementation would be medium.
 
  ## Week 7
 
