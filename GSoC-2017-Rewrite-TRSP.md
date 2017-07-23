@@ -331,6 +331,15 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 
 ---
  ## Second Evaluation Period
+* _**July 17 - July 23**_
+   - [x] Implementation of `pgr_lineGraph`([#878](https://github.com/pgRouting/pgrouting/pull/878))
+     - [x] Add `insert_edges` function([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/2459a7e874f09f9884f47e1270b73b29c0436365)).
+     - [x] Fixed error arising due to the constructor of `Pgr_lineGraph` class([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/2459a7e874f09f9884f47e1270b73b29c0436365)).
+     - [x] Create `Line_vertex` class([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/258c38f11903a74db1be10819838e1a9ca7bd7ac)).
+     - [x] Add the implementation([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/86a62d384f2f017e245b7461bf88d3e79b0e2928)).
+     - [x] Remove `line_vertex.cpp` and fix the creation of self-edges([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/e7009ec02dd6baa722c41592783e8fd6e714177e)).
+     - [x] Add logic to display the lineGraph([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/e7009ec02dd6baa722c41592783e8fd6e714177e)).
+     - [x] Add implementation of virtual nodes and virtual edges in the lineGraph([Commit](https://github.com/pgRouting/pgrouting/pull/878/commits/ae5426f5c0b5a2b2a42d8a0a8b8de0894ae3997c)).
 * _**July 10 - July 16**_
    - [x] Create `pgr_lineGraph`([#876](https://github.com/pgRouting/pgrouting/pull/876))
      - [x] Comment out the tests of dijkstraTRSP resulting in failing of travis([Commit](https://github.com/pgRouting/pgrouting/pull/876/commits/72138d7b3e29b5adc4ef292fa4726be358630a6e)).
