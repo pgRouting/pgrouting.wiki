@@ -122,7 +122,7 @@ Pull request | Description | Date | Status
 
    2. **What am I going to achieve for next week?**
 
-      I hope to work on the integration of `pgr_lineGraph` and `pgr_dijkstraTRSP` in the next week.
+      I'll work on the integration of `pgr_lineGraph` and `pgr_dijkstraTRSP` as well as on the implementation of Dijktra on the Line Graph in the coming week.
       
       Details of possible sub tasks can be found in [3]
 
@@ -136,7 +136,7 @@ Pull request | Description | Date | Status
 
         [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
 
-        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-2june-27---july-24
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-3july-25---august-21
 
         [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
 
