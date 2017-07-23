@@ -122,7 +122,7 @@ Pull request | Description | Date | Status
 
    2. **What am I going to achieve for next week?**
 
-      I hope to work on the integration of `pgr_lineGraph` and `pgr_dijkstraTRSP`.
+      I hope to work on the integration of `pgr_lineGraph` and `pgr_dijkstraTRSP` in the next week.
       
       Details of possible sub tasks can be found in [3]
 
