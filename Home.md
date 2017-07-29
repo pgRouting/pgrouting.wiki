@@ -4,7 +4,7 @@
 * [[Writing Functions and user contributed functions - GISTS|Third-Party-Resources-and-Writing-functions]]
 * [[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
 
-## Using pgRrouting
+## Using pgRouting
 
 * [[Paris]] By [Remi-C](https://github.com/Remi-C)
 * [Pedestrian Routing with Synthesized Footways] (https://github.com/Nathanael-L/pedro)
