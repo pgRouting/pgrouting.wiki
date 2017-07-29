@@ -10,6 +10,7 @@
      * [Week 11](#week-11)
      * [Week 10](#week-10)
      * [Week 9](#week-9)
+         * [Implement pgr_bridges](#implement-pgr_bridges)
      * [Week 8](#week-8)
          * [Graph partition](#graph-partition)
          * [Connected-component labeling](#connected-component-labeling)
@@ -89,6 +90,14 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 10
 
  ## Week 9
+
+  ### Implement pgr_bridges
+   PR: [https://github.com/pgRouting/pgrouting/pull/886](https://github.com/pgRouting/pgrouting/pull/886)
+   - [x] created & modified ```.c``` & ```_driver.cpp``` files
+   - [x] created ```_driver.h``` and ```.sql``` files
+   - [x] modified ```CMakeLists.txt```
+   - [x] implemented bridges
+   - [x] fixed compile errors
 
  ## Week 8
 
