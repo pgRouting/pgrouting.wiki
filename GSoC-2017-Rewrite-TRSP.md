@@ -19,6 +19,7 @@ Welcome to the PgRouting wiki for TRSP.
    * [Week 3](#week-3)
    * [Week 2](#week-2)
    * [Week 1](#week-1)
+ * [Third Evaluation Period](#third-evaluation-period)
  * [Second Evaluation Period](#second-evaluation-period)
  * [First Evaluation period](#first-evaluation-period) 
  * [Bonding Period](#bonding-period)
@@ -81,7 +82,8 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 Pull request | Description | Date | Status
 --- | --- | --- | ---
-[#878](https://github.com/pgRouting/pgrouting/pull/878) | Implementation of `pgr_lineGraph` continued | July 16, 2017 | `Open`
+[#885](https://github.com/pgRouting/pgrouting/pull/885) | Integrating `pgr_lineGraph` with `pgr_dijkstraTRSP` | July 28, 2017 | `Open`
+[#878](https://github.com/pgRouting/pgrouting/pull/878) | Implementation of `pgr_lineGraph` continued | July 16, 2017 | `Merged`
 [#876](https://github.com/pgRouting/pgrouting/pull/876) | Implement `pgr_lineGraph` | July 10, 2017 | `Merged`
 [#869](https://github.com/pgRouting/pgrouting/pull/869) | Update the `gsoc/rewritetrsp` branch with the `develop` branch code | July 5, 2017 | `Merged`
 [#868](https://github.com/pgRouting/pgrouting/pull/868) | Add pgtap tests | July 5, 2017 | `Merged`
@@ -109,8 +111,36 @@ Pull request | Description | Date | Status
  ### Week 11
 
  ### Week 10
-
+---
  ### Week 9
+   1. **What did you get done this week?**
+
+      This week, I completed the integration of `pgr_lineGraph` with `pgr_dijkstraTRSP`. I also added the code to remove the restricted edges of size `2` from the line Graph.
+
+       * Details along with the commit log can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      In the coming week, I'll be working on the implementation of Dijktra in the Line Graph.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      No, I am not blocked currently.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#third-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-3july-25---august-21
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 ---
  ### Week 8
    1. **What did you get done this week?**
@@ -359,6 +389,14 @@ I had been busy this week due to certain family issues so I couldn't achieve the
         [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 
 ---
+ ## Third Evaluation Period
+* _**July 24 - July 30**_
+   - [x] Implementation of `pgr_lineGraph`
+     - [x] Add cost and reverse_cost to the Line_graph_rt([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/f4684224eb1c0327da9f01a860db5604e6241118)).
+     - [x] Fix the output returned by the `pgr_lineGraph`([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/4709cf7cf3204c45f468ae5b41cf1cc308d01b48)).
+   - [x] Integrating `pgr_lineGraph` with `pgr_dijkstraTRSP`([#885](https://github.com/pgRouting/pgrouting/pull/885)).
+     - [x] Create object of `lineGraph` in `pgr_dijkstraTRSP`([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/847797410beeb5199546fb5085af42e405970eb8)).
+     - [x] Remove restricted edges of size `2` from the lineGraph([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/01e7151de22f04fbda6c836c81fb049f03f681ab)).
  ## Second Evaluation Period
 * _**July 17 - July 23**_
    - [x] Implementation of `pgr_lineGraph`([#878](https://github.com/pgRouting/pgrouting/pull/878))
