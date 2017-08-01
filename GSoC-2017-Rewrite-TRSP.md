@@ -3,6 +3,7 @@ Welcome to the PgRouting wiki for TRSP.
 # Contents of the Wiki
  * [Abstract](#abstract)
  * [State of the project before GSoC](#state-of-the-project-before-gsoc)
+ * [Project Goal](#project-goal)
  * [Biography](#biography)
  * [Project](#project)
  * [Log of Pull Requests](#log-of-pull-requests)
@@ -53,6 +54,12 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 + `pgr_withPointsViaTRSP() (aka pgr_trspViaEdges)`
 
 [Here](https://github.com/pgRouting/pgrouting/wiki/Notes-on-pgr_trsp--(2.3.2-release))​ is the link to a wiki page that describes the issues associated with the current implementation of the pgr_trsp code in PgRouting.
+
+## Project Goal
+
+* Complete `pgr_lineGraph` with code, tests and documentation.
+* Modify dijktra code to consider costs on the vertices.
+* `pgr_dijkstraTRSP` is out of scope.
 
 ## Biography
 
