@@ -9,6 +9,8 @@
      * [Week 12](#week-12)
      * [Week 11](#week-11)
      * [Week 10](#week-10)
+         * [Documentation and tests of pgr_bridges](#documentation-and-tests-of-pgr_bridges)
+         * [Fix AppVoyer](#fix-appvoyer)
      * [Week 9](#week-9)
          * [Implement pgr_bridges](#implement-pgr_bridges)
      * [Week 8](#week-8)
@@ -88,6 +90,20 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 11
 
  ## Week 10
+
+  ### Documentation and tests of pgr_bridges
+   PR: [https://github.com/pgRouting/pgrouting/pull/892](https://github.com/pgRouting/pgrouting/pull/892)
+   - [x] wrote documentation of ```pgr_bridges```
+   - [x] create documentation tests of ```pgr_bridges```
+   - [x] modified ```CMakeLists.txt```
+   - [x] fixed documentation warnings
+   - [x] created images for ```pgr_bridges```
+
+  ### Fix AppVoyer
+   PR: [https://github.com/pgRouting/pgrouting/pull/892](https://github.com/pgRouting/pgrouting/pull/892)
+   - [x] changed ```PG_VERSION``` to ```2.3.3```
+   - [x] merged ```upstream/develop```
+   - [x] changed ```PG_VERSION``` to ```2.3.2```
 
  ## Week 9
 
