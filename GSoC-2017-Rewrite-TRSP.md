@@ -116,8 +116,51 @@ Pull request | Description | Date | Status
  ### Week 12
 
  ### Week 11
-
+---
  ### Week 10
+   I along with the mentors have decided to change the scope of the project.
+   
+   **New Scope**
+   1. Complete `pgr_lineGraph` along with the tests and documentation.
+   2. At an experimentation level, change the dijkstra code to also consider costs on vertices and/or work on supporting costs on vertices on dijkstra queries.
+   3. `pgr_dijkstraTRSP` becomes out of scope.
+
+   **Reasons**
+
+   It turned out, that for making the proposal idea work, pgRouting needs some functionality that it does not have currently.
+   - I already have code for `pgr_dijkstraTRSP` that work when the path does not pass through a restriction.
+   - I am in the process of making `pgr_lineGraph` for unweighted graphs.
+   - `pgr_lineGraphWeighted` which considers weights on graphs.
+   - Currently pgRouting supports dijkstra queries where only edges have costs and is missing support on costs with vertices. 
+
+   1. **What did you get done this week?**
+
+      This week, I completed the documentation of `pgr_lineGraph`. Also, fixed a major bug in its implementation.
+
+       * Details along with the commit log can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      In the coming week, I'll be working on the implementation of Dijktra that considers costs on vertices.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      No, I am not blocked currently.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#third-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-3july-25---august-21
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
 ---
  ### Week 9
    1. **What did you get done this week?**
@@ -397,6 +440,11 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 
 ---
  ## Third Evaluation Period
+* _**July 31 - Aug 1**_
+   - [x] Implementation of `pgr_lineGraph`
+     - [x] Modify the output table description of lineGraph([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/fc8a77281201abe00a972edd5dbfc41663f63439)).
+     - [x] Fixing a major in Line Graph implementation([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/2ddc25c6f44e4d7410518f6a910aa29c74808f3c)).
+   - [x] Added documentation of `pgr_lineGraph`([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/ffd07167c3b6938b6e1a28404b16b6de46101448)). 
 * _**July 24 - July 30**_
    - [x] Implementation of `pgr_lineGraph`
      - [x] Add cost and reverse_cost to the Line_graph_rt([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/f4684224eb1c0327da9f01a860db5604e6241118)).
