@@ -8,6 +8,7 @@
  * [Reports](#reports)
      * [Week 12](#week-12)
      * [Week 11](#week-11)
+         * [Improve the code and docs](#improve-the-code-and-docs)
      * [Week 10](#week-10)
          * [Documentation and tests of pgr_bridges](#documentation-and-tests-of-pgr_bridges)
          * [Fix AppVoyer](#fix-appvoyer)
@@ -88,6 +89,13 @@ Previously there is no functionality which analyzes connected components in the 
  ## Week 12
 
  ## Week 11
+
+  ### Improve the code and docs
+   PR: [https://github.com/pgRouting/pgrouting/pull/902](https://github.com/pgRouting/pgrouting/pull/902)
+   - [x] fix links in docs
+   - [x] lint the code
+   - [x] fix AppVeyor warnings
+   - [x] remove the V from the name of the functions
 
  ## Week 10
 
