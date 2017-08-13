@@ -89,7 +89,10 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 Pull request | Description | Date | Status
 --- | --- | --- | ---
-[#885](https://github.com/pgRouting/pgrouting/pull/885) | Integrating `pgr_lineGraph` with `pgr_dijkstraTRSP` | July 28, 2017 | `Open`
+[#901](https://github.com/pgRouting/pgrouting/pull/901) | Add implementation of transformation of undirected graph to line graph | August 12, 2017 | `Open`
+[#899](https://github.com/pgRouting/pgrouting/pull/899) | Add `pgr_lineGraph` to the proposed.rst | August 10, 2017 | `Merged`
+[#896](https://github.com/pgRouting/pgrouting/pull/896) | Add documentation for `pgr_lineGraph` | August 7, 2017 | `Merged`
+[#885](https://github.com/pgRouting/pgrouting/pull/885) | Integrating `pgr_lineGraph` with `pgr_dijkstraTRSP` | July 28, 2017 | `Merged`
 [#878](https://github.com/pgRouting/pgrouting/pull/878) | Implementation of `pgr_lineGraph` continued | July 16, 2017 | `Merged`
 [#876](https://github.com/pgRouting/pgrouting/pull/876) | Implement `pgr_lineGraph` | July 10, 2017 | `Merged`
 [#869](https://github.com/pgRouting/pgrouting/pull/869) | Update the `gsoc/rewritetrsp` branch with the `develop` branch code | July 5, 2017 | `Merged`
@@ -114,8 +117,37 @@ Pull request | Description | Date | Status
 ## Reports
 
  ### Week 12
-
+---
  ### Week 11
+   1. **What did you get done this week?**
+
+      This week, I completed the implementation of `pgr_lineGraph` for undirected graphs.
+
+       * Details along with the commit log can be found in [1]
+       * Set of pull requests can be found in [2]
+
+   2. **What am I going to achieve for next week?**
+
+      In the coming week, I'll be working on the implementation of `pgr_weightedLineGraph`.
+      
+      Details of possible sub tasks can be found in [3]
+
+   3. **Is there any blocking issue?**
+
+      No, I am not blocked currently.
+       * The wiki page can be found in [4]
+       * The repository can be found in [5]
+    
+        [1] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#third-evaluation-period
+
+        [2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP/#log-of-pull-requests
+
+        [3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP#official-coding-period-phase-3july-25---august-21
+
+        [4] https://github.com/pgRouting/pgrouting/wiki/GSoC-2017-Rewrite-TRSP
+
+        [5] https://github.com/pgRouting/pgrouting/tree/gsoc/rewritetrsp
+
 ---
  ### Week 10
    I along with the mentors have decided to change the scope of the project.
@@ -440,7 +472,24 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 
 ---
  ## Third Evaluation Period
-* _**July 31 - Aug 1**_
+* _**Aug 7 - Aug 13**_
+   - [x] Documentation for `pgr_lineGraph`([#896](https://github.com/pgRouting/pgrouting/pull/896))
+     - [x] Fix errors in the documentation([Commit](https://github.com/pgRouting/pgrouting/pull/896/commits/74b14920806fd3e8a23ebe0613e3af7b94503b9c)).
+       - [x] Create CMakeLists.txt for images
+       - [x] Add lineGraph queries to the queries directory
+       - [x] Remove footer
+       - [x] Remove handling costs section from the documentation.
+       - [x] Add reference to the site from where the images are taken.
+     - [x] Fix compilation errors resulted due to images([Commit](https://github.com/pgRouting/pgrouting/pull/896/commits/f04ad870144219d5933b4e0661a54684d0889195)).
+     - [x] Add reference to the site from where the images are taken([Commit](https://github.com/pgRouting/pgrouting/pull/896/commits/308c3f0d984b14dc7987cb579d100b7c95dd9685)).
+  - [x] Implement a separate function in `pgr_lineGraph` for generating the postgres results([Commit](https://github.com/pgRouting/pgrouting/pull/896/commits/abf78c9750a4483003cd053aef270538f1499c69)).
+  - [x] Lint the `pgr_lineGraph` and `dijkstraTRSP` code([Commit](https://github.com/pgRouting/pgrouting/pull/896/commits/9d1b1e8086a58fc93530644f217bb3ea241c27d6)).
+  - [x] Add `pgr_lineGraph` to the `proposed.rst`([#899](https://github.com/pgRouting/pgrouting/pull/899)). 
+  - [x] Add implementation of transformation of undirected graph to line graph([#901](https://github.com/pgRouting/pgrouting/pull/901))
+     - [x] Implementation([Commit](https://github.com/pgRouting/pgrouting/pull/901/commits/58cc9cb8291213cefe73e2f3c155a6aec3ca67aa)).
+     - [x] Remove unnecessary sql queries in `pgr_lineGraph`([Commit](https://github.com/pgRouting/pgrouting/pull/901/commits/863198e8b0e97d0041e5137df2e8b2da4d00e98f)).
+     - [x] Skip `dijkstraTRSP` compilation and fix travis([Commit](https://github.com/pgRouting/pgrouting/pull/901/commits/64b656140478dbfe98a1514800b4755ce4b5970e)).
+* _**July 31 - Aug 6**_
    - [x] Implementation of `pgr_lineGraph`
      - [x] Modify the output table description of lineGraph([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/fc8a77281201abe00a972edd5dbfc41663f63439)).
      - [x] Fixing a major in Line Graph implementation([Commit](https://github.com/pgRouting/pgrouting/pull/885/commits/2ddc25c6f44e4d7410518f6a910aa29c74808f3c)).
