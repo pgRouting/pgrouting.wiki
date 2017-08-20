@@ -96,6 +96,9 @@ Previously there is no functionality which analyzes connected components in the 
    PR: [https://github.com/pgRouting/pgrouting/pull/918](https://github.com/pgRouting/pgrouting/pull/918)
    - [x] added index in docs
    - [x] removed Minimal Use
+   - [x] updated articulation points & bridges in repo ExampleCode
+   - [x] updated images in repo ExampleCode
+   - [x] wrote slides for articulation points & bridges
 
  ## Week 11
 
