@@ -7,6 +7,7 @@
  * [Branch](#branch)
  * [Reports](#reports)
      * [Week 12](#week-12)
+         * [Fix documentation and prepare for final evaluation](#fix-documentation-and-prepare-for-final-evaluation)
      * [Week 11](#week-11)
          * [Improve the code and docs](#improve-the-code-and-docs)
      * [Week 10](#week-10)
@@ -90,6 +91,11 @@ Previously there is no functionality which analyzes connected components in the 
 # Reports
 
  ## Week 12
+
+  ### Fix documentation and prepare for final evaluation
+   PR: [https://github.com/pgRouting/pgrouting/pull/918](https://github.com/pgRouting/pgrouting/pull/918)
+   - [x] added index in docs
+   - [x] removed Minimal Use
 
  ## Week 11
 
