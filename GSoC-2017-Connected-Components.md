@@ -79,6 +79,9 @@ Previously there is no functionality which analyzes connected components in the 
  - [Connected components](https://docs.google.com/presentation/d/1MVKQR8DkmqhwaP57WSFStvU_kGuYzVUUcJPrhPjNRqg/present#slide=id.g1ee22e81a9_0_58)
  - [Strongly connected components](https://docs.google.com/presentation/d/1lbhAmmRm-a3IAZ3VahQOsA6SaH29ddOnFsoNTOHkGcE/present#slide=id.p)
  - [Biconnected components](https://docs.google.com/presentation/d/1XjL5RvCXbLozcczPv6_laEmjLx6xFGi1kWQQ_q-bXTo/present?slide=id.p)
+ - [Articulation Points](https://docs.google.com/presentation/d/1nXxZ1-ty3EM08PSIb3-7uvL1eFDJeVuPlE8T20gBHdo/present?slide=id.g24590b898f_0_81)
+ - [Bridges](https://docs.google.com/presentation/d/1jGgleYyBf-3WQN28nm1k4MWFp54rDUu-bDhMNUxXH2Y/present?slide=id.p)
+ 
 
 # Branch
 
