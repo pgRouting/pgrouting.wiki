@@ -153,17 +153,18 @@ Here is the link to a wiki page that describes the issues associated with the cu
 
 **5) THE ADDITION**
 
-**Pgr_dijkstraTRSP:**
++ **Pgr_dijkstraTRSP:**
 
-- Implemented code that works when the resultant path from source to destination does not pass through restricted edges.
-- Some tests  for the pgr_dijkstraTRSP for the working case have been done.
-- Some documentation has been done.
+  - Implemented code that works when the resultant path from source to destination does not pass through restricted edges.
+  - Some tests  for the pgr_dijkstraTRSP for the working case have been done.
+  - Some documentation has been done.
 
-**Pgr_lineGraph:**
-- Implemented code for pgr_lineGraph for unweighted graphs 
-- This functionality is to be used by the pgr_dijkstraTRSP.
-- Finished the user’s documentation
-- Finished the basic tests.
++ **Pgr_lineGraph:**
+
+  - Implemented code for pgr_lineGraph for unweighted graphs 
+  - This functionality is to be used by the pgr_dijkstraTRSP.
+  - Finished the user’s documentation
+  - Finished the basic tests.
 
 **6) PENDING WORK**
 
