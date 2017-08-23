@@ -89,7 +89,11 @@ TRSP is implemented in PgRouting but the code has issues which are not fixed as 
 
 Pull request | Description | Date | Status
 --- | --- | --- | ---
-[#901](https://github.com/pgRouting/pgrouting/pull/901) | Add implementation of transformation of undirected graph to line graph | August 12, 2017 | `Open`
+[#915](https://github.com/pgRouting/pgrouting/pull/915) | Add name and email-id to all the created files | August 19, 2017 | `Merged`
+[#913](https://github.com/pgRouting/pgrouting/pull/913) | Add newly created images and remove the previous ones | August 18, 2017 | `Merged`
+[#910](https://github.com/pgRouting/pgrouting/pull/910) | Graph to Line Graph (no weights) | August 17, 2017 | `Merged`
+[#904](https://github.com/pgRouting/pgrouting/pull/904) | Added queries in doc of line Graph for undirected graph | August 14, 2017 | `Merged`
+[#901](https://github.com/pgRouting/pgrouting/pull/901) | Add implementation of transformation of undirected graph to line graph | August 12, 2017 | `Merged`
 [#899](https://github.com/pgRouting/pgrouting/pull/899) | Add `pgr_lineGraph` to the proposed.rst | August 10, 2017 | `Merged`
 [#896](https://github.com/pgRouting/pgrouting/pull/896) | Add documentation for `pgr_lineGraph` | August 7, 2017 | `Merged`
 [#885](https://github.com/pgRouting/pgrouting/pull/885) | Integrating `pgr_lineGraph` with `pgr_dijkstraTRSP` | July 28, 2017 | `Merged`
