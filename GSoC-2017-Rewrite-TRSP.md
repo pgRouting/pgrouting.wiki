@@ -34,7 +34,6 @@ Welcome to the PgRouting wiki for TRSP.
      * [Second Evaluation Period](#second-evaluation-periodjuly-24---july-28)
      * [Official Coding Period Phase3](#official-coding-period-phase-3july-25---august-21)
      * [Final Evaluation Period](#final-evaluation-periodaugust-21---august-29)
- * [Meetings](#meetings) 
  * [Important Links](#important-links)
  * [References](#references)
 
@@ -835,14 +834,6 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 * `pgr_dijkstraTRSP(one to many)`
 * `pgr_dijkstraTRSP(many to one)`
 * `pgr_dijkstraTRSP(many to many)`
-
-# Meetings
-1. [Meeting regarding the administration of code and wiki](https://gitter.im/pgRouting/pgrouting/archives/2017/05/04)_**(May 4)**_
-2. [Meeting to perform a guided experiment for understanding good design principles](https://gitter.im/pgRouting/pgrouting/archives/2017/05/12)_**(May 12)**_
-3. [Meeting regarding the organization of files in pgRouting](https://gitter.im/pgRouting/pgrouting/archives/2017/05/13)_**(May 13)**_
-4. [Tutorial for creating a new function](https://gitter.im/pgRouting/pgrouting/archives/2017/05/19)_**(May 19)**_
-5. [Meeting regarding keeping branch up to date](https://gitter.im/pgRouting/pgrouting/archives/2017/05/26)_**(May 26)**_
-6. [Meeting regarding the documentation structure](https://gitter.im/pgRouting/pgrouting/archives/2017/06/02)_**(June 2)**_
 
 # Important Links
 1. [Issues related to TRSP in PgRouting](https://github.com/pgRouting/pgrouting/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3ATRSP%20)
