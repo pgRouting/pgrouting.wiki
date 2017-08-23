@@ -534,6 +534,11 @@ I had been busy this week due to certain family issues so I couldn't achieve the
 
 ---
  ## Third Evaluation Period
+* _**Aug 14 - Aug 21**_
+   - [x] Update queries to be used in Line Graph documentation([#904](https://github.com/pgRouting/pgrouting/pull/904))
+   - [x] Update develop branch with all the changes implemented in gsoc/rewritetrsp branch([#910](https://github.com/pgRouting/pgrouting/pull/910))
+   - [x] Update the images to be used in Line Graph documentation([#913](https://github.com/pgRouting/pgrouting/pull/913))
+   - [x] Update all the files created with the name and e-mail([#915](https://github.com/pgRouting/pgrouting/pull/915/files))
 * _**Aug 7 - Aug 13**_
    - [x] Documentation for `pgr_lineGraph`([#896](https://github.com/pgRouting/pgrouting/pull/896))
      - [x] Fix errors in the documentation([Commit](https://github.com/pgRouting/pgrouting/pull/896/commits/74b14920806fd3e8a23ebe0613e3af7b94503b9c)).
