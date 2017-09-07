@@ -2,6 +2,7 @@
 ### [Upgrade from 2.4 to 2.5](#migrating-from-24-to-25)
 * [pgr_bdAstar](#pgr_bdastar)- Signature changed
 * [Max Flow functions](#max-flow)- Names changed
+* [pgr_pointToId](#pgr_pointtoid)- Deprecated
 
 ### [Upgrade from 2.3 to 2.4](#migrating-from-23-to-24)
 * [Bidirectional Functions](#bidirectional-functions)
@@ -132,13 +133,11 @@ FROM pgr_boykovKolmogorov(
 
 
 
-# Others
-
 ### pgr_pointToId
 
 
 Availability: 2.0.x
-Deprecated: 2.1.0
+Deprecated: 2.5.0
 
 **what to do**
 
