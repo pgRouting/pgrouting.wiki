@@ -89,7 +89,10 @@ SELECT seq, path_seq, node, edge, cost, agg_cost FROM pgr_bdAStar(
 
 ## Max Flow
 
-**pgr_maxFlowBoykovKolmogorov, pgr_maxFlowEdmondsKarp, pgr_maxFlowPushRelabel**
+* pgr_maxFlowBoykovKolmogorov,
+* pgr_maxFlowEdmondsKarp,
+* pgr_maxFlowPushRelabel
+
 
 **How to detect that it needs migration**
 
