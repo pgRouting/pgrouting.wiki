@@ -1,6 +1,55 @@
 This page hopefully documents that things that need to get done to make a product release.
+* [Release policy](#release-policy)
+* [Releasing versions from 2.5 to ~ 2.x](#releasing-versions-from-25-to--2x)
+* [Releasing versions from v2.0 to v2.4](#releasing-versions-from-v20-to-v24)
 
-**TODO: If needed, add missing steps, and add details for how to do each step.**
+
+# Release policy
+
+- Minor releases:
+  - during the rewrite we require alpha, beta & rc to be released as PRE-release, and the final release
+  - all of them one week apart
+  - add numbering beta1 etc as needed
+  - code freeze start on alpha, only documentation changes are accepted
+  - small bug fixes of code on already rewritten code can be accepted
+  - bug fixes for making pgRouting work on not tested platform are accepted
+  - Minor releases are done on:
+    - March and September
+    - In Mid-February & mid-August alpha release is expected
+- Micro releases:
+  - Do not need the alpha, beta, rc sequence
+  - A micro release happens because of a bug fix on the released code.
+    - The PR is merged and the release is generated on the next week's Friday to have time to fully review and test.
+  - If documentation fixes were done by the community, without code change no micro release is generated.
+    - documentation changes are passed to the next minor release.
+
+# Releasing versions from 2.5 to ~ 2.x
+
+- Let X be the minor number
+- let Y be the micro number
+- Do the appropriate substitutions
+
+1. Create an issue title:
+    ```
+    Releasing 2.x.y (tasks)
+    ```
+2. Copy the release tasks in the issue
+   - Copy from the [latest release task issue](https://github.com/pgRouting/pgrouting/issues/935)
+3. Adjust the values from that release to the current release
+   - minor version number
+   - micro version number
+   - alpha/beta/rc for pre-release
+   - copy from the NEWS the changes of the release
+4. Follow the steps
+   - Adjust the links to the CI tests
+   - Run locally the script until the repository is left unchanged
+     - Releaser must have installed different versions of C++
+       - For pgROuting 2.5.x: gcc 4.6, 4.8, 4.9, 5.0
+     - Releaser must have installed all versions of pgRouting to test the update
+
+
+
+# Releasing versions from v2.0 to v2.4 
 
 More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
