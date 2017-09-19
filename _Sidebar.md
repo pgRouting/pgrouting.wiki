@@ -10,6 +10,7 @@
 * [[Learning & Using]]
 * [[Migration Guide]]
 * [[Contributing]]
+* [[Google-Code-In]]
 * [[Google Summer of Code]]
 
 
