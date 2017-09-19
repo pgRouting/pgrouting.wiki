@@ -22,12 +22,16 @@ https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/wiki_demo.s
 The task is to create a page for the [pgRouting workshop](http://workshop.pgrouting.org/2.4.11/en/index.html)
 that includes the graph, the code, link to wikipedia and the license.
 
+**Hint**: copy/paste an organize. Use sphinx to format.
+
 ### Task 2
 The example of **Dijkstra Algorithm** on [wikipedia](https://en.wikipedia.org/wiki/Dijkstra's_algorithm) can be solved using the following code:
 
 https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/wiki_demo.sql
 
 The task is to add the results and a brief explanation of the results to the page created on [Task 1](#task-1)
+
+**Hint**: copy/paste, think and write. Use sphinx to format.
 
 ## Hanoslav example
 
@@ -39,6 +43,8 @@ https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/hanoslav_de
 The task is to create a page for the [pgRouting workshop](http://workshop.pgrouting.org/2.4.11/en/index.html)
 that includes the graph, the code, link to Hanoslav.net and the license.
 
+**Hint**: copy/paste an organize. Use sphinx to format.
+
 ### Task 4
 
 The example of **Dijkstra Algorithm** on [hanoslav.net](http://hansolav.net/sql/graphs.html) can be solved using the following code:
@@ -47,13 +53,18 @@ https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/hanoslav_de
 
 The task is to add the results and a brief explanation of the results to the page created on [Task 3](#task-3).
 
+**Hint**: copy/paste, think and write. Use sphinx to format.
+
 ## Boost:graph example
+
 ### Task 5
 The example of **Dijkstra Algorithm** on [Boost:graph](http://www.boost.org/doc/libs/1_59_0/libs/graph/example/dijkstra-example.cpp) can be solved using the following code:
 
 https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/boost_demo.sql
 
 The task is to create an image of the graph that represents the graph on the code.
+
+**Hint**: use your favourite drawing program
 
 ### Task 6
 
@@ -64,6 +75,8 @@ https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/boost_demo.
 The task is to create a page for the [pgRouting workshop](http://workshop.pgrouting.org/2.4.11/en/index.html)
 that includes the graph created on [Task 5](#task-5), the code, link to Boost:graph and the license.
 
+**Hint**: copy/paste an organize. Use sphinx to format.
+
 ### Task 7
 
 The example of **Dijkstra Algorithm** on [Boost:graph](http://www.boost.org/doc/libs/1_59_0/libs/graph/example/dijkstra-example.cpp) can be solved using the following code:
@@ -72,6 +85,7 @@ https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/boost_demo.
 
 The task is to add the results and a brief explanation of the results to the page created on [Task 6](#task-6)
 
+**Hint**: copy/paste, think and write. Use sphinx to format.
 
 ## References:
 
