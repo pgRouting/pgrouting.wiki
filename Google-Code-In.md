@@ -27,7 +27,7 @@ The example of **Dijkstra Algorithm** on [wikipedia](https://en.wikipedia.org/wi
 
 https://github.com/pgRouting/pgrouting/blob/master/src/dijkstra/demo/wiki_demo.sql
 
-The task is to add the results and a brief explanation and an explanation of the results to the page created on [Task 1](#task-1)
+The task is to add the results and a brief explanation of the results to the page created on [Task 1](#task-1)
 
 ## Hanoslav example
 
