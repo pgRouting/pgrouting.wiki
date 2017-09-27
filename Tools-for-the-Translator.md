@@ -41,6 +41,16 @@ The main index.html of the documentation will be located at:
 
     build/doc/html/[es|ja|fr|de]/doc/index.html
 
-* [Before you start] (Translation Before you start)
-* [Troubleshooting](Translation troubleshooting)
+## Translation menu
+
 * [[Translation Process]]
+* [[Tools for the Translator]]
+* [[Translation Before you start]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
+* [[Translations Which file is next]]
+* [[Translation Troubleshooting]]
+
+# Main wiki page
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
