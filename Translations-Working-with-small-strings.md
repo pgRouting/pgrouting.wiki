@@ -31,6 +31,16 @@ When you finished translating the string press "tab", that way it get's saved, i
 ## Save your translation
 Make sure all strings using the "Save all unsaved translations" button.
 
-* [Check your work](Translation Check your work)
-* [Troubleshooting](Translation troubleshooting)
+## Translation menu
+
 * [[Translation Process]]
+* [[Tools for the Translator]]
+* [[Translation Before you start]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
+* [[Translations Which file is next]]
+* [[Translation Troubleshooting]]
+
+# Main wiki page
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
