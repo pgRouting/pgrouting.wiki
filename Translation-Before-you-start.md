@@ -30,6 +30,17 @@ Files not accepting translations are marked with a red dot, maybe the file belon
 ## English spelling and grammar
 Sometimes the developers and the reviewers have typos in the english version, you will see spelling typos  with a wavy red line, unfortunately it is too late to correct them for the current version. So proceed with the translation with the best of your ability.  For the grammar, if you don't understand what is being told, plese go to [issue 200](https://github.com/pgRouting/pgrouting/issues/200) to post a comment stating the file and pasting the English string. If a change has been considered, the string to be translated will be posted on the "instrucctions" for the string.
 
-* [Working with small strings](Translations Working with small strings)
-* [Troubleshooting](Translation troubleshooting)
+## Translation menu
+
 * [[Translation Process]]
+* [[Tools for the Translator]]
+* [[Translation Before you start]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
+* [[Translations Which file is next]]
+* [[Translation Troubleshooting]]
+
+# Main wiki page
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
+
