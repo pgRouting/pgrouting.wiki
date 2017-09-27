@@ -13,13 +13,13 @@ Translations to japanese are going to be used as examples along this wiki, I dec
 
 ## The Translators Process
 * [[Tools for the Translator]]
-* [Before you start] (Translation Before you start)
-* [Working with small strings](Translations Working with small strings)
-* [Check your work](Translation Check your work)
-* [Which file is next?] (Translations Which file is next?)
-* [Troubleshooting](Translation troubleshooting)
+* [[Translation Before you start]]
+* [Translations Working with small strings]]
+* Translation Check your work]]
+* [[Translations Which file is next]]
+* [[Translation Troubleshooting]]
 
-# Links
+# Main wiki page
  * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
 
 
