@@ -45,4 +45,16 @@ Inline literas [specs] (http://docutils.sourceforge.net/docs/ref/rst/restructure
     ``int4 `` 型の始点ノードのID       <--- this will also generate the error (a space is after the 4)
     ``int4`` 型の始点ノードのID        <--- a space is (before as a new line and) after the inline literal
 
+## Translation menu
+
 * [[Translation Process]]
+* [[Tools for the Translator]]
+* [[Translation Before you start]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
+* [[Translations Which file is next]]
+* [[Translation Troubleshooting]]
+
+# Main wiki page
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
