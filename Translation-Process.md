@@ -11,16 +11,17 @@
 
 Translations to japanese are going to be used as examples along this wiki, I decided on japanese because  that way you can focus on what is being translated and what is not.
 
-## The Translators Process
+## Translation menu
+
+* [[Translation Process]]
 * [[Tools for the Translator]]
 * [[Translation Before you start]]
-* [Translations Working with small strings]]
-* Translation Check your work]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
 * [[Translations Which file is next]]
 * [[Translation Troubleshooting]]
 
 # Main wiki page
  * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
-
 
 
