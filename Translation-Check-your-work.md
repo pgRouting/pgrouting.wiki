@@ -33,6 +33,17 @@ If you can navigate the links, you are ok
 
 If you are ok, then choose a string and click the "Approve translation" button.
 
+## Translation menu
+
+* [[Translation Process]]
+* [[Tools for the Translator]]
+* [[Translation Before you start]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
 * [[Translations Which file is next]]
 * [[Translation Troubleshooting]]
-* [[Translation Process]]
+
+# Main wiki page
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
+
