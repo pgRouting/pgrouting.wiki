@@ -41,10 +41,21 @@ Maybe you started working with doc--src--changelog--index, so the next step woul
 * doc--src--changelog--1_x
 * doc--src--changelog--2_0
 
-So you finished a section, go check your work.
+So you finished a section, go [[Translation Check your work]].
 
-* [[Translation Troubleshooting]]
+## Translation menu
+
 * [[Translation Process]]
+* [[Tools for the Translator]]
+* [[Translation Before you start]]
+* [[Translations Working with small strings]]
+* [[Translation Check your work]]
+* [[Translations Which file is next]]
+* [[Translation Troubleshooting]]
+
+# Main wiki page
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
 
 
 
