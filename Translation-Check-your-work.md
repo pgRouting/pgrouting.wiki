@@ -29,7 +29,7 @@ Example:
 
 If you can navigate the links, you are ok
 
-* When using create_translation script there was no "inline" error (see [Troubleshooting](Translation troubleshooting) ), you are ok
+* When using create_translation script there was no "inline" error (see [[Translation Troubleshooting]] ), you are ok
 
 If you are ok, then choose a string and click the "Approve translation" button.
 
