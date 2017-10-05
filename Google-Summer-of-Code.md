@@ -9,7 +9,7 @@
 * Maoguang Wang ([[GSoC-2017-Connected-Components |GSoC-2017-Connected-Components]]) Xi'an Jiaotong University
 * Ankur Shukla ([[GSoC-2017-Area-Contraction |GSoC-2017-Area-Contraction]]) IIT Bombay
 * Vidhan Jain ([[GSoC-2017-Rewrite-TRSP |GSoC-2017-Rewrite-TRSP]]) The LNM Institute of Information Technology
-* Andrea Nardelli ([[GSoC-2016-Flow |GSoC-2016-Flow]])
+* Andrea Nardelli ([[GSoC-2016-Flow |GSoC-2016-Flow]]) Università degli Studi di Trento 
 * Rohith Reddy ([[GSoc-2016-Contraction|GSoc-2016-Contraction]]) IIIT Hyderabad
 * Sarthak Agarwal ([[GSoC-2015|GSoC-2015-Sarthak-Agarwal]]) IIIT Hyderabad
 * Manikanta Kondeti ([[GSoC-2014|GSoC-2014-Manikanta-Kondeti]]) IIIT Hyderabad
