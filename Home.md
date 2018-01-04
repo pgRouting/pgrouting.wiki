@@ -1,3 +1,13 @@
+
+## Status
+
+| Branch | [Travis](https://travis-ci.org/pgRouting/pgrouting) | [Appveyor](https://ci.appveyor.com/project/Georepublic/pgrouting/history) | [Winnie](https://winnie.postgis.net:444/view/pgRouting/)  | [Bessie](https://debbie.postgis.net/view/pgRouting/builds) |
+| ---- | ---- | ---- | ---- | ---- |
+| master  | ![](https://travis-ci.org/pgRouting/pgrouting.png?branch=master)  | <img src="https://ci.appveyor.com/api/projects/status/github/pgRouting/pgrouting?branch=master&svg=true" alt="Appveyor Status"/> | <img src="https://winnie.postgis.net:444/buildStatus/icon?job=pgRouting_matrix_master" alt="Jenkins Status"/>
+| develop | <img src="https://travis-ci.org/pgRouting/pgrouting.png?branch=develop" alt="Build Status"/> | <img src="https://ci.appveyor.com/api/projects/status/github/pgRouting/pgrouting?branch=develop&svg=true" alt="Appveyor Status"/> | <img src="https://winnie.postgis.net:444/buildStatus/icon?job=pgRouting_matrix_branch_develop" alt="Jenkins Status"/> |
+
+
+
 ## Learning pgRouting
 
 * [pgRouting Workshops](http://workshop.pgrouting.org/)
