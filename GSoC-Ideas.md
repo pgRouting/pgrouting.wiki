@@ -14,40 +14,42 @@ pgRouting project related code:
 * pgroutingLayers for Qgis (python)
 
 To give you an idea about possible pgRouting GSoC **topics**:
-* Make pgRoutingLayarCompatible with the new version of QGIS (Python 3)
-* Improve osm2pgrouting import tool for OpenStreetMap data
-  - Write new code using libosmium.
-  - C++
-* Create a pgrouting2osm export tool so data can be moved to OSRM engine
-  - currently there is no such tool!
-* Multi-modal path planning (see https://github.com/Ifsttar/Tempus)
-* Implement generic driving directions add-on to pgRouting
-* Vehicle Routing Problem Algorithms
-  * Vehicle Routing Problem with Multiple Trips    
-  * Truck & Trailer routing problem
-  * Museum visitor routing problem
-  * Capacitated location routing problem
-  * Orienteering routing problem
-  * Support for multiple capacities
-  * Support for variable priorities (order, vehicle)
-* Graph Algorithms
-  * "Chinese Postman Problem"
-  * Asymmetric TSP
-  * C++ Boost graph algorithms(http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/table_of_contents.html)
-    * Set up the algorithms to be used with pgRouting
-  * And [many more](https://en.wikipedia.org/wiki/Category:Graph_algorithms) that we don't have
-* Continue work on Contraction Hierarchies
+
+| Title | Description | Test |
+|-----|-----|----|
+| Make pgRoutingLayar Compatible with the new version of QGIS (Python 3) | Rewrite | [test](#pgrouting-application-requirements) |
+|Improve osm2pgrouting import tool for OpenStreetMap data | Rewrite Using libosmium | [test](#pgrouting-application-requirements) |
+| Create a pgrouting2osm export tool so data can be moved to OSRM engine | Design & implement |  [test](#pgrouting-application-requirements) |
+| Multi-modal path planning (see https://github.com/Ifsttar/Tempus) | Design & implement |  [test](#pgrouting-application-requirements) |
+| Implement generic driving directions add-on to pgRouting | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP with Multiple Trips     | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP Truck & Trailer routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP Museum visitor routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP Capacitated location routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP Orienteering routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP Support for multiple capacities | Design & implement |  [test](#pgrouting-application-requirements) |
+| VRP Support for variable priorities (order, vehicle) | Design & implement |  [test](#pgrouting-application-requirements) |
+| GRAPH Continue work on Contraction Hierarchies| Design & implement |  [test](#pgrouting-application-requirements) |
+| GRAPH "Chinese Postman Problem" | Design & implement |  [test](#pgrouting-application-requirements) |
+| GRAPH Asymmetric TSP | Design & implement |  [test](#pgrouting-application-requirements) |
+| GRAPH [C++ Boost graph algorithms](http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/table_of_contents.html) | Set up the algorithms to be used with pgRouting | [test](#pgrouting-application-requirements) |
+| GRAPH [many more algorithms](https://en.wikipedia.org/wiki/Category:Graph_algorithms) that we don't have | Design & implement |  [test](#pgrouting-application-requirements) |
+| GRAPH Continue work on Contraction Hierarchies| Design & implement |  [test](#pgrouting-application-requirements) |
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
-### pgRouting's GSoC Mentors for Past years:
+### pgRouting's GSoC Mentors:
 
-| name | Mentor Years | Other
-|-----|-----|-----| 
-[Stephen Woodbridge](https://github.com/woodbri) | 2009~2014 |
-[Daniel Kastl](https://github.com/dkastl) | 2009~2017 |
-[Vicky Vergara](https://github.com/cvvergara) | 2015~2017 |
-[Rohith Reddy](https://github.com/sankepallyrohithreddy) | 2017 | GSoC-student 2016
+Our mentors can mentor any project.
+
+**IMPORTANT** Number of projects to be accepted is based on mentor availability
+
+| name | 2018 Availability | Mentor Years | Other
+|-----|----|-----|-----| 
+[Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 |
+[Daniel Kastl](https://github.com/dkastl) | | 2009~2017 |
+[Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2017 |
+[Rohith Reddy](https://github.com/sankepallyrohithreddy)| | 2017 | GSoC-student 2016
 
 ## Completed in prior years
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
