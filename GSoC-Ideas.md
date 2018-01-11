@@ -70,19 +70,24 @@ Title of Issue: Get familiar with C++
 
 Content of Issue:
   - [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
+    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=u5senBJUkPc
+    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=YnWhqhNdYyk
+    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
+    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
+    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
+    - [ ] Make Report
+
+View the videos and make a report of each one
 
 ### Create Issue on the fork:
 
 Title of Issue: Get familiar with pgRouting on Github
 
-Currently trsp [compilation](https://travis-ci.org/pgRouting/pgrouting/jobs/201256181#L799) has lots of problems:
-  * Files that start with **/usr/include/postgresql/9.6/server/** are not pgRouting files so they can not be modified.
-  * Files that start with **home/travis/build/pgRouting/pgrouting/** belong to pgRouting and they can be modified.
   - [ ] Start on develop branch
   - [ ] Choose a Good first issue of pgRouting
   - [ ] Propose the solution for the issue
