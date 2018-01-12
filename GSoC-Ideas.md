@@ -1,4 +1,4 @@
-# Welcome to pgRouting
+# pgRouting's GSoC Ideas for 2018
 
 So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your chances of being selected? We recommend reading [THIS](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students) and [THIS](#pgrouting-application-requirements) to start with.
 
@@ -17,23 +17,20 @@ To give you an idea about possible pgRouting GSoC **topics**:
 
 | Title | Description | Test |
 |-----|-----|----|
-| Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) | Rewrite | [test](#pgrouting-application-requirements) |
-|Improve osm2pgrouting import tool for OpenStreetMap data | Rewrite Using libosmium | [test](#pgrouting-application-requirements) |
-| Create a pgrouting2osm export tool so data can be moved to OSRM engine | Design & implement |  [test](#pgrouting-application-requirements) |
-| Multi-modal path planning (see https://github.com/Ifsttar/Tempus) | Design & implement |  [test](#pgrouting-application-requirements) |
-| Implement generic driving directions add-on to pgRouting | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP with Multiple Trips     | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP Truck & Trailer routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP Museum visitor routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP Capacitated location routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP Orienteering routing problem | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP Support for multiple capacities | Design & implement |  [test](#pgrouting-application-requirements) |
-| VRP Support for variable priorities (order, vehicle) | Design & implement |  [test](#pgrouting-application-requirements) |
-| GRAPH Continue work on Contraction Hierarchies| Design & implement |  [test](#pgrouting-application-requirements) |
-| GRAPH "Chinese Postman Problem" | Design & implement |  [test](#pgrouting-application-requirements) |
-| GRAPH Asymmetric TSP | Design & implement |  [test](#pgrouting-application-requirements) |
-| GRAPH [C++ Boost graph algorithms](http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/table_of_contents.html) | Set up the algorithms to be used with pgRouting | [test](#pgrouting-application-requirements) |
-| GRAPH [many more algorithms](https://en.wikipedia.org/wiki/Category:Graph_algorithms) that we don't have | Design & implement |  [test](#pgrouting-application-requirements) |
+|Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) |[Rewrite](details-of-idea-1)|[test](#pgrouting-application-requirements)|
+|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](details-of-idea-2)|[test](#pgrouting-application-requirements)|
+|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](details-of-idea-3)|[test](#pgrouting-application-requirements)|
+|Multi-modal path planning|[Design & implement](###-details-of-idea-4)|[test](#pgrouting-application-requirements)|
+|Implement generic driving directions add-on to pgRouting|[Design & implement](###-details-of-idea-5)|[test](#pgrouting-application-requirements)|
+|VRP with Multiple Trips|[Design & implement](###-details-of-idea-6)|[test](#pgrouting-application-requirements)|
+|VRP Truck & Trailer routing problem|[Design & implement](###-details-of-idea-7)|[test](#pgrouting-application-requirements)|
+|VRP Capacitated location routing problem|[Design & implement](###-details-of-idea-8)|[test](#pgrouting-application-requirements)|
+|VRP Support for multiple capacities|[Design & implement](###-details-of-idea-10)|[test](#pgrouting-application-requirements)|
+|VRP Museum visitor routing problem|[Design & implement](###-details-of-idea-11)|[test](#pgrouting-application-requirements)|
+|GRAPH  Contraction|[Design & implement](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
+|GRAPH "Chinese Postman Problem"|[Design & implement](###-details-of-idea-13)|[test](#pgrouting-application-requirements)|
+|GRAPH Asymmetric TSP|[Design & implement](###-details-of-idea-14)|[test](#pgrouting-application-requirements)|
+|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-15)|[test](#pgrouting-application-requirements)|
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -97,3 +94,6 @@ Title of Issue: Get familiar with pgRouting on Github
 Note: The pull request might not be accepted, it is just for testing your skills using github and on reading/modifying/understanding the C++ code
 
 Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017). The [GSoC 2012](http://wiki.osgeo.org/wiki/OpenRouter_2012_SOC_Ideas) Ideas page is outdated but still available.
+
+## Details of Ideas
+
