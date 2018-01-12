@@ -67,33 +67,38 @@ If you're interested, you you should introduce yourself and your project idea on
 Title of Issue: Get familiar with C++
 
 Content of Issue:
+```
   - [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
-    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=u5senBJUkPc
-    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=YnWhqhNdYyk
-    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
-    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
-    - [ ] Make Report
   - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
     - [ ] Make Report
-
+```
 View the videos and make a report of each one
 
 ### Create Issue on the fork:
 
 Title of Issue: Get familiar with pgRouting on Github
-
+```
   - [ ] Start on develop branch
   - [ ] Choose a Good first issue of pgRouting
   - [ ] Propose the solution for the issue
   - [ ] Submit a pull request to develop.
+```
 
 Note: The pull request might not be accepted, it is just for testing your skills using github and on reading/modifying/understanding the C++ code
 
-Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017). The [GSoC 2012](http://wiki.osgeo.org/wiki/OpenRouter_2012_SOC_Ideas) Ideas page is outdated but still available.
+### Create Issue on the Fork
+
+
+
+
+Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2018). The [GSoC 2018](http://wiki.osgeo.org/wiki/OpenRouter_2018_SOC_Ideas) Ideas page is outdated but still available.
+
+
+
 
 ## Details of Ideas
 
