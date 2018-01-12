@@ -17,7 +17,7 @@ To give you an idea about possible pgRouting GSoC **topics**:
 
 | Title | Description | Test |
 |-----|-----|----|
-| Make pgRoutingLayar Compatible with the new version of QGIS (Python 3) | Rewrite | [test](#pgrouting-application-requirements) |
+| Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) | Rewrite | [test](#pgrouting-application-requirements) |
 |Improve osm2pgrouting import tool for OpenStreetMap data | Rewrite Using libosmium | [test](#pgrouting-application-requirements) |
 | Create a pgrouting2osm export tool so data can be moved to OSRM engine | Design & implement |  [test](#pgrouting-application-requirements) |
 | Multi-modal path planning (see https://github.com/Ifsttar/Tempus) | Design & implement |  [test](#pgrouting-application-requirements) |
