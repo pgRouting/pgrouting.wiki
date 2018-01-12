@@ -15,22 +15,22 @@ pgRouting project related code:
 
 To give you an idea about possible pgRouting GSoC **topics**:
 
-| Title | Description | Test |
-|-----|-----|----|
-|Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) |[Rewrite](details-of-idea-1)|[test](#pgrouting-application-requirements)|
-|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](details-of-idea-2)|[test](#pgrouting-application-requirements)|
-|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](details-of-idea-3)|[test](#pgrouting-application-requirements)|
-|Multi-modal path planning|[Design & implement](###-details-of-idea-4)|[test](#pgrouting-application-requirements)|
-|Implement generic driving directions add-on to pgRouting|[Design & implement](###-details-of-idea-5)|[test](#pgrouting-application-requirements)|
-|VRP with Multiple Trips|[Design & implement](###-details-of-idea-6)|[test](#pgrouting-application-requirements)|
-|VRP Truck & Trailer routing problem|[Design & implement](###-details-of-idea-7)|[test](#pgrouting-application-requirements)|
-|VRP Capacitated location routing problem|[Design & implement](###-details-of-idea-8)|[test](#pgrouting-application-requirements)|
-|VRP Support for multiple capacities|[Design & implement](###-details-of-idea-10)|[test](#pgrouting-application-requirements)|
-|VRP Museum visitor routing problem|[Design & implement](###-details-of-idea-11)|[test](#pgrouting-application-requirements)|
-|GRAPH  Contraction|[Design & implement](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
-|GRAPH "Chinese Postman Problem"|[Design & implement](###-details-of-idea-13)|[test](#pgrouting-application-requirements)|
-|GRAPH Asymmetric TSP|[Design & implement](###-details-of-idea-14)|[test](#pgrouting-application-requirements)|
-|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-15)|[test](#pgrouting-application-requirements)|
+| # | Title | Description | Test |
+|---|-----|-----|----|
+|1|Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) |[Rewrite](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
+|2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
+|3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
+|4|Multi-modal path planning|[Design & implement](###-details-of-idea-4)|[test](#pgrouting-application-requirements)
+|5|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-5)|[test](#pgrouting-application-requirements)|
+|6|VRP with Multiple Trips|[Design & implement](###-details-of-idea-6)|[test](#pgrouting-application-requirements)|
+|7|VRP Truck & Trailer routing problem|[Design & implement](###-details-of-idea-7)|[test](#pgrouting-application-requirements)|
+|8|VRP Capacitated location routing problem|[Design & implement](#details-of-idea-8)|[test](#pgrouting-application-requirements)|
+|9|VRP Support for multiple capacities|[Design & implement](#details-of-idea-10)|[test](#pgrouting-application-requirements)|
+|10|VRP Museum visitor routing problem|[Design & implement](#details-of-idea-11)|[test](#pgrouting-application-requirements)|
+|11|GRAPH  Contraction|[Design & implement](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
+|12|GRAPH "Chinese Postman Problem"|[Design & implement](#details-of-idea-13)|[test](#pgrouting-application-requirements)|
+|13|GRAPH Asymmetric TSP|[Design & implement](#details-of-idea-14)|[test](#pgrouting-application-requirements)|
+|14|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-15)|[test](#pgrouting-application-requirements)|
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -145,10 +145,12 @@ The VRP problems are when dealing with a fleet of vehicles behaving like describ
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
 ### Details of idea 8
-Consists of opening one or more depots on a given set of a-priori defined depot locations, and designing, for each opened depot, a number of routes in order to supply the demands of a given set of customersThe VRP problems are when dealing with a fleet of vehicles behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
+Consists of opening one or more depots on a given set of a-priori defined depot locations, and designing, for each opened depot, a number of routes in order to supply the demands of a given set of customers.
+
+The VRP problems are when dealing with a fleet of vehicles behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
-### Details of idea 10
+### Details of idea 9
 Distribution of products with multiple categories. Where measuring units for each product can be different. For example: Transporting feathers and fabrics, the feathers take a lot of volume and the fabric take a lot of weight, and the vehicle has volume and weight limitation
 Each vehicle is allowed to have more than one trip.
 
@@ -156,13 +158,13 @@ The VRP problems are when dealing with a fleet of vehicles behaving like describ
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
 
-### Details of idea 11
+### Details of idea 10
 Each visitor group has some exhibit rooms of interest. The visiting route of a certain visitor group requires going through all the exhibit rooms that the group wants to visit. Routes need to be scheduled based on certain criteria to avoid congestion and/or prolonged touring time.
 
 This VRP problem is when dealing with a set of visitor groups  behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
-### Details of idea 12
+### Details of idea 11
 There are many contraction techniques that are not implemented yet.
 
 Choose only one option of the following:
@@ -170,13 +172,13 @@ Choose only one option of the following:
 - Contraction Hierarchies
 - Area Contraction
 
-### Details of idea 13
+### Details of idea 12
 Find a shortest closed path or circuit that visits every edge of a (connected) undirected graph. When the graph has an Eulerian circuit (a closed walk that covers every edge once), that circuit is an optimal solution. Otherwise, the optimization problem is to find the smallest number of graph edges to duplicate (or the subset of edges with the minimum possible total weight) so that the resulting multigraph does have an Eulerian circuit. It may be solved in polynomial time. [description taken from wikipedia](https://en.wikipedia.org/wiki/Route_inspection_problem)
-### Details of idea 14
+### Details of idea 13
 Asymmetric TSP for a directed graph, currently the pgr_TSP only works with a symmetric cost matrix, but in real life “going to”, and “coming from” and some times with great differences.
 
 This problem is NP-HARD problem so a local optimization is what we look for
-### Details of idea 15
+### Details of idea 14
 [Boost Graph 1.53](http://www.boost.org/doc/libs/1_53_0/libs/graph/doc/table_of_contents.html) is our official minimum version. 
 
 It has many already developed general graph algorithms. From this list: at least three algorithms must be implemented. And additionally a function that uses at least on of the implemented algorithm to solve a problem:
