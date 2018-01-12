@@ -34,7 +34,6 @@ To give you an idea about possible pgRouting GSoC **topics**:
 | GRAPH Asymmetric TSP | Design & implement |  [test](#pgrouting-application-requirements) |
 | GRAPH [C++ Boost graph algorithms](http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/table_of_contents.html) | Set up the algorithms to be used with pgRouting | [test](#pgrouting-application-requirements) |
 | GRAPH [many more algorithms](https://en.wikipedia.org/wiki/Category:Graph_algorithms) that we don't have | Design & implement |  [test](#pgrouting-application-requirements) |
-| GRAPH Continue work on Contraction Hierarchies| Design & implement |  [test](#pgrouting-application-requirements) |
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
