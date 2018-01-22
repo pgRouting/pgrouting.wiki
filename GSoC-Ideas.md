@@ -46,6 +46,7 @@ Our mentors can mentor any project.
 [Daniel Kastl](https://github.com/dkastl) | YES | 2009~2017 |
 [Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2017 |
 [Rohith Reddy](https://github.com/sankepallyrohithreddy)| | 2017 | GSoC-student 2016
+[Cayetano Benavent](https://github.com/cayetanobv)| YES | |
 
 ## Completed in prior years
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
