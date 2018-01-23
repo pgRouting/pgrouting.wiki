@@ -45,7 +45,7 @@ Our mentors can mentor any project.
 [Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 |
 [Daniel Kastl](https://github.com/dkastl) | YES | 2009~2017 |
 [Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2017 |
-[Rohith Reddy](https://github.com/iamrohith94)| | 2017 | GSoC-student 2016
+[Rohith Reddy](https://github.com/iamrohith94)| YES | 2017 | GSoC-student 2016
 [Cayetano Benavent](https://github.com/cayetanobv)| YES | |
 
 ## Completed in prior years
