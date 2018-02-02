@@ -20,10 +20,10 @@ To give you an idea about possible pgRouting GSoC **topics**:
 |1|Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) |[Rewrite](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
 |2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
 |3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
-|4|Multi-modal path planning|[Design & implement](###-details-of-idea-4)|[test](#pgrouting-application-requirements)
+|4|Multi-modal path planning|[Design & implement](#-details-of-idea-4)|[test](#pgrouting-application-requirements)
 |5|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-5)|[test](#pgrouting-application-requirements)|
-|6|VRP with Multiple Trips|[Design & implement](###-details-of-idea-6)|[test](#pgrouting-application-requirements)|
-|7|VRP Truck & Trailer routing problem|[Design & implement](###-details-of-idea-7)|[test](#pgrouting-application-requirements)|
+|6|VRP with Multiple Trips|[Design & implement](#-details-of-idea-6)|[test](#pgrouting-application-requirements)|
+|7|VRP Truck & Trailer routing problem|[Design & implement](#-details-of-idea-7)|[test](#pgrouting-application-requirements)|
 |8|VRP Capacitated location routing problem|[Design & implement](#details-of-idea-8)|[test](#pgrouting-application-requirements)|
 |9|VRP Support for multiple capacities|[Design & implement](#details-of-idea-10)|[test](#pgrouting-application-requirements)|
 |10|VRP Museum visitor routing problem|[Design & implement](#details-of-idea-11)|[test](#pgrouting-application-requirements)|
