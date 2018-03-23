@@ -47,6 +47,7 @@ Our mentors can mentor any project.
 [Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2017 |
 [Rohith Reddy](https://github.com/iamrohith94)| YES | 2017 | GSoC-student 2016
 [Cayetano Benavent](https://github.com/cayetanobv)| YES | |
+[Vidhan Jain](https://github.com/vidhan13j07)| YES | | GSoC-student 2017
 
 ## Completed in prior years
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
