@@ -21,7 +21,7 @@ Contact the following people when new pgRouting versions are released.
 
 ## FreeBSD
 
-* Loďc BARTOLETTI: http://www.freshports.org/databases/pgrouting/
+* Loïc BARTOLETTI: http://www.freshports.org/databases/pgrouting/
 
 ## OpenBSD
 
