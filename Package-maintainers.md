@@ -22,3 +22,7 @@ Contact the following people when new pgRouting versions are released.
 ## FreeBSD
 
 * Loďc BARTOLETTI: http://www.freshports.org/databases/pgrouting/
+
+## OpenBSD
+
+* Landry Breuil: http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/geo/pgrouting/
