@@ -5,7 +5,7 @@
 
 ## GSoC students
 
-
+* Sourabh Garg ([[GSoC-2018-Parallel-Dijkstra-&-Bellman-Ford |GSoC-2018-Parallel-Dijkstra-&-Bellman-Ford]]) IIT BHU
 * Maoguang Wang ([[GSoC-2017-Connected-Components |GSoC-2017-Connected-Components]]) Xi'an Jiaotong University
 * Ankur Shukla ([[GSoC-2017-Area-Contraction |GSoC-2017-Area-Contraction]]) IIT Bombay
 * Vidhan Jain ([[GSoC-2017-Rewrite-TRSP |GSoC-2017-Rewrite-TRSP]]) The LNM Institute of Information Technology
