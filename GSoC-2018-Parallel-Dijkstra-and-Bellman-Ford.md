@@ -1,12 +1,12 @@
 # Content
 
-* [Proposal](https://github.com/pgRouting/pgrouting/wiki/_new#proposal)
-    * [Brief Description](https://github.com/pgRouting/pgrouting/wiki/_new#brief-description)
-    * [State of the project before GSoC](https://github.com/pgRouting/pgrouting/wiki/_new#state-of-the-project-before-gsoc)
-    * [Proposal Pdf](https://github.com/pgRouting/pgrouting/wiki/_new#proposal-pdf)
-* [Branch](https://github.com/pgRouting/pgrouting/wiki/_new#branch)
-* [Reports](https://github.com/pgRouting/pgrouting/wiki/_new#reports)
-    * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/_new#community-bonding-period)
+* [Proposal](#proposal)
+    * [Brief Description](#brief-description)
+    * [State of the project before GSoC](#state-of-the-project-before-gsoc)
+    * [Proposal Pdf](#proposal-pdf)
+* [Branch](#branch)
+* [Reports](#reports)
+    * [Community Bonding Period](#community-bonding-period)
 
 # Proposal
 
