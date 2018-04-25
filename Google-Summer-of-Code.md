@@ -4,6 +4,7 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
+* Aasheesh Tiwari ([[Making-pgRouting-plugin-compatible-with-QGIS-3.0-and-adding-additional-GUI-support. |Making-pgRouting-plugin-compatible-with-QGIS-3.0-and-adding-additional-GUI-support.]]) IIT Bombay
 * Aditya Pratap Singh ([[GSoC-2018-MST-and-Mincut |GSoC 2018 MST AND MINCUT]]) IIT Bhubaneswar
 * Sourabh Garg ([[GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford |GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford]]) IIT BHU
 * Maoguang Wang ([[GSoC-2017-Connected-Components |GSoC-2017-Connected-Components]]) Xi'an Jiaotong University
