@@ -1,6 +1,6 @@
 PgRouting wiki page for MST and Mincut
 
-# _**Contents of the wiki**_ 
+# **Contents of the Wiki**
 * [Brief Description](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#brief-description)
 * [State of the project before GSOC](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#state-of-the-project-before-gsoc)
 * [Project](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#project)
@@ -10,15 +10,15 @@ PgRouting wiki page for MST and Mincut
 * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#community-bonding-period)
 * [Pre-Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#pre-bonding-period)
 
-# _**Brief Description**_
+# **Brief Description**
 Graph connectivity is one of the classical subjects in graph theory and has many practical applications. A Minimum Spanning Tree in an undirected connected weighted graph is a spanning tree of minimum weight. For this I will implement two Functions that are Prim Algorithms and Kruskal Algorithms.
 
 Finding the minimum cut of an edge weighted graph is a fundamental algorithmic problem. Stoer–Wagner algorithm is a recursive algorithm to solve the minimum cut problem in undirected weighted graphs with non-negative weights. The essential idea of this algorithm is to shrink the graph by merging the most intensive vertices, until the graph only contains two combined vertex sets. I will implement Min-Cut by Stoer Wagner function.
 
-# _**State of the project before GSOC**_
+# **State of the project before GSOC**
 Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My project goal is to implement Prim algotithm, Kruskal algorithms and mincut by Stoer Wagner.
 
-# _**Project**_
+# **Project**
   * [Proposal](https://docs.google.com/document/d/1cL71HaaammJY_Hw_rZb5lpkWUg-u-uINasFrDU2TtP4/edit?usp=sharing)
   * Slides
      * [Kruskal's MST](https://docs.google.com/presentation/d/1AegT_Z502fJt2Zj9RfUs7QrjAR-GR25J1J4gxTHzipE/edit#slide=id.g3475b13dfa_0_356)
@@ -26,23 +26,23 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      * [Mincut](https://docs.google.com/presentation/d/1N3ItzKnjSG0RVbgaBLUBMgwIOSzsYCRPdFHX02cg9lo/edit#slide=id.g3141adc0ff_0_444)
   * Github Branch
 
-# _**Log of Pull Requests**_
+# **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
   [#997](https://github.com/pgRouting/pgrouting/pull/997) | Doxygen documentation of get_check_data | 3 Feb 2018 | Merged
   [#975](https://github.com/pgRouting/pgrouting/pull/975) | Improve code of Class Pgr_allpairs | 15 Dec 2017 | Merged
 
-# _**Biography**_
+# **Biography**
 * Name    : Aditya Pratap Singh 
 * Country : India
 * School  : [IIT Bhubaneswar](http://www.iitbbs.ac.in/)
     * Degree : B.Tech in Electronics & Communication Engineering
 * Email   : adityapratap.singh28@gmail.com 
 
-# _**Community Bonding Period**_
+# **Community Bonding Period**
   * Set up Wiki Page
 
-# _**Pre-Bonding Period**_
+# **Pre-Bonding Period**
   * ### **Watch C++ video for better understanding** ([Issue #5](https://github.com/apslight/pgrouting/issues/5))
      - [x] https://www.youtube.com/watch?v=eidEEmGLQcU 
      - [x] https://www.youtube.com/watch?v=u5senBJUkPc
