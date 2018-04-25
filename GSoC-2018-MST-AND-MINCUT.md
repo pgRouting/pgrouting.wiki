@@ -24,7 +24,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      * [Kruskal's MST](https://docs.google.com/presentation/d/1AegT_Z502fJt2Zj9RfUs7QrjAR-GR25J1J4gxTHzipE/edit#slide=id.g3475b13dfa_0_356)
      * [Prim's MST](https://docs.google.com/presentation/d/1N62Il1MMHPkYjkxsV8pFGHblHNCvHOobIljEWIektFk/edit#slide=id.g314108e333_0_55)
      * [Mincut](https://docs.google.com/presentation/d/1N3ItzKnjSG0RVbgaBLUBMgwIOSzsYCRPdFHX02cg9lo/edit#slide=id.g3141adc0ff_0_444)
-  * Github Branch
+  * [Github Branch](https://github.com/pgRouting/pgrouting/tree/gsoc/mincut)
 
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
