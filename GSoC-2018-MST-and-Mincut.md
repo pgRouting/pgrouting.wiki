@@ -51,7 +51,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      - [x] https://www.youtube.com/watch?v=xnqTKD8uD64
      - [x] https://www.youtube.com/watch?v=86xWVb4XIyE
      - [x] Make Report
-  * ### **Create function pgr_naziiDijkstra** ([Issue #4](https://github.com/apslight/pgrouting/issues/4))
+  * ### **Create demo function pgr_naziiDijkstra** ([Issue #4](https://github.com/apslight/pgrouting/issues/4))
      - [x] Edit the create.sh (in tools/template directory) according to need
      - [x] Create file in src, pgtap, sql, doc, include, test of my function
   * ### **Study git branching model & commands** ([Issue #2](https://github.com/apslight/pgrouting/issues/2))
