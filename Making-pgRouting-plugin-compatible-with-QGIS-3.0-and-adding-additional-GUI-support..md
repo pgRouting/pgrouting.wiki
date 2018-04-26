@@ -28,7 +28,7 @@ The above changes have implications that the pgRoutingLayer plugin is no longer 
 # State of Project Before GSoC 2018
 
 The current state of the pgRouting is not compatible with the new version of QGIS. The plugin is written in python 2 . It uses PyQt4 as python binding for Qt4 . 
-There are proposed stable functions scheduled for the next major release. Current plugin has no functionality for these functions.
+There are proposed stable functions scheduled for the next major release. Current plugin has no functionality for these functions.Also there is no test coverage for the plugin code.
 
 
 
