@@ -6,6 +6,8 @@
      * [Slides](#slides)
  * [Branch](#branch)
  * [Reports](#reports)
+   * [Bonding](#bonding)
+     * [Hand written copy of OSGeo mail](#hand-written-copy-of-osgeo-mail)
  * [References](#references)
 
 # Proposal
