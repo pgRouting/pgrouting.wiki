@@ -7,6 +7,7 @@
  * [Branch](#branch)
  * [Reports](#reports)
    * [Bonding](#bonding)
+     * [Hand written copy of OSGeo mail](#hand-written-copy-of-osgeo-mail)
  * [References](#references)
 
 # Proposal
@@ -32,6 +33,8 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
  ## Bonding
   
+  ### Hand written copy of OSGeo mail
+  issue: [https://github.com/XJTUmg/pgrouting/issues/14](https://github.com/XJTUmg/pgrouting/issues/14)
 
 # References
 * “Route inspection problem - Wikipedia” https://en.wikipedia.org/wiki/Route_inspection_problem
