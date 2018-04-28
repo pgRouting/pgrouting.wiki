@@ -29,6 +29,12 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
 # Reports
 
+ ## Bonding
+  
+ ### Hand written copy of OSGeo mail
+  Link to the mail: [https://lists.osgeo.org/pipermail/soc/2018-April/003963.html](https://lists.osgeo.org/pipermail/soc/2018-April/003963.html)  
+  Pictures:
+  
 
 # References
 * “Route inspection problem - Wikipedia” https://en.wikipedia.org/wiki/Route_inspection_problem
