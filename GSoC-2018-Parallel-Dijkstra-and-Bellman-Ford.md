@@ -52,4 +52,5 @@ Issue: https://github.com/codeSG/pgrouting/issues/3#issue-310302148
 It created files in src, pgtap, sql, doc, include, test for codesgDijkstra function.
 
 **Task 3: Guidelines for Community Bonding Period(Handwritten Content)
+
 Issue: https://github.com/codeSG/pgrouting/issues/4
