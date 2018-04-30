@@ -46,8 +46,10 @@ Issue: https://github.com/codeSG/pgrouting/issues/2
 
 **Task 2: Add demo function funnyDijkstra (codesgDijkstra)**
 
-Issue:https://github.com/codeSG/pgrouting/issues/3#issue-310302148
+Issue: https://github.com/codeSG/pgrouting/issues/3#issue-310302148
 - [x] Make a new branch (codesg_demo)
 - [x] Make changes to add pgr_codesgDijkstra in that branch.
 It created files in src, pgtap, sql, doc, include, test for codesgDijkstra function.
 
+**Task 3: Guidelines for Community Bonding Period(Handwritten Content)
+Issue: https://github.com/codeSG/pgrouting/issues/4
