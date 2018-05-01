@@ -51,6 +51,21 @@ Issue: https://github.com/codeSG/pgrouting/issues/3#issue-310302148
 - [x] Make changes to add pgr_codesgDijkstra in that branch.
 It created files in src, pgtap, sql, doc, include, test for codesgDijkstra function.
 
-**Task 3: Guidelines for Community Bonding Period(Handwritten Content)
+**Task 3: Guidelines for Community Bonding Period(Handwritten Content)**
 
 Issue: https://github.com/codeSG/pgrouting/issues/4
+
+# References
+
+
+1. Andreas Crauser, Kurt Mehlhorn, Ulrich Meyer, and Peter Sanders. A Parallelization of Dijkstra's Shortest Path Algorithm. In Mathematical Foundations of Computer Science (MFCS), volume 1450 of Lecture Notes in Computer Science, pages 722--731, 1998. Springer.
+
+2. Dijkstra, E. W. (1959). "A note on two problems in connexion with graphs" (PDF). Numerische Mathematik. 1: 269–271. doi:10.1007/BF01386390. 
+
+3. R. Bellman. On a routing problem. Quarterly of Applied Mathematics , 16(1):87-90, 1958
+
+4. L. R. Ford and D. R. Fulkerson. Flows in networks . Princeton University Press, 1962.
+
+5. The Parallel Boost graph library function for Crauser Dijkstra’s Algorithm [dijkstra_shortest_path](https://www.boost.org/doc/libs/1_53_0/libs/graph_parallel/doc/html/dijkstra_shortest_paths.html).
+
+6. The Boost graph library function for Bellman-Ford Shortest path algorithm [bellman_ford_algorithm](https://www.boost.org/doc/libs/1_66_0/libs/graph/doc/bellman_ford_shortest.html)
