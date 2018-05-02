@@ -15,7 +15,7 @@
 
 ## Learning pgRouting
 
-* [pgRouting Workshops](http://workshop.pgrouting.org/)
+* [pgRouting Workshops](https://workshop.pgrouting.org/)
 * [[Writing Functions and user contributed functions - GISTS|Third-Party-Resources-and-Writing-functions]]
 * [[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
 
