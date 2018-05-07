@@ -4,6 +4,7 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
+* Maoguang Wang ([GSoC-2018-Minimum-cost-flow-and-ChPP](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-Minimum-cost-flow-and-ChPP)) Xi'an Jiaotong University
 * Aasheesh Tiwari ([GSOC-2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support](https://github.com/pgRouting/pgrouting/wiki/GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support)) IIT Bombay
 * Aditya Pratap Singh ([[GSoC-2018-MST-and-Mincut |GSoC 2018 MST AND MINCUT]]) IIT Bhubaneswar
 * Sourabh Garg ([[GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford |GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford]]) IIT BHU
