@@ -40,7 +40,8 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * Email   : adityapratap.singh28@gmail.com 
 
 # **Community Bonding Period**
-  * Set up Wiki Page
+  - [x] Set up Wiki Page
+  - [x] Hand-Written copy of OSGeo mail ([Issue #6](https://github.com/apslight/pgrouting/issues/6))
 
 # **Pre-Bonding Period**
   * ### **Watch C++ video for better understanding** ([Issue #5](https://github.com/apslight/pgrouting/issues/5))
