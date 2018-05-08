@@ -3,13 +3,13 @@
 * [Proposal](#proposal)
     * [Brief Description](#brief-description)
     * [State of the project before GSoC](#state-of-the-project-before-gsoc)
-    * [Deliverables](#Deliverables)
+    * [Deliverables](#deliverables)
     * [Proposal Pdf](#proposal-pdf)
 * [Branch](#branch)
 * [Reports](#reports)
     * [Community Bonding Period](#community-bonding-period)
-* [Timeline](#Timeline)
-* [References](#References)
+* [Timeline](#timeline)
+* [References](#references)
 
 # Proposal
 
@@ -23,7 +23,7 @@ This project aims to add Parallel Dijkstra’s Algorithm using Parallel BGL func
 The current state of the pgRouting doesn’t support any parallel algorithm. Therefore, we may need to create a
 separate branch for parallel algorithms in pgRouting.
 
-## Deliverables​
+## Deliverables
 
 1. Implementation of Parallel Dijkstra’s algorithm for pgRouting by parallel Boost Graph Library.
 2. Implementation of Bellman Ford_ shortest_path algorithm by BGL.
@@ -83,40 +83,40 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
 
    |  Time Period  |  Tasks   |  Status   |
    | :-------------: |:--------|:----------|
-   | _**Week 1 ( May 14 to May 21 )**_ | -> Design Detailed Signature for Bellman-Ford function. <br> -> Implement the basic code that reads and executes the queries from PostgreSQL.  <br> -> Implement the structure for the output in the PostgreSQL database.          |    |
-   | _**Week 2 & 3 ( May 22 to June 3 )**_ | -> Implement pgr_bellmanFord() function for both variants. |     |
-   | _**Week 4 ( June 4 to June 11 )**_ | -> Create pgTap unit tests for pgr_bellmanFord. <br> -> Prepare report for Phase 1 Submission. |    |
+   | _**Week 1 ( May 14 to May 21 )**_ | → Design Detailed Signature for Bellman-Ford function. <br> → Implement the basic code that reads and executes the queries from PostgreSQL.  <br> → Implement the structure for the output in the PostgreSQL database.          |    |
+   | _**Week 2 & 3 ( May 22 to June 3 )**_ | → Implement pgr_bellmanFord() function for both variants. |     |
+   | _**Week 4 ( June 4 to June 11 )**_ | → Create pgTap unit tests for pgr_bellmanFord. <br> → Prepare report for Phase 1 Submission. |    |
       
 ### First evaluation period (June 11 to June 15, 2018)
    * Deliver a working implementation of the pgr_bellmanFord() and its documentation, test and pgTap.
-   * Mentors evaluate me and I evaluate mentors of officially coding period phase 1.
+   * Mentors evaluate me and I evaluate mentors for officially coding period phase 1.
 *** 
 
    ### Phase 2 (June 11 to July 8, 2018 )
    
    |  Time Period  |  Tasks   |  Status   |
    | :-------------: |:--------|:----------|
-   | _**Week 5 ( June 11 to June 18 )**_ | -> Work on the feedback as provided after the first evaluation. <br> ->  Design the detailed signature for parallel Dijkstra’s algorithm.          |    |
-   | _**Week 5 to 7 ( June 19 to July 1 )**_ | -> Setup classes and utility functions for communication among processors. <br> -> Implement pgr_parallelDijkstra() in pgRouting.  |     |
-   | _**Week 8 ( July 2 to July 8 )**_ | -> Create unit tests for pgr_parallelDijkstra. <br> -> Prepare report for Phase 2 Submission. |    |
+   | _**Week 5 ( June 11 to June 18 )**_ | → Work on the feedback as provided after the first evaluation. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          |    |
+   | _**Week 5 to 7 ( June 19 to July 1 )**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  |     |
+   | _**Week 8 ( July 2 to July 8 )**_ | → Create unit tests for pgr_parallelDijkstra. <br> → Prepare report for Phase 2 Submission. |    |
      
    ### Second evaluation period ( July 9 to July 13, 2018 )
    * Deliver a working implementation of the Parallel Dijkstra’s algorithm. and its documentation, test, pgTap. 
-   * Mentors evaluate me and I evaluate the mentors of coding period phase 2.
+   * Mentors evaluate me and I evaluate the mentors for coding period phase 2.
 ***
 
    ### Phase 3 ( July 9 to August 5, 2018 )
   
    |  Time Period  |  Tasks   |  Status   |
    | :-------------: |:--------|:----------|
-   | _**Week 9 ( July 9 to July 15 )**_ | -> Work on the feedback as provided after the first evaluation. <br> -> Finalize the coding part(if remaining) to get the overall working implementations.          |    |
-   | _**Week 10 ( July 16 to July 22 )**_ | -> Create units & internal tests(adding precondition, postcondition, class <br> invariant, etc) for the above functions and fix bugs if found.  |     |
-   | _**Week 11 ( July 23 to July 29 )**_ | -> Prepare final user documentation. |    |
-   | _**Week 12 ( July 30 to August 6 )**_ | -> Prepare Final Phase submission along with a detailed final phase report. |    |
+   | _**Week 9 ( July 9 to July 15 )**_ | → Work on the feedback as provided after the first evaluation. <br> → Finalize the coding part(if remaining) to get the overall working implementations.          |    |
+   | _**Week 10 ( July 16 to July 22 )**_ | → Create units & internal tests(adding precondition, postcondition, class invariant, etc) for the above functions and fix bugs if found.  |     |
+   | _**Week 11 ( July 23 to July 29 )**_ | → Prepare final user documentation. |    |
+   | _**Week 12 ( July 30 to August 6 )**_ | → Prepare Final Phase submission along with a detailed final phase report. |    |
    
    ### Final evaluation period ( August 6 to August 14, 2018 )
    * Deliver a working implementation of Parallel Dijkstra’s and Sequential Bellman-Ford Shortest path algorithm with user documentation.
-   * Wrap up the project and submit final evaluation of my mentors of Coding Period Phase 3.
+   * Mentors evaluate me and I evaluate the mentors for final coding period phase 3.
 ***
 
 
