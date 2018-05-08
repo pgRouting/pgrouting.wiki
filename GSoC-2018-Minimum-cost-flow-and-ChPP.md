@@ -6,6 +6,22 @@
      * [Slides](#slides)
  * [Branch](#branch)
  * [Timeline](#timeline)
+   * [Community Bonding Period (April 23 to May 13, 2018)](#community-bonding-period-april-23-to-may-13-2018)
+   * [Official Coding Period Phase 1 (May 14 to June 10, 2018)](#official-coding-period-phase-1-may-14-to-june-10-2018)
+     * [Week 1 (May 14 to May 20, 2018)](#week-1-may-14-to-may-20-2018)
+     * [Week 2 (May 21 to May 27, 2018)](#week-2-may-21-to-may-27-2018)
+     * [Week 3 (May 28 to June 3, 2018)](#week-3-may-28-to-june-3-2018)
+     * [Week 4 (June 4 to June 10, 2018)](#week-4-june-4-to-june-10-2018)
+   * [First evaluation period (June 11 to June 15, 2018)](#first-evaluation-period-june-11-to-june-15-2018)
+   * [Official Coding Period Phase 2 (June 11 to July 8, 2018)](#official-coding-period-phase-2-june-11-to-july-8-2018)
+     * [Week 5 (June 11 to June 17, 2018)](#week-5-june-11-to-june-17-2018)
+     * [Week 6 to 8 (June 18 to July 8, 2018)](#week-6-to-8-june-18-to-july-8-2018)
+   * [Second evaluation period (July 9 to July 13, 2018)](#second-evaluation-period-july-9-to-july-13-2018)
+   * [Official Coding Period Phase 3 (July 9 to August 5, 2018)](#official-coding-period-phase-3-july-9-to-august-5-2018)
+     * [Week 9 to 10 (July 9 to July 22, 2018)](#week-9-to-10-july-9-to-july-22-2018)
+     * [Week 11 (July 23 to July 29, 2018)](#week-11-july-23-to-july-29-2018)
+     * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
+   * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
    * [Bonding](#bonding)
      * [Hand written copy of OSGeo mail](#hand-written-copy-of-osgeo-mail)
@@ -32,59 +48,63 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
 # Timeline
 
- ## Community Bonding Period (April 23 to May 13, 2017):
+ ## Community Bonding Period (April 23 to May 13, 2018)
   - Read and understand the BGL docs
   - Read more about directed ChPP.
   - Prepare the wiki page (TODO lists and weekly reports).
   - Discuss the design of function signatures with mentors.
+  - Write an introductory email to our SOC mailing list and to your community dev mailing list, detailing your project and asking for feedback. Also include information about your wiki page, public repository and any other way the community can follow updates for your project, like a blog, a Twitter account, etc...
+  - Add the links to your wiki page and public repository in the accepted students wiki page.
+  - Now it's a good time to study again Google's GSoC students guide and OSGeo's specific instructions, they contain useful advices from past years.
+  - Public interaction is important -- it is a key principle of open source -- work happens where everyone can see it.
 
- ## Official Coding Period Phase 1 (May 14 to June 10, 2018):
+ ## Official Coding Period Phase 1 (May 14 to June 10, 2018)
   
-  ### Week 1 (May 14 to May 20, 2018):
+  ### Week 1 (May 14 to May 20, 2018)
    - Prepare basic code and test framework for Minimum-cost flow implementation.
    - Analyze whether the current sample data is good for testing and documenting the functions. If not, create new sample data for these functions.
   
-  ### Week 2 (May 21 to May 27, 2018):
+  ### Week 2 (May 21 to May 27, 2018)
    - Implement Minimum-cost flow algorithm by the BGL.
    - If needed, copy the needed BGL header file to pgRouting.
   
-  ### Week 3 (May 28 to June 3, 2018):
+  ### Week 3 (May 28 to June 3, 2018)
    - Write full documentation for Minimum-cost flow implementation.
   
-  ### Week 4 (June 4 to June 10, 2018):
+  ### Week 4 (June 4 to June 10, 2018)
    - Create unit tests and documentation tests for Minimum-cost flow implementation.
  
- ## First evaluation period (June 11 to June 15, 2018):
+ ## First evaluation period (June 11 to June 15, 2018)
   - Mentors evaluate me and I evaluate mentors of official coding period phase 1.
   - Deliver Minimum-cost flow implementation.
   - Deliver full documentation and tests for Minimum-cost flow implementation.
  
- ## Official Coding Period Phase 2 (June 11 to July 8, 2018):
+ ## Official Coding Period Phase 2 (June 11 to July 8, 2018)
   
-  ### Week 5 (June 11 to June 17, 2018):
+  ### Week 5 (June 11 to June 17, 2018)
    - Prepare basic code and test framework for directed ChPP implementation.
   
-  ### Week 6 to 8 (June 18 to July 8, 2018):
+  ### Week 6 to 8 (June 18 to July 8, 2018)
    - Implement pgr_directedChPP.
  
- ## Second evaluation period (July 9 to July 13, 2018):
+ ## Second evaluation period (July 9 to July 13, 2018)
   - Mentors evaluate me and I evaluate mentors of officail coding period phase 2.
   - Deliver the directed ChPP implementation.
  
- ## Official Coding Period Phase 3 (July 9 to August 5, 2018):
+ ## Official Coding Period Phase 3 (July 9 to August 5, 2018)
   
-  ### Week 9 to 10 (July 9 to July 22, 2018):
+  ### Week 9 to 10 (July 9 to July 22, 2018)
    - Create documentation for the directed ChPP implementation.
    - Create unit tests and documentation tests for the directed ChPP implementation.
 
-  ### Week 11 (July 23 to July 29, 2018):
+  ### Week 11 (July 23 to July 29, 2018)
    - Fix bugs and documentation details.
    - If time permits, implement pgr_directedChPP_Cost. 
   
-  ### Week 12 (July 30 to August 5, 2018):
+  ### Week 12 (July 30 to August 5, 2018)
    - Prepare for final delivery.
  
- ## Final evaluation period (August 6 to August 14, 2018):
+ ## Final evaluation period (August 6 to August 14, 2018)
   - Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
