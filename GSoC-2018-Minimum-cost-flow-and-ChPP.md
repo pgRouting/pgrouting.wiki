@@ -50,13 +50,13 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
  ## Community Bonding Period (April 23 to May 13, 2018)
   - [ ] Read and understand the BGL docs
-  - [ ] Read more about directed ChPP.
-  - [ ] Prepare the wiki page (TODO lists and weekly reports).
+  - [x] Read more about directed ChPP.
+  - [x] Prepare the wiki page (TODO lists and weekly reports).
   - [ ] Discuss the design of function signatures with mentors.
-  - [ ] Write an introductory email to our SOC mailing list and to your community dev mailing list, detailing your project and asking for feedback. Also include information about your wiki page, public repository and any other way the community can follow updates for your project, like a blog, a Twitter account, etc...
-  - [ ] Add the links to your wiki page and public repository in the accepted students wiki page.
-  - [ ] Now it's a good time to study again Google's GSoC students guide and OSGeo's specific instructions, they contain useful advices from past years.
-  - [ ] Public interaction is important -- it is a key principle of open source -- work happens where everyone can see it.
+  - [x] Write an introductory email to our SOC mailing list and to your community dev mailing list, detailing your project and asking for feedback. Also include information about your wiki page, public repository and any other way the community can follow updates for your project, like a blog, a Twitter account, etc...
+  - [x] Add the links to your wiki page and public repository in the accepted students wiki page.
+  - [x] Now it's a good time to study again Google's GSoC students guide and OSGeo's specific instructions, they contain useful advices from past years.
+  - [x] Public interaction is important -- it is a key principle of open source -- work happens where everyone can see it.
 
  ## Official Coding Period Phase 1 (May 14 to June 10, 2018)
   
