@@ -8,7 +8,9 @@ PgRouting wiki page for MST and Mincut
 * [Biography](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#biography)
 * Weekly Report
 * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#community-bonding-period)
-* [Pre-Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#pre-bonding-period)
+  * [Pre-Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#pre-bonding-period)
+  * [Timeline](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#timeline)
+* [References](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#references)
 
 # **Brief Description**
 Graph connectivity is one of the classical subjects in graph theory and has many practical applications. A Minimum Spanning Tree in an undirected connected weighted graph is a spanning tree of minimum weight. For this I will implement two Functions that are Prim Algorithms and Kruskal Algorithms.
@@ -41,7 +43,15 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 
 # **Community Bonding Period**
   - [x] Set up Wiki Page
+  - [x] Edit all info related to your project in OSGeo wiki.
+  - [x] Get to know your mentors
+  - [x] Introduce yourself and your project in SOC mailing list and your software mailing list
   - [x] Hand-Written copy of OSGeo mail ([Issue #6](https://github.com/apslight/pgrouting/issues/6))
+  - [x] [Team Work](https://docs.google.com/document/d/1hA43Eq_BNpsl-_ZxSl9wxBZHH7OmUz2Z-nCNa2SDeQs/edit?usp=sharing)
+       * Detailed explanation how PostgreSQL is connected to C function.
+       * Working of C/C++ Driver    
+  - [x] Become familiar with the developer manuals.  
+  
 
 # **Pre-Bonding Period**
   * ### **Watch C++ video for better understanding** ([Issue #5](https://github.com/apslight/pgrouting/issues/5))
@@ -68,3 +78,76 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      - [x] Read [https://summerofcode.withgoogle.com/terms/student](https://summerofcode.withgoogle.com/terms/student)
      - [x] Read [https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students)
      - [x] Write [Proposal](https://docs.google.com/document/d/1uX6fsw2F0zQ6K1-3q8nxWYEC6Mvt-OI8y7NGdxLQUl4/edit?usp=sharing)
+
+# **Timeline**
+  ## Community Bonding Period (April 23 - May 13 )
+   + Create a wiki page for TODO tasks and weekly reports.
+   + Learn more about fork.
+   + Getting familiar with the community, the BGL docs.
+   + Get familiar with the PgRouting architecture.
+   + Develop a better understanding of postGIS, postgreSQL and PL/pgsql. Get familiar with postgreSQL procedural language.
+   + Watch C++ videos for better understanding of C++ and STL.
+   + Go through pgTap for creating unit tests for PostgreSQL.
+
+  ## Official Coding Period ( May 14 - August 14 )
+   ### Official Coding Period Phase 1 ( May 14 - June 10 )   
+***
+   * _**Week 1 ( May 14 to May 21 )**_
+      + Learn and create initial documentation of implementing functions.
+      + Learn more about Boost C++ graph library using in this project.
+  
+   * _**Week 2 ( May 22 to May 28 )**_
+      + Learn how to implement functions for pgRouting by the BGL.
+      + Go through boost related work in pgRouting for a better understanding and skills on the implementation.
+   
+   * _**Week 3 to 4 ( May 29 to June 11 )**_
+      + Implement pgr_prim() function.
+      + Create documentation and test of pgr_prim() function.
+      + Create pgTap unit test for pgr_prim() function.
+
+### First evaluation period (June 11 to June 15, 2018)
+   * Mentors evaluate me and I evaluate mentors of officially coding period phase 1.
+   * Deliver pgr_prim() function and its documentation, test and pgTap.
+*** 
+
+   ### Official Coding Period Phase 2 (June 11 to July 8, 2018 )
+***
+   * _**Week 5 to 7 ( June 11 to July 1 )**_
+     + Work on the feedback as provided after the first evaluation.
+     + Implement pgr_kruskal() function.
+     + Create documentation and test of pgr_kruskal() function.
+     + Create pgTap unit test for pgr_kruskal() function.
+
+   * _**Week 8 ( July 2 to July 8 )**_
+     + Implement pgr_stoerWagnerMinCut().
+
+   ### Second evaluation period ( July 9 to July 13, 2018 )
+   * Mentors evaluate me and I evaluate the mentors of coding period phase 2.
+   * Deliver pgr_kruskal function and its documentation, test, pgTap and pgr_stoerWagnerMinCut() functions.
+***
+
+   ### Official Coding Period Phase 3 ( July 9 to August 5, 2018 )
+***
+   * _**Week 9 to 10 ( July 9 to July 23 )**_
+     + Work on the feedback as provided after the second evaluation.
+     + Create documentation of pgr_stoerWagnerMinCut() function.
+     + Create test for the pgr_stoerWagnerMinCut() function.
+     + Create pgTAp for the pgr_stoerWagnerMinCut() function.
+
+   * _**Week 11 to 12 ( July 24 to August 5 )**_
+     + Work on the final submission report.
+     + Rigorous bug fixes and improve documentation. 
+     + Prepare for the final delivery.
+
+   ### Final evaluation period ( August 6 to August 14, 2018 )
+   * Wrap up the project and submit final evaluation of my mentors of Coding Period Phase 3.
+   * Deliver pgr_stoerWagnerMinCut() documentation, test, pgTap.
+***
+# **References**
+1. ICS 161: Design and Analysis of Algorithms Lecture notes for February 6, 1996 https://www.ics.uci.edu/~eppstein/161/960206.html
+2. Mechtild Stoer and Frank Wagner, [A Simple Min Cut Algorithm](http://www.diss.fu-berlin.de/docs/servlets/MCRFileNodeServlet/FUDOCS_derivate_000000000270/1994_12.pdf) 
+3. [Minimum Spanning Trees and Prim's Algorithm](https://home.cse.ust.hk/~dekai/271/notes/L07/L07.pdf) 
+4. https://algs4.cs.princeton.edu/43mst/
+5. Minimum Spanning Tree, https://www.scribd.com/presentation/368401579/19PrimKruskal-ppt
+6. Min_cut, www.cse.iitd.ernet.in/~naveen/courses/CSL758/mfmc.ppt
+
