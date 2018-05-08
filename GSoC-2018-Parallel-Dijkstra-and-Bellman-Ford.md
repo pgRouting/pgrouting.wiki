@@ -84,7 +84,7 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
    | _**Week 1**_ | → Design Detailed Signature for Bellman-Ford function. <br> → Implement the basic code that reads and executes the queries from PostgreSQL.  <br> → Implement the structure for the output in the PostgreSQL database.          |    |
-   | _**Week 2 & 3**_ | → Implement pgr_bellmanFord() function for both variants. |     |
+   | _**Week 2-3**_ | → Implement pgr_bellmanFord() function for both variants. |     |
    | _**Week 4**_ | → Create pgTap unit tests for pgr_bellmanFord. <br> → Prepare report for Phase 1 Submission. |    |
       
 ### First evaluation period (June 11 to June 15, 2018)
@@ -97,7 +97,7 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
    | _**Week 5**_ | → Work on the feedback as provided after the first evaluation. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          |    |
-   | _**Week 6 & 7**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  |     |
+   | _**Week 6-7**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  |     |
    | _**Week 8**_ | → Create unit tests for pgr_parallelDijkstra. <br> → Prepare report for Phase 2 Submission. |    |
      
    ### Second evaluation period ( July 9 to July 13, 2018 )
