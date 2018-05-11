@@ -46,12 +46,13 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
   - [x] Edit all info related to your project in OSGeo wiki.
   - [x] Get to know your mentors
   - [x] Introduce yourself and your project in SOC mailing list and your software mailing list
+  - [x] Familiarize with the community practices and processes.
   - [x] Hand-Written copy of OSGeo mail ([Issue #6](https://github.com/apslight/pgrouting/issues/6))
   - [x] [Team Work](https://docs.google.com/document/d/1hA43Eq_BNpsl-_ZxSl9wxBZHH7OmUz2Z-nCNa2SDeQs/edit?usp=sharing)
        * Detailed explanation how PostgreSQL is connected to C function.
        * Working of C/C++ Driver    
   - [x] Become familiar with the developer manuals.  
-  
+  - [x] [Practice pgTAP](https://github.com/apslight/pgrouting/pull/7) 
 
 # **Pre-Bonding Period**
   * ### **Watch C++ video for better understanding** ([Issue #5](https://github.com/apslight/pgrouting/issues/5))
