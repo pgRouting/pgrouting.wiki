@@ -1,14 +1,48 @@
-# Contents of the Wiki
- * [Brief Idea about the project](#brief-idea-about-the-project)
- * [State of Project Before GSoC 2018](#state-of-project-before-gsoc-2018)
- * [Project](#project)
-   * Proposal
- * [Biography](#biography)
- * [Pre-Bonding period](#Pre-bonding-period)
- * [Community Bonding Period](#Community-Bonding-Period)
+# Table of Contents
+ * [Proposal](#proposal)
+     * [Brief Idea about the project](#Brief-Idea-about-the-project)
+     * [Biography](#Biography)
+     * [State of the project before GSoC](#state-of-the-project-before-gsoc)
+ * [Branch](#branch)
+ * [Timeline](#timeline)
+   * [Community Bonding Period (April 23 to May 13, 2018)](#community-bonding-period-april-23-to-may-13-2018)
+   * [Official Coding Period Phase 1 (May 14 to June 10, 2018)](#official-coding-period-phase-1-may-14-to-june-10-2018)
+     * [Week 1 (May 14 to May 20, 2018)](#week-1-may-14-to-may-20-2018)
+     * [Week 2 (May 21 to May 27, 2018)](#week-2-may-21-to-may-27-2018)
+     * [Week 3 (May 28 to June 3, 2018)](#week-3-may-28-to-june-3-2018)
+     * [Week 4 (June 4 to June 10, 2018)](#week-4-june-4-to-june-10-2018)
+   * [First evaluation period (June 11 to June 15, 2018)](#first-evaluation-period-june-11-to-june-15-2018)
+   * [Official Coding Period Phase 2 (June 11 to July 8, 2018)](#official-coding-period-phase-2-june-11-to-july-8-2018)
+     * [Week 5 (June 11 to June 17, 2018)](#week-5-june-11-to-june-17-2018)
+     * [Week 6 to 8 (June 18 to July 8, 2018)](#week-6-to-8-june-18-to-july-8-2018)
+   * [Second evaluation period (July 9 to July 13, 2018)](#second-evaluation-period-july-9-to-july-13-2018)
+   * [Official Coding Period Phase 3 (July 9 to August 5, 2018)](#official-coding-period-phase-3-july-9-to-august-5-2018)
+     * [Week 9 to 10 (July 9 to July 22, 2018)](#week-9-to-10-july-9-to-july-22-2018)
+     * [Week 11 (July 23 to July 29, 2018)](#week-11-july-23-to-july-29-2018)
+     * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
+   * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
+ * [Reports](#reports)
+   * [Bonding](#bonding)
+     * [Hand written copy of OSGeo mail](#hand-written-copy-of-osgeo-mail)
  * [References](#references)
- 
 
+# Project
+
+ - [Proposal](https://docs.google.com/document/d/1T2a0xRr683vDpgVYUQrv23qS8zhhyDSnYkaze7OXu2w)
+
+# Biography
+
+ - **Name**   : Aasheesh Tiwari
+ - **Country**: India
+ - **Schools & Degrees** : 
+   - **Masters**   : *Geoinformatics and Natural Resources Engineering*
+     - **School**    : [Indian Institute of Technology, Bombay](http://iitb.ac.in/)
+     - **Department**: [Centre of Studies in Resources Engineering](http://www.csre.iitb.ac.in/)
+   - **Bachelors** : *Computer Science Engineering*
+     - **School**    : [Lakshmi Narain College of Technology, Bhopal](http://www.lnctgroup.in/)
+     - **Department**: Department of Computer Science Engineering
+ - **Contacts** : 
+   - **Email**     : aasheesht50@gmail.com
 
 # Brief Idea about the project
 
@@ -30,30 +64,13 @@ The above changes have implications that the pgRoutingLayer plugin is no longer 
 The current state of the pgRouting is not compatible with the new version of QGIS. The plugin is written in python 2 . It uses PyQt4 as python binding for Qt4 . 
 There are proposed stable functions scheduled for the next major release. Current plugin has no functionality for these functions.Also there is no test coverage for the plugin code.
 
+# Branch
 
+[https://github.com/pgRouting/pgRoutingLayer/tree/gsoc/python3](https://github.com/pgRouting/pgRoutingLayer/tree/gsoc/python3)
 
-# Project
+# Timeline
 
- - [Proposal](https://docs.google.com/document/d/1T2a0xRr683vDpgVYUQrv23qS8zhhyDSnYkaze7OXu2w)
-
-
-
-# Biography
-
- - **Name**   : Aasheesh Tiwari
- - **Country**: India
- - **Schools & Degrees** : 
-   - **Masters**   : *Geoinformatics and Natural Resources Engineering*
-     - **School**    : [Indian Institute of Technology, Bombay](http://iitb.ac.in/)
-     - **Department**: [Centre of Studies in Resources Engineering](http://www.csre.iitb.ac.in/)
-   - **Bachelors** : *Computer Science Engineering*
-     - **School**    : [Lakshmi Narain College of Technology, Bhopal](http://www.lnctgroup.in/)
-     - **Department**: Department of Computer Science Engineering
- - **Contacts** : 
-   - **Email**     : aasheesht50@gmail.com
-   
-
-# Pre-bonding period
+ # Pre-bonding period
 These are the things I did while applying for GSoC 
 * Documented the pgRoutingLayer plugin code.
 * Refreshed object oriented programming concepts.
@@ -67,15 +84,106 @@ These are the things I did while applying for GSoC
 * Setup QGIS 3.0 environment on my machine.
 
 # Community Bonding Period
+
 Following tasks are planned to be done during 23rd April to 14th may.
   - [x] Get in touch with the community, mentors, and introduce my project to them and receive early feedback.
   - [x] Set up wiki page to maintain weekly progress and other information of the project.
-  - [ ] Study the PyQGIS cookbook and other resources to better understand the pgRouting code.
-  - [ ] Study the differences between Qt4 and Qt5 and maintain a list  of these differences which are relevant to pgRouting code on my wiki page.
-  - [ ] Study the differences between PyQt4 and PyQt5 and maintain a list of differences specific to pgRouting code on my wiki page.
-  - [ ] Study the QGIS Api-break documentation and create a list of changes required in pgRouting code on my wiki page.
+  - [x] Study the PyQGIS cookbook and other resources to better understand the pgRouting code.
+  - [x] Study the differences between Qt4 and Qt5 and maintain a list  of these differences which are relevant to pgRouting code.
+  - [x] Study the differences between PyQt4 and PyQt5 and maintain a list of differences specific to pgRouting code.
+  - [x] Study the QGIS Api-break documentation and create a list of changes required in pgRouting code .
   - [ ] Study the signatures and documentation of proposed functions.
-   # List differences between Qt4 and Qt5 w.r.t pgRoutingLayer plugin
-Some of the differences between Qt4 and Qt5 have been mentioned in the project proposal. This list will be constantly updated after reading documentations and pgRoutingLayer code.
-# List of changes  required in pgRoutingLayer code w.r.t QGIS 3.0 API break.
-This list will contain all the changes like deprecated functions, renamed functions and functionality changes. I wish to go through the pgRouting code and list all the changes required. 
+
+
+ ## Official Coding Period Phase 1 (May 14 to June 10, 2018)
+  
+  ### Week 1 (May 14 to May 20, 2018)
+**Write Unit test for following files**
+    
+- [ ] Unit test for QGIS environment
+- [ ] _init_.py
+- [ ] pgRoutingLayer_utils.py
+- [ ] dbConnection.py
+- [ ] pgRoutingLayer.py    
+  
+  ### Week 2 (May 21 to May 27, 2018)
+  **Write unit test and test the following files:**
+- [ ] postgis.py
+- [ ] FunctionBase.py
+- [ ] All function files
+
+  
+  ### Week 3 (May 28 to June 3, 2018)
+ - [ ] Use qgis2to3 and proposed method (mentioned in proposal) to port one file to python3.
+ - [ ] Compare the methods and choose best method to port all the files
+ - [ ] Remove translational errors.
+
+  
+  ### Week 4 (June 4 to June 10, 2018)
+   - [ ] Buffer period ( for resolving errors and making small python scripts for Qt migration )
+   - [ ] Prepare work for Phase 1 submission along with a brief Phase 1 report.
+   - [ ] Prepare Pre-Phase 2 synopsis
+.
+ 
+ ## First evaluation period (June 11 to June 15, 2018)
+   - [ ] Deliver a working code which is compatible in python 2.7 and 3.
+   - [ ] The unit tests developed in this phase will help in further porting.
+   - [ ] Evaluation of first phase work.
+   - [ ] Discussion of phase 2 strategy.
+
+ 
+ ## Official Coding Period Phase 2 (June 11 to July 8, 2018)
+  
+  ### Week 5 (June 11 to June 17, 2018)
+   - [ ] Make changes as suggested in feedback.
+   - [ ] Partial transition from Qt4 to Qt5 ( Remove Qt3 support) in code and tests.
+   - [ ] Test the code.
+
+  
+  ### Week 6 (18th June-24th June)
+   - [ ] Full transition from Qt4 to Qt5.
+   - [ ] Transition from PyQt4 to PyQt5
+
+ ### Week 7 (25th June – 1st July)
+   - [ ] Change the code according to QGIS 3.0 API break.
+   - [ ] Test the code.
+
+
+ ### Week 8 (2nd July – 8th July)
+   - [ ] Test the code and resolve errors.
+   - [ ] Prepare work for Phase 2 submission along with a brief Phase 2 report.
+
+
+ ## Second evaluation period (July 9 to July 13, 2018)
+  - [ ] Deliver a working code compatible with Qgis 3.0.
+  - [ ] Mentors evaluate me and I evaluate the mentors .
+  - [ ] Discuss with mentors further refactoring and additional features to be added.
+
+ 
+ ## Official Coding Period Phase 3 (July 9 to August 5, 2018)
+  
+  ### Week 9  (July 9 to July 15, 2018)
+   - [ ] Work on the feedback provided after the second evaluation
+   - [ ] Finalize the transition.(if remaining) .
+
+  ### Week 10 and 11 (16th July –29th July)
+   - [ ] Code functionality for proposed functions.
+   - [ ] Write test and test the code. 
+  
+  ### Week 12 (July 30 to August 5, 2018)
+   - [ ] Prepare for final delivery.
+   - [ ] Documentation
+ 
+ ## Final evaluation period (August 6 to August 14, 2018)
+  - [ ] Wrap up my projects and submit final evaluation of my mentors.
+
+# Reports
+
+ ## Bonding
+  
+  ### Hand written copy of OSGeo mail
+   - issue: [https://github.com/XJTUmg/pgrouting/issues/14](https://github.com/XJTUmg/pgrouting/issues/14)
+
+
+   
+
