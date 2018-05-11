@@ -49,7 +49,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 # Timeline
 
  ## Community Bonding Period (April 23 to May 13, 2018)
-  - [ ] Read and understand the BGL docs
+  - [x] Read and understand the BGL docs
   - [x] Read more about directed ChPP.
   - [x] Prepare the wiki page (TODO lists and weekly reports).
   - [ ] Discuss the design of function signatures with mentors.
