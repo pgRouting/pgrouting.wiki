@@ -182,7 +182,7 @@ Following tasks are planned to be done during 23rd April to 14th may.
  ## Bonding
   
   ### Hand written copy of OSGeo mail
-   - issue: [https://github.com/XJTUmg/pgrouting/issues/14](https://github.com/XJTUmg/pgrouting/issues/14)
+   - issue: [https://github.com/pgRouting/pgRoutingLayer/issues/48](https://github.com/pgRouting/pgRoutingLayer/issues/48)
 
 
    
