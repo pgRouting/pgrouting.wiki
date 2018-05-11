@@ -1,6 +1,6 @@
 # Table of Contents
  * [Proposal](#proposal)
-     * [Brief Idea about the project](#Brief-Idea-about-the-project)
+     * [Brief Idea about the project](#brief-idea-about-the-project)
      * [Biography](#Biography)
      * [State of the project before GSoC](#state-of-the-project-before-gsoc)
  * [Branch](#branch)
