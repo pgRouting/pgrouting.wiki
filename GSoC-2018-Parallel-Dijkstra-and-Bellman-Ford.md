@@ -72,8 +72,8 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
  | + Set up my project repository and development environment. | Done |
  | + Set up a wiki page to maintain weekly progress and other information of the project. | Done |
  | + Get in touch with the community, mentors, and introduce my project to them and receive early feedback. | Done |
- | + Getting familiar with source code in depth and all the material that my mentors suggest. | Ongoing |
- | + Develop a better understanding of PostGIS, PostgreSQL and PL/pgsql. | Ongoing |
+ | + Getting familiar with source code in depth and all the material that my mentors suggest. | Done |
+ | + Develop a better understanding of PostGIS, PostgreSQL and PL/pgsql. | Done |
  | + Understand How non-parallel version of boost’s Dijkstra is implemented on pgRouting. | Ongoing    |
  | + Implement pgr_funny_dijkstra, to understand implementation style in pgRouting. | Done |
 ***
