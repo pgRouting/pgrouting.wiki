@@ -74,7 +74,7 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
  | + Get in touch with the community, mentors, and introduce my project to them and receive early feedback. | Done |
  | + Getting familiar with source code in depth and all the material that my mentors suggest. | Done |
  | + Develop a better understanding of PostGIS, PostgreSQL and PL/pgsql. | Done |
- | + Understand How non-parallel version of boost’s Dijkstra is implemented on pgRouting. | Ongoing    |
+ | + Understand How non-parallel version of boost’s Dijkstra is implemented on pgRouting. | Done |
  | + Implement pgr_funny_dijkstra, to understand implementation style in pgRouting. | Done |
 ***
   ## Official Coding Period ( May 14 - August 14 )
