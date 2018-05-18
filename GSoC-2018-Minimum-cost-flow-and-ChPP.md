@@ -25,7 +25,7 @@
  * [Reports](#reports)
    * [Week 1](#week-1)
      * [Fix components license](#fix-components-license)
-     * [Implememt pgr_minCostMaxFlow](#implememt-pgrmincostmaxflow)
+     * [Implememt pgr_minCostMaxFlow](#implememt-pgr_mincostmaxflow)
    * [Bonding](#bonding)
      * [Hand written copy of OSGeo mail](#hand-written-copy-of-osgeo-mail)
  * [References](#references)
