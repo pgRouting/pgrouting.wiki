@@ -61,8 +61,8 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
  ## Official Coding Period Phase 1 (May 14 to June 10, 2018)
   
   ### Week 1 (May 14 to May 20, 2018)
-   - [ ] Prepare basic code and test framework for Minimum-cost flow implementation.
-   - [ ] Analyze whether the current sample data is good for testing and documenting the functions. If not, create new sample data for these functions.
+   - [x] Prepare basic code and test framework for Minimum-cost flow implementation.
+   - [x] Analyze whether the current sample data is good for testing and documenting the functions. If not, create new sample data for these functions.
   
   ### Week 2 (May 21 to May 27, 2018)
    - [ ] Implement Minimum-cost flow algorithm by the BGL.
