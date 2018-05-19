@@ -64,6 +64,17 @@ It created files in src, pgtap, sql, doc, include, test for codesgDijkstra funct
 
 Issue: https://github.com/codeSG/pgrouting/issues/4
 
+## Official Coding Period (Phase 1)
+### Week 1 (14 May - 20 May)
+
+**Task 1: Detailed Signature for Bellman Ford algorithm**
+
+Issue: https://github.com/codeSG/pgrouting/issues/5
+- [x] Create a Detailed Signature for the Bellman-Ford algorithm with all arguments specification.
+- [x] Verification with some standard relevant documents.
+- [ ] Discuss and finalize it with mentors.
+
+***
 # **Timeline**
 ***
   ## Community Bonding Period (April 23 - May 13 )
@@ -127,10 +138,14 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
 
 2. Dijkstra, E. W. (1959). "A note on two problems in connexion with graphs" (PDF). Numerische Mathematik. 1: 269–271. doi:10.1007/BF01386390. 
 
-3. R. Bellman. On a routing problem. Quarterly of Applied Mathematics , 16(1):87-90, 1958
+3. R. Bellman. On a routing problem. Quarterly of Applied Mathematics, 16(1):87-90, 1958
 
-4. L. R. Ford and D. R. Fulkerson. Flows in networks . Princeton University Press, 1962.
+4. L. R. Ford and D. R. Fulkerson. Flows in networks. Princeton University Press, 1962.
 
 5. The Parallel Boost graph library function for Crauser Dijkstra’s Algorithm [dijkstra_shortest_path](https://www.boost.org/doc/libs/1_53_0/libs/graph_parallel/doc/html/dijkstra_shortest_paths.html).
 
 6. The Boost graph library function for Bellman-Ford Shortest path algorithm [bellman_ford_algorithm](https://www.boost.org/doc/libs/1_66_0/libs/graph/doc/bellman_ford_shortest.html)
+
+7. Detailed Signature of [Bellman-Ford](https://docs.google.com/document/d/1dOBE8cy4qHcvaz98JWWXj7UjK-fOVtbtPjdUHFXHz9A/edit?usp=sharing)
+8. T. Cormen, C. Leiserson, and R. Rivest. Introduction to Algorithms. McGraw-Hill, 1990.
+9. Introduction to ALgorithms, Lecture17 Bellman-Ford, by Srini Devadas MIT Fall 2011 https://www.youtube.com/watch?v=ozsuci5pIso
