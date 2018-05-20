@@ -114,8 +114,16 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
 # Reports
 
- ## Week 1
+ ## Week 2
   Report Mail:
+  ### Full implementation of pgr_minCostMaxFlow
+   PR: 
+   - [ ] Create ```pgr_costFlowGraph.hpp``` file.
+   - [ ] Create ```pgr_minCostMaxFlow.hpp``` file.
+   - [ ] Change ```id``` to ```edge_id``` in ```pgr_costFlow_t```.
+
+ ## Week 1
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001872.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001872.html)
   ### Fix components license
    PR: [https://github.com/pgRouting/pgrouting/pull/1028](https://github.com/pgRouting/pgrouting/pull/1028)
    - Change developers name & email address.
@@ -127,14 +135,6 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] Create ```pgr_costFlow_t.h``` file in ```c_types```.
    - [x] Extend ```pgr_flow_t``` (```cost``` and ```reverse_cost```).
    - [x] Create sql files.
-
- ## Week 2
-  Report Mail:
-  ### Full implementation of pgr_minCostMaxFlow
-   PR: 
-   - [ ] Create ```pgr_costFlowGraph.hpp``` file.
-   - [ ] Create ```pgr_minCostMaxFlow.hpp``` file.
-   - [ ] Change ```id``` to ```edge_id``` in ```pgr_costFlow_t```.
 
  ## Bonding
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001870.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001870.html)
