@@ -6,7 +6,7 @@ PgRouting wiki page for MST and Mincut
 * [Project](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#project)
 * [Log of Pull Requests](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#log-of-pull-requests)
 * [Biography](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#biography)
-* Weekly Report
+* [Weekly Report](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#weekly-report)
 * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#community-bonding-period)
   * [Pre-Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#pre-bonding-period)
   * [Timeline](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#timeline)
@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+  [#1031](https://github.com/pgRouting/pgrouting/pull/1031) | [WIP]Implementation of PRIM Algorithm | 19 May 2018 | Merged 
   [#997](https://github.com/pgRouting/pgrouting/pull/997) | Doxygen documentation of get_check_data | 3 Feb 2018 | Merged
   [#975](https://github.com/pgRouting/pgrouting/pull/975) | Improve code of Class Pgr_allpairs | 15 Dec 2017 | Merged
 
@@ -40,6 +41,30 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * School  : [IIT Bhubaneswar](http://www.iitbbs.ac.in/)
     * Degree : B.Tech in Electronics & Communication Engineering
 * Email   : adityapratap.singh28@gmail.com 
+
+# **Weekly Report**
+## Week 2
+## Week 1
+1. **What did you get done this week?** I generated the initial code for pgr_prim using the template pgr_dijkstra code and fix these files. And detailed can be found here [1].
+   * Src Directory
+     - [x] Create `CMakeLists.txt` & `prim.c` & `prim_driver.cpp`
+   * Include Directory
+     - [x] Create `prim_driver.h`
+   * Sql Directory
+     - [x] Create `CMakeLists.txt` & `prim.sql` 
+2. **What am I going to achieve for next week?**
+   * Full Implementation of pgr_prim
+   * Create `pgr_prim.hpp` & `pgr_prim_t.h`  
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1031
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-1
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut
 
 # **Community Bonding Period**
   - [x] Set up Wiki Page
