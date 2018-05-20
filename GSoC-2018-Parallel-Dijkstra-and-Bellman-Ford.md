@@ -69,11 +69,14 @@ Issue: https://github.com/codeSG/pgrouting/issues/4
 
 **Task 1: Detailed Signature for Bellman Ford algorithm**
 
-Issue: https://github.com/codeSG/pgrouting/issues/5
+Issue: https://github.com/pgRouting/pgrouting/issues/1030
 - [x] Create a Detailed Signature for the Bellman-Ford algorithm with all arguments specification.
 - [x] Verification with some standard relevant documents.
-- [ ] Discuss and finalize it with mentors.
+- [x] Discuss and finalize it with mentors.
 
+**Task 2: Implement Basic Code Structure of the algorithm from the template**
+
+Local Branch: https://github.com/codeSG/pgrouting/tree/bellman_ford
 ***
 # **Timeline**
 ***
@@ -94,8 +97,8 @@ Issue: https://github.com/codeSG/pgrouting/issues/5
 
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
-   | _**Week 1**_ | → Design Detailed Signature for Bellman-Ford function. <br> → Implement the basic code that reads and executes the queries from PostgreSQL.  <br> → Implement the structure for the output in the PostgreSQL database.          |    |
-   | _**Week 2-3**_ | → Implement pgr_bellmanFord() function for both variants. |     |
+   | _**Week 1**_ | → Design Detailed Signature for Bellman-Ford function. <br> → Implement the basic code that reads and executes the queries from PostgreSQL.  <br> → Implement the structure for the output in the PostgreSQL database.          |   Done<br> Done<br> Done |
+   | _**Week 2-3**_ | → Implement pgr_bellmanFord() function for all possible variants. |     |
    | _**Week 4**_ | → Create pgTap unit tests for pgr_bellmanFord. <br> → Prepare report for Phase 1 Submission. |    |
       
 ### First evaluation period (June 11 to June 15, 2018)
