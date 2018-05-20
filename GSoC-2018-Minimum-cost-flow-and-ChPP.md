@@ -23,9 +23,11 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 2](#week-2)
+     * [Full implementation of pgr_minCostMaxFlow](#full-implementation-of-pgr_mincostmaxflow)
    * [Week 1](#week-1)
      * [Fix components license](#fix-components-license)
-     * [Implememt pgr_minCostMaxFlow](#implememt-pgr_mincostmaxflow)
+     * [Implememt pgr_minCostMaxFlow basic code](#implememt-pgr_mincostmaxflow-basic-code)
    * [Bonding](#bonding)
      * [Hand written copy of OSGeo mail](#hand-written-copy-of-osgeo-mail)
  * [References](#references)
@@ -118,15 +120,21 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    PR: [https://github.com/pgRouting/pgrouting/pull/1028](https://github.com/pgRouting/pgrouting/pull/1028)
    - Change developers name & email address.
 
-  ### Implememt pgr_minCostMaxFlow
+  ### Implememt pgr_minCostMaxFlow basic code
    PR: [https://github.com/pgRouting/pgrouting/pull/1022](https://github.com/pgRouting/pgrouting/pull/1022)
    - [x] Create ```minCostMaxFlow.c``` & ```minCostMaxFlow_driver.cpp``` files.
    - [x] Create ```minCostMaxFlow_driver.h``` file.
    - [x] Create ```pgr_costFlow_t.h``` file in ```c_types```.
    - [x] Extend ```pgr_flow_t``` (```cost``` and ```reverse_cost```).
    - [x] Create sql files.
+
+ ## Week 2
+  Report Mail:
+  ### Full implementation of pgr_minCostMaxFlow
+   PR: 
    - [ ] Create ```pgr_costFlowGraph.hpp``` file.
    - [ ] Create ```pgr_minCostMaxFlow.hpp``` file.
+   - [ ] Change ```id``` to ```edge_id``` in ```pgr_costFlow_t```.
 
  ## Bonding
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001870.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001870.html)
