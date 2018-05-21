@@ -100,8 +100,8 @@ Following tasks are planned to be done during 23rd April to 14th may.
   ### Week 1 (May 14 to May 20, 2018)
 **Write Unit test for following files**
     
-- [ ] Unit test for QGIS environment
-- [ ] _init_.py
+- [x] Unit test for QGIS environment
+- [x] _init_.py
 - [ ] pgRoutingLayer_utils.py
 - [ ] dbConnection.py
 - [ ] pgRoutingLayer.py    
