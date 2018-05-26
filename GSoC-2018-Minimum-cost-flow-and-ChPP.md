@@ -117,10 +117,13 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
  ## Week 2
   Report Mail:
   ### Full implementation of pgr_minCostMaxFlow
-   PR: 
-   - [ ] Create ```pgr_costFlowGraph.hpp``` file.
-   - [ ] Create ```pgr_minCostMaxFlow.hpp``` file.
-   - [ ] Change ```id``` to ```edge_id``` in ```pgr_costFlow_t```.
+   PR: [https://github.com/pgRouting/pgrouting/pull/1032](https://github.com/pgRouting/pgrouting/pull/1032)
+   - [x] Create ```pgr_costFlowGraph.hpp``` file.
+   - [x] Create ```pgr_minCostMaxFlow.hpp``` file.
+   - [x] Change ```id``` to ```edge_id``` in ```pgr_costFlow_t```.
+   - [x] One to one version.
+   - [x] One to many version.
+   - [x] Many to one version.
 
  ## Week 1
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001872.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001872.html)
