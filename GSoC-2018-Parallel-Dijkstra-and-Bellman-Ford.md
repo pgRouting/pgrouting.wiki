@@ -77,6 +77,25 @@ Issue: https://github.com/pgRouting/pgrouting/issues/1030
 **Task 2: Implement Basic Code Structure of the algorithm from the template**
 
 Local Branch: https://github.com/codeSG/pgrouting/tree/bellman_ford
+
+### Week 2 (21 May - 27 May)
+
+PR:https://github.com/pgRouting/pgrouting/pull/1033
+
+**Task 1: Implement pgr_bellman_ford**
+   * Src Directory
+     - [x] Create `CMakeLists.txt` & `bellman_ford.c` & `bellman_ford_driver.cpp`
+   * Include Directory
+     - [x] Create `bellman_ford_driver.h`
+   * Sql Directory
+     - [x] Create `CMakeLists.txt` & `bellman_ford.sql` 
+   * Modified configurations.conf File
+
+**Task 2: Fix function's License**
+   - [x] Change developers name & email address.
+
+**Task 3: Testing for Assertions**
+
 ***
 # **Timeline**
 ***
