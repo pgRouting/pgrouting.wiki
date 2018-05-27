@@ -43,7 +43,28 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * Email   : adityapratap.singh28@gmail.com 
 
 # **Weekly Report**
+## Week 3
 ## Week 2
+1. **What did you get done this week?** Get more familiar with pgRouting architecture and implemented pgr_prim function. I tested with sample data and with other data and it is working now. Detailed can be found here [1].
+   * Include Directory
+     - [x] Create `pgr_prim.hpp`
+     - [x] Create `pgr_prim_t.h`
+     - [x] Deleted `pgr_primGraph.hpp`
+     - [x] Fix `pgr_prim.hpp`  
+2. **What am I going to achieve for next week?**
+   * Fix some bug of pgr_prim if found
+   * Create test, documentation and pgTAP  
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1035  
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-2  
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 1
 1. **What did you get done this week?** I generated the initial code for pgr_prim using the template pgr_dijkstra code and fix these files. And detailed can be found here [1].
    * Src Directory
