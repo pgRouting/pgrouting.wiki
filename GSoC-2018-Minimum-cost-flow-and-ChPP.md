@@ -126,7 +126,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    PR:
 
  ## Week 2
-  Report Mail:
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001874.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001874.html)
   ### Full implementation of pgr_minCostMaxFlow
    PR: [https://github.com/pgRouting/pgrouting/pull/1032](https://github.com/pgRouting/pgrouting/pull/1032)
    - [x] Create ```pgr_costFlowGraph.hpp``` file.
