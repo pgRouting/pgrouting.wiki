@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+  [#1035](https://github.com/pgRouting/pgrouting/pull/1035) | [WIP] Full Implementation of pgr_prim(c/c++) | 27 May 2018 | Merged
   [#1031](https://github.com/pgRouting/pgrouting/pull/1031) | [WIP]Implementation of PRIM Algorithm | 19 May 2018 | Merged 
   [#997](https://github.com/pgRouting/pgrouting/pull/997) | Doxygen documentation of get_check_data | 3 Feb 2018 | Merged
   [#975](https://github.com/pgRouting/pgrouting/pull/975) | Improve code of Class Pgr_allpairs | 15 Dec 2017 | Merged
