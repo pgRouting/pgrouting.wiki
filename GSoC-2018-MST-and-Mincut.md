@@ -45,7 +45,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Weekly Report**
 ## Week 3
 ## Week 2
-1. **What did you get done this week?** Get more familiar with pgRouting architecture and implemented pgr_prim function. I tested with sample data and with other data and it is working now. Detailed can be found here [1].
+1. **What did you get done this week?** Get more familiar with pgRouting architecture and implemented pgr_prim function. I tested with pgRouting sample data and with other data and now it is working. Detailed can be found here [1].
    * Include Directory
      - [x] Create `pgr_prim.hpp`
      - [x] Create `pgr_prim_t.h`
@@ -53,7 +53,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      - [x] Fix `pgr_prim.hpp`  
 2. **What am I going to achieve for next week?**
    * Fix some bug of pgr_prim if found
-   * Create test, documentation and pgTAP  
+   * Create test, documentation and pgTAP of pgr_prim function.
 3. **Is there any blocking issue?**  
    No, at the moment I’m not blocked.
 * The wiki page can be found in [2]
