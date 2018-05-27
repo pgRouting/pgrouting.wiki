@@ -23,6 +23,9 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 3](#week-3)
+     * [Documentation tests of pgr_minCostMaxFlow](#documentation-tests-of-pgr_mincostmaxflow)
+     * [Full documentation for Minimum-cost flow implementation](#full-documentation-for-minimum-cost-flow-implementation)
    * [Week 2](#week-2)
      * [Full implementation of pgr_minCostMaxFlow](#full-implementation-of-pgr_mincostmaxflow)
    * [Week 1](#week-1)
@@ -70,8 +73,8 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] Analyze whether the current sample data is good for testing and documenting the functions. If not, create new sample data for these functions.
   
   ### Week 2 (May 21 to May 27, 2018)
-   - [ ] Implement Minimum-cost flow algorithm by the BGL.
-   - [ ] If needed, copy the needed BGL header file to pgRouting.
+   - [x] Implement Minimum-cost flow algorithm by the BGL.
+   - [x] If needed, copy the needed BGL header file to pgRouting.
   
   ### Week 3 (May 28 to June 3, 2018)
    - [ ] Write full documentation for Minimum-cost flow implementation.
@@ -113,6 +116,14 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   - [ ] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
+
+ ## Week 3
+  Report Mail:
+  ### Documentation tests of pgr_minCostMaxFlow
+   PR:
+
+  ### Full documentation for Minimum-cost flow implementation
+   PR:
 
  ## Week 2
   Report Mail:
