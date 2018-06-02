@@ -3,7 +3,6 @@
      * [Brief Description](#brief-description)
      * [State of the project before GSoC](#state-of-the-project-before-gsoc)
      * [Proposal pdf](#proposal-pdf)
-     * [Slides](#slides)
  * [Branch](#branch)
  * [Timeline](#timeline)
    * [Community Bonding Period (April 23 to May 13, 2018)](#community-bonding-period-april-23-to-may-13-2018)
