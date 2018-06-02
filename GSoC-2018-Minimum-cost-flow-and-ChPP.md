@@ -23,6 +23,8 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 4](#week-4)
+     * [pgTAP tests for new functions](#pgtap-tests-for-new-functions)
    * [Week 3](#week-3)
      * [Documentation tests of pgr_minCostMaxFlow](#documentation-tests-of-pgr_mincostmaxflow)
      * [Full documentation for Minimum-cost flow implementation](#full-documentation-for-minimum-cost-flow-implementation)
@@ -119,11 +121,20 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
  ## Week 3
   Report Mail:
-  ### Documentation tests of pgr_minCostMaxFlow
-   PR:
+  PR: [https://github.com/pgRouting/pgrouting/pull/1037](https://github.com/pgRouting/pgrouting/pull/1037)
+  ### Improve and fix
+   - [x] Fix bugs in the graph generation part.
+   - [x] Fix warnings.
+   - [x] Lint the code.
+  ### Documentation Tests
+   - [x] ```pgr_minCostMaxFlow```
+   - [x] ```pgr_mimCostMaxFlow_Cost```
+   - [x] Create queries.
 
-  ### Full documentation for Minimum-cost flow implementation
-   PR:
+  ### Documentation
+   - [x] Cost flow family.
+   - [x] ```pgr_minCostMaxFlow```
+   - [x] ```pgr_mimCostMaxFlow_Cost```
 
  ## Week 2
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001874.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-May/001874.html)
