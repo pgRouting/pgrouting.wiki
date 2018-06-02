@@ -26,8 +26,9 @@
    * [Week 4](#week-4)
      * [pgTAP tests for new functions](#pgtap-tests-for-new-functions)
    * [Week 3](#week-3)
-     * [Documentation tests of pgr_minCostMaxFlow](#documentation-tests-of-pgr_mincostmaxflow)
-     * [Full documentation for Minimum-cost flow implementation](#full-documentation-for-minimum-cost-flow-implementation)
+     * [Improve and fix](#improve-and-fix)
+     * [Documentation tests](#documentation-tests)
+     * [Documentation](#documentation)
    * [Week 2](#week-2)
      * [Full implementation of pgr_minCostMaxFlow](#full-implementation-of-pgr_mincostmaxflow)
    * [Week 1](#week-1)
@@ -79,7 +80,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] If needed, copy the needed BGL header file to pgRouting.
   
   ### Week 3 (May 28 to June 3, 2018)
-   - [ ] Write full documentation for Minimum-cost flow implementation.
+   - [x] Write full documentation for Minimum-cost flow implementation.
   
   ### Week 4 (June 4 to June 10, 2018)
    - [ ] Create unit tests and documentation tests for Minimum-cost flow implementation.
