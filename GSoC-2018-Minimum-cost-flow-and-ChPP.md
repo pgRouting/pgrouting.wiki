@@ -62,7 +62,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   - [x] Read and understand the BGL docs
   - [x] Read more about directed ChPP.
   - [x] Prepare the wiki page (TODO lists and weekly reports).
-  - [ ] Discuss the design of function signatures with mentors.
+  - [x] Discuss the design of function signatures with mentors.
   - [x] Write an introductory email to our SOC mailing list and to your community dev mailing list, detailing your project and asking for feedback. Also include information about your wiki page, public repository and any other way the community can follow updates for your project, like a blog, a Twitter account, etc...
   - [x] Add the links to your wiki page and public repository in the accepted students wiki page.
   - [x] Now it's a good time to study again Google's GSoC students guide and OSGeo's specific instructions, they contain useful advices from past years.
