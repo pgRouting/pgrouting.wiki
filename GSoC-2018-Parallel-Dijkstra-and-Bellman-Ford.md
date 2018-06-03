@@ -8,6 +8,7 @@
 * [Branch](#branch)
 * [Reports](#reports)
     * [Community Bonding Period](#community-bonding-period)
+    * [Official Coding Period :Phase 1](#official-coding-period-phase-1)
 * [Timeline](#timeline)
 * [References](#references)
 
@@ -96,6 +97,24 @@ PR:https://github.com/pgRouting/pgrouting/pull/1033
 
 **Task 3: Testing for Assertions**
 
+### Week 3 (28 May - 3 June)
+
+PR: https://github.com/pgRouting/pgrouting/pull/1039
+
+**Task 1: Working Implementation for pgr_bellman_ford One-One Variant**
+   * Include Directory
+     - [x] Create `pgr_bellman_ford.hpp`
+     - [x] Fix it to work correctly.
+   * Modified code to work for all variants
+     - [x] Sql Directory (Signature Declaration for user end)
+     - [x] Src Directory (bellman_ford.c and bellman_ford_driver.cpp file)
+     - [x] Include Directory 
+  
+**Task 2: Fix Some Debug issues**
+   - [x] Recollect logs from .c and .cpp files.
+   - [x] Retrive System/User's function calls for debugging. 
+
+
 ***
 # **Timeline**
 ***
@@ -117,7 +136,7 @@ PR:https://github.com/pgRouting/pgrouting/pull/1033
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
    | _**Week 1**_ | → Design Detailed Signature for Bellman-Ford function. <br> → Implement the basic code that reads and executes the queries from PostgreSQL.  <br> → Implement the structure for the output in the PostgreSQL database.          |   Done<br> Done<br> Done |
-   | _**Week 2-3**_ | → Implement pgr_bellmanFord() function for all possible variants. |     |
+   | _**Week 2-3**_ | → Implement pgr_bellmanFord() function for all possible variants. | Done    |
    | _**Week 4**_ | → Create pgTap unit tests for pgr_bellmanFord. <br> → Prepare report for Phase 1 Submission. |    |
       
 ### First evaluation period (June 11 to June 15, 2018)
