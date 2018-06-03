@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+  [#1038](https://github.com/pgRouting/pgrouting/pull/1035) | [WIP] Documentation and Implementation of pgr_prim | 3 June 2018 | Merged
   [#1035](https://github.com/pgRouting/pgrouting/pull/1035) | [WIP] Full Implementation of pgr_prim(c/c++) | 27 May 2018 | Merged
   [#1031](https://github.com/pgRouting/pgrouting/pull/1031) | [WIP]Implementation of PRIM Algorithm | 19 May 2018 | Merged 
   [#997](https://github.com/pgRouting/pgrouting/pull/997) | Doxygen documentation of get_check_data | 3 Feb 2018 | Merged
@@ -44,7 +45,32 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * Email   : adityapratap.singh28@gmail.com 
 
 # **Weekly Report**
+## Week 4
 ## Week 3
+1. **What did you get done this week?** I uses connected component for disconnected graph to get minimum spanning tree of all sub-graph. I added the functionality of choosing root vertex. Detailed can be found here [1].
+   * Include Directory
+     - [x] Fix `pgr_prim.hpp`
+   * Test Directory
+     - [x] Create 'test.conf'
+     - [x] Create 'doc-prim.result'
+     - [x] Create 'doc-prim.test.sql'
+   * Doc Directory
+     - [x] Create 'CMakeLists.txt'
+     - [x] Create 'doc-pgr_prim.queries'
+     - [x] Create 'pgr_prim.rst'   
+2. **What am I going to achieve for next week?**
+    * Create pgTAP of pgr_prim function and if time permit then start with kruskal algorithm.
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1038  
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-3  
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 2
 1. **What did you get done this week?** Get more familiar with pgRouting architecture and implemented pgr_prim function. I tested with pgRouting sample data and with other data and now it is working. Detailed can be found here [1].
    * Include Directory
