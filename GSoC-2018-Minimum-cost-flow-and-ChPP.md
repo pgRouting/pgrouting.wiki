@@ -23,6 +23,7 @@
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
    * [Week 4](#week-4)
+     * [Improve and fix](#improve-and-fix)
      * [pgTAP tests for new functions](#pgtap-tests-for-new-functions)
    * [Week 3](#week-3)
      * [Improve and fix](#improve-and-fix)
@@ -82,7 +83,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] Write full documentation for Minimum-cost flow implementation.
   
   ### Week 4 (June 4 to June 10, 2018)
-   - [ ] Create unit tests and documentation tests for Minimum-cost flow implementation.
+   - [x] Create unit tests and documentation tests for Minimum-cost flow implementation.
  
  ## First evaluation period (June 11 to June 15, 2018)
   - [ ] Mentors evaluate me and I evaluate mentors of official coding period phase 1.
@@ -120,7 +121,14 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 # Reports
  ## Week 4
   Report Mail:
+  PR: [https://github.com/pgRouting/pgrouting/pull/1040](https://github.com/pgRouting/pgrouting/pull/1040)
+  ### Improve and fix
+   - [x] Fixed SQL.
+   - [x] Fixed Documentation.
   ### pgTAP tests for new functions
+   - [x] ```pgr_minCostMaxFlow``` types check.
+   - [x] ```pgr_minCostMaxFlow_Cost``` types check.
+   - [x] InnerQuery for both functions.
 
  ## Week 3
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001878.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001878.html)  
