@@ -114,6 +114,23 @@ PR: https://github.com/pgRouting/pgrouting/pull/1039
    - [x] Recollect logs from .c and .cpp files.
    - [x] Retrive System/User's function calls for debugging. 
 
+### Week 4 (4 June - 10 June)
+
+PR: https://github.com/pgRouting/pgrouting/pull/1042
+
+**Task 1: Fix issues regarding ARRAY argument as input** <br>
+   - [x] New branch created 
+     [https://github.com/pgRouting/pgrouting/tree/gsoc/bellmanford-one-to-one](https://github.com/pgRouting/pgrouting/tree/gsoc/bellmanford-one-to-one)
+   - [x] Fix it to work correctly.
+   
+  
+**Task 2: Fix Code**
+   * Sql Directory<br>
+     - [x] Create _pgr_bellman_ford.sql (To link .c file)
+     - [x] Modify pgr_bellman_ford.sql (For calling all signature's variants)
+   * Src Directory
+     - [x] Modify bellman_ford.c for array inputs
+   * Fix test counts in pgTap files.
 
 ***
 # **Timeline**
@@ -137,10 +154,10 @@ PR: https://github.com/pgRouting/pgrouting/pull/1039
    | :------------- |:--------|:----------|
    | _**Week 1**_ | → Design Detailed Signature for Bellman-Ford function. <br> → Implement the basic code that reads and executes the queries from PostgreSQL.  <br> → Implement the structure for the output in the PostgreSQL database.          |   Done<br> Done<br> Done |
    | _**Week 2-3**_ | → Implement pgr_bellmanFord() function for all possible variants. | Done    |
-   | _**Week 4**_ | → Create pgTap unit tests for pgr_bellmanFord. <br> → Prepare report for Phase 1 Submission. |    |
+   | _**Week 4**_ | → Create pgTap unit tests for pgr_bellmanFord. <br> → Prepare report for Phase 1 Submission. | Done |
       
 ### First evaluation period (June 11 to June 15, 2018)
-   * Deliver a working implementation of the pgr_bellmanFord() and its documentation, test and pgTap.
+   * Deliver a  implementation of the pgr_bellmanFord().
    * Mentors evaluate me and I evaluate mentors for officially coding period phase 1.
 *** 
 
@@ -148,7 +165,7 @@ PR: https://github.com/pgRouting/pgrouting/pull/1039
    
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
-   | _**Week 5**_ | → Work on the feedback as provided after the first evaluation. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          |    |
+   | _**Week 5**_ | → Work on the feedback as provided after the first evaluation. <br> → Complete implementation of Bellman-Ford function. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          |    |
    | _**Week 6-7**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  |     |
    | _**Week 8**_ | → Create unit tests for pgr_parallelDijkstra. <br> → Prepare report for Phase 2 Submission. |    |
      
