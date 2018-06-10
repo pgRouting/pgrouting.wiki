@@ -121,12 +121,12 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
 # Reports
  ## Week 5
-  Report Mail:
-  PR:
+  Report Mail:  
+  PR:  
   ### Basic code and test framework for directed ChPP implementation
 
  ## Week 4
-  Report Mail:
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001882.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001882.html)  
   PR: [https://github.com/pgRouting/pgrouting/pull/1040](https://github.com/pgRouting/pgrouting/pull/1040)
   - [x] Fixed SQL.
   - [x] Fixed Documentation.
