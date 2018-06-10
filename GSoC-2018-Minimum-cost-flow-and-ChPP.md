@@ -23,7 +23,6 @@
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
    * [Week 4](#week-4)
-     * [Improve and fix](#improve-and-fix)
      * [pgTAP tests for new functions](#pgtap-tests-for-new-functions)
    * [Week 3](#week-3)
      * [Improve and fix](#improve-and-fix)
@@ -122,9 +121,8 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
  ## Week 4
   Report Mail:
   PR: [https://github.com/pgRouting/pgrouting/pull/1040](https://github.com/pgRouting/pgrouting/pull/1040)
-  ### Improve and fix
-   - [x] Fixed SQL.
-   - [x] Fixed Documentation.
+  - [x] Fixed SQL.
+  - [x] Fixed Documentation.
   ### pgTAP tests for new functions
    - [x] ```pgr_minCostMaxFlow``` types check.
    - [x] ```pgr_minCostMaxFlow_Cost``` types check.
