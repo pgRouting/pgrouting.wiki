@@ -128,7 +128,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   ### Implementation of pgr_directedChPP
 
  ## Week 5
-  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001886.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001886.html)
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001886.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001886.html)  
   PR: [https://github.com/pgRouting/pgrouting/pull/1045](https://github.com/pgRouting/pgrouting/pull/1045)
   ### Basic code for directed ChPP implementation
    - [x] ```directedChPP.c```
