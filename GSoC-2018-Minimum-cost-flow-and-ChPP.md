@@ -22,8 +22,10 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 6](#week-6)
+     * [Implementation of pgr_directedChPP](#implementation-of-pgr_directedchpp]
    * [Week 5](#week-5)
-     * [Basic code and test framework for directed ChPP implementation](#basic-code-and-test-framework-for-directed-chpp-implementation)
+     * [Basic code for directed ChPP implementation](#basic-code-for-directed-chpp-implementation)
    * [Week 4](#week-4)
      * [pgTAP tests for new functions](#pgtap-tests-for-new-functions)
    * [Week 3](#week-3)
@@ -87,14 +89,14 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] Create unit tests and documentation tests for Minimum-cost flow implementation.
  
  ## First evaluation period (June 11 to June 15, 2018)
-  - [ ] Mentors evaluate me and I evaluate mentors of official coding period phase 1.
-  - [ ] Deliver Minimum-cost flow implementation.
-  - [ ] Deliver full documentation and tests for Minimum-cost flow implementation.
+  - [x] Mentors evaluate me and I evaluate mentors of official coding period phase 1.
+  - [x] Deliver Minimum-cost flow implementation.
+  - [x] Deliver full documentation and tests for Minimum-cost flow implementation.
  
  ## Official Coding Period Phase 2 (June 11 to July 8, 2018)
   
   ### Week 5 (June 11 to June 17, 2018)
-   - [ ] Prepare basic code and test framework for directed ChPP implementation.
+   - [x] Prepare basic code and test framework for directed ChPP implementation.
   
   ### Week 6 to 8 (June 18 to July 8, 2018)
    - [ ] Implement pgr_directedChPP.
@@ -120,10 +122,19 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   - [ ] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
- ## Week 5
+ ## Week 6
   Report Mail:  
   PR:  
-  ### Basic code and test framework for directed ChPP implementation
+  ### Implementation of pgr_directedChPP
+
+ ## Week 5
+  Report Mail:  
+  PR: [https://github.com/pgRouting/pgrouting/pull/1045](https://github.com/pgRouting/pgrouting/pull/1045)
+  ### Basic code for directed ChPP implementation
+   - [x] ```directedChPP.c```
+   - [x] ```directedChPP_driver.cpp```
+   - [x] ```.hpp``` & ```_driver.h```
+   - [x] ```.sql```
 
  ## Week 4
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001882.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001882.html)  
