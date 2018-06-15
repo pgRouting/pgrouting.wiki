@@ -23,7 +23,7 @@
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
    * [Week 6](#week-6)
-     * [Implementation of pgr_directedChPP](#implementation-of-pgr_directedchpp]
+     * [Implementation of pgr_directedChPP](#implementation-of-pgr_directedchpp)
    * [Week 5](#week-5)
      * [Basic code for directed ChPP implementation](#basic-code-for-directed-chpp-implementation)
    * [Week 4](#week-4)
