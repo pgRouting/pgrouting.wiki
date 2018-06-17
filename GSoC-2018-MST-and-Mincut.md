@@ -31,6 +31,8 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+  [#1047](https://github.com/pgRouting/pgrouting/pull/1047) | [WIP] Basic code of pgr_kruskal | 17 June 2018 | Merged
+  [#1044](https://github.com/pgRouting/pgrouting/pull/1044) | Implementation of pgr_prim with refined signature | 14 June 2018 | Merged
   [#1041](https://github.com/pgRouting/pgrouting/pull/1041) | [WIP] PgTap Tests for pgr_prim | 10 June 2018 | Merged
   [#1038](https://github.com/pgRouting/pgrouting/pull/1038) | [WIP] Documentation and Implementation of pgr_prim | 3 June 2018 | Merged
   [#1035](https://github.com/pgRouting/pgrouting/pull/1035) | [WIP] Full Implementation of pgr_prim(c/c++) | 27 May 2018 | Merged
@@ -46,7 +48,31 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * Email   : adityapratap.singh28@gmail.com 
 
 # **Weekly Report**
+## Week 6
 ## Week 5
+1. **What did you get done this week?** I refined the signature of pgr_prim and add new documentation and it's pgTap [1]. Create basic code of kruskal algorithm [2].
+   * Src Directory
+     - [x] Create `prim.c` & `prim_driver.cpp`
+   * Include Directory
+     - [x] Create `prim_driver.h` & `pgr_kruskal.hpp`
+   * Sql Directory
+     - [x] Create `prim.sql`     
+     
+2. **What am I going to achieve for next week?**
+    * I'll implement pgr_kruskal and if time permit then add documentation. 
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [3]
+* The repository can be found in [4]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1044
+  
+[2] https://github.com/pgRouting/pgrouting/pull/1047
+
+[3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-5  
+
+[4] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 # **First evaluation period**
 ## Week 4
 1. **What did you get done this week?** I added pgTAP for pgr_prim and refining signature, column names and output results. Detailed can be found here [1].
