@@ -9,6 +9,7 @@
 * [Reports](#reports)
     * [Community Bonding Period](#community-bonding-period)
     * [Official Coding Period :Phase 1](#official-coding-period-phase-1)
+    * [Official Coding Period :Phase 2](#official-coding-period-phase-2)
 * [Timeline](#timeline)
 * [References](#references)
 
@@ -132,6 +133,23 @@ PR: https://github.com/pgRouting/pgrouting/pull/1042
      - [x] Modify bellman_ford.c for array inputs
    * Fix test counts in pgTap files.
 
+
+## Official Coding Period (Phase 2)
+### Week 5 (11 June - 17 June)
+PR: https://github.com/pgRouting/pgrouting/pull/1043
+
+**Task 1: Working Implementation for pgr_bellman_ford For all variants**
+- [x] One to One
+- [x] One to Many
+- [x] Many to One
+- [x] Many to Many<br>
+* Query and Results: https://github.com/pgRouting/pgrouting/pull/1043#issuecomment-396654667
+
+**Task 2: Documentation Files Modified**
+- [x] Update doc-pgr_bellman_ford.queries
+- [x] Update pgr_bellman_ford.rst
+  
+
 ***
 # **Timeline**
 ***
@@ -165,7 +183,7 @@ PR: https://github.com/pgRouting/pgrouting/pull/1042
    
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
-   | _**Week 5**_ | → Work on the feedback as provided after the first evaluation. <br> → Complete implementation of Bellman-Ford function. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          |    |
+   | _**Week 5**_ | → Work on the feedback as provided after the first evaluation. <br> → Complete implementation of Bellman-Ford function. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          | Done   |
    | _**Week 6-7**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  |     |
    | _**Week 8**_ | → Create unit tests for pgr_parallelDijkstra. <br> → Prepare report for Phase 2 Submission. |    |
      
