@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+  [#1051](https://github.com/pgRouting/pgrouting/pull/1051) | C++ implementation of pgr_kruskal | 24 June 2018 | Merged
   [#1047](https://github.com/pgRouting/pgrouting/pull/1047) | [WIP] Basic code of pgr_kruskal | 17 June 2018 | Merged
   [#1044](https://github.com/pgRouting/pgrouting/pull/1044) | Implementation of pgr_prim with refined signature | 14 June 2018 | Merged
   [#1041](https://github.com/pgRouting/pgrouting/pull/1041) | [WIP] PgTap Tests for pgr_prim | 10 June 2018 | Merged
@@ -48,7 +49,26 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * Email   : adityapratap.singh28@gmail.com 
 
 # **Weekly Report**
+## Week 7
 ## Week 6
+1. **What did you get done this week?** Implemented the kruskal algorithm and then add the connected component to get the minimum spanning tree of each subgraph. Detailed can be found here [1].  
+     Current Signature of kruskal algorithm:
+     ```
+     seq | sub_graph | edge | cost | tree_cost 
+     ```
+2. **What am I going to achieve for next week?**
+    * Refine signature and add test, documentation and pgTAP.
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1051  
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-6  
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 5
 1. **What did you get done this week?** I refined the signature of pgr_prim and add new documentation and it's pgTap [1]. Create basic code of kruskal algorithm [2].
    * Src Directory
