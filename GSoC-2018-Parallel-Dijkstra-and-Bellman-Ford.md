@@ -149,6 +149,18 @@ PR: https://github.com/pgRouting/pgrouting/pull/1043
 - [x] Update doc-pgr_bellman_ford.queries
 - [x] Update pgr_bellman_ford.rst
   
+### Week 6 (18 June - 24 June)
+PR: https://github.com/pgRouting/pgrouting/pull/1049
+
+**Task 1: Change Function's name**
+- [x] function's name changed from pgr_bellman_ford to pgr_bellmanFord<br>
+
+**Task 2: Reading negative weighted edge in graph**
+- [x] Create functions for reading all edges(edge.cost >=0 or edge.cost< 0)
+- [x] Debugging inside the code
+
+**Task 3: Testing code for boost's bellman-ford algorithm**
+
 
 ***
 # **Timeline**
