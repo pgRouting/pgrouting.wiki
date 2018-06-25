@@ -109,42 +109,42 @@ Following tasks are planned to be done during 23rd April to 14th may.
   **Write unit test and test the following files:**
   **updated** **
 - ** Instead of writing tests prior to migration, decided to write it after migration. **
-- [ ] Change one file using python 2to3 as well as qgis2to3 and discuss the differences.
-- [ ] All function files
+- [x] Change one file using python 2to3 as well as qgis2to3 and discuss the differences.
+- [x] All function files
 
   
   ### Week 3 (May 28 to June 3, 2018)
- - [ ] Remove wildcard imports from every file to make it compatible with qgis2to3.
- - [ ] Use qgis2to3 and proposed method (mentioned in proposal) to port files to python3.
- - [ ] Remove translational errors.
+ - [x] Remove wildcard imports from every file to make it compatible with qgis2to3.
+ - [x] Use qgis2to3 and proposed method (mentioned in proposal) to port files to python3.
+ - [x] Remove translational errors.
 
   
   ### Week 4 (June 4 to June 10, 2018)
-   - [ ] Buffer period ( for resolving errors and making small python scripts for Qt migration )
-   - [ ] Prepare work for Phase 1 submission along with a brief Phase 1 report.
-   - [ ] Prepare Pre-Phase 2 synopsis
+   - [x] Buffer period ( for resolving errors and making small python scripts for Qt migration )
+   - [x] Prepare work for Phase 1 submission along with a brief Phase 1 report.
+   - [x] Prepare Pre-Phase 2 synopsis
 .
  
  ## First evaluation period (June 11 to June 15, 2018)
-   - [ ] Deliver a working code which is compatible in python 2.7 and 3.
-   - [ ] Evaluation of first phase work.
-   - [ ] Discussion of phase 2 strategy.
+   - [x] Deliver a working code which is compatible in python 2.7 and 3.
+   - [x] Evaluation of first phase work.
+   - [x] Discussion of phase 2 strategy.
 
  
  ## Official Coding Period Phase 2 (June 11 to July 8, 2018)
   
   ### Week 5 (June 11 to June 17, 2018) ** updated **
-   - [ ] Make changes as suggested in feedback.
-   - [ ] PyQt5 changes.
-   - [ ] Use qgisAPIfinder to get API differences and analyse the results.
-   - [ ] Start API changes.
+   - [x] Make changes as suggested in feedback.
+   - [x] PyQt5 changes.
+   - [x] Use qgisAPIfinder to get API differences and analyse the results.
+   - [x] Start API changes.
 
 
   
   ### Week 6 (18th June-24th June)
 ** Decided to manually read the document and apply changes **
-   - [ ] API changes to pgRoutingLayer.py
-   - [ ] API changes to function files ( files that do not use dbConnection.py)
+   - [x] API changes to pgRoutingLayer.py
+   - [x] API changes to function files ( files that do not use dbConnection.py)
 
  ### Week 7 (25th June – 1st July)
    - [ ] API changes to rest of function files.
