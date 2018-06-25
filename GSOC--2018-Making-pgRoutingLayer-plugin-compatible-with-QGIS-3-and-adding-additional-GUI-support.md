@@ -92,7 +92,7 @@ Following tasks are planned to be done during 23rd April to 14th may.
   - [x] Study the differences between Qt4 and Qt5 and maintain a list  of these differences which are relevant to pgRouting code.
   - [x] Study the differences between PyQt4 and PyQt5 and maintain a list of differences specific to pgRouting code.
   - [x] Study the QGIS Api-break documentation and create a list of changes required in pgRouting code .
-  - [ ] Study the signatures and documentation of proposed functions.
+  - [x] Study the signatures and documentation of proposed functions.
 
 
  ## Official Coding Period Phase 1 (May 14 to June 10, 2018)
@@ -102,14 +102,14 @@ Following tasks are planned to be done during 23rd April to 14th may.
     
 - [x] Unit test for QGIS environment
 - [x] _init_.py
-- [ ] pgRoutingLayer_utils.py
-- [ ] dbConnection.py
-- [ ] pgRoutingLayer.py    
+- [x] pgRoutingLayer_utils.py
+   
   
   ### Week 2 (May 21 to May 27, 2018)
   **Write unit test and test the following files:**
-- [ ] postgis.py
-- [ ] FunctionBase.py
+  **updated** **
+- ** Instead of writing tests prior to migration, decided to write it after migration. **
+- [ ] Change one file using python 2to3 as well as qgis2to3 and discuss the differences.
 - [ ] All function files
 
   
