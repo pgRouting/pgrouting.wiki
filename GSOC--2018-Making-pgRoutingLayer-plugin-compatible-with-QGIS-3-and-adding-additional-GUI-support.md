@@ -115,7 +115,7 @@ Following tasks are planned to be done during 23rd April to 14th may.
   
   ### Week 3 (May 28 to June 3, 2018)
  - [ ] Remove wildcard imports from every file to make it compatible with qgis2to3.
- - [ ] Use qgis2to3 and proposed method (mentioned in proposal) to port one file to python3.
+ - [ ] Use qgis2to3 and proposed method (mentioned in proposal) to port files to python3.
  - [ ] Remove translational errors.
 
   
@@ -127,30 +127,32 @@ Following tasks are planned to be done during 23rd April to 14th may.
  
  ## First evaluation period (June 11 to June 15, 2018)
    - [ ] Deliver a working code which is compatible in python 2.7 and 3.
-   - [ ] The unit tests developed in this phase will help in further porting.
    - [ ] Evaluation of first phase work.
    - [ ] Discussion of phase 2 strategy.
 
  
  ## Official Coding Period Phase 2 (June 11 to July 8, 2018)
   
-  ### Week 5 (June 11 to June 17, 2018)
+  ### Week 5 (June 11 to June 17, 2018) ** updated **
    - [ ] Make changes as suggested in feedback.
-   - [ ] Partial transition from Qt4 to Qt5 ( Remove Qt3 support) in code and tests.
-   - [ ] Test the code.
+   - [ ] PyQt5 changes.
+   - [ ] Use qgisAPIfinder to get API differences and analyse the results.
+   - [ ] Start API changes.
+
 
   
   ### Week 6 (18th June-24th June)
-   - [ ] Full transition from Qt4 to Qt5.
-   - [ ] Transition from PyQt4 to PyQt5
+** Decided to manually read the document and apply changes **
+   - [ ] API changes to pgRoutingLayer.py
+   - [ ] API changes to function files ( files that do not use dbConnection.py)
 
  ### Week 7 (25th June – 1st July)
-   - [ ] Change the code according to QGIS 3.0 API break.
-   - [ ] Test the code.
+   - [ ] API changes to rest of function files.
+   - [ ] Changes to dbConnection and PostGIs files.
 
 
  ### Week 8 (2nd July – 8th July)
-   - [ ] Test the code and resolve errors.
+   - [ ]  Resolve errors and any issues which may arise.
    - [ ] Prepare work for Phase 2 submission along with a brief Phase 2 report.
 
 
