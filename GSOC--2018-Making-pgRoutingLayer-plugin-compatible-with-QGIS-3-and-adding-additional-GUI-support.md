@@ -114,8 +114,8 @@ Following tasks are planned to be done during 23rd April to 14th may.
 
   
   ### Week 3 (May 28 to June 3, 2018)
+ - [ ] Remove wildcard imports from every file to make it compatible with qgis2to3.
  - [ ] Use qgis2to3 and proposed method (mentioned in proposal) to port one file to python3.
- - [ ] Compare the methods and choose best method to port all the files
  - [ ] Remove translational errors.
 
   
