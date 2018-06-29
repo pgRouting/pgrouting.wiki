@@ -23,9 +23,9 @@
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
    * [Week 8](#week-8)
-     * [Implementation pgr_directedChPP](#implementation-of-pgr_directedchpp)
+     * [Implementation of pgr_directedChPP](#implementation-of-pgr_directedchpp)
    * [Week 7](#week-7)
-     * [Implementation pgr_directedChPP_Cost](#implementation-of-pgr_directedchpp_cost)
+     * [Implementation of pgr_directedChPP_Cost](#implementation-of-pgr_directedchpp_cost)
    * [Week 6](#week-6)
      * [Get ready for full implementation of pgr_directedChPP](#get-ready-for-full-implementation-of-pgr_directedchpp)
    * [Week 5](#week-5)
@@ -129,12 +129,12 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
  ## Week 8
   Report Mail:  
   PR: 
-  ### Implementation pgr_directedChPP
+  ### Implementation of pgr_directedChPP
 
  ## Week 7
   Report Mail:  
   PR: [https://github.com/pgRouting/pgrouting/pull/1052](https://github.com/pgRouting/pgrouting/pull/1052)
-  ### Implementation pgr_directedChPP_Cost
+  ### Implementation of pgr_directedChPP_Cost
    - [x] Implement ```.hpp``` fiile.
    - [x] Fixed compiled errors.
    - [x] Fixed runtime errors.
