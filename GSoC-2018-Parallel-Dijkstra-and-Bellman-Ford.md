@@ -161,6 +161,30 @@ PR: https://github.com/pgRouting/pgrouting/pull/1049
 
 **Task 3: Testing code for boost's bellman-ford algorithm**
 
+### Week 7 (25 June - 1 July)
+PR: https://github.com/pgRouting/pgrouting/pull/1053
+
+**Task 1: Clean and Working pgr_bellmanFord for positive edges**<br>
+  Issue: https://github.com/codeSG/pgrouting/issues/6
+- [x] Clean code files ([bellman_ford.c](https://github.com/codeSG/pgrouting/blob/bf-negative/src/bellman_ford/bellman_ford.c) , [bellman_ford_driver.cpp](https://github.com/codeSG/pgrouting/blob/bf-negative/src/bellman_ford/bellman_ford_driver.cpp), [pgr_bellman_ford.hpp](https://github.com/codeSG/pgrouting/blob/bf-negative/include/bellman_ford/pgr_bellman_ford.hpp))
+- [x] Remove debug statements
+- [x] Remove unnecessary code 
+
+**Task 2: Create function's signature for allowing negative edge sql query** <br>
+  Issue: https://github.com/codeSG/pgrouting/issues/7
+- [x] Created [bellman_ford_neg.sql](https://github.com/codeSG/pgrouting/blob/bf-negative/sql/bellman_ford/bellman_ford_neg.sql)
+- [x] Created [_bellman_ford_neg.sql](https://github.com/codeSG/pgrouting/blob/bf-negative/sql/bellman_ford/_bellman_ford_neg.sql)
+
+**Task 3: Building graph and applying algorithm with negative edges**<br>
+  Issue: https://github.com/codeSG/pgrouting/issues/8
+1. Create src & include files for dealing negative edges with pgr_bellmanFord
+    - [x] Create src/[bellman_ford_neg.c](https://github.com/codeSG/pgrouting/blob/bf-negative/src/bellman_ford/bellman_ford_neg.c)
+    - [x] Create src/[bellman_ford_neg_driver.cpp](https://github.com/codeSG/pgrouting/blob/bf-negative/src/bellman_ford/bellman_ford_neg_driver.cpp)
+    - [x] Create include/drivers/[bellman_ford_neg_driver.h](https://github.com/codeSG/pgrouting/blob/bf-negative/include/drivers/bellman_ford/bellman_ford_neg_driver.h)
+
+2. Function to read negative_edge_sql
+      - [x] Function to add a negative cost edge : [graph_add_neg_edge()](https://github.com/codeSG/pgrouting/blob/bf-negative/include/cpp_common/pgr_base_graph.hpp#L918)
+      - [x] Function called by pgr_bellman_hpp [(Here)](https://github.com/codeSG/pgrouting/blob/bf-negative/src/bellman_ford/bellman_ford_neg_driver.cpp#L120) : [insert_negative_edges()](https://github.com/codeSG/pgrouting/blob/bf-negative/include/cpp_common/pgr_base_graph.hpp#L404)
 
 ***
 # **Timeline**
