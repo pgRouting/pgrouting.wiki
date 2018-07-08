@@ -186,6 +186,22 @@ PR: https://github.com/pgRouting/pgrouting/pull/1053
       - [x] Function to add a negative cost edge : [graph_add_neg_edge()](https://github.com/codeSG/pgrouting/blob/bf-negative/include/cpp_common/pgr_base_graph.hpp#L918)
       - [x] Function called by pgr_bellman_hpp [(Here)](https://github.com/codeSG/pgrouting/blob/bf-negative/src/bellman_ford/bellman_ford_neg_driver.cpp#L120) : [insert_negative_edges()](https://github.com/codeSG/pgrouting/blob/bf-negative/include/cpp_common/pgr_base_graph.hpp#L404)
 
+  
+### Week 8 (2 July - 8 July)
+
+
+**Task 1: Fix Compile and Documentation warnings in pgr_bellmanFord**<br>
+PR: https://github.com/pgRouting/pgrouting/pull/1060
+- [x] Updated Documentation<br>
+- [x] Fix warnings
+
+**Task 2: Experimentation of parallel boost graphs**<br>
+PR: https://github.com/pgRouting/pgrouting/pull/1061
+- [x] Set up the environment for working with MPI and Parallel boost.
+- [x] Testing on Parallel boost graph library.
+- [x] Added small graph examples for future testing.
+
+
 ***
 # **Timeline**
 ***
@@ -220,8 +236,8 @@ PR: https://github.com/pgRouting/pgrouting/pull/1053
    |  Time Period  |  Tasks   |  Status   |
    | :------------- |:--------|:----------|
    | _**Week 5**_ | → Work on the feedback as provided after the first evaluation. <br> → Complete implementation of Bellman-Ford function. <br> →  Design the detailed signature for parallel Dijkstra’s algorithm.          | Done   |
-   | _**Week 6-7**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  |     |
-   | _**Week 8**_ | → Create unit tests for pgr_parallelDijkstra. <br> → Prepare report for Phase 2 Submission. |    |
+   | _**Week 6-7**_ | → Setup classes and utility functions for communication among processors. <br> → Implement pgr_parallelDijkstra() in pgRouting.  | Done |
+   | _**Week 8**_ | → Create unit tests for pgr_parallelDijkstra. <br> → Prepare report for Phase 2 Submission. | Done |
      
    ### Second evaluation period ( July 9 to July 13, 2018 )
    * Deliver a working implementation of the Parallel Dijkstra’s algorithm. and its documentation, test, pgTap. 
