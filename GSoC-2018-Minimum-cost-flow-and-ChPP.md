@@ -22,6 +22,8 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 9](#week-9)
+     * [Fix bugs and improve code](#fix-bugs-and-improve-code)
    * [Week 8](#week-8)
      * [Implementation of pgr_directedChPP](#implementation-of-pgr_directedchpp)
    * [Week 7](#week-7)
@@ -103,7 +105,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] Prepare basic code and test framework for directed ChPP implementation.
   
   ### Week 6 to 8 (June 18 to July 8, 2018)
-   - [ ] Implement pgr_directedChPP.
+   - [x] Implement pgr_directedChPP.
  
  ## Second evaluation period (July 9 to July 13, 2018)
   - [ ] Mentors evaluate me and I evaluate mentors of officail coding period phase 2.
@@ -126,10 +128,18 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   - [ ] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
+ ## Week 9
+  Report Mail:    
+  PR:  
+  ### Fix bugs and improve code
+
  ## Week 8
   Report Mail:  
-  PR: 
+  PR: [https://github.com/pgRouting/pgrouting/pull/1059](https://github.com/pgRouting/pgrouting/pull/1059)  
   ### Implementation of pgr_directedChPP
+   - [x] Implement Fleury algorithm.
+   - [x] Fix bugs.
+   - [x] basic tests.
 
  ## Week 7
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001892.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-June/001892.html)
