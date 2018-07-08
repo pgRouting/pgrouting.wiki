@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+  [#1056](https://github.com/pgRouting/pgrouting/pull/1056) | pgTAP for pgr_kruskal and Implementation of pgr_stoerWagner | 8 July 2018 | Merged
   [#1054](https://github.com/pgRouting/pgrouting/pull/1054) | [WIP]Documentation of pgr_kruskal | 1 July 2018 | Merged
   [#1051](https://github.com/pgRouting/pgrouting/pull/1051) | C++ implementation of pgr_kruskal | 24 June 2018 | Merged
   [#1047](https://github.com/pgRouting/pgrouting/pull/1047) | [WIP] Basic code of pgr_kruskal | 17 June 2018 | Merged
@@ -52,6 +53,30 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Weekly Report**
 # **Second evaluation period**
 ## Week 8
+1. **What did you get done this week?** Create pgTAP for pgr_kruskal and prepare basic code and implement pgr_stoerWagner. Detailed can be found here [1].
+
+   * PgTap Directory of mst
+     - [x] Create `kruskal-innerQuery.sql`
+     - [x] Create `kruskal-types-check.sql`
+     - [x] Modified `compare.test.sql` 
+
+    Signature of stoerWagner algorithm:
+     ```
+     seq | edge | cost | tree_cost 
+     ```   
+2. **What am I going to achieve for next week?**
+    * Refine signature of pgr_stoerWagner and then implement test, pgTAP, documentation.
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1056  
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-8
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 7
 1. **What did you get done this week?** Refine signature and implemented test and documentation of pgr_kruskal and changed prim directory to mst directory. Detailed can be found here [1].
 
@@ -60,12 +85,12 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      seq | component | edge | cost | tree_cost 
      ```
    * Test Directory
-     - [x] Create 'doc-kruskal.result'
-     - [x] Create 'doc-kruskal.test.sql'
+     - [x] Create `doc-kruskal.result`
+     - [x] Create `doc-kruskal.test.sql`
    * Doc Directory
-     - [x] Modified 'CMakeLists.txt'
-     - [x] Create 'doc-pgr_kruskal.queries'
-     - [x] Create 'pgr_kruskal.rst'   
+     - [x] Modified `CMakeLists.txt`
+     - [x] Create `doc-pgr_kruskal.queries`
+     - [x] Create `pgr_kruskal.rst`   
 2. **What am I going to achieve for next week?**
     * Create pgTAP of pgr_kruskal function and then start with min-cut algorithm.
 3. **Is there any blocking issue?**  
