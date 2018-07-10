@@ -62,7 +62,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 
     Signature of stoerWagner algorithm:
      ```
-     seq | edge | cost | tree_cost 
+     seq | edge | cost | mincut 
      ```   
 2. **What am I going to achieve for next week?**
     * Refine signature of pgr_stoerWagner and then implement test, pgTAP, documentation.
