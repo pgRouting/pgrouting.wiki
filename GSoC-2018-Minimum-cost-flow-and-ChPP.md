@@ -22,6 +22,8 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 10](#week-10)
+     * [Tests for pgr_directedChPP](#tests-for-pgr_directedchpp)
    * [Week 9](#week-9)
      * [Fix bugs and improve code](#fix-bugs-and-improve-code)
    * [Week 8](#week-8)
@@ -108,8 +110,8 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] Implement pgr_directedChPP.
  
  ## Second evaluation period (July 9 to July 13, 2018)
-  - [ ] Mentors evaluate me and I evaluate mentors of officail coding period phase 2.
-  - [ ] Deliver the directed ChPP implementation.
+  - [x] Mentors evaluate me and I evaluate mentors of officail coding period phase 2.
+  - [x] Deliver the directed ChPP implementation.
  
  ## Official Coding Period Phase 3 (July 9 to August 5, 2018)
   
@@ -119,7 +121,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
   ### Week 11 (July 23 to July 29, 2018)
    - [ ] Fix bugs and documentation details.
-   - [ ] If time permits, implement pgr_directedChPP_Cost. 
+   - [x] If time permits, implement pgr_directedChPP_Cost. 
   
   ### Week 12 (July 30 to August 5, 2018)
    - [ ] Prepare for final delivery.
@@ -128,10 +130,20 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   - [ ] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
- ## Week 9
+ ## Week 10
   Report Mail:    
   PR:  
+  ### Tests for pgr_directedChPP
+   - [ ] Documentation tests.
+   - [ ] pgTAP tests.
+
+ ## Week 9
+  Report Mail:    
+  PR: [https://github.com/pgRouting/pgrouting/pull/1065](https://github.com/pgRouting/pgrouting/pull/1065)
   ### Fix bugs and improve code
+   - [x] Fixed compile errors.
+   - [x] Fixed ```edge_id``` issue.
+   - [x] Fixed issue when the graph is not connected.
 
  ## Week 8
   Report Mail:  
