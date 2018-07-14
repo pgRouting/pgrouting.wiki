@@ -138,7 +138,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [ ] pgTAP tests.
 
  ## Week 9
-  Report Mail:    
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001898.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001898.html)   
   PR: [https://github.com/pgRouting/pgrouting/pull/1065](https://github.com/pgRouting/pgrouting/pull/1065)
   ### Fix bugs and improve code
    - [x] Fixed compile errors.
