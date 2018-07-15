@@ -201,6 +201,17 @@ PR: https://github.com/pgRouting/pgrouting/pull/1061
 - [x] Testing on Parallel boost graph library.
 - [x] Added small graph examples for future testing.
 
+## Official Coding Period (Final Phase) 
+### Week 9 (9 July - 15 July)
+PR: https://github.com/pgRouting/pgrouting/pull/1064
+
+**Task 1: More Experimentation on parallel boost graphs**<br>
+- [x] Reading graph(.gr file) from boost metis file reader
+- [x] Applying dijkstra's shortest path algorithm. 
+
+**Task 2: Visualization of Distributed graph**<br>
+- [x] Read and tried various boost graph property_map.
+- [x] Added small graph test and corresponding output.
 
 ***
 # **Timeline**
