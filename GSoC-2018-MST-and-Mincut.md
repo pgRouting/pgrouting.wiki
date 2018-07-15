@@ -53,7 +53,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 
 # **Weekly Report**
 
-# **Second evaluation period**
+# **Final evaluation period**
 ## Week 10
 ## Week 9
 1. **What did you get done this week?** Use connenctedComponent function for pgr_stoerWagner query because it only works on connected graph and create documentation, tests, pgTAP for pgr_stoerWagner. Detailed can be found here [1].
