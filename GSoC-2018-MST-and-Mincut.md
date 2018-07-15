@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+[#1063](https://github.com/pgRouting/pgrouting/pull/1063) | Documentation, test, pgTAP for pgr_stoerWagner | 15 July 2018 | Merged
   [#1056](https://github.com/pgRouting/pgrouting/pull/1056) | pgTAP for pgr_kruskal and Implementation of pgr_stoerWagner | 8 July 2018 | Merged
   [#1054](https://github.com/pgRouting/pgrouting/pull/1054) | [WIP]Documentation of pgr_kruskal | 1 July 2018 | Merged
   [#1051](https://github.com/pgRouting/pgrouting/pull/1051) | C++ implementation of pgr_kruskal | 24 June 2018 | Merged
@@ -51,6 +52,36 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 * Email   : adityapratap.singh28@gmail.com 
 
 # **Weekly Report**
+
+# **Second evaluation period**
+## Week 10
+## Week 9
+1. **What did you get done this week?** Use connenctedComponent function for pgr_stoerWagner query because it only works on connected graph and create documentation, tests, pgTAP for pgr_stoerWagner. Detailed can be found here [1].
+   - [x]  Tests Dir
+        * `doc-stoerWagner.result`
+        * `doc-stoerWagner.test.sql`
+        * `test.conf`
+   - [x]   Documentation
+        * `doc-pgr_stoerWagner.queries`
+        * `pgr_stoerWagner.rst`
+   - [x]   pgTAP
+        * `compare.test.sql`
+        * `stoerWagner-innerQuery.sql`
+        * `stoerWagner-types-check.sql`
+ 
+2. **What am I going to achieve for next week?**
+    * I'll study about random_spanning_tree( ) and implement basic code.
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1063  
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-9
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 # **Second evaluation period**
 ## Week 8
 1. **What did you get done this week?** Create pgTAP for pgr_kruskal and prepare basic code and implement pgr_stoerWagner. Detailed can be found here [1].
