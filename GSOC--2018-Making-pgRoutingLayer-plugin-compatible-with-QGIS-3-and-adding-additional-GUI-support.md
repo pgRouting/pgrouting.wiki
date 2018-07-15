@@ -147,25 +147,25 @@ Following tasks are planned to be done during 23rd April to 14th may.
    - [x] API changes to function files ( files that do not use dbConnection.py)
 
  ### Week 7 (25th June – 1st July)
-   - [ ] API changes to rest of function files.
-   - [ ] Changes to dbConnection and PostGIs files.
+   - [x] API changes to rest of function files.
+   - [x] Changes to dbConnection and PostGIs files.
 
 
  ### Week 8 (2nd July – 8th July)
-   - [ ]  Resolve errors and any issues which may arise.
-   - [ ] Prepare work for Phase 2 submission along with a brief Phase 2 report.
+   - [x]  Resolve errors and any issues which may arise.
+   - [x] Prepare work for Phase 2 submission along with a brief Phase 2 report.
 
 
  ## Second evaluation period (July 9 to July 13, 2018)
-  - [ ] Deliver a working code compatible with Qgis 3.0.
-  - [ ] Mentors evaluate me and I evaluate the mentors .
-  - [ ] Discuss with mentors further refactoring and additional features to be added.
+  - [x] Deliver a working code compatible with Qgis 3.0.
+  - [x] Mentors evaluate me and I evaluate the mentors .
+  - [x] Discuss with mentors further refactoring and additional features to be added.
 
  
  ## Official Coding Period Phase 3 (July 9 to August 5, 2018)
   
   ### Week 9  (July 9 to July 15, 2018)
-   - [ ] Work on the feedback provided after the second evaluation
+   - [x] Work on the feedback provided after the second evaluation
    - [ ] Finalize the transition.(if remaining) .
 
   ### Week 10 and 11 (16th July –29th July)
