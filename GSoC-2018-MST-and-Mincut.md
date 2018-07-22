@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+[#1069](https://github.com/pgRouting/pgrouting/pull/1069) | [WIP] Basic code for pgr_randomSpanningTree | 22 July 2018 | Merged
 [#1063](https://github.com/pgRouting/pgrouting/pull/1063) | Documentation, test, pgTAP for pgr_stoerWagner | 15 July 2018 | Merged
   [#1056](https://github.com/pgRouting/pgrouting/pull/1056) | pgTAP for pgr_kruskal and Implementation of pgr_stoerWagner | 8 July 2018 | Merged
   [#1054](https://github.com/pgRouting/pgrouting/pull/1054) | [WIP]Documentation of pgr_kruskal | 1 July 2018 | Merged
@@ -55,6 +56,35 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 
 # **Final evaluation period**
 ## Week 10
+1. **What did you get done this week?** Read about RandomSpanningTree 
+   ### RandomSpanningTree
+   The random_spanning_tree() function generates a random spanning tree on a directed or undirected graph. The 
+   algorithm used is Wilson's algorithm. There must be a path from every non-root vertex of the graph to the 
+   root; the algorithm typically enters an infinite loop when given a graph that does not satisfy this property, 
+   but may also throw the exception loop_erased_random_walk_stuck if the search reaches a vertex with no 
+   outgoing edges. Both weighted and unweighted versions of random_spanning_tree() are implemented. In the 
+   unweighted version, all spanning trees are equally likely. In the weighted version, the probability of a 
+   particular spanning tree being selected is the product of its edge weights.
+
+   References:
+   * https://en.wikipedia.org/wiki/Loop-erased_random_walk
+   * http://staff.utia.cas.cz/swart/present/UST.pdf
+
+   Prepare Basic code of randomSpanningTree(). Detailed can be found here [1].
+ 
+2. **What am I going to achieve for next week?**
+    * I'll implement random_spanning_tree() and write documentation.
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [2]
+* The repository can be found in [3]
+
+[1] https://github.com/pgRouting/pgrouting/pull/1069 
+
+[2] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-10
+
+[3] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 9
 1. **What did you get done this week?** Use connenctedComponent function for pgr_stoerWagner query because it only works on connected graph and create documentation, tests, pgTAP for pgr_stoerWagner. Detailed can be found here [1].
    - [x]  Tests Dir
