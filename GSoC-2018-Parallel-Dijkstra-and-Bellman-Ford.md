@@ -10,6 +10,7 @@
     * [Community Bonding Period](#community-bonding-period)
     * [Official Coding Period :Phase 1](#official-coding-period-phase-1)
     * [Official Coding Period :Phase 2](#official-coding-period-phase-2)
+    * [Official Coding Period :Final Phase](#official-coding-period-final-phase)
 * [Timeline](#timeline)
 * [References](#references)
 
@@ -211,7 +212,29 @@ PR: https://github.com/pgRouting/pgrouting/pull/1064
 
 **Task 2: Visualization of Distributed graph**<br>
 - [x] Read and tried various boost graph property_map.
-- [x] Added small graph test and corresponding output.
+- [x] Added small graph test and the corresponding output.
+
+### Week 10 (16 July - 22 July)
+PR: https://github.com/pgRouting/pgrouting/pull/1068
+
+**Task 1: Implement Basic Code Structure of the dag shortest_path algorithm**<br>
+   * Src Directory
+     - [x] Create `CMakeLists.txt` & `dagShortestPath.c` & `dagShortestPath_driver.cpp`
+   * Include/drivers Directory
+     - [x] Create `dagShortestPath_driver.h`
+   * Include Directory
+     - [x] Create `pgr_dagShortestPath.hpp`
+   * Sql Directory
+     - [x] Create `CMakeLists.txt`, `dagShortestPath.sql` 
+   * Modified configurations.conf File
+
+**Task 2: Changed function's Signature to consider only directed graph**<br>
+   ```
+    pgr_dagShortestPath (edge_sql, start_vid, end_vid)
+     RETURNS SET OF (seq, path_seq, node, edge, cost, agg_cost) OR EMPTY SET
+   ```
+
+**Task 3: Working Implementation for dag_shortest_path for One-to-One source-target pair.**<br>
 
 ***
 # **Timeline**
