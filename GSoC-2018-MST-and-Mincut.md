@@ -61,8 +61,8 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
  
 2. **What am I going to achieve for next week?**
     * I'll clean unused code.
-    * Is to make the code compatible with some changes in develop
-    * Do small presentation 
+    * Is to make the code compatible with some changes in develop branch.
+    * Do small presentation of implemented function.
 3. **Is there any blocking issue?**  
    No, at the moment I’m not blocked.
 * The wiki page can be found in [3].
