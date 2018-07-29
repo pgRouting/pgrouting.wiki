@@ -31,6 +31,7 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
+[#1071](https://github.com/pgRouting/pgrouting/pull/1069) | [WIP] Implementation of random spanning tree | 29 July 2018 | Merged
 [#1069](https://github.com/pgRouting/pgrouting/pull/1069) | [WIP] Basic code for pgr_randomSpanningTree | 22 July 2018 | Merged
 [#1063](https://github.com/pgRouting/pgrouting/pull/1063) | Documentation, test, pgTAP for pgr_stoerWagner | 15 July 2018 | Merged
   [#1056](https://github.com/pgRouting/pgrouting/pull/1056) | pgTAP for pgr_kruskal and Implementation of pgr_stoerWagner | 8 July 2018 | Merged
@@ -55,6 +56,26 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Weekly Report**
 
 # **Final evaluation period**
+## Week 11
+1. **What did you get done this week?** I implemented c++ code of random_Span_Tree [1] and implemented in pgRouting for undirectred graph only. To run this function graph must be connected so I used connectedComponent  function in sql code. Detailed can be found here [2].
+ 
+2. **What am I going to achieve for next week?**
+    * I'll clean unused code.
+    * Is to make the code compatible with some changes in develop
+    * Do small presentation 
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [3].
+* The repository can be found in [4].
+
+[1] https://github.com/apslight/Sample-Code/blob/master/randomSpanningTree/randomSpanTree.cpp
+
+[2] https://github.com/pgRouting/pgrouting/pull/1071 
+
+[3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-11
+
+[4] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 10
 1. **What did you get done this week?** Read about RandomSpanningTree 
    ### RandomSpanningTree
