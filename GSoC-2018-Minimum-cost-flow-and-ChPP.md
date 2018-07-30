@@ -22,7 +22,7 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
-   * [Week 12)(#week-12)
+   * [Week 12](#week-12)
      * [Prepare for final delivery](#prepare-for-final-delivery)
    * [Week 11](#week-11)
      * [Documentation for directedChPP](#documentation-for-directedchpp)
