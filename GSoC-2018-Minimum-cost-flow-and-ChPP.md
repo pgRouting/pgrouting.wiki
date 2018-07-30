@@ -22,6 +22,8 @@
      * [Week 12 (July 30 to August 5, 2018)](#week-12-july-30-to-august-5-2018)
    * [Final evaluation period (August 6 to August 14, 2018)](#final-evaluation-period-august-6-to-august-14-2018)
  * [Reports](#reports)
+   * [Week 12)(#week-12)
+     * [Prepare for final delivery](#prepare-for-final-delivery)
    * [Week 11](#week-11)
      * [Documentation for directedChPP](#documentation-for-directedchpp)
    * [Week 10](#week-10)
@@ -119,10 +121,10 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   
   ### Week 9 to 10 (July 9 to July 22, 2018)
    - [x] Create documentation for the directed ChPP implementation.
-   - [ ] Create unit tests and documentation tests for the directed ChPP implementation.
+   - [x] Create unit tests and documentation tests for the directed ChPP implementation.
 
   ### Week 11 (July 23 to July 29, 2018)
-   - [ ] Fix bugs and documentation details.
+   - [x] Fix bugs and documentation details.
    - [x] If time permits, implement pgr_directedChPP_Cost. 
   
   ### Week 12 (July 30 to August 5, 2018)
@@ -132,13 +134,22 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   - [ ] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
- ## Week 11
+ ## Week 12
   Report Mail:  
   PR:  
+  ### Prepare for final delivery
+   - [ ] Double confirm that everything are goes well.
+   - [ ] Fix documentation.
+   - [ ] Write a google presentation about this project.
+   - [ ] Merge my branch to develop.
+
+ ## Week 11
+  Report Mail:  
+  PR: [https://github.com/pgRouting/pgrouting/pull/1072](https://github.com/pgRouting/pgrouting/pull/1072)
   ### Documentation for directedChPP
-   - [ ] Family page.
-   - [ ] pgr_directedChPP page.
-   - [ ] pgr_directedChPP_Cost page.
+   - [x] Family page.
+   - [x] pgr_directedChPP page.
+   - [x] pgr_directedChPP_Cost page.
 
  ## Week 10
   Report Mail:    
