@@ -166,15 +166,16 @@ Following tasks are planned to be done during 23rd April to 14th may.
   
   ### Week 9  (July 9 to July 15, 2018)
    - [x] Work on the feedback provided after the second evaluation
-   - [ ] Finalize the transition.(if remaining) .
+   - [x] Finalize the transition.(if remaining) .
 
   ### Week 10 and 11 (16th July –29th July)
-   - [ ] Code functionality for proposed functions.
-   - [ ] Write test and test the code. 
+   - [x] Documentation
+   - [x] Write test and test the code. 
   
   ### Week 12 (July 30 to August 5, 2018)
+   - [ ] Code functionality for proposed functions.
    - [ ] Prepare for final delivery.
-   - [ ] Documentation
+   
  
  ## Final evaluation period (August 6 to August 14, 2018)
   - [ ] Wrap up my projects and submit final evaluation of my mentors.
