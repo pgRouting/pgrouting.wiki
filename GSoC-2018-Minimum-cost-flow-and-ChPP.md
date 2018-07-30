@@ -142,6 +142,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [ ] Fix documentation.
    - [ ] Write a google presentation about this project.
    - [ ] Merge my branch to develop.
+   - [ ] Make this project compiled with C++7.
 
  ## Week 11
   Report Mail:  
