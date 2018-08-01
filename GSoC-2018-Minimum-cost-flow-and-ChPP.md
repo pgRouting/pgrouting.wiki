@@ -145,7 +145,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [ ] Make this project compiled with C++7.
 
  ## Week 11
-  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html)
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html)  
   PR: [https://github.com/pgRouting/pgrouting/pull/1072](https://github.com/pgRouting/pgrouting/pull/1072)
   ### Documentation for directedChPP
    - [x] Family page.
@@ -153,7 +153,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] pgr_directedChPP_Cost page.
 
  ## Week 10
-  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001901.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001901.html)
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001901.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001901.html)  
   PR: [https://github.com/pgRouting/pgrouting/pull/1067](https://github.com/pgRouting/pgrouting/pull/1067)  
   ### Tests for pgr_directedChPP
    - [x] Documentation tests.
