@@ -4,6 +4,7 @@
      * [State of the project before GSoC](#state-of-the-project-before-gsoc)
      * [Proposal pdf](#proposal-pdf)
  * [Tag](#tag)
+ * [Slide](#slide)
  * [Timeline](#timeline)
    * [Community Bonding Period (April 23 to May 13, 2018)](#community-bonding-period-april-23-to-may-13-2018)
    * [Official Coding Period Phase 1 (May 14 to June 10, 2018)](#official-coding-period-phase-1-may-14-to-june-10-2018)
@@ -71,6 +72,10 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 # Tag
 
 [https://github.com/pgRouting/pgrouting/tree/gsoc2018-XJTUmg-lw](https://github.com/pgRouting/pgrouting/tree/gsoc2018-XJTUmg-lw)
+
+# Slide
+
+[https://docs.google.com/presentation/d/1WsnhuOhcsl_SADo3AO8VFO3hIAXuLxIHhrGsAMDfOKY/edit?usp=sharing](https://docs.google.com/presentation/d/1WsnhuOhcsl_SADo3AO8VFO3hIAXuLxIHhrGsAMDfOKY/edit?usp=sharing)
 
 # Timeline
 
