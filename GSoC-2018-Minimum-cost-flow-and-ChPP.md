@@ -3,7 +3,7 @@
      * [Brief Description](#brief-description)
      * [State of the project before GSoC](#state-of-the-project-before-gsoc)
      * [Proposal pdf](#proposal-pdf)
- * [Branch](#branch)
+ * [Tag](#tag)
  * [Timeline](#timeline)
    * [Community Bonding Period (April 23 to May 13, 2018)](#community-bonding-period-april-23-to-may-13-2018)
    * [Official Coding Period Phase 1 (May 14 to June 10, 2018)](#official-coding-period-phase-1-may-14-to-june-10-2018)
@@ -68,9 +68,9 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
 
 [Project proposal](https://drive.google.com/open?id=1jShd4t3bqUfQhgWIbv8HLm9xYewZt4gRA_Ox47H1GuQ)
 
-# Branch
+# Tag
 
-[https://github.com/pgRouting/pgrouting/tree/gsoc/ch_postman](https://github.com/pgRouting/pgrouting/tree/gsoc/ch_postman)
+[https://github.com/pgRouting/pgrouting/tree/gsoc2018-XJTUmg-lw](https://github.com/pgRouting/pgrouting/tree/gsoc2018-XJTUmg-lw)
 
 # Timeline
 
@@ -145,7 +145,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [ ] Make this project compiled with C++7.
 
  ## Week 11
-  Report Mail:  
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html)
   PR: [https://github.com/pgRouting/pgrouting/pull/1072](https://github.com/pgRouting/pgrouting/pull/1072)
   ### Documentation for directedChPP
    - [x] Family page.
@@ -153,7 +153,7 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] pgr_directedChPP_Cost page.
 
  ## Week 10
-  Report Mail:    
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001901.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001901.html)
   PR: [https://github.com/pgRouting/pgrouting/pull/1067](https://github.com/pgRouting/pgrouting/pull/1067)  
   ### Tests for pgr_directedChPP
    - [x] Documentation tests.
