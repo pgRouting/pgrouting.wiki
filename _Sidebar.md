@@ -4,6 +4,7 @@
 
 * [Website](https://pgrouting.org)
 * [Workshop](https://workshop.pgrouting.org)
+* [[Sponsors]]
 
 ### Quick Links
 
