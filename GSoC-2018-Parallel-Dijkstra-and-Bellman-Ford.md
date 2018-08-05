@@ -258,6 +258,20 @@ PR: https://github.com/pgRouting/pgrouting/pull/1073
 
 **Task 3: Added function's test files**<br>
 
+### Week 12 (30 July - 06 August)
+Tag: https://github.com/pgRouting/pgrouting/releases/tag/gsoc2018-codeSG-lw<br>
+PR: https://github.com/pgRouting/pgrouting/pull/1078<br>
+PR: https://github.com/pgRouting/pgrouting/pull/1082
+
+**Task 1: Check and Fix issues related to new functionalities**<br> 
+   - [x] Fix pgr_dagShortestPath test files.
+
+**Task 2: Make the code compatible with some changes in develop branch**<br>
+   - [x] Make this project compiled with C++7.
+
+**Task 3: Merged work from all project branches to the develop branch**<br>
+
+ 
 ***
 # **Timeline**
 ***
