@@ -271,7 +271,7 @@ PR: https://github.com/pgRouting/pgrouting/pull/1082
 
 **Task 3: Merged work from all project branches to the develop branch**<br>
 
-**Task 4: Write a Google presentation about this project.
+**Task 4: Write a Google presentation about this project**<br>
  
 ***
 # **Timeline**
