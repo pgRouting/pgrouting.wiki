@@ -143,11 +143,11 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
   Report Mail:  
   PR:  
   ### Prepare for final delivery
-   - [ ] Double confirm that everything are goes well.
-   - [ ] Fix documentation.
-   - [ ] Write a google presentation about this project.
-   - [ ] Merge my branch to develop.
-   - [ ] Make this project compiled with C++7.
+   - [x] Double confirm that everything are goes well.
+   - [x] Fix documentation.
+   - [x] Write a google presentation about this project.
+   - [x] Merge my branch to develop.
+   - [x] Make this project compiled with C++7.
 
  ## Week 11
   Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-July/001907.html)  
