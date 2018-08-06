@@ -7,6 +7,9 @@ PgRouting wiki page for MST and Mincut
 * [Log of Pull Requests](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#log-of-pull-requests)
 * [Biography](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#biography)
 * [Weekly Report](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#weekly-report)
+  * [Final Evaluation Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#final-evaluation-period)
+  * [Second Evaluation Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#second-evaluation-period)
+  * [First Evaluation Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#first-evaluation-period)
 * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#community-bonding-period)
   * [Pre-Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#pre-bonding-period)
   * [Timeline](https://github.com/pgRouting/pgrouting/wiki/GSOC-2018-MST-AND-MINCUT#timeline)
@@ -27,11 +30,15 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
      * [Prim's MST](https://docs.google.com/presentation/d/1N62Il1MMHPkYjkxsV8pFGHblHNCvHOobIljEWIektFk/edit#slide=id.g314108e333_0_55)
      * [Mincut](https://docs.google.com/presentation/d/1N3ItzKnjSG0RVbgaBLUBMgwIOSzsYCRPdFHX02cg9lo/edit#slide=id.g3141adc0ff_0_444)
   * [Github Branch](https://github.com/pgRouting/pgrouting/tree/gsoc/mincut)
+  * [Tag](https://github.com/pgRouting/pgrouting/releases/tag/gsoc2018-apslight-lw)
+  * [Final presentation](https://docs.google.com/presentation/d/1g46CsdTEdZLpsAKNOWfI7R6A2QX6_3ycjFf1fUzMri0/edit?usp=sharing)
 
 # **Log of Pull Requests**
   | Pull Request | Description | Date | Status |
   --- | --- | --- | ---
-[#1071](https://github.com/pgRouting/pgrouting/pull/1069) | [WIP] Implementation of random spanning tree | 29 July 2018 | Merged
+[#1079](https://github.com/pgRouting/pgrouting/pull/1079) | GSoC'18 MST and Mincut | 01 August 2018 | Merged
+[#1075](https://github.com/pgRouting/pgrouting/pull/1075) | Compile my work with gcc7 | 31 July 2018 | Merged
+[#1071](https://github.com/pgRouting/pgrouting/pull/1071) | [WIP] Implementation of random spanning tree | 29 July 2018 | Merged
 [#1069](https://github.com/pgRouting/pgrouting/pull/1069) | [WIP] Basic code for pgr_randomSpanningTree | 22 July 2018 | Merged
 [#1063](https://github.com/pgRouting/pgrouting/pull/1063) | Documentation, test, pgTAP for pgr_stoerWagner | 15 July 2018 | Merged
   [#1056](https://github.com/pgRouting/pgrouting/pull/1056) | pgTAP for pgr_kruskal and Implementation of pgr_stoerWagner | 8 July 2018 | Merged
@@ -56,6 +63,32 @@ Current state of PgRouting do not support Minimum Spanning Tree And MinCut. My p
 # **Weekly Report**
 
 # **Final evaluation period**
+## Week 12
+
+Tag: https://github.com/pgRouting/pgrouting/releases/tag/gsoc2018-apslight-lw  
+Goole presentation : https://docs.google.com/presentation/d/1g46CsdTEdZLpsAKNOWfI7R6A2QX6_3ycjFf1fUzMri0/edit?usp=sharing
+
+1. **What did you get done this week?** 
+      * Compile my project code with gcc7 
+      * Make a google presentation of my project.    
+    Detailed can be found here [1][2].
+ 
+2. **What am I going to achieve for next week?**  
+     Make final report and complete the final evaluation.
+
+3. **Is there any blocking issue?**  
+   No, at the moment I’m not blocked.
+* The wiki page can be found in [3].
+* The repository can be found in [4].
+
+[1] https://github.com/pgRouting/pgrouting/pull/1075
+
+[2] https://github.com/pgRouting/pgrouting/pull/1079
+
+[3] https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut#week-12
+
+[4] https://github.com/pgRouting/pgrouting/tree/gsoc/mincut  
+
 ## Week 11
 1. **What did you get done this week?** I implemented c++ code of random_Span_Tree [1] and implemented in pgRouting for undirectred graph only. To run this function graph must be connected so I used connectedComponent  function in sql code. Detailed can be found here [2].
  
