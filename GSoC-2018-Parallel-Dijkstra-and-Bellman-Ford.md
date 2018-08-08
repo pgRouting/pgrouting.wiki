@@ -5,7 +5,9 @@
     * [State of the project before GSoC](#state-of-the-project-before-gsoc)
     * [Deliverables](#deliverables)
     * [Proposal Pdf](#proposal-pdf)
-* [Branch](#branch)
+* [Tag](#tag)
+* [Presentation](#presentation)
+* [Log of Pull requests](#log-of-pull-requests)
 * [Reports](#reports)
     * [Community Bonding Period](#community-bonding-period)
     * [Official Coding Period :Phase 1](#official-coding-period-phase-1)
@@ -36,8 +38,30 @@ separate branch for parallel algorithms in pgRouting.
 
 [Project Proposal](https://drive.google.com/file/d/1OH9SfubKVAzaNVG2z98VdsvBh34osMMk/view?usp=sharing)
 
-# Branch
-https://github.com/pgRouting/pgrouting/tree/gsoc/bellford-pdijkstra
+# Tag
+https://github.com/pgRouting/pgrouting/releases/tag/gsoc2018-codeSG-lw
+
+# Presentation
+https://docs.google.com/presentation/d/1ESngDemJKLmvWCO6uisd1bmhXGYdjc5ERa-ZEWdqOx0/edit#slide=id.g35f391192_00
+
+# **Log of Pull Requests**
+  | Pull Request | Description | Date | Status |
+  --- | --- | --- | ---
+[#1082](https://github.com/pgRouting/pgrouting/pull/1082) | GSoC'18 Implemented functions(merged to develop) | 02 August 2018 | Merged
+[#1081](https://github.com/pgRouting/pgrouting/pull/1081) | Fix issues with new functionalities | 01 August 2018 | Merged
+[#1078](https://github.com/pgRouting/pgrouting/pull/1078) | Compile my project work with gcc7 | 31 July 2018 | Merged
+[#1073](https://github.com/pgRouting/pgrouting/pull/1073) | [WIP] Implemention of pgr_dagShortestPath | 27 July 2018 | Merged
+[#1068](https://github.com/pgRouting/pgrouting/pull/1068) | [WIP] DAG Shortest Path Algorithm | 20 July 2018 | Merged
+  [#1064](https://github.com/pgRouting/pgrouting/pull/1064) | Implement Parallel dijkstra on distributed graph | 12 July 2018 | Merged
+  [#1061](https://github.com/pgRouting/pgrouting/pull/1061) | Experimentation of parallel boost graph | 8 July 2018 | Merged
+  [#1060](https://github.com/pgRouting/pgrouting/pull/1060) | Fix Compile and Documentation Warnings | 4 July 2018 | Merged
+  [#1053](https://github.com/pgRouting/pgrouting/pull/1053) | [WIP] Implementation of pgr_bellmanFord (Reading negative weightd edges) | 29 June 2018 | Merged
+  [#1049](https://github.com/pgRouting/pgrouting/pull/1049) | [WIP] Implementation of pgrBellmanFord(changed function's name) | 18 June 2018 | Merged
+  [#1043](https://github.com/pgRouting/pgrouting/pull/1043) | [WIP] Full Implementation of pgr_bellman_ford with Documentation | 12 June 2018 | Merged
+  [#1042](https://github.com/pgRouting/pgrouting/pull/1042) | [WIP]Implementation of pgr_bellman_ford (Many-to-many function) | 7 June 2018 | Merged
+  [#1039](https://github.com/pgRouting/pgrouting/pull/1039) | [WIP] Implementation of pgr_bellman_ford (One-to-one function) | 30 May 2018 | Merged
+  [#1033](https://github.com/pgRouting/pgrouting/pull/1033) | [WIP]Implementation of Bellman-Ford (Initial code structure) | 24 May 2018 | Merged 
+
 
 # Reports
 
