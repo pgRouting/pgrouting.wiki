@@ -133,14 +133,14 @@ Previously there is no functionality which calculates Minimum-cost flow or ChPP 
    - [x] If time permits, implement pgr_directedChPP_Cost. 
   
   ### Week 12 (July 30 to August 5, 2018)
-   - [ ] Prepare for final delivery.
+   - [x] Prepare for final delivery.
  
  ## Final evaluation period (August 6 to August 14, 2018)
-  - [ ] Wrap up my projects and submit final evaluation of my mentors.
+  - [x] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
  ## Week 12
-  Report Mail:  
+  Report Mail: [https://lists.osgeo.org/pipermail/pgrouting-dev/2018-August/001912.html](https://lists.osgeo.org/pipermail/pgrouting-dev/2018-August/001912.html)  
   PR: [https://github.com/pgRouting/pgrouting/pull/1077](https://github.com/pgRouting/pgrouting/pull/1077)
   ### Prepare for final delivery
    - [x] Double confirm that everything are goes well.
