@@ -173,12 +173,12 @@ Following tasks are planned to be done during 23rd April to 14th may.
    - [x] Write test and test the code. 
   
   ### Week 12 (July 30 to August 5, 2018)
-   - [ ] Code functionality for proposed functions.
-   - [ ] Prepare for final delivery.
+   - [x] Code functionality for proposed functions.
+   - [x] Prepare for final delivery.
    
  
  ## Final evaluation period (August 6 to August 14, 2018)
-  - [ ] Wrap up my projects and submit final evaluation of my mentors.
+  - [x] Wrap up my projects and submit final evaluation of my mentors.
 
 # Reports
 
