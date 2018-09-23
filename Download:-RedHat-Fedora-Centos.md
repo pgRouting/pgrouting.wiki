@@ -1,4 +1,4 @@
-## This wiki page is no longer mantained, please go to for latest information about the installation:https://github.com/pgRouting/pgrouting/wiki/Notes-on-Download,-Installation-and-building-pgRouting
+## This wiki page is no longer mantained, please go to for latest information about the installation: https://github.com/pgRouting/pgrouting/wiki/Notes-on-Download,-Installation-and-building-pgRouting
 
 # Fedora
 
