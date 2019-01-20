@@ -80,49 +80,73 @@ If you're interested, you you should introduce yourself and your project idea on
 ## pgRouting application requirements
 
 
-### Have experience with GitHub & Git
+### Have experience with GitHub & Git & and building the project
+* Fork the GSoC-pgRouting repository
+* Clone the GSoC-pgRouting repository
+* In your clone, add as upstream the GSoC-pgRouting repository
 
-* Fork the repository
-* Clone the repository
+### Create Task Issues on your fork
 
-
-### Create Issue on the fork:
-
-Title of Issue: Get familiar with C++
+#### issue: Build locally pgRouting
 
 Content of Issue:
 ```
-  - [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
-  - [ ] https://www.youtube.com/watch?v=u5senBJUkPc
-  - [ ] https://www.youtube.com/watch?v=YnWhqhNdYyk
-  - [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
-  - [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
-  - [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
-    - [ ] Make Report
+- [ ] Install requirements
+- [ ] build locally pgRouting v2.6
+- [ ] build locally pgRouting v3.0-dev
+```
+
+#### issue:  Get familiar with C++
+For pgRouting or osm2pgRouting ideas
+
+Content of Issue:
+```
+- [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
+  - [ ] Make Report as comment on this issue
+- [ ] https://www.youtube.com/watch?v=u5senBJUkPc
+  - [ ] Make Report as comment on this issue
+- [ ] https://www.youtube.com/watch?v=YnWhqhNdYyk
+  - [ ] Make Report as comment on this issue
+- [ ] https://www.youtube.com/watch?v=1OEu9C51K2A
+  - [ ] Make Report as comment on this issue
+- [ ] https://www.youtube.com/watch?v=xnqTKD8uD64
+  - [ ] Make Report as comment on this issue
+- [ ] https://www.youtube.com/watch?v=86xWVb4XIyE
+  - [ ] Make Report as comment on this issue
 ```
 View the videos and make a report of each one
+
+#### issue:  Get familiar with pgRoutingLayer
+For pgRoutingLayer ideas
+
+* Fork the GSoC-pgRoutingLayer repository
+* Clone the GSoC-pgRoutingLayer repository
+* in the clone, add as upstream GSoC-pgRoutingLayer
+* Create the issue in your fork
+Content of Issue:
+```
+- [ ] Install requirements
+- [ ] build locally pgRoutingLayer
+```
+
+#### issue:  Get familiar with python 3
+For pgRoutingLayer ideas
+Content of Issue: TBD
+
+View the videos and make a report of each one
+
 
 ### Create Issue on the fork:
 
 Title of Issue: Get familiar with pgRouting on Github
 ```
   - [ ] Start on develop branch
-  - [ ] Choose a Good first issue of pgRouting
-  - [ ] Propose the solution for the issue
+  - [ ] Make up an issue (on GSoC-project)
+  - [ ] Propose the solution for the issue you made up
   - [ ] Submit a pull request to develop.
 ```
 
 Note: The pull request might not be accepted, it is just for testing your skills using github and on reading/modifying/understanding the C++ code
-
-### Create Issue on the Fork
-
-
-
-
-Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2018). The [GSoC 2018](http://wiki.osgeo.org/wiki/OpenRouter_2018_SOC_Ideas) Ideas page is outdated but still available.
-
-
-
 
 # Details of Ideas
 * [Details of idea 1](#details-of-idea-1)
