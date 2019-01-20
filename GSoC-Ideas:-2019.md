@@ -30,7 +30,7 @@ Table of Contents
    * [Details of idea 13](#details-of-idea-13)
    * [Details of idea 14](#details-of-idea-14)
 
-## Introduction
+# Introduction
 
 So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your chances of being selected? We recommend reading
 
@@ -49,7 +49,8 @@ pgRouting's projects related language code:
 * pgRouting (C++)
 * pgroutingLayers for Qgis (python 3)
 
-To give you an idea about possible pgRouting GSoC **topics**:
+# Summary of Ideas
+To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 
 | # | Title | Description | Test |
 |---|-----|-----|----|
