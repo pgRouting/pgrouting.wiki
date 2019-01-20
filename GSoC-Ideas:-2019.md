@@ -57,15 +57,15 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |1|Add fucntionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
 |2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
 |3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
-|5|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-5)|[test](#pgrouting-application-requirements)|
-|6|VRP with Multiple Trips|[Design & implement](#-details-of-idea-6)|[test](#pgrouting-application-requirements)|
-|7|VRP Truck & Trailer routing problem|[Design & implement](#-details-of-idea-7)|[test](#pgrouting-application-requirements)|
-|8|VRP Capacitated location routing problem|[Design & implement](#details-of-idea-8)|[test](#pgrouting-application-requirements)|
-|9|VRP Support for multiple capacities|[Design & implement](#details-of-idea-10)|[test](#pgrouting-application-requirements)|
-|10|VRP Museum visitor routing problem|[Design & implement](#details-of-idea-11)|[test](#pgrouting-application-requirements)|
-|11|GRAPH  Contraction|[Design & implement](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
-|13|GRAPH Asymmetric TSP|[Design & implement](#details-of-idea-14)|[test](#pgrouting-application-requirements)|
-|14|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-15)|[test](#pgrouting-application-requirements)|
+|4|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-5)|[test](#pgrouting-application-requirements)|
+|5|VRP with Multiple Trips|[Design & implement](#-details-of-idea-6)|[test](#pgrouting-application-requirements)|
+|6|VRP Truck & Trailer routing problem|[Design & implement](#-details-of-idea-7)|[test](#pgrouting-application-requirements)|
+|7|VRP Capacitated location routing problem|[Design & implement](#details-of-idea-8)|[test](#pgrouting-application-requirements)|
+|8|VRP Support for multiple capacities|[Design & implement](#details-of-idea-10)|[test](#pgrouting-application-requirements)|
+|9|VRP Museum visitor routing problem|[Design & implement](#details-of-idea-11)|[test](#pgrouting-application-requirements)|
+|10|GRAPH  Contraction|[Design & implement](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
+|11|GRAPH Asymmetric TSP|[Design & implement](#details-of-idea-14)|[test](#pgrouting-application-requirements)|
+|12|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-15)|[test](#pgrouting-application-requirements)|
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -170,29 +170,33 @@ Testing is to be done by exporting to OSM format, and using the osm2pgrouting to
 
 The minimal requirement is to export ways & nodes that belong to a “Highway” tag
 
-### Details of idea 5
+### Details of idea 4
 There are two kinds of interfaces for an end user, using a map, or using driving directions. go 500 mts, turn left on foo street, go 300 mts, turn right on bar street, destination is in 20 mts
 
 Based on OpenStreetMap data imported with osm2pgRouting, and the results of a Dijkstra query, create a generic driving directions function.
-### Details of idea 6
+
+### Details of idea 5
 Sometimes a vehicle has to load cargo, deliver all the cargo, go back to the base to load more cargo and go back again, with minimal cost, so an optimized route has to be found.
 
 The VRP problems are when dealing with a fleet of vehicles behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
-### Details of idea 7
+
+### Details of idea 6
 Trailer because of width / height dimensions have implicit restrictions based on the angle of the routes. So for example for a u-turn they need to have sufficient space to perform it. In this problem the trailer only does one trip.
 
 The VRP problems are when dealing with a fleet of vehicles behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
-### Details of idea 8
+
+### Details of idea 7
 Consists of opening one or more depots on a given set of a-priori defined depot locations, and designing, for each opened depot, a number of routes in order to supply the demands of a given set of customers.
 
 The VRP problems are when dealing with a fleet of vehicles behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
-### Details of idea 9
+
+### Details of idea 8
 Distribution of products with multiple categories. Where measuring units for each product can be different. For example: Transporting feathers and fabrics, the feathers take a lot of volume and the fabric take a lot of weight, and the vehicle has volume and weight limitation
 Each vehicle is allowed to have more than one trip.
 
@@ -200,13 +204,14 @@ The VRP problems are when dealing with a fleet of vehicles behaving like describ
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
 
-### Details of idea 10
+### Details of idea 9
 Each visitor group has some exhibit rooms of interest. The visiting route of a certain visitor group requires going through all the exhibit rooms that the group wants to visit. Routes need to be scheduled based on certain criteria to avoid congestion and/or prolonged touring time.
 
 This VRP problem is when dealing with a set of visitor groups  behaving like described above, and are NP-HARD problems, so a local optimization as a result is desired.
 
 Design an implement the fleet behavior using data returned by the [pgRouting costMatrix category](http://docs.pgrouting.org/2.5/en/costMatrix-category.html).
-### Details of idea 11
+
+### Details of idea 10
 There are many contraction techniques that are not implemented yet.
 
 Choose only one option of the following:
@@ -215,7 +220,7 @@ Choose only one option of the following:
 - Area Contraction
 
 
-### Details of idea 14
+### Details of idea 11
 [Boost Graph 1.53](http://www.boost.org/doc/libs/1_53_0/libs/graph/doc/table_of_contents.html) is our official minimum version. 
 
 It has many already developed general graph algorithms. From this list: at least three algorithms must be implemented. And additionally a function that uses at least on of the implemented algorithm to solve a problem:
