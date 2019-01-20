@@ -6,14 +6,10 @@ Table of Contents
 =================
 
 * [pgRouting's GSoC Ideas for 2019](#pgroutings-gsoc-ideas-for-2019)
-   * [pgRouting's GSoC Mentors:](#pgroutings-gsoc-mentors)
+* [pgRouting's GSoC Mentors:](#pgroutings-gsoc-mentors)
 * [Completed in prior years](#completed-in-prior-years)
 * [How to get started](#how-to-get-started)
 * [pgRouting application requirements](#pgrouting-application-requirements)
-   * [Have experience with GitHub &amp; Git](#have-experience-with-github--git)
-   * [Create Issue on the fork:](#create-issue-on-the-fork)
-   * [Create Issue on the fork:](#create-issue-on-the-fork-1)
-   * [Create Issue on the Fork](#create-issue-on-the-fork-2)
 * [Details of Ideas](#details-of-ideas)
 
 
