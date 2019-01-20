@@ -57,7 +57,6 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |1|Add fucntionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
 |2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
 |3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
-|4|Multi-modal path planning|[Design & implement](#-details-of-idea-4)|[test](#pgrouting-application-requirements)
 |5|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-5)|[test](#pgrouting-application-requirements)|
 |6|VRP with Multiple Trips|[Design & implement](#-details-of-idea-6)|[test](#pgrouting-application-requirements)|
 |7|VRP Truck & Trailer routing problem|[Design & implement](#-details-of-idea-7)|[test](#pgrouting-application-requirements)|
@@ -172,14 +171,6 @@ Testing is to be done by exporting to OSM format, and using the osm2pgrouting to
 
 The minimal requirement is to export ways & nodes that belong to a “Highway” tag
 
-### Details of idea 4
-Multi modal routing is the transportation under a single trip, but performed with at least two different means of transport.
-
-For example, to go to work: car, bus, pedestrian,  subway, pedestrian (route taxi to bus stop, route bus from stop to stop, rout pedestrian from stop to subway, route subway from stop to stop, rout pedestrian from subway to destination)
-
-Coding has two options:
-- Develop using current pgRouting tools. (Using SQL)
-- Develop using C++ to add to pgRouting functionality
 ### Details of idea 5
 There are two kinds of interfaces for an end user, using a map, or using driving directions. go 500 mts, turn left on foo street, go 300 mts, turn right on bar street, destination is in 20 mts
 
