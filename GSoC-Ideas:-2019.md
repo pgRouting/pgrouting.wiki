@@ -219,8 +219,12 @@ Choose only one option of the following:
 - Contraction Hierarchies
 - Area Contraction
 
-
 ### Details of idea 11
+Asymmetric TSP for a directed graph, currently the pgr_TSP only works with a symmetric cost matrix, but in real life “going to”, and “coming from” and some times with great differences.
+
+This problem is NP-HARD problem so a local optimization is what we look for
+
+### Details of idea 12
 [Boost Graph 1.53](http://www.boost.org/doc/libs/1_53_0/libs/graph/doc/table_of_contents.html) is our official minimum version. 
 
 It has many already developed general graph algorithms. From this list: at least three algorithms must be implemented. And additionally a function that uses at least on of the implemented algorithm to solve a problem:
