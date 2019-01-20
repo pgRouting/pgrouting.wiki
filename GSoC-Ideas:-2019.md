@@ -15,18 +15,7 @@ Table of Contents
    * [Create Issue on the fork:](#create-issue-on-the-fork-1)
    * [Create Issue on the Fork](#create-issue-on-the-fork-2)
 * [Details of Ideas](#details-of-ideas)
-   * [Details of idea 1](#details-of-idea-1)
-   * [Details of idea 2](#details-of-idea-2)
-   * [Details of idea 3](#details-of-idea-3)
-   * [Details of idea 4](#details-of-idea-4)
-   * [Details of idea 5](#details-of-idea-5)
-   * [Details of idea 6](#details-of-idea-6)
-   * [Details of idea 7](#details-of-idea-7)
-   * [Details of idea 8](#details-of-idea-8)
-   * [Details of idea 9](#details-of-idea-9)
-   * [Details of idea 10](#details-of-idea-10)
-   * [Details of idea 11](#details-of-idea-11)
-   * [Details of idea 12](#details-of-idea-12)
+
 
 # Introduction
 
@@ -136,6 +125,18 @@ Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_o
 
 
 # Details of Ideas
+* [Details of idea 1](#details-of-idea-1)
+* [Details of idea 2](#details-of-idea-2)
+* [Details of idea 3](#details-of-idea-3)
+* [Details of idea 4](#details-of-idea-4)
+* [Details of idea 5](#details-of-idea-5)
+* [Details of idea 6](#details-of-idea-6)
+* [Details of idea 7](#details-of-idea-7)
+* [Details of idea 8](#details-of-idea-8)
+* [Details of idea 9](#details-of-idea-9)
+* [Details of idea 10](#details-of-idea-10)
+* [Details of idea 11](#details-of-idea-11)
+* [Details of idea 12](#details-of-idea-12)
 
 ## Details of idea 1
 **Add functionality ot the pgRoutingLayer**
