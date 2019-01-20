@@ -64,7 +64,6 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |9|VRP Support for multiple capacities|[Design & implement](#details-of-idea-10)|[test](#pgrouting-application-requirements)|
 |10|VRP Museum visitor routing problem|[Design & implement](#details-of-idea-11)|[test](#pgrouting-application-requirements)|
 |11|GRAPH  Contraction|[Design & implement](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
-|12|GRAPH "Chinese Postman Problem"|[Design & implement](#details-of-idea-13)|[test](#pgrouting-application-requirements)|
 |13|GRAPH Asymmetric TSP|[Design & implement](#details-of-idea-14)|[test](#pgrouting-application-requirements)|
 |14|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-15)|[test](#pgrouting-application-requirements)|
 
@@ -215,12 +214,7 @@ Choose only one option of the following:
 - Contraction Hierarchies
 - Area Contraction
 
-### Details of idea 12
-Find a shortest closed path or circuit that visits every edge of a (connected) undirected graph. When the graph has an Eulerian circuit (a closed walk that covers every edge once), that circuit is an optimal solution. Otherwise, the optimization problem is to find the smallest number of graph edges to duplicate (or the subset of edges with the minimum possible total weight) so that the resulting multigraph does have an Eulerian circuit. It may be solved in polynomial time. [description taken from wikipedia](https://en.wikipedia.org/wiki/Route_inspection_problem)
-### Details of idea 13
-Asymmetric TSP for a directed graph, currently the pgr_TSP only works with a symmetric cost matrix, but in real life “going to”, and “coming from” and some times with great differences.
 
-This problem is NP-HARD problem so a local optimization is what we look for
 ### Details of idea 14
 [Boost Graph 1.53](http://www.boost.org/doc/libs/1_53_0/libs/graph/doc/table_of_contents.html) is our official minimum version. 
 
