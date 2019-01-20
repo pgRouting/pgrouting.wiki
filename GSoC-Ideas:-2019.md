@@ -65,11 +65,11 @@ Our mentors can mentor any project.
 | name | 2018 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
 [Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 |
-[Daniel Kastl](https://github.com/dkastl) | YES | 2009~2017 |
-[Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2017 |
-[Rohith Reddy](https://github.com/iamrohith94)| YES | 2017 | GSoC-student 2016
-[Cayetano Benavent](https://github.com/cayetanobv)| YES | |
-[Vidhan Jain](https://github.com/vidhan13j07)| YES | | GSoC-student 2017
+[Daniel Kastl](https://github.com/dkastl) |  | 2009~2017 |
+[Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2018 |
+[Rohith Reddy](https://github.com/iamrohith94)|  | 2017 | GSoC-student 2016
+[Cayetano Benavent](https://github.com/cayetanobv)|  | 2018 |
+[Vidhan Jain](https://github.com/vidhan13j07)|  | | GSoC-student 2017
 
 ## Completed in prior years
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
