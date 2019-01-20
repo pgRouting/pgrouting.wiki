@@ -54,7 +54,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 
 | # | Title | Description | Test |
 |---|-----|-----|----|
-|1|Make pgRoutingLayer plugin compatible with the new version of QGIS (Python 3) |[Rewrite](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
+|1|Add fucntionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
 |2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
 |3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
 |4|Multi-modal path planning|[Design & implement](#-details-of-idea-4)|[test](#pgrouting-application-requirements)
@@ -139,12 +139,20 @@ Other information on the [OSGeo Wiki](http://wiki.osgeo.org/wiki/Google_Summer_o
 
 
 
-## Details of Ideas
+# Details of Ideas
 
-### Details of idea 1
-[QGIS 3.0 changing](https://www.qgis.org/en/site) is based on python 3.0, osm2prouting currently is using python 2.7, the code needs to be upgraded to the new python version.
+## Details of idea 1
+**Add functionality ot the pgRoutingLayer**
+(https://www.qgis.org/en/site) is based on python 3.0,
+pgRouting is preparing for the version 3.0 and only functions that are
+going to be included as official that currently are proposed or experimental
+can be added.
 
-Additionally add support for the [proposed functions](http://docs.pgrouting.org/2.5/en/proposed.html)
+Also, we would like to have dropdowns for selecting tables, schemas, columns in the GUI.
+currently they are text boxes.
+
+Documentation on the functions implemented is needed, and modifications to existing documentation
+is needed when the dropdowns are implemented.
 
 Languages: python3, SQL
 
