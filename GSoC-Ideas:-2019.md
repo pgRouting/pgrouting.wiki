@@ -1,6 +1,6 @@
-# pgRouting's GSoC Ideas for 2019
+## pgRouting's GSoC Ideas for 2019
 
-** WORK IN PROGRESS **
+**WORK IN PROGRESS **
 
 So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your chances of being selected? We recommend reading [THIS](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students) and [THIS](#pgrouting-application-requirements) to start with.
 
