@@ -2,6 +2,36 @@
 
 **WORK IN PROGRESS **
 
+Table of Contents
+=================
+
+* [pgRouting's GSoC Ideas for 2019](#pgroutings-gsoc-ideas-for-2019)
+   * [pgRouting's GSoC Mentors:](#pgroutings-gsoc-mentors)
+* [Completed in prior years](#completed-in-prior-years)
+* [How to get started](#how-to-get-started)
+* [pgRouting application requirements](#pgrouting-application-requirements)
+   * [Have experience with GitHub &amp; Git](#have-experience-with-github--git)
+   * [Create Issue on the fork:](#create-issue-on-the-fork)
+   * [Create Issue on the fork:](#create-issue-on-the-fork-1)
+   * [Create Issue on the Fork](#create-issue-on-the-fork-2)
+* [Details of Ideas](#details-of-ideas)
+   * [Details of idea 1](#details-of-idea-1)
+   * [Details of idea 2](#details-of-idea-2)
+   * [Details of idea 3](#details-of-idea-3)
+   * [Details of idea 4](#details-of-idea-4)
+   * [Details of idea 5](#details-of-idea-5)
+   * [Details of idea 6](#details-of-idea-6)
+   * [Details of idea 7](#details-of-idea-7)
+   * [Details of idea 8](#details-of-idea-8)
+   * [Details of idea 9](#details-of-idea-9)
+   * [Details of idea 10](#details-of-idea-10)
+   * [Details of idea 11](#details-of-idea-11)
+   * [Details of idea 12](#details-of-idea-12)
+   * [Details of idea 13](#details-of-idea-13)
+   * [Details of idea 14](#details-of-idea-14)
+
+
+
 So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your chances of being selected? We recommend reading [THIS](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students) and [THIS](#pgrouting-application-requirements) to start with.
 
 * Remember to be proactive
