@@ -30,7 +30,7 @@ Table of Contents
    * [Details of idea 13](#details-of-idea-13)
    * [Details of idea 14](#details-of-idea-14)
 
-
+## Introduction
 
 So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your chances of being selected? We recommend reading
 
@@ -43,11 +43,11 @@ So you are interested in becoming a Google Summer of Code student, This is great
 * Discuss your ideas on the [pgrouting-dev list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev)
 * The best GSoC idea is **YOUR idea**! something that you are really interested in developing.
 
-pgRouting project related code:
+pgRouting's projects related language code:
 
 * osm2pgrouting (C++)
 * pgRouting (C++)
-* pgroutingLayers for Qgis (python)
+* pgroutingLayers for Qgis (python 3)
 
 To give you an idea about possible pgRouting GSoC **topics**:
 
