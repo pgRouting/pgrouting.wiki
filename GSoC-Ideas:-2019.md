@@ -66,6 +66,8 @@ Our mentors can mentor any project.
 [Rohith Reddy](https://github.com/iamrohith94)|  | 2017~2018 | GSoC-student 2016
 [Cayetano Benavent](https://github.com/cayetanobv)| YES | 2018 |
 [Vidhan Jain](https://github.com/vidhan13j07)|  | 2018 | GSoC-student 2017
+[Aasheesh Tiwari](https://github.com/AasheeshT)|  | | GSoC-student 2018
+
 
 ## Completed in prior years
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
