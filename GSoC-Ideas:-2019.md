@@ -58,7 +58,7 @@ Our mentors can mentor any project.
 
 **IMPORTANT** Number of projects to be accepted is based on mentor availability
 
-| name | 2018 Availability | Mentor Years | Other
+| name | 2019 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
 [Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 |
 [Daniel Kastl](https://github.com/dkastl) | YES | 2009~2018 |
