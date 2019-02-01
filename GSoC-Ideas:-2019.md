@@ -1,6 +1,6 @@
 ## pgRouting's GSoC Ideas for 2019
 
-**WORK IN PROGRESS **
+This page is always work in progress, because we admit new ideas!
 
 Table of Contents
 =================
