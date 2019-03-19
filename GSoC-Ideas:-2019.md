@@ -81,7 +81,7 @@ If you're interested, you you should introduce yourself and your project idea on
 ### Have experience with GitHub & Git & and building the project
 * Fork the GSoC-pgRouting repository
 * Clone the GSoC-pgRouting repository
-* In your clone, add as upstream the GSoC-pgRouting repository
+* In your clone, add as upstream the pgRouting main repository
 
 ### Create Task Issues on your fork
 
