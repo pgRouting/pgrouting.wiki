@@ -4,15 +4,15 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
-* Maoguang Wang ([GSoC-2018-Minimum-cost-flow-and-ChPP](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-Minimum-cost-flow-and-ChPP)) Xi'an Jiaotong University
-* Aasheesh Tiwari ([GSOC-2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support](https://github.com/pgRouting/pgrouting/wiki/GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support)) IIT Bombay
-* Aditya Pratap Singh ([[GSoC-2018-MST-and-Mincut |GSoC 2018 MST AND MINCUT]]) IIT Bhubaneswar
-* Sourabh Garg ([[GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford |GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford]]) IIT BHU
-* Maoguang Wang ([[GSoC-2017-Connected-Components |GSoC-2017-Connected-Components]]) Xi'an Jiaotong University
-* Ankur Shukla ([[GSoC-2017-Area-Contraction |GSoC-2017-Area-Contraction]]) IIT Bombay
-* Vidhan Jain ([[GSoC-2017-Rewrite-TRSP |GSoC-2017-Rewrite-TRSP]]) The LNM Institute of Information Technology
-* Andrea Nardelli ([[GSoC-2016-Flow |GSoC-2016-Flow]]) Università degli Studi di Trento 
-* Rohith Reddy ([[GSoc-2016-Contraction|GSoc-2016-Contraction]]) IIIT Hyderabad
+* Maoguang Wang ([[GSoC 2018 Minimum cost flow and ChPP | GSoC-2018-Minimum-cost-flow-and-ChPP]]) Xi'an Jiaotong University
+* Aasheesh Tiwari ([[GSOC 2018 Making pgRoutingLayer plugin compatible with QGIS 3 and adding additional GUI support | GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support]]) IIT Bombay
+* Aditya Pratap Singh ([[GSoC 2018 MST and MINCUT |GSoC-2018-MST-and-Mincut]]) IIT Bhubaneswar
+* Sourabh Garg ([[GSoC 2018 Parallel Dijkstra and Bellman Ford |GSoC-2018-Parallel-Dijkstra-and-Bellman-Ford]]) IIT BHU
+* Maoguang Wang ([[GSoC 2017 Connected Components |GSoC-2017-Connected-Components]]) Xi'an Jiaotong University
+* Ankur Shukla ([[GSoC 2017 Area Contraction |GSoC-2017-Area-Contraction]]) IIT Bombay
+* Vidhan Jain ([[GSoC 2017 Rewrite TRSP |GSoC-2017-Rewrite-TRSP]]) The LNM Institute of Information Technology
+* Andrea Nardelli ([[GSoC 2016 Flow |GSoC-2016-Flow]]) Università degli Studi di Trento 
+* Rohith Reddy ([[GSoc 2016 Contraction|GSoc-2016-Contraction]]) IIIT Hyderabad
 * Sarthak Agarwal ([[GSoC-2015|GSoC-2015-Sarthak-Agarwal]]) IIIT Hyderabad
 * Manikanta Kondeti ([[GSoC-2014|GSoC-2014-Manikanta-Kondeti]]) IIIT Hyderabad
 * Mukul Priya ([[GSoC 2014|GSoc-2014-Mukul-Priya]], [[GSoC 2013|GSoC-2013-Mukul-Priya]]) IIIT Hyderabad
