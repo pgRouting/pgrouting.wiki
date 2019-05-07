@@ -21,3 +21,4 @@
 * Jinfu Leng ([[GSoC 2012|GSoC-2012-Jinfu-Leng]])
 * Jay Mahadeokar ([[GSoC 2011|GSoC-2011-Jay-Mahadeokar]])
 * Kishore Kumar ([[GSoC 2011|GSoC-2011-Kishore-Kumar]])
+* Hang Wu ([[GSoC 2019 GRAPH C++ Boost graph algorithms for pgRouting | GSoC-2019-GRAPH-C++-Boost-graph-algorithms-for pgRouting]]) Xi'an Jiaotong University
