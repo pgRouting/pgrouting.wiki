@@ -4,7 +4,7 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
-* Gudesa Venkata Sai Akhil ([[GSoC 2019 Edward Moore's Algorithm, Breadth First Search and Binary Breadth First Search | GSoC-2019-Edward-Moore-Algorithm-Breadth-First-Search-and-Binary-Breadth-First-Search]]) IIT Indore
+* Gudesa Venkata Sai Akhil ([[GSoC 2019 Edward Moore's Algorithm, Breadth First Search and Binary Breadth First Search | GSoC-2019-Edward-Moore's-Algorithm,-Breadth-First-Search-and-Binary-Breadth-First-Search]]) IIT Indore
 * Maoguang Wang ([[GSoC 2018 Minimum cost flow and ChPP | GSoC-2018-Minimum-cost-flow-and-ChPP]]) Xi'an Jiaotong University
 * Aasheesh Tiwari ([[GSOC 2018 Making pgRoutingLayer plugin compatible with QGIS 3 and adding additional GUI support | GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support]]) IIT Bombay
 * Aditya Pratap Singh ([[GSoC 2018 MST and MINCUT |GSoC-2018-MST-and-Mincut]]) IIT Bhubaneswar
