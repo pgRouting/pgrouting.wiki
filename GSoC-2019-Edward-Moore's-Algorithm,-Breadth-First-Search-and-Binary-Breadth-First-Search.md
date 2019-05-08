@@ -6,8 +6,8 @@
   - [PDF Version](#pdf-version)
 - [Log of Pull Requests](#log-of-pull-requests)
 - [Weekly Reports](#weekly-reports)
-  - [Community Bonding Period (May 6 - 27, 2019)](#community-bonding-period)
-  - [Pre-Bonding Period (March 25, 2019 - April 9, 2019)](#pre-bonding-period)
+  - [Community Bonding Period (May 6 - 27, 2019)](#community-bonding-period-may-6---27-2019)
+  - [Pre-Bonding Period (March 25, 2019 - April 9, 2019)](#pre-bonding-period-march-25-2019---april-9-2019)
 # Proposal
 ## Brief Description
 
