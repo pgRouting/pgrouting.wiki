@@ -1,0 +1,69 @@
+# Table of Contents
+- [Proposal](#proposal)
+  - [Brief Description](#brief-description)
+  - [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+  - [Deliverables](#deliverables)
+  - [PDF Version](#pdf-version)
+- [Log of Pull Requests](#log-of-pull-requests)
+- [Weekly Reports](#weekly-reports)
+  - [Community Bonding Period (May 6 - 27, 2019)](#community-bonding-period)
+  - [Pre-Bonding Period (March 25, 2019 - April 9, 2019)](#pre-bonding-period)
+# Proposal
+## Brief Description
+
+**Edward Moore's Algorithm**  is an improvement over Bellman-Ford algorithm and can compute single-source minimum cost paths in weighted (including negative weights) directed graphs. It has an average running time of O(E) on random graphs and the same worst-case complexity as Bellman-Ford's algorithm of O(V*E).    
+
+**Boost::Breadth First Search** is the implementation of the classic Breadth First Algorithm in the Boost Graph Library. It is a basic graph traversal algorithm which can be applied to any type of graph. One of its various applications is to find the path with minimum edges from a given source to any arbitrary destination. It has a linear time complexity of O(V + E).
+
+**Binary Breadth First Search** is a modification of the standard Breadth First Search algorithm and can calculate single-source minimum cost paths in a weighted graph where weights of all edges are either zero or some constant C. It has a linear time complexity of O(V+E) compared to O(E + V log V) of Dijkstra’s algorithm.
+
+
+This project aims to add the above three algorithms into pgRouting during the GSoC period.
+
+## State of the Project Before GSoC
+
+pgRouting currently does not have any of the proposed algorithms implemented.
+ 
+The algorithm to be improved by Edward Moore's algorithm, i.e Bellman-Ford algorithm has been implemented in pgRouting during the 2018 GSoC period by Sourabh Garg.  
+
+Breadth First Search is used in various other already-implemented algorithms. However, a single standard function does not exist.  
+
+The variants of Dijkstra’s algorithm implemented in pgRouting have a run-time complexity no better than O(E + V log V). This can be improved for the special case of binary weighted graphs using Binary Breadth First Search for a run-time complexity of O(E + V).
+
+## Deliverables
+
+1. Connect Boosts Breadth First Search to pgRouting.
+2. Implementation of Binary Breadth First Search for pgRouting.
+3. Implementation of Edward Moore's algorithm for pgRouting.
+
+Each implemented function will include relevant documentation and tests.
+
+## PDF Version 
+[Original Proposal Submitted to Google](https://drive.google.com/open?id=1gPpFa7tI17vUPK7FJp2z5ybMnyVdgRFR)
+
+# Log of Pull Requests
+| Pull Request  |  Description | Date  | Status  |
+|---|---|---|---|
+| [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
+
+# Weekly Reports
+## Community Bonding Period (May 6 - 27, 2019)
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
+- [ ] Set up a wiki page to keep track of weekly progress.
+- [ ] Add a wiki link to OSGeo's accepted students wiki page.
+- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTap.
+- [ ] Implement simple dummy functions to better understand pgRouting.
+
+## Pre-Bonding Period (March 25, 2019 - April 9, 2019)
+- [Build locally pgRouting](https://github.com/vicennial/GSoC-pgRouting/issues/1)
+- [Get familiar with C++](https://github.com/vicennial/GSoC-pgRouting/issues/2)
+- [pgRouting Workshop](https://github.com/vicennial/GSoC-pgRouting/issues/3)
+- [Get familiar with pgRouting on Github](https://github.com/vicennial/GSoC-pgRouting/issues/4)
+- [Sample Bug Report](https://github.com/vicennial/GSoC-pgRouting/issues/5)
+- [Animation of Path-Finding Algorithms](https://github.com/vicennial/GSoC-pgRouting/issues/6)
+- [Pull Request] [GSoC Application Requirements](https://github.com/pgRouting/GSoC-pgRouting/pull/1)
+- [Pull Request] [Documentation Fix](https://github.com/pgRouting/pgrouting/pull/1197)
