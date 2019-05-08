@@ -1,3 +1,4 @@
+# Table of Contents
 - [Proposal](#proposal)
   * [Brief Description](#brief-description)
   * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
