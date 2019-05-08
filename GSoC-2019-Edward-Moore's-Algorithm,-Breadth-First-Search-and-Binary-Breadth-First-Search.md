@@ -1,13 +1,27 @@
-# Table of Contents
 - [Proposal](#proposal)
-  - [Brief Description](#brief-description)
-  - [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
-  - [Deliverables](#deliverables)
-  - [PDF Version](#pdf-version)
+  * [Brief Description](#brief-description)
+  * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+  * [Deliverables](#deliverables)
+  * [PDF Version](#pdf-version)
 - [Log of Pull Requests](#log-of-pull-requests)
 - [Weekly Reports](#weekly-reports)
-  - [Community Bonding Period (May 6 - 27, 2019)](#community-bonding-period-may-6---27-2019)
-  - [Pre-Bonding Period (March 25, 2019 - April 9, 2019)](#pre-bonding-period-march-25-2019---april-9-2019)
+  * [Third Evaluation Period (July 22nd - August 18th)](#third-evaluation-period--july-22nd---august-18th-)
+    + [Week 12 (August 12th - August 18th)](#week-12--august-12th---august-18th-)
+    + [Week 11 (August 5th - August 11th)](#week-11--august-5th---august-11th-)
+    + [Week 10 (July 29th - August 4th)](#week-10--july-29th---august-4th-)
+    + [Week 9 (July 22nd - July 28th)](#week-9--july-22nd---july-28th-)
+  * [Second Evaluation Period (June 24th - July 21st)](#second-evaluation-period--june-24th---july-21st-)
+    + [Week 8 (July 15th - July 21st)](#week-8--july-15th---july-21st-)
+    + [Week 7 (July 8th - July 14th)](#week-7--july-8th---july-14th-)
+    + [Week 6 (July 1st - July 7th)](#week-6--july-1st---july-7th-)
+    + [Week 5 (June 24th - June 30th)](#week-5--june-24th---june-30th-)
+  * [First Evaluation Period (May 27th - June 23rd)](#first-evaluation-period--may-27th---june-23rd-)
+    + [Week 4 (June 17th - June 23rd)](#week-4--june-17th---june-23rd-)
+    + [Week 3 (June 10th - June 16th)](#week-3--june-10th---june-16th-)
+    + [Week 2 (June 2nd - June 9th)](#week-2--june-2nd---june-9th-)
+    + [Week 1 (May 27th - June 2nd)](#week-1--may-27th---june-2nd-)
+  * [Community Bonding Period (May 6th - May 27th)](#community-bonding-period--may-6th---may-27th-)
+  * [Pre-Bonding Period (March 25th - April 9th)](#pre-bonding-period--march-25th---april-9th-)
 # Proposal
 ## Brief Description
 
@@ -47,7 +61,22 @@ Each implemented function will include relevant documentation and tests.
 | [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
 
 # Weekly Reports
-## Community Bonding Period (May 6 - 27, 2019)
+## Third Evaluation Period (July 22nd - August 18th)
+### Week 12 (August 12th - August 18th)
+### Week 11 (August 5th - August 11th)
+### Week 10 (July 29th - August 4th)
+### Week 9 (July 22nd - July 28th)
+## Second Evaluation Period (June 24th - July 21st)
+### Week 8 (July 15th - July 21st)
+### Week 7 (July 8th - July 14th)
+### Week 6 (July 1st - July 7th)
+### Week 5 (June 24th - June 30th)
+## First Evaluation Period (May 27th - June 23rd)
+### Week 4 (June 17th - June 23rd)
+### Week 3 (June 10th - June 16th)
+### Week 2 (June 2nd - June 9th)
+### Week 1 (May 27th - June 2nd) 
+## Community Bonding Period (May 6th - May 27th)
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
 - [ ] Set up a wiki page to keep track of weekly progress.
@@ -58,7 +87,7 @@ Each implemented function will include relevant documentation and tests.
 - [ ] Learn to create unit tests using pgTap.
 - [ ] Implement simple dummy functions to better understand pgRouting.
 
-## Pre-Bonding Period (March 25, 2019 - April 9, 2019)
+## Pre-Bonding Period (March 25th - April 9th)
 - [Build locally pgRouting](https://github.com/vicennial/GSoC-pgRouting/issues/1)
 - [Get familiar with C++](https://github.com/vicennial/GSoC-pgRouting/issues/2)
 - [pgRouting Workshop](https://github.com/vicennial/GSoC-pgRouting/issues/3)
