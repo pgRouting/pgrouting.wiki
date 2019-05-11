@@ -93,74 +93,9 @@ Also lengauer tarjan dominator tree is not implemented before in pgRouting. So f
 
  ## Bonding
 
-  ### Get familiar with C++
-   
-   Watch videos about C++:
-
-   - [x] [https://www.youtube.com/watch?v=1OEu9C51K2A](https://www.youtube.com/watch?v=1OEu9C51K2A)
-   - [x] [https://www.youtube.com/watch?v=YnWhqhNdYyk](https://www.youtube.com/watch?v=YnWhqhNdYyk)
-   - [x] [https://www.youtube.com/watch?v=u5senBJUkPc](https://www.youtube.com/watch?v=u5senBJUkPc)
-
-  ### Practice teamwork
-   
-   - [x] use ```create.sh``` to create my dijkstra
-   - [x] make a PR to Vicky's fork 
-   - [x] fix appvoyer
-
-  ### Set up my wiki page
-
-   A wiki page contains
-
-   - [x] A brief introduction about your project
-   - [x] Plan for the week
-   - [x] A detailed list of tasks you need to accomplish during the week
-   - [x] Links to your weekly reports
-
-   Table of contents
-
-   **Links, don't open a page, must be in the same page**.
-
-   - [x] Have a look at 
-     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Contraction#table-of-contents
-     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Flow#table-of-contents
-
-   Weekly reports
-
-   **Send a report to the mailing list and copy it to wiki page weekly**.
-   **Do mention about my meetings with the mentors in the weekly reports**.
-
-   - [x] Have a section which has the links to all the weekly report. For example, 
-     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Contraction#status-reports
-     - https://github.com/pgRouting/pgrouting/wiki/GSoC-2016-Flow#table-of-contents
-
-  ### GSoC practice linting
-
-   Learning the basics of linting code
-
-   depart from develop: (updated the fork)
-   ```
-   git checkout develop
-   git checkout -b lint/trsp
-   git push
-   ```
-   do the linting
-   ```
-   git push
-   ```
-   and make a pull request to main repo's develop
-   lint ```src/trsp/src/GraphDefinition.h```
-   - [x] update my fork
-   - [x] depart from develop
-   - [x] linting
-   - [x] make a pull request
-
  ## Pre Bonding
 
   ### Get familiar with C++
-   
-   Watch videos about C++:
-
-   - [x] [https://www.youtube.com/watch?v=eidEEmGLQcU](https://www.youtube.com/watch?v=eidEEmGLQcU)
 
   ### Improve proposal
 
@@ -168,26 +103,22 @@ Also lengauer tarjan dominator tree is not implemented before in pgRouting. So f
 
    links to study:
 
-   - [x] [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
-   - [x] [https://git-scm.com/doc](https://git-scm.com/doc)
-
   ### Get familiar with pgRouting on Github
+
   ### Initial tasks
 
 # References
- 
- 1. "Boost Graph Library: Connected Components - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/connected_components.html
 
- 2. "Boost Graph Library: Strongly Connected Components - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/strong_components.html
+ 1. "Topological sorting From Wikipedia, the free encyclopedia", https://en.wikipedia.org/wiki/Topological_sorting
 
- 3. "Boost Graph Library: Biconnected Components and Articulation Points - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/biconnected_components.html
+ 2. "transitive closure From Wikipedia, the free encyclopedia", https://en.wikipedia.org/wiki/Transitive_closure
 
- 4. "Boost Graph Library: Incremental Connected Components - 1.46.0", http://www.boost.org/doc/libs/1_46_0/libs/graph/doc/incremental_components.html
+ 3. "Dominator_(graph_theory)#Algorithms From Wikipedia, the free encyclopedia.", https://en.wikipedia.org/wiki/Dominator_(graph_theory)#Algorithms
 
- 5. "Tarjan's strongly connected components algorithm - Wikipedia", https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm
+ 4. "DAG From th7.com", https://m.baidu.com/tc?from=bd_graph_mm_tc&srd=1&dict=20&src=http%3A%2F%2Fwww.th7.cn%2Fweb%2Fjs%2F201608%2F179332.shtml&sec=1554819720&di=302233a63ff9bbd4
 
- 6. "Disjoint sets - Wikipedia", https://en.wikipedia.org/wiki/Disjoint_sets
+ 5. "lengtarj Persudo code & implement figuresa", https://www.cl.cam.ac.uk/~mr10/lengtarj.pdf
 
- 7. "Bridge (graph theory) - Wikipedia", https://en.wikipedia.org/wiki/Bridge_(graph_theory)
+ 6. "pgr_bdDijkstra Documentation", https://docs.pgrouting.org/dev/en/pgr_bdDijkstra.html
 
- 8. "Biconnected component - Wikipedia", https://en.wikipedia.org/wiki/Biconnected_component
+ 7. "pgRouting Sample Data", https://docs.pgrouting.org/dev/en/sampledata.html
