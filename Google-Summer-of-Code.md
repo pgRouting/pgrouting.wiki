@@ -4,6 +4,7 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
+* Hang Wu ([[GSoC 2019 GRAPH C++ Boost graph algorithms for pgRouting | GSoC-2019-GRAPH-C++-Boost-graph-algorithms-for pgRouting]]) Xi'an Jiaotong University
 * Gudesa Venkata Sai Akhil ([[GSoC 2019 Edward Moore's Algorithm, Breadth First Search and Binary Breadth First Search | GSoC-2019-Edward-Moore's-Algorithm,-Breadth-First-Search-and-Binary-Breadth-First-Search]]) IIT Indore
 * Maoguang Wang ([[GSoC 2018 Minimum cost flow and ChPP | GSoC-2018-Minimum-cost-flow-and-ChPP]]) Xi'an Jiaotong University
 * Aasheesh Tiwari ([[GSOC 2018 Making pgRoutingLayer plugin compatible with QGIS 3 and adding additional GUI support | GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support]]) IIT Bombay
@@ -21,4 +22,3 @@
 * Jinfu Leng ([[GSoC 2012|GSoC-2012-Jinfu-Leng]])
 * Jay Mahadeokar ([[GSoC 2011|GSoC-2011-Jay-Mahadeokar]])
 * Kishore Kumar ([[GSoC 2011|GSoC-2011-Kishore-Kumar]])
-* Hang Wu ([[GSoC 2019 GRAPH C++ Boost graph algorithms for pgRouting | GSoC-2019-GRAPH-C++-Boost-graph-algorithms-for pgRouting]]) Xi'an Jiaotong University
