@@ -84,7 +84,7 @@ Each implemented function will include relevant documentation and tests.
 - [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted students wiki page.
-- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTap.
