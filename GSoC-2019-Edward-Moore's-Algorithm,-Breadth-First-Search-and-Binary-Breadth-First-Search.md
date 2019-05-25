@@ -5,7 +5,7 @@ Table of Contents
       * [Brief Description](#brief-description)
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
-      * [PDF Version](#pdf-version)
+      * [Detailed Proposal](#detailed-proposal)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 22nd - August 18th)](#third-evaluation-period-july-22nd---august-18th)
@@ -56,12 +56,13 @@ The variants of Dijkstra’s algorithm implemented in pgRouting have a run-time 
 
 Each implemented function will include relevant documentation and tests.
 
-## PDF Version 
-[Original Proposal Submitted to Google](https://drive.google.com/open?id=1gPpFa7tI17vUPK7FJp2z5ybMnyVdgRFR)
+## Detailed Proposal 
+[Detailed Proposal in PDF format](https://drive.google.com/open?id=1gPpFa7tI17vUPK7FJp2z5ybMnyVdgRFR)
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#1](https://github.com/pgRouting/GSoC-pgRouting/pull/1) | GSoC pgRouting Application Requirements | 8 May 2019 | Merged |
 | [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
 
 # Weekly Reports
@@ -83,13 +84,13 @@ Each implemented function will include relevant documentation and tests.
 ## Community Bonding Period (May 6th - May 27th)
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
-- [ ] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted students wiki page.
-- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted students wiki page.
+- [x] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTap.
-- [ ] Implement simple dummy functions to better understand pgRouting.
+- [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (March 25th - April 9th)
 - [Build locally pgRouting](https://github.com/vicennial/GSoC-pgRouting/issues/1)
