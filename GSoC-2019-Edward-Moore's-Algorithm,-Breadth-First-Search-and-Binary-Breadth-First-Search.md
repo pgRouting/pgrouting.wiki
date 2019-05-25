@@ -55,6 +55,54 @@ The variants of Dijkstra’s algorithm implemented in pgRouting have a run-time 
 3. Implementation of Edward Moore's algorithm for pgRouting.
 
 Each implemented function will include relevant documentation and tests.
+## Timeline
+### Community Bonding Period (May 6th - May 27th)
+- Set up the development environment.  
+- Interact with mentors, introduce myself to the community and actively get involved in the discussion.
+- Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.  
+- Set up wiki page to keep track of weekly progress.  
+- Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.  
+- Learn to create unit tests using pgTap.  
+- Implement simple dummy functions to better understand pgRouting.  
+### First Coding Period (May 27th - June 23rd)
+#### Week 1 (May 27th - June 2nd)
+- Design pgr_BreadthFirstSearch() function.
+- Create a basic skeleton for documentation and tests.
+#### Week 2 (June 3rd - June 9th)
+- Create the code skeleton of the SQL and C code which allows the C++ implementation of the function to work with PostgreSQL.
+#### Week 3 (June 10th - June 16th)
+- Implement pgr_BreadthFirstSearch() function along with its helper files.
+#### Week 4 (June 17th - June 23rd)
+- Prepare documentation for pgr_BreadthFirstSearch() function.
+- Complete testing along with writing pgTap tests for pgr_BreadthFirstSearch() function.
+- Prepare a report for First Evaluation.
+### Second Coding Period (June 24th - July 21st)
+#### Week 5 (June 24th - June 30th)
+- Design pgr_BinaryBreadthFirstSearch() function.
+- Create a basic skeleton for documentation and tests.
+- Work on feedback provided from the first evaluation.
+#### Week 6 (July 1st - July 7th)
+- Create the code skeleton of the SQL and C code which allows the C++ implementation of the function to work with PostgreSQL.
+#### Week 7 (July 8th - July 14th)
+- Implement pgr_BinaryBreadthFirstSearch() function along with its helper files.
+#### Week 8 (July 15th - July 21st)
+- Prepare documentation for pgr_BinaryBreadthFirstSearch() function.
+- Complete testing along with writing pgTap tests for pgr_BinaryBreadthFirstSearch() function.
+- Prepare a report for Second Evaluation.
+### Third Coding Period (July 22nd - August 18th)
+#### Week 9 (July 22nd - July 28th)
+- Work on feedback provided from the second evaluation.
+- Design pgr_EdwardMoore() function.
+- Create a basic skeleton for documentation and tests.
+#### Week 10 (July 29th - August 4th) 
+- Create the code skeleton of the SQL and C code which allows the C++ implementation of the function to work with PostgreSQL.
+- Begin pgr_EdwardMoore() implementation.
+#### Week 11 (August 5th - August 11th) 
+- Finish pgr_EdwardMoore() implementation.
+- Complete testing along with writing pgTap tests for pgr_EdwardMoore() function.
+#### Week 12 (August 12th - August 18th)
+- Review, complete and finalize all documentation and tests for all algorithms implemented.
+- Create a detailed final report.
 
 ## Detailed Proposal 
 [Detailed Proposal in PDF format](https://drive.google.com/open?id=1gPpFa7tI17vUPK7FJp2z5ybMnyVdgRFR)
