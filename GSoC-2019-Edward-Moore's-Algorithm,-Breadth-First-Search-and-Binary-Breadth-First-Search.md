@@ -22,6 +22,7 @@ Table of Contents
             * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
             * [Week 11 (August 5th - August 11th)](#week-11-august-5th---august-11th)
             * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)
+      * [Participants](#participants)
       * [Detailed Proposal](#detailed-proposal)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Weekly Reports](#weekly-reports)
@@ -121,6 +122,13 @@ Each implemented function will include relevant documentation and tests.
 - Review, complete and finalize all documentation and tests for all algorithms implemented.
 - Create a detailed final report.
 
+## Participants
+| Title | GitHub Handle | Name |
+| --- | --- | --- |
+| 1st Mentor | @codeSG | Sourabh Garg |
+| 2nd Mentor | @cayetanobv | Cayetano Benavent |
+| Student Developer | @vicennial | Gudesa Venkata Sai Akhil |
+
 ## Detailed Proposal 
 [Detailed Proposal in PDF format](https://drive.google.com/open?id=1gPpFa7tI17vUPK7FJp2z5ybMnyVdgRFR)
 
@@ -153,8 +161,8 @@ Each implemented function will include relevant documentation and tests.
 - [x] Add a wiki link to OSGeo's accepted students wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTap.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTap.
 - [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (March 25th - April 9th)
