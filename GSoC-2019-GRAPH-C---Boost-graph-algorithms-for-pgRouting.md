@@ -85,10 +85,10 @@ Each implemented function will include relevant documentation and tests.
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted students wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTap.
-- [ ] Implement simple dummy functions to better understand pgRouting.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTap.
+- [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (March 25th - April 9th)
 - [Build locally pgRouting](https://github.com/nike0good/GSoC-pgRouting/issues/1)
