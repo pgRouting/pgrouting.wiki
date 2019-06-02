@@ -138,7 +138,7 @@ Each implemented function will include relevant documentation and tests.
 ### Week 2 (June 2nd - June 9th)
 ### Week 1 (May 27th - June 2nd) 
 - What did I complete this week?
-  - Created a development branch named pgr_toposort to implement the pgr_topologicalSort function.
+  - Created a development branch named toposort to implement the pgr_topologicalSort function.
   - Added C, C++ and SQL files to define the function signature. These files allow calling the function pgr_topologicalSort() but return an empty result without processing the input data for now.
   - Made a pull request. ([#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5))
   - Learned to make a pull request signed.
