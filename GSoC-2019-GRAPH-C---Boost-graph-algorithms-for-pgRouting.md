@@ -5,6 +5,23 @@ Table of Contents
       * [Brief Description](#brief-description)
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
+      * [Timeline](#timeline)
+         * [Community Bonding Period (May 6th - May 27th)](#community-bonding-period-may-6th---may-27th)
+         * [First Coding Period (May 27th - June 23rd)](#first-coding-period-may-27th---june-23rd)
+            * [Week 1 (May 27th - June 2nd)](#week-1-may-27th---june-2nd)
+            * [Week 2 (June 3rd - June 9th)](#week-2-june-3rd---june-9th)
+            * [Week 3 (June 10th - June 16th)](#week-3-june-10th---june-16th)
+            * [Week 4 (June 17th - June 23rd)](#week-4-june-17th---june-23rd)
+         * [Second Coding Period (June 24th - July 21st)](#second-coding-period-june-24th---july-21st)
+            * [Week 5 (June 24th - June 30th)](#week-5-june-24th---june-30th)
+            * [Week 6 (July 1st - July 7th)](#week-6-july-1st---july-7th)
+            * [Week 7 (July 8th - July 14th)](#week-7-july-8th---july-14th)
+            * [Week 8 (July 15th - July 21st)](#week-8-july-15th---july-21st)
+         * [Third Coding Period (July 22nd - August 18th)](#third-coding-period-july-22nd---august-18th)
+            * [Week 9 (July 22nd - July 28th)](#week-9-july-22nd---july-28th)
+            * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
+            * [Week 11 (August 5th - August 11th)](#week-11-august-5th---august-11th)
+            * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)
       * [PDF Version](#pdf-version)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Weekly Reports](#weekly-reports)
@@ -56,8 +73,48 @@ Also lengauer tarjan dominator tree is not implemented before in pgRouting. So f
 
 Each implemented function will include relevant documentation and tests.
 
+## Timeline
+### Third Evaluation Period (July 22nd - August 18th)
+#### Week 12 (August 12th - August 18th)
+- Review, complete and finalize all documentation and tests.
+= Create a detailed final report.
+#### Week 11 (August 5th - August 11th)
+- Complete testing along with writing pgTap tests for pgr_transitive_closure() function and pgr_lengauer_tarjan_dominator_tree() function.
+#### Week 10 (July 29th - August 4th)
+- Begin implementation of pgr_lengauer_tarjan_dominator_tree() function.
+#### Week 9 (July 22nd - July 28th)
+- Work on feedback provided from the second evaluation.
+- Complete the implementation of pgr_transitive_closure() function.Each implemented function will be delivered with the relevant documentation and tests included.
+### Second Evaluation Period (June 24th - July 21st)
+#### Week 8 (July 15th - July 21st)
+- Begin implementation of pgr_transitive_closure() function.
+- Create a basic skeleton for documentation and tests.
+- Design pgr_lengauer_tarjan_dominator_tree() function.
+- Prepare a report for Second Evaluation. 
+#### Week 7 (July 8th - July 14th)
+- Design pgr_transitive_closure() function.
+- Create a basic skeleton for documentation and tests.
+#### Week 6 (July 1st - July 7th)
+- Complete testing along with writing pgTap tests for pgr_topological_sort() function.
+#### Week 5 (June 24th - June 30th)
+- Work on feedback provided from the first evaluation.
+- Prepare documentation for pgr_topological_sort() function.
+## First Evaluation Period (May 27th - June 23rd)
+#### Week 4 (June 17th - June 23rd)
+- Prepare a report for First Evaluation.
+#### Week 3 (June 10th - June 16th)
+- Implement pgr_topological_sort() function along its helper files.
+- Basic testing.
+#### Week 2 (June 2nd - June 9th)
+- Create a basic skeleton for documentation and tests.
+#### Week 1 (May 27th - June 2nd) 
+- Design pgr_topological_sort() function
+
+
 ## PDF Version 
 [Original Proposal Submitted to Google](https://docs.google.com/document/d/15C_hcTWQPeBqm2i3xmxIQUKglDugb0r_7sXN7JGEPDU)
+
+
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
