@@ -74,42 +74,43 @@ Also lengauer tarjan dominator tree is not implemented before in pgRouting. So f
 Each implemented function will include relevant documentation and tests.
 
 ## Timeline
+## First Evaluation Period (May 27th - June 23rd)
+#### Week 1 (May 27th - June 2nd) 
+- Design pgr_topological_sort() function
+#### Week 2 (June 2nd - June 9th)
+- Create a basic skeleton for documentation and tests.
+#### Week 3 (June 10th - June 16th)
+- Implement pgr_topological_sort() function along its helper files.
+- Basic testing.
+#### Week 4 (June 17th - June 23rd)
+- Prepare a report for First Evaluation.
 ### Third Evaluation Period (July 22nd - August 18th)
-#### Week 12 (August 12th - August 18th)
-- Review, complete and finalize all documentation and tests.
-= Create a detailed final report.
-#### Week 11 (August 5th - August 11th)
-- Complete testing along with writing pgTap tests for pgr_transitive_closure() function and pgr_lengauer_tarjan_dominator_tree() function.
-#### Week 10 (July 29th - August 4th)
-- Begin implementation of pgr_lengauer_tarjan_dominator_tree() function.
-#### Week 9 (July 22nd - July 28th)
-- Work on feedback provided from the second evaluation.
-- Complete the implementation of pgr_transitive_closure() function.Each implemented function will be delivered with the relevant documentation and tests included.
+
 ### Second Evaluation Period (June 24th - July 21st)
+#### Week 5 (June 24th - June 30th)
+- Work on feedback provided from the first evaluation.
+- Prepare documentation for pgr_topological_sort() function.
+#### Week 6 (July 1st - July 7th)
+- Complete testing along with writing pgTap tests for pgr_topological_sort() function.
+#### Week 7 (July 8th - July 14th)
+- Design pgr_transitive_closure() function.
+- Create a basic skeleton for documentation and tests.
 #### Week 8 (July 15th - July 21st)
 - Begin implementation of pgr_transitive_closure() function.
 - Create a basic skeleton for documentation and tests.
 - Design pgr_lengauer_tarjan_dominator_tree() function.
 - Prepare a report for Second Evaluation. 
-#### Week 7 (July 8th - July 14th)
-- Design pgr_transitive_closure() function.
-- Create a basic skeleton for documentation and tests.
-#### Week 6 (July 1st - July 7th)
-- Complete testing along with writing pgTap tests for pgr_topological_sort() function.
-#### Week 5 (June 24th - June 30th)
-- Work on feedback provided from the first evaluation.
-- Prepare documentation for pgr_topological_sort() function.
-## First Evaluation Period (May 27th - June 23rd)
-#### Week 4 (June 17th - June 23rd)
-- Prepare a report for First Evaluation.
-#### Week 3 (June 10th - June 16th)
-- Implement pgr_topological_sort() function along its helper files.
-- Basic testing.
-#### Week 2 (June 2nd - June 9th)
-- Create a basic skeleton for documentation and tests.
-#### Week 1 (May 27th - June 2nd) 
-- Design pgr_topological_sort() function
 
+#### Week 9 (July 22nd - July 28th)
+- Work on feedback provided from the second evaluation.
+- Complete the implementation of pgr_transitive_closure() function.Each implemented function will be delivered with the relevant documentation and tests included.
+#### Week 10 (July 29th - August 4th)
+- Begin implementation of pgr_lengauer_tarjan_dominator_tree() function.
+#### Week 11 (August 5th - August 11th)
+- Complete testing along with writing pgTap tests for pgr_transitive_closure() function and pgr_lengauer_tarjan_dominator_tree() function.
+#### Week 12 (August 12th - August 18th)
+- Review, complete and finalize all documentation and tests.
+= Create a detailed final report.
 
 ## PDF Version 
 [Original Proposal Submitted to Google](https://docs.google.com/document/d/15C_hcTWQPeBqm2i3xmxIQUKglDugb0r_7sXN7JGEPDU)
@@ -123,39 +124,20 @@ Each implemented function will include relevant documentation and tests.
 # Weekly Reports
 ## Third Evaluation Period (July 22nd - August 18th)
 ### Week 12 (August 12th - August 18th)
-- Review, complete and finalize all documentation and tests.
-= Create a detailed final report.
 ### Week 11 (August 5th - August 11th)
-- Complete testing along with writing pgTap tests for pgr_transitive_closure() function and pgr_lengauer_tarjan_dominator_tree() function.
 ### Week 10 (July 29th - August 4th)
-- Begin implementation of pgr_lengauer_tarjan_dominator_tree() function.
 ### Week 9 (July 22nd - July 28th)
-- Work on feedback provided from the second evaluation.
-- Complete the implementation of pgr_transitive_closure() function.Each implemented function will be delivered with the relevant documentation and tests included.
 ## Second Evaluation Period (June 24th - July 21st)
 ### Week 8 (July 15th - July 21st)
-- Begin implementation of pgr_transitive_closure() function.
-- Create a basic skeleton for documentation and tests.
-- Design pgr_lengauer_tarjan_dominator_tree() function.
-- Prepare a report for Second Evaluation. 
 ### Week 7 (July 8th - July 14th)
-- Design pgr_transitive_closure() function.
-- Create a basic skeleton for documentation and tests.
 ### Week 6 (July 1st - July 7th)
-- Complete testing along with writing pgTap tests for pgr_topological_sort() function.
 ### Week 5 (June 24th - June 30th)
-- Work on feedback provided from the first evaluation.
-- Prepare documentation for pgr_topological_sort() function.
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
-- Prepare a report for First Evaluation.
 ### Week 3 (June 10th - June 16th)
-- Implement pgr_topological_sort() function along its helper files.
-- Basic testing.
 ### Week 2 (June 2nd - June 9th)
-- Create a basic skeleton for documentation and tests.
 ### Week 1 (May 27th - June 2nd) 
-- Design pgr_topological_sort() function
+
 ## Community Bonding Period (May 6th - May 27th)
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
