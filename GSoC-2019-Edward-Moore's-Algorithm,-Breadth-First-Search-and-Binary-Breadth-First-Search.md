@@ -155,6 +155,16 @@ Each implemented function will include relevant documentation and tests.
 ### Week 3 (June 10th - June 16th)
 ### Week 2 (June 2nd - June 9th)
 ### Week 1 (May 27th - June 2nd) 
+- What did I complete this week?
+  - Created a development branch named pgr_breadthFirstSearch which will be used to implement the pgr_breadthFirstSearch function.
+  - Added C, C++ and SQL files to define the function signature. These files allow calling the function pgr_breadthFirstSearch() but return an empty result for now.
+  - Added the framework for pgTap tests, inner query tests and crash tests.
+  - Configured the Continuous Integration system named Travis to include the pgr_breadthFirstSearch function in it's builds.
+  - Created a pull request. ([#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5))
+- What am I going to achieve for next week?
+  - In the function's current state, It accepts the input data but does not process the data and will return an empty output. In the next week, I will be porting the Breadth First Search algorithm from the Boost C++ Libraries to my development branch to process the input data.
+- Is there any blocking issue?
+  - Currently, I do not have any blocking issue and will be able to begin coding the functionalities planned for the next week.
 ## Community Bonding Period (May 6th - May 27th)
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
