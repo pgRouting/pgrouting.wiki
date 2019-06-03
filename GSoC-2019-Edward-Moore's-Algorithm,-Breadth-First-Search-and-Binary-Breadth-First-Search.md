@@ -156,11 +156,18 @@ Each implemented function will include relevant documentation and tests.
 ### Week 2 (June 2nd - June 9th)
 ### Week 1 (May 27th - June 2nd) 
 - What did I complete this week?
-  - Created a development branch named pgr_breadthFirstSearch which will be used to implement the pgr_breadthFirstSearch function.
-  - Added C, C++ and SQL files to define the function signature. These files allow calling the function pgr_breadthFirstSearch() but return an empty result for now.
-  - Added the framework for pgTap tests, inner query tests and crash tests.
+  - Set up branch named pgr_breadthFirstSearch on my local repository.
+  - Added breadthFirstSearch.sql. It contains the function signature for both the One-to-Depth and Many-to-Depth query types.
+  - Added _breadthFirstSearch.sql. It contains the internal function signature.
+  - Added breadthFirstSearch.c . It accepts the data from postgres, sets up input/output arrays, calls a function to perform the algorithm, extracts the results and returns it.
+  - Added breadthFirstSearch_driver.cpp . This file contains the algorithm to process the input data. In the current state, the function will simply return an empty set without processing any of the input data.
+  - Added breadthFirstSearch_driver.h . It contains the function definition of "do_pgr_breadthFirstSearch" which is present in the breadthFirstSearch_driver.cpp file.
+  - Set up the CMakeLists.txt files in the src/ and sql/ directories.
+  - Added no_crash_test-breadthFirstSearch.sql and breadthFirstSearch-innerQuery.sql which are pgTap tests.
+  - Added doc-pgr_breadthFirstSearch.test.sql and doc-pgr_breadthFirstSearch.result. These are execution based tests.
+  - Added the function signatures to pgrouting--3.0.0.sig .
   - Configured the Continuous Integration system named Travis to include the pgr_breadthFirstSearch function in it's builds.
-  - Created a pull request. ([#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5))
+  - Merged a pull request with the changes made. ([#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5))
 - What am I going to achieve for next week?
   - In the function's current state, It accepts the input data but does not process the data and will return an empty output. In the next week, I will be porting the Breadth First Search algorithm from the Boost C++ Libraries to my development branch to process the input data.
 - Is there any blocking issue?
