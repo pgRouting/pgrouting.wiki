@@ -119,7 +119,8 @@ Each implemented function will include relevant documentation and tests.
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
-|---|---|---|---|
+| [#7](https://github.com/pgRouting/GSoC-pgRouting/pull/7) | GSOC-2019 week 2 work| 3 June 2019 ||#9|Create topological_sort|---|---|
+
 
 # Weekly Reports
 ## Third Evaluation Period (July 22nd - August 18th)
