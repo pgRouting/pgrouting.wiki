@@ -119,7 +119,9 @@ Each implemented function will include relevant documentation and tests.
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
-| [#7](https://github.com/pgRouting/GSoC-pgRouting/pull/7) | GSOC-2019 week 2 work| 3 June 2019 ||#9|Create topological_sort|---|---|
+|--|--|--|--|
+| [#7](https://github.com/pgRouting/GSoC-pgRouting/pull/7) | GSOC-2019 week 1 work| / | Merge|
+| [#9](https://github.com/pgRouting/GSoC-pgRouting/pull/9)| GSOC-2019 week 2 work| 3 June 2019  |---|
 
 
 # Weekly Reports
