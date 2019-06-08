@@ -135,8 +135,10 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
-| [#9](https://github.com/pgRouting/GSoC-pgRouting/pull/9) | GSOC-2019 week 2 work| 7 June 2019 | |
-| [#7](https://github.com/pgRouting/GSoC-pgRouting/pull/7) | GSOC-2019 week 1 work| 31 May 2019 | Merged |
+| [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 week 2 work| 5 June 2019 | Review |
+| [#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5) | GSOC-2019 week 1 work| 28 May 2019 | Merged |
+| [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
+| [#1](https://github.com/pgRouting/GSoC-pgRouting/pull/1) | GSoC pgRouting Application Requirements | 27 March 2019 | Merged |
 
 
 # Weekly Reports
@@ -154,12 +156,21 @@ Each implemented function will include relevant documentation and tests.
 ### Week 4 (June 17th - June 23rd)
 ### Week 3 (June 10th - June 16th)
 ### Week 2 (June 2nd - June 9th)
+- What did I complete this week?
+  - Added the core algorithm(Boost's Breadth First Search) which works on the input data to provide the requested traversal order of the graph in file pgr_breadthFirstSearch.hpp (C++ File).
+  - Added the logic to transport the input data to the implemented algorithm as well as the logic to process the algorithm's output data in file breadthFirstSearch_driver.cpp.
+  - Fixed minor typos in previous week's code. 
+  - Merged a pull request with the changes made. ([#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8))
+- What am I going to achieve for next week?
+  - I will be cleaning up all the files and code involved up till now by removing unnecessary lines, renaming variables and refactoring code where ever possible. This is to make sure the code is up to the code standards being upheld by pgRouting, to allow future developers to understand and analyse the code without external assistance. 
+- Is there any blocking issue?
+  - None as of now.
 ### Week 1 (May 27th - June 2nd) 
 - What did I complete this week?
-  - Set up branch named pgr_breadthFirstSearch on my local repository.
+  - Set up a branch named pgr_breadthFirstSearch on my local repository.
   - Added breadthFirstSearch.sql. It contains the function signature for both the One-to-Depth and Many-to-Depth query types.
   - Added _breadthFirstSearch.sql. It contains the internal function signature.
-  - Added breadthFirstSearch.c . It accepts the data from postgres, sets up input/output arrays, calls a function to perform the algorithm, extracts the results and returns it.
+  - Added breadthFirstSearch.c . It accepts the data from Postgres, sets up input/output arrays, calls a function to perform the algorithm, extracts the results and returns it.
   - Added breadthFirstSearch_driver.cpp . This file contains the algorithm to process the input data. In the current state, the function will simply return an empty set without processing any of the input data.
   - Added breadthFirstSearch_driver.h . It contains the function definition of "do_pgr_breadthFirstSearch" which is present in the breadthFirstSearch_driver.cpp file.
   - Set up the CMakeLists.txt files in the src/ and sql/ directories.
@@ -176,7 +187,7 @@ Each implemented function will include relevant documentation and tests.
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
-- [x] Add a wiki link to OSGeo's accepted students wiki page.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation and testing standards set by pgRouting.
 - [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL and how they interact with pgRouting.
