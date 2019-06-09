@@ -139,6 +139,20 @@ Each implemented function will include relevant documentation and tests.
 ### Week 4 (June 17th - June 23rd)
 ### Week 3 (June 10th - June 16th)
 ### Week 2 (June 2nd - June 9th)
+
+- What did I complete this week?
+  - Added the pgr_topologicalSort.hpp (C++ File).
+  - Fixed minor errors in previous week's work. 
+  - Read the boost document in order to implement design the function.
+  - Added the pgtap and test files.
+  - Merged a pull request with the changes made. ([#9](https://github.com/pgRouting/GSoC-pgRouting/pull/9))
+  - Changed the function name to cammel case.
+  - Learned to signed commit.
+- What am I going to achieve for next week?
+  - Implement pgr_topological_sort() function along its helper files.
+- Is there any blocking issue?
+  - So far, algorithm-tester.pl does not work well on my desktop. It keeps return the error that my function(xxx) is not existed even I compiled other functions. I will try to figure out the reason next week.
+
 ### Week 1 (May 27th - June 2nd) 
 - What did I complete this week?
   - Created a development branch named toposort to implement the pgr_topologicalSort function.
