@@ -135,7 +135,8 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
-| [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 week 2 work| 5 June 2019 | Review |
+| [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 week 3 work| 10 June 2019 | Review |
+| [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 week 2 work| 5 June 2019 | Merged |
 | [#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5) | GSOC-2019 week 1 work| 28 May 2019 | Merged |
 | [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
 | [#1](https://github.com/pgRouting/GSoC-pgRouting/pull/1) | GSoC pgRouting Application Requirements | 27 March 2019 | Merged |
@@ -155,6 +156,15 @@ Each implemented function will include relevant documentation and tests.
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
 ### Week 3 (June 10th - June 16th)
+- What did I complete this week?
+  - Removed unnecessary header files, redundant code and comments from the files.
+  - Updated test directory query result files to match the current(expected) output of the algorithm. Previously, a dummy result was used since the algorithms had not been implemented yet.
+  - Added documentation for the function which provides a short description of the function, sample usage of the function through sample queries and results, tables that explain the input parameters as well as output parameters and finally reference links to Boost's Breadth First Search documentation as well as Wikipedia's explanation of the Breadth First Search Algorithm.
+  - Merged a pull request with the changes made. ([#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10))
+- What am I going to achieve for next week?
+  - I will be adding input validity checks wherever required, pgTap tests and additional documentation if required. The goal for next week, as well as the first evaluation, would be a fully functional pgRouting function with all the appropriate tests and documentation.
+- Is there any blocking issue?
+  - I have found cases of unexpected output which shall be dealt with in the upcoming week.
 ### Week 2 (June 2nd - June 9th)
 - What did I complete this week?
   - Added the core algorithm(Boost's Breadth First Search) which works on the input data to provide the requested traversal order of the graph in file pgr_breadthFirstSearch.hpp (C++ File).
