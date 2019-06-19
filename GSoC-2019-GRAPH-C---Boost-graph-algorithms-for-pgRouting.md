@@ -122,7 +122,9 @@ Each implemented function will include relevant documentation and tests.
 |--|--|--|--|
 | [#7](https://github.com/pgRouting/GSoC-pgRouting/pull/7) | GSOC-2019 week 1 work | 31 May 2019  | Merged |
 | [#9](https://github.com/pgRouting/GSoC-pgRouting/pull/9) | GSOC-2019 week 2 work | 3 June 2019  |  Merged |
-| [#11](https://github.com/pgRouting/GSoC-pgRouting/pull/11) | GSOC-2019 week 3 work | 11 June 2019  |  --- |
+| [#11](https://github.com/pgRouting/GSoC-pgRouting/pull/11) | GSOC-2019 week 3 work | 11 June 2019 | Merged |
+| [#11](https://github.com/pgRouting/GSoC-pgRouting/pull/13) | GSOC-2019 week 4 work | 20 June 2019 |  --- |
+
 
 
 
@@ -141,6 +143,17 @@ Each implemented function will include relevant documentation and tests.
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
 ### Week 3 (June 10th - June 16th)
+
+- What did I complete this week?
+  - Fixed errors in previous week's work. 
+  - Added the pgtap and test files.
+  - Merged a pull request with the changes made. ([#11](https://github.com/pgRouting/GSoC-pgRouting/pull/11)
+  - Tested function pgr_topologicalSort.
+- What am I going to achieve for next week?
+  - Complete document and help files of pgr_topologicalSort.
+  - Prepare a report for First Evaluation.
+- Is there any blocking issue?
+  - No.
 ### Week 2 (June 2nd - June 9th)
 
 - What did I complete this week?
