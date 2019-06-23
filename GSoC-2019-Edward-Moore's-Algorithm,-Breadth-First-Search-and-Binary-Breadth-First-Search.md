@@ -135,7 +135,8 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
-| [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 week 3 work| 10 June 2019 | Review |
+| [#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12) | GSOC-2019 week 4 work| 19 June 2019 | Merged |
+| [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 week 3 work| 10 June 2019 | Merged |
 | [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 week 2 work| 5 June 2019 | Merged |
 | [#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5) | GSOC-2019 week 1 work| 28 May 2019 | Merged |
 | [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
@@ -155,6 +156,19 @@ Each implemented function will include relevant documentation and tests.
 ### Week 5 (June 24th - June 30th)
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
+- What did I complete this week?
+  - Added a negative value check on the 'max_depth' input parameter of the pgr_breadthFirstSearch function. An error is thrown to the user instead of displaying an empty result.
+  - Modified the implemented algorithm to return the traversal starting at depth zero instead of depth one. This was done to avoid empty output when the input graph contains only a single vertex which is also the source vertex in the function call.
+  - Modified the implemented algorithm to return an empty table when the source vertex is not present in the input graph.
+  - Added function input/output parameter type-check pgTap tests.
+  - Added algorithm edge-cases pgTap tests.
+  - Added additional inner-query pgTap tests.
+  - Added more example queries and their results in the function's documentation page.
+  - Merged a pull request with the changes made. ([#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12))
+- What am I going to achieve for next week?
+  - I will begin working on the next deliverable of my project, which is, implementing the Binary Breadth First Search algorithm in pgRouting. I will be designing the function definition as well as creating a basic skeleton of the function's documentation and tests next week.
+- Is there any blocking issue?
+  - No blocking issues.
 ### Week 3 (June 10th - June 16th)
 - What did I complete this week?
   - Removed unnecessary header files, redundant code and comments from the files.
