@@ -84,7 +84,6 @@ Each implemented function will include relevant documentation and tests.
 - Basic testing.
 #### Week 4 (June 17th - June 23rd)
 - Prepare a report for First Evaluation.
-### Third Evaluation Period (July 22nd - August 18th)
 
 ### Second Evaluation Period (June 24th - July 21st)
 #### Week 5 (June 24th - June 30th)
@@ -100,6 +99,8 @@ Each implemented function will include relevant documentation and tests.
 - Create a basic skeleton for documentation and tests.
 - Design pgr_lengauer_tarjan_dominator_tree() function.
 - Prepare a report for Second Evaluation. 
+
+### Third Evaluation Period (July 22nd - August 18th)
 
 #### Week 9 (July 22nd - July 28th)
 - Work on feedback provided from the second evaluation.
