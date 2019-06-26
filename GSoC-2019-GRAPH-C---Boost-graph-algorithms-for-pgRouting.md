@@ -143,6 +143,15 @@ Each implemented function will include relevant documentation and tests.
 ### Week 5 (June 24th - June 30th)
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
+- What did I complete this week?
+  - Modified the test. 
+  - Merged a pull request with the changes made. ([#13](https://github.com/pgRouting/GSoC-pgRouting/pull/13)
+- What am I going to achieve for next week?
+  - Keep writing document and help files of pgr_topologicalSort.
+  - Complete a report for First Evaluation.
+- Is there any blocking issue?
+  - Now I confront problems on compiling pgrouting function.
+  - So far, I could not compile my function and got a log of errors. I found that many of other existing functions' tests also return failed. I am not sure whether the problem is caused by my configuration or not. Also I could not find the package ' postgresql-server-dev-11' on (macport & brew & fink, OS X). I would try to find other methods to solve it.
 ### Week 3 (June 10th - June 16th)
 
 - What did I complete this week?
