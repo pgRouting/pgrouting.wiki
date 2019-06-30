@@ -135,6 +135,7 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 week 5 work| 28 June 2019 | Merged |
 | [#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12) | GSOC-2019 week 4 work| 19 June 2019 | Merged |
 | [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 week 3 work| 10 June 2019 | Merged |
 | [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 week 2 work| 5 June 2019 | Merged |
@@ -154,6 +155,19 @@ Each implemented function will include relevant documentation and tests.
 ### Week 7 (July 8th - July 14th)
 ### Week 6 (July 1st - July 7th)
 ### Week 5 (June 24th - June 30th)
+- What did I complete this week?
+  - Set up a branch named pgr_binaryBreadthFirstSearch on my local repository.
+  - Added SQL files that contain the function signature for One-to-One, One-to-Many, Many-to-One, Many-to-Many type queries as well as the signature for the internal version of the function.
+  - Added function C file which accepts the data from Postgres, sets up input/output arrays, calls a function to begin the algorithm, extracts the results and returns it.
+  - Added function C++ driver file. This file contains the algorithm to process the input data. In the current state, the function will simply return an empty set without processing any of the input data.
+  - Added InnerQuery pgTap test.
+  - Added Documentation queries and their (dummy)results. The results would be updated later once the actual algorithm has been implemented.
+  - Added the function signatures to pgrouting--3.0.0.sig .
+  - Merged a pull request with the changes made. ([#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15))
+- What am I going to achieve for next week?
+  - For the next two weeks, I will be implementing the Binary Breadth-First Search Algorithm from scratch. For the next week, in particular, I aim to have a simplified version of the algorithm implemented, which I can then work on in the third week.
+- Is there any blocking issue?
+  - No blocking issues.
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
 - What did I complete this week?
