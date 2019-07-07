@@ -135,6 +135,7 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17) | GSOC-2019 week 6 work| 07 July 2019 | Merged |
 | [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 week 5 work| 28 June 2019 | Merged |
 | [#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12) | GSOC-2019 week 4 work| 19 June 2019 | Merged |
 | [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 week 3 work| 10 June 2019 | Merged |
@@ -154,6 +155,14 @@ Each implemented function will include relevant documentation and tests.
 ### Week 8 (July 15th - July 21st)
 ### Week 7 (July 8th - July 14th)
 ### Week 6 (July 1st - July 7th)
+- What did I complete this week?
+  - Created C++ file which contains the core algorithm and linked the file to the pgr_binaryBreadthFirstSearch function.
+  - Added a simple, base version of the target algorithm which is able to calculate the correct path between two nodes in the graph in its current state.
+  - Merged a pull request with the changes made. ([#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17))
+- What am I going to achieve for next week?
+  - In the following week, I aim to have the full implementation of the target algorithm ready. This would include pre-processing checks, elimination of code inefficiencies, refactoring and more.
+- Is there any blocking issue?
+  - No blocking issue.
 ### Week 5 (June 24th - June 30th)
 - What did I complete this week?
   - Set up a branch named pgr_binaryBreadthFirstSearch on my local repository.
