@@ -135,6 +135,7 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18) | GSOC-2019 week 7 work| 14 July 2019 | Merged |
 | [#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17) | GSOC-2019 week 6 work| 07 July 2019 | Merged |
 | [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 week 5 work| 28 June 2019 | Merged |
 | [#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12) | GSOC-2019 week 4 work| 19 June 2019 | Merged |
@@ -154,6 +155,16 @@ Each implemented function will include relevant documentation and tests.
 ## Second Evaluation Period (June 24th - July 21st)
 ### Week 8 (July 15th - July 21st)
 ### Week 7 (July 8th - July 14th)
+- What did I complete this week?
+  - Added path-cost calculation to the algorithm.
+  - Replaced usage of a C++ STL map container with a C++ STL vector container. (Vector container has a lower runtime complexity compared to map container for accessing stored elements)
+  - Refactored the path-generation and cost-calculation sections into multiple, easy-to-read modules.
+  - Added a pre-processing check that verifies that the input graph satisfies the restrictions set by the algorithm which are required to be followed for successful execution. An error is thrown if restrictions are not met.
+  - Merged a pull request with the changes made. ([#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18))
+- What am I going to achieve for next week?
+  - In the following week, I plan to write tests as well as documentation for the algorithm. By the end of the week, I aim to have the algorithm be ready-to-implement with all relevant work completed before moving on to the next deliverable of my project in the third coding period.
+- Is there any blocking issue?
+  - No blocking issue.
 ### Week 6 (July 1st - July 7th)
 - What did I complete this week?
   - Created C++ file which contains the core algorithm and linked the file to the pgr_binaryBreadthFirstSearch function.
