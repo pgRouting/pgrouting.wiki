@@ -135,6 +135,7 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 week 8 work| 14 July 2019 | Merged |
 | [#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18) | GSOC-2019 week 7 work| 14 July 2019 | Merged |
 | [#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17) | GSOC-2019 week 6 work| 07 July 2019 | Merged |
 | [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 week 5 work| 28 June 2019 | Merged |
@@ -154,6 +155,20 @@ Each implemented function will include relevant documentation and tests.
 ### Week 9 (July 22nd - July 28th)
 ## Second Evaluation Period (June 24th - July 21st)
 ### Week 8 (July 15th - July 21st)
+- What did I complete this week?
+  - Added the following categories of pgTap tests:
+    - Inner Query Tests
+    - Edge Case Tests
+    - Parameter Type Checks
+    - Crash Tests
+    - Comparison Tests
+  - Added function documentation page which also includes sample queries.
+  - Modified method of displaying pre-processing error.(Previously used the 'assert' function to throw an error but have now shifted to simply printing the error message and terminating the function execution.)
+  - Merged a pull request with the changes made. ([#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20))
+- What am I going to achieve for next week?
+  - From the next week onwards, I will begin working on the last deliverable of my project, which is, implementing Edward Moore's Algorithm in pgRouting. I will be designing the function definition as well as creating a basic skeleton of the function's documentation and tests next week.
+- Is there any blocking issue?
+  - No blocking issue.
 ### Week 7 (July 8th - July 14th)
 - What did I complete this week?
   - Added path-cost calculation to the algorithm.
