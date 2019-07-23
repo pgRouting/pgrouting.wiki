@@ -125,7 +125,15 @@ Each implemented function will include relevant documentation and tests.
 | [#9](https://github.com/pgRouting/GSoC-pgRouting/pull/9) | GSOC-2019 week 2 work | 3 June 2019  |  Merged |
 | [#11](https://github.com/pgRouting/GSoC-pgRouting/pull/11) | GSOC-2019 week 3 work | 11 June 2019 | Merged |
 | [#13](https://github.com/pgRouting/GSoC-pgRouting/pull/13) | GSOC-2019 week 4 work | 20 June 2019 | Merged |
-| [#14](https://github.com/pgRouting/GSoC-pgRouting/pull/14) | GSOC-2019 week 5 work | 25 June 2019 |  --- |
+| [#14](https://github.com/pgRouting/GSoC-pgRouting/pull/14) | GSOC-2019 week 5 work | 25 June 2019 |  Merged |
+| [#16](https://github.com/pgRouting/GSoC-pgRouting/pull/16) | GSOC-2019 week 6 work | 7 July 2019 |  Merged |
+| [#19](https://github.com/pgRouting/GSoC-pgRouting/pull/19) | GSOC-2019 week 7 work | 14 July 2019 |  Merged |
+| [#21](https://github.com/pgRouting/GSoC-pgRouting/pull/21) | GSOC-2019 week 8 work | 21 July 2019 |  Merged |
+
+
+
+
+
 
 
 
