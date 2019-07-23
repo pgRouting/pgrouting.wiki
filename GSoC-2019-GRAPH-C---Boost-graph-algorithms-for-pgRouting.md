@@ -140,9 +140,45 @@ Each implemented function will include relevant documentation and tests.
 ### Week 9 (July 22nd - July 28th)
 ## Second Evaluation Period (June 24th - July 21st)
 ### Week 8 (July 15th - July 21st)
+- What did I complete this week?
+  - Merged a pull request with the changes made. ([#21](https://github.com/pgRouting/GSoC-pgRouting/pull/21)
+  - Keep designing pgr_transitive_closure() function.
+  - Learn how to debug via log.
+- What am I going to achieve for next week?
+  - Complete the implementation of pgr_transitive_closure() function.
+- Is there any blocking issue?
+  - No.
 ### Week 7 (July 8th - July 14th)
+- What did I complete this week?
+  - Merged a pull request with the changes made. ([#19](https://github.com/pgRouting/GSoC-pgRouting/pull/19)
+  - Design pgr_transitive_closure() function.
+  - Fix bugs of fucntion pgr_topologicalSort().
+- What am I going to achieve for next week?
+  - Begin implementation of pgr_transitive_closure() function.
+  - Create a basic skeleton for documentation and tests.
+  - Design pgr_lengauer_tarjan_dominator_tree() function.
+  - Prepare a report for Second Evaluation.
+- Is there any blocking issue?
+  - Should I create a new branch for the new function? If yes, which branch should I make the branch from, 'toposort' or 'upstream/develop'?
 ### Week 6 (July 1st - July 7th)
+- What did I complete this week?
+  - Merged a pull request with the changes made. ([#16](https://github.com/pgRouting/GSoC-pgRouting/pull/16)
+  - Completed document for pgr_topologicalSort.
+- What am I going to achieve for next week?
+  - Design pgr_transitive_closure() function.
+- Is there any blocking issue?
+  - No.
 ### Week 5 (June 24th - June 30th)
+- What did I complete this week?
+  - Modified the test. 
+  - Fixed bugs of pgr_topologicalSort.
+  - Merged a pull request with the changes made. ([#14](https://github.com/pgRouting/GSoC-pgRouting/pull/14)
+  - Completed a report for First Evaluation.
+  - Finally set up the right configuration.
+- What am I going to achieve for next week?
+  - Writing the rest of documents and help files of pgr_topologicalSort.
+- Is there any blocking issue?
+  - No.
 ## First Evaluation Period (May 27th - June 23rd)
 ### Week 4 (June 17th - June 23rd)
 - What did I complete this week?
