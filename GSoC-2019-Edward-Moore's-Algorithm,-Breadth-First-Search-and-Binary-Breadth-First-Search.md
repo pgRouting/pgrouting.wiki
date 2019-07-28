@@ -135,7 +135,8 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
-| [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 week 8 work| 14 July 2019 | Merged |
+| [#23](https://github.com/pgRouting/GSoC-pgRouting/pull/23) | GSOC-2019 week 9 work| 28 July 2019 | Merged |
+| [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 week 8 work| 21 July 2019 | Merged |
 | [#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18) | GSOC-2019 week 7 work| 14 July 2019 | Merged |
 | [#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17) | GSOC-2019 week 6 work| 07 July 2019 | Merged |
 | [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 week 5 work| 28 June 2019 | Merged |
@@ -153,6 +154,17 @@ Each implemented function will include relevant documentation and tests.
 ### Week 11 (August 5th - August 11th)
 ### Week 10 (July 29th - August 4th)
 ### Week 9 (July 22nd - July 28th)
+- What did I complete this week?
+  - Set up a branch named pgr_edwardMoore on my local repository.
+  - Added SQL files that contain the function signature for One-to-One, One-to-Many, Many-to-One, Many-to-Many type queries as well as the signature for the internal version of the function.
+  - Added function C file which accepts the data from Postgres, sets up input/output arrays, calls a function to begin the algorithm, extracts the results and returns it.
+  - Added function C++ driver file. This file contains the algorithm to process the input data. In the current state, the function will simply return an empty set without processing any of the input data.
+  - Added InnerQuery pgTap test.
+  - Added Documentation queries and their (dummy)results. The results would be updated later once the actual algorithm has been implemented.
+  - Added the function signatures to pgrouting--3.0.0.sig .
+  - Merged a pull request with the changes made. ([#23](https://github.com/pgRouting/GSoC-pgRouting/pull/23))
+- What am I going to achieve for next week?
+  - For the next two weeks, I will be implementing Edward's Moore Algorithm from scratch. For the next week, in particular, I aim to have an implementation of the algorithm that will work on graphs containing non-negative edge costs. (The full algorithm can work on graphs containing edge costs of any value) 
 ## Second Evaluation Period (June 24th - July 21st)
 ### Week 8 (July 15th - July 21st)
 - What did I complete this week?
