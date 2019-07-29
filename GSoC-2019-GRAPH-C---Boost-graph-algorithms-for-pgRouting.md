@@ -129,6 +129,10 @@ Each implemented function will include relevant documentation and tests.
 | [#16](https://github.com/pgRouting/GSoC-pgRouting/pull/16) | GSOC-2019 week 6 work | 7 July 2019 |  Merged |
 | [#19](https://github.com/pgRouting/GSoC-pgRouting/pull/19) | GSOC-2019 week 7 work | 14 July 2019 |  Merged |
 | [#21](https://github.com/pgRouting/GSoC-pgRouting/pull/21) | GSOC-2019 week 8 work | 21 July 2019 |  Merged |
+| [#22](https://github.com/pgRouting/GSoC-pgRouting/pull/22) | GSOC-2019 week 9 work | 22 July 2019 |  Merged |
+| [#24](https://github.com/pgRouting/GSoC-pgRouting/pull/24) | GSOC-2019 week 10 work| 29 July 2019 |  / |
+
+
 
 
 
@@ -146,6 +150,16 @@ Each implemented function will include relevant documentation and tests.
 ### Week 11 (August 5th - August 11th)
 ### Week 10 (July 29th - August 4th)
 ### Week 9 (July 22nd - July 28th)
+- What did I complete this week?
+  - Merged a pull request with the changes made. ([#22](https://github.com/pgRouting/GSoC-pgRouting/pull/22)
+  - Complete the second evaluation.
+  - Keep designing pgr_transitive_closure() function.
+- What am I going to achieve for next week?
+  - Complete the implementation of pgr_transitive_closure() function. 
+  - Create a basic skeleton for documentation and tests for pgr_transitive_closure() function.
+  - Begin implementation of pgr_lengauer_tarjan_dominator_tree() function.
+- Is there any blocking issue?
+  - No.
 ## Second Evaluation Period (June 24th - July 21st)
 ### Week 8 (July 15th - July 21st)
 - What did I complete this week?
