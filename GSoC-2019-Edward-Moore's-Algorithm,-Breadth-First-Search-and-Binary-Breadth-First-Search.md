@@ -135,6 +135,7 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#25](https://github.com/pgRouting/GSoC-pgRouting/pull/25) | GSOC-2019 week 10 work|3 August 2019 | Merged |
 | [#23](https://github.com/pgRouting/GSoC-pgRouting/pull/23) | GSOC-2019 week 9 work| 28 July 2019 | Merged |
 | [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 week 8 work| 21 July 2019 | Merged |
 | [#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18) | GSOC-2019 week 7 work| 14 July 2019 | Merged |
@@ -153,6 +154,14 @@ Each implemented function will include relevant documentation and tests.
 ### Week 12 (August 12th - August 18th)
 ### Week 11 (August 5th - August 11th)
 ### Week 10 (July 29th - August 4th)
+- What did I complete this week?
+  - Created C++ file which contains the core algorithm and linked the file to the pgr_edwardMoore function.
+  - Added a simple, base version of the target algorithm which is able to calculate the correct path as well as the cost between two nodes in a graph containing only edges with a non-negative cost. 
+  - Merged a pull request with the changes made. ([#25](https://github.com/pgRouting/GSoC-pgRouting/pull/25))
+- What am I going to achieve for next week?
+  - In the following week, I aim to have the full implementation of the target algorithm ready. In the final state, the algorithm will be able to work on graphs containing edges of any cost value.
+- Is there any blocking issue?
+  - No blocking issue.
 ### Week 9 (July 22nd - July 28th)
 - What did I complete this week?
   - Set up a branch named pgr_edwardMoore on my local repository.
