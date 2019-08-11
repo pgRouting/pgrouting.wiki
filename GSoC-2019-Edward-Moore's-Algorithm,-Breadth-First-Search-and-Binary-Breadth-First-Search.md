@@ -135,6 +135,9 @@ Each implemented function will include relevant documentation and tests.
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
+| [#31](https://github.com/pgRouting/GSoC-pgRouting/pull/31) | GSOC-2019 week 11 - Doc/Tests |11 August 2019 | Merged |
+| [#29](https://github.com/pgRouting/GSoC-pgRouting/pull/29) | GSOC-2019 week 11 - Lint/Misc Changes| 9 August 2019 | Merged |
+| [#27](https://github.com/pgRouting/GSoC-pgRouting/pull/27) | GSOC-2019 week 11 - Pre Week Changes|5 August 2019 | Merged |
 | [#25](https://github.com/pgRouting/GSoC-pgRouting/pull/25) | GSOC-2019 week 10 work|3 August 2019 | Merged |
 | [#23](https://github.com/pgRouting/GSoC-pgRouting/pull/23) | GSOC-2019 week 9 work| 28 July 2019 | Merged |
 | [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 week 8 work| 21 July 2019 | Merged |
