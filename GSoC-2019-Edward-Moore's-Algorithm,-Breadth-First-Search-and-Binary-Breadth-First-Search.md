@@ -156,6 +156,15 @@ Each implemented function will include relevant documentation and tests.
 ## Third Evaluation Period (July 22nd - August 18th)
 ### Week 12 (August 12th - August 18th)
 ### Week 11 (August 5th - August 11th)
+- What did I complete this week?
+  - Reorganised files and made lint changes to being code up to Google's C++ standards in preparation for branch deployment.
+  - Added documentation and no-crash pgTap test for Edward Moore's algorithm.
+  - Merged three pull requests containing the above changes. ([#27](https://github.com/pgRouting/GSoC-pgRouting/pull/27), [#29](https://github.com/pgRouting/GSoC-pgRouting/pull/29), [#31](https://github.com/pgRouting/GSoC-pgRouting/pull/31))
+- What am I going to achieve for next week?
+  - In the following week, I will begin integrating all the code I have written and the changes I have made into pgRouting's [main](https://github.com/pgRouting/pgRouting) repository. (Currently, code resides on pgRouting's [GSoC](https://github.com/pgRouting/GSoC-pgRouting) repository)
+- Is there any blocking issue?
+  - Not a blocking issue, I had mentioned in last week's report that I would be implementing Edward Moore's algorithm for negative-weighted graphs but after discussion with my mentors, We have decided to forgo this feature due to extensive 
+ internal changes and tests required to support negative-weighted graphs on pgRouting (Currently, pgRouting is not compatible with negative-weighted graphs)
 ### Week 10 (July 29th - August 4th)
 - What did I complete this week?
   - Created C++ file which contains the core algorithm and linked the file to the pgr_edwardMoore function.
