@@ -157,6 +157,14 @@ Each implemented function will include relevant documentation and tests.
 # Weekly Reports
 ## Third Evaluation Period (July 22nd - August 18th)
 ### Week 12 (August 12th - August 18th)
+- What did I complete this week?
+  - Added additional comparison based pgTap test and documentation queries for Edward Moore's algorithm.
+  - Documentation clean-up for all implemented algorithms.
+  - Merged three pull requests containing the above changes. ([#32](https://github.com/pgRouting/GSoC-pgRouting/pull/32), [#33](https://github.com/pgRouting/GSoC-pgRouting/pull/33), [#1240](https://github.com/pgRouting/pgrouting/pull/1240))
+- What am I going to achieve for next week?
+  - I will be making the final report as per the guidelines set by Google as well as the ones set by [Margherita Di Leo](https://lists.osgeo.org/pipermail/soc/2019-August/004359.html) 
+- Is there any blocking issue?
+  - No.
 ### Week 11 (August 5th - August 11th)
 - What did I complete this week?
   - Reorganised files and made lint changes to being code up to Google's C++ standards in preparation for branch deployment.
