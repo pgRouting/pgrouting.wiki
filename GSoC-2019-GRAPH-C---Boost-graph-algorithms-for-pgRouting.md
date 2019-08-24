@@ -130,25 +130,47 @@ Each implemented function will include relevant documentation and tests.
 | [#19](https://github.com/pgRouting/GSoC-pgRouting/pull/19) | GSOC-2019 week 7 work | 14 July 2019 |  Merged |
 | [#21](https://github.com/pgRouting/GSoC-pgRouting/pull/21) | GSOC-2019 week 8 work | 21 July 2019 |  Merged |
 | [#22](https://github.com/pgRouting/GSoC-pgRouting/pull/22) | GSOC-2019 week 9 work | 22 July 2019 |  Merged |
-| [#24](https://github.com/pgRouting/GSoC-pgRouting/pull/24) | GSOC-2019 week 10 work| 29 July 2019 |  / |
-
-
-
-
-
-
-
-
-
-
-
-
+| [#24](https://github.com/pgRouting/GSoC-pgRouting/pull/24) | GSOC-2019 week 10 work | 29 July 2019 |  Merged |
+| [#26](https://github.com/pgRouting/GSoC-pgRouting/pull/26) | GSOC-2019 week 11 work | 5 August 2019 |  Merged |
+| [#30](https://github.com/pgRouting/GSoC-pgRouting/pull/30) | GSOC-2019 week 12 work | 9 August 2019 |  Merged |
+| [#1238](https://github.com/pgRouting/pgrouting/pull/1238) | GSOC-2019 week 12 work | 15 August 2019 |  Merged |
 
 # Weekly Reports
 ## Third Evaluation Period (July 22nd - August 18th)
 ### Week 12 (August 12th - August 18th)
+- What did I complete this week?
+  - Merged a pull request with the changes made. (https://github.com/pgRouting/pgrouting/pull/1238)
+  - Merged a pull request with the changes made. ([#30](https://github.com/pgRouting/GSoC-pgRouting/pull/30)
+  - Integrate everything to main repository. 
+  - Review, complete and finalize all documentation and tests.
+ - What am I going to achieve for next week?
+  - Prepare a detailed final report.
+- Is there any blocking issue?
+  - No.
 ### Week 11 (August 5th - August 11th)
+- What did I complete this week?
+  - Merged a pull request with the changes made. ([#26](https://github.com/pgRouting/GSoC-pgRouting/pull/26)
+  - Complete the rest part of pgr_transitive_closure() function.
+  - Do code quality check and fix errors. 
+- What am I going to achieve for next week?
+  - Debug.
+  - Prepare for integrating everything to main repository.
+  - Review, complete and finalize all documentation and tests.
+  - Create a detailed final report.
+- Is there any blocking issue?
+  - No.
 ### Week 10 (July 29th - August 4th)
+- What did I complete this week?
+  - Merged a pull request with the changes made. ([#24](https://github.com/pgRouting/GSoC-pgRouting/pull/24)
+  - Learned the changes of the project.
+  - Learned how to do code quality check.
+  - Kept designing pgr_transitive_closure() function.
+- What am I going to achieve for next week?
+  - Do code quality check and fix errors. 
+  - Complete the rest part of pgr_transitive_closure() function. 
+  - Write pgr_lengauer_tarjan_dominator_tree() function.
+- Is there any blocking issue?
+  - No.
 ### Week 9 (July 22nd - July 28th)
 - What did I complete this week?
   - Merged a pull request with the changes made. ([#22](https://github.com/pgRouting/GSoC-pgRouting/pull/22)
