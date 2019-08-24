@@ -5,7 +5,6 @@ Table of Contents
       * [Brief Description](#brief-description)
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
-      * [Slides](#slides)
       * [Timeline](#timeline)
          * [Community Bonding Period (May 6th - May 27th)](#community-bonding-period-may-6th---may-27th)
          * [First Coding Period (May 27th - June 23rd)](#first-coding-period-may-27th---june-23rd)
@@ -25,6 +24,7 @@ Table of Contents
             * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)
       * [Participants](#participants)
       * [Detailed Proposal](#detailed-proposal)
+   * [Slides](#slides)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Summary Video of Contributions Made](#summary-video-of-contributions-made)
    * [Weekly Reports](#weekly-reports)
@@ -75,10 +75,6 @@ The variants of Dijkstra’s algorithm implemented in pgRouting have a run-time 
 3. Implementation of Edward Moore's algorithm for pgRouting.
 
 Each implemented function will include relevant documentation and tests.
-
-## Slides
-https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6mV6u9xifi4SGjlnMWhCOZ_F8Ulr2dqjdoaO8Ssi6bRvNlXd/pub?start=false&loop=false&delayms=3000&slide=id.g5fc0475bda_1_54
-
 
 ## Timeline
 ### Community Bonding Period (May 6th - May 27th)
@@ -138,6 +134,9 @@ https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6
 
 ## Detailed Proposal 
 [Detailed Proposal in PDF format](https://drive.google.com/open?id=1gPpFa7tI17vUPK7FJp2z5ybMnyVdgRFR)
+
+# Slides
+https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6mV6u9xifi4SGjlnMWhCOZ_F8Ulr2dqjdoaO8Ssi6bRvNlXd/pub?start=false&loop=false&delayms=3000&slide=id.g5fc0475bda_1_54
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
