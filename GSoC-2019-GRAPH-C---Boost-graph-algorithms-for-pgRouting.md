@@ -111,7 +111,7 @@ Each implemented function will include relevant documentation and tests.
 - Complete testing along with writing pgTap tests for pgr_transitive_closure() function and pgr_lengauer_tarjan_dominator_tree() function.
 #### Week 12 (August 12th - August 18th)
 - Review, complete and finalize all documentation and tests.
-= Create a detailed final report.
+- Create a detailed final report.
 
 ## PDF Version 
 [Original Proposal Submitted to Google](https://docs.google.com/document/d/15C_hcTWQPeBqm2i3xmxIQUKglDugb0r_7sXN7JGEPDU)
