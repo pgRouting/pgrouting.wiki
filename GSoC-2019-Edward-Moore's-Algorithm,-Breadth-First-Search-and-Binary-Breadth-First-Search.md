@@ -5,6 +5,7 @@ Table of Contents
       * [Brief Description](#brief-description)
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
+      * [Slides](#slides)
       * [Timeline](#timeline)
          * [Community Bonding Period (May 6th - May 27th)](#community-bonding-period-may-6th---may-27th)
          * [First Coding Period (May 27th - June 23rd)](#first-coding-period-may-27th---june-23rd)
@@ -25,6 +26,7 @@ Table of Contents
       * [Participants](#participants)
       * [Detailed Proposal](#detailed-proposal)
    * [Log of Pull Requests](#log-of-pull-requests)
+   * [Summary Video of Contributions Made](#summary-video-of-contributions-made)
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 22nd - August 18th)](#third-evaluation-period-july-22nd---august-18th)
          * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th-1)
@@ -73,6 +75,11 @@ The variants of Dijkstra’s algorithm implemented in pgRouting have a run-time 
 3. Implementation of Edward Moore's algorithm for pgRouting.
 
 Each implemented function will include relevant documentation and tests.
+
+## Slides
+https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6mV6u9xifi4SGjlnMWhCOZ_F8Ulr2dqjdoaO8Ssi6bRvNlXd/pub?start=false&loop=false&delayms=3000&slide=id.g5fc0475bda_1_54
+
+
 ## Timeline
 ### Community Bonding Period (May 6th - May 27th)
 - Set up the development environment.  
@@ -153,6 +160,8 @@ Each implemented function will include relevant documentation and tests.
 | [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
 | [#1](https://github.com/pgRouting/GSoC-pgRouting/pull/1) | GSoC pgRouting Application Requirements | 27 March 2019 | Merged |
 
+# Summary Video of Contributions Made
+[https://www.youtube.com/watch?v=3DJNHBzjY4s](https://www.youtube.com/watch?v=3DJNHBzjY4s)
 
 # Weekly Reports
 ## Third Evaluation Period (July 22nd - August 18th)
