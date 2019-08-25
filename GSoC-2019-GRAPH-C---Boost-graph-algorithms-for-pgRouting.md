@@ -327,6 +327,8 @@ I have added Topological Sort algorithm and Transitive Closure algorithms to pgR
    - **pgr_transitiveClosure**
 **State of the art before the project:** PgRouting didn't have above functionalities before my GSoC. 
 **Addition that my project brought to pgRouting:** The deliverables are code, documentation, documentation tests, pgTap of above functions.
+
+
 **Future Directions:** 
    - Due to time constraints, the mentors decided that the third planned function was not to be developed. But the two developed functions are going to be included in the next release of pgRouting as experimental functions.
    - Design the third function, pgr_lengauer_tarjan_dominator_tree().
