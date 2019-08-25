@@ -329,7 +329,7 @@ https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6
 - [Pull Request] [Documentation Fix](https://github.com/pgRouting/pgrouting/pull/1197)
 
 # Final Report
-(The below report was sent to the GSoC mailing list of OSGeo)
+(The below report was sent to the GSoC mailing list of OSGeo which can be found [here](https://lists.osgeo.org/pipermail/soc/2019-August/004373.html))
 
 
 Hello everyone, 
