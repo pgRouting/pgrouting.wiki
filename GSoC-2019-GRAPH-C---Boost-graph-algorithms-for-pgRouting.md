@@ -332,10 +332,10 @@ I have added Topological Sort algorithm and Transitive Closure algorithms to pgR
 
 **Links:**
 
-   - **Wiki: **
+   - **Wiki:**
    https://github.com/pgRouting/pgrouting/wiki/GSoC-2019-GRAPH-C---Boost-graph-algorithms-for-pgRouting
    - **Last Pull Request:** https://github.com/pgRouting/pgrouting/pull/1238
-   - **Slide: ** https://docs.google.com/presentation/d/e/2PACX-1vSz6R0yP5qCcVA8hdV6eE_okREzebolAJ95Oq5AvRFmn_I9SMd_kFVvz3HpuQP6_nL28c3PfL5XQyeO/pub?start=false&loop=false&delayms=3000
+   - **Slide:** https://docs.google.com/presentation/d/e/2PACX-1vSz6R0yP5qCcVA8hdV6eE_okREzebolAJ95Oq5AvRFmn_I9SMd_kFVvz3HpuQP6_nL28c3PfL5XQyeO/pub?start=false&loop=false&delayms=3000
    - **Tag:** https://github.com/pgRouting/GSoC-pgRouting/releases/tag/GSoC-nike0good-2019
    - **Video:** https://www.youtube.com/watch?v=NnlXh0gB3yg
 
