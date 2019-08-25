@@ -336,32 +336,32 @@ Hello everyone,
 
 With GSoC coming to an end, I present to you the final report of my work over the past three months! It has been an incredible experience!
 
-**Title** - Implementation of Edward Moore's Algorithm, Breadth First Search and Binary Breadth First Search in pgRouting.
+**Title** - Implementation of Edward Moore's Algorithm, Breadth-First Search and Binary Breadth-First Search in pgRouting.
 
 **Organisation** - pgRouting under OSGeo
 
 **Abstract** - 
-This GSoC project dealt with implementing three new graph algorithms in pgRouting. The algorithms are decribed as follows:
+This GSoC project dealt with implementing three new graph algorithms in pgRouting. The algorithms are described as follows:
 
 *Edward Moore's Algorithm* is an improvement over Bellman-Ford algorithm and can compute single-source minimum cost paths in weighted (including negative weights) directed graphs. It has an average running time of O(E) on random graphs and the same worst-case complexity as Bellman-Ford's algorithm of O(V*E).
 
-*Boost::Breadth First Search* is the implementation of the classic Breadth First Algorithm in the Boost Graph Library. It is a basic graph traversal algorithm which can be applied to any type of graph. One of its various applications is to find the path with minimum edges from a given source to any arbitrary destination. It has a linear time complexity of O(V + E).
+*Boost::Breadth-First Search* is the implementation of the classic Breadth-First Algorithm in the Boost Graph Library. It is a basic graph traversal algorithm which can be applied to any type of graph. One of its various applications is to find the path with minimum edges from a given source to any arbitrary destination. It has a linear time complexity of O(V + E).
 
-*Binary Breadth First Search* is a modification of the standard Breadth First Search algorithm and can calculate single-source minimum cost paths in a weighted graph where weights of all edges are either zero or some constant C. It has a linear time complexity of O(V+E) compared to O(E + V log V) of Dijkstra’s algorithm.
+*Binary Breadth-First Search* is a modification of the standard Breadth-First Search algorithm and can calculate single-source minimum cost paths in a weighted graph where weights of all edges are either zero or some constant C. It has a linear time complexity of O(V+E) compared to O(E + V log V) of Dijkstra’s algorithm.
 
 **State of the Project Before GSoC** -
 pgRouting did not have any of the proposed algorithms implemented.
 
-pgRouting lacked a single standard function for Breadth First Search graph traversal, which is used in various other implemented algorithms. This led to repetition of code as well as sub-standard internal implementations.
+pgRouting lacked a single standard function for Breadth-First Search graph traversal, which is used in various other implemented algorithms. This led to the repetition of code as well as sub-standard internal implementations.
 
 pgRouting has a variety of least-cost path algorithms implemented but these algorithms are suited for general use. For specific situations, faster algorithms exist that produce equivalent results.
 
 **Value of Project to pgRouting**
-The 'Breadth First Search' algorithm is now a function of it's own and is meant for general use. Since it is a common sub-step in different algorithms, this function reduces repetition of code across different implementations as well as provides a one-stop, efficient solution. 
+The 'Breadth-First Search' algorithm is now a function of its own and is meant for general use. Since it is a common sub-step in different algorithms, this function reduces repetition of code across different implementations as well as provides a one-stop, efficient solution. 
 
-The 'Binary Breadth First Search' algorithm allows users to quickly process very large graphs when their graphs meet a specific set of conditions rather than use a slower, all-purpose function.
+The 'Binary Breadth-First Search' algorithm allows users to quickly process very large graphs when their graphs meet a specific set of conditions rather than use a slower, all-purpose function.
 
-The 'Edward Moore's' algorithm can be extended as the 'all-purpose' least-cost path finding algorithm when pgRouting enables support for graphs with negative weights. Currently, it can be used as a replacement for djikstra's algorithm since the average running time of Edward Moore's algorithm is faster by a log factor.
+The 'Edward Moore's' algorithm can be extended as the 'all-purpose' least-cost path finding algorithm when pgRouting enables support for graphs with negative weights. Currently, it can be used as a replacement for Dijkstra's algorithm since the average running time of Edward Moore's algorithm is faster by a log factor.
 
 **Potential Future Work**
 
