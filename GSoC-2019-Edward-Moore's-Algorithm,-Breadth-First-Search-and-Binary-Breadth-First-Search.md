@@ -329,56 +329,43 @@ https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6
 - [Pull Request] [Documentation Fix](https://github.com/pgRouting/pgrouting/pull/1197)
 
 # Final Report
-(The below report was sent to the GSoC mailing list of OSGeo which can be found [here](https://lists.osgeo.org/pipermail/soc/2019-August/004373.html))
+(The below report was sent to the GSoC mailing list of OSGeo which can be found [here](https://lists.osgeo.org/pipermail/soc/2019-August/004375.html))
 
 
-Hello everyone, 
+Hi all,
 
-With GSoC coming to an end, I present to you the final report of my work over the past three months! It has been an incredible experience!
+My name is Hang Wu. And this is my final report for my GSoC project.
 
-**Title** - Implementation of Edward Moore's Algorithm, Breadth-First Search and Binary Breadth-First Search in pgRouting.
+*Title:  GSoC 2019 GRAPH C Boost graph algorithms for pgRouting *
 
-**Organisation** - pgRouting under OSGeo
+*Organization: *pgRouting under OSGeo
 
-**Abstract** - 
-This GSoC project dealt with implementing three new graph algorithms in pgRouting. The algorithms are described as follows:
+*Abstract: *
 
-*Edward Moore's Algorithm* is an improvement over Bellman-Ford algorithm and can compute single-source minimum cost paths in weighted (including negative weights) directed graphs. It has an average running time of O(E) on random graphs and the same worst-case complexity as Bellman-Ford's algorithm of O(V*E).
+Topological sort is a sorting algorithm. It is a linear ordering of its vertices such that for every directed edge uv from vertex u to vertex v, u comes before v in the ordering. The concept of transitive closure can be thought of as constructing a data structure that makes it possible to answer reachability questions. By using C Boost graph algorithms, these problems can be solved with lesser time complexity.
 
-*Boost::Breadth-First Search* is the implementation of the classic Breadth-First Algorithm in the Boost Graph Library. It is a basic graph traversal algorithm which can be applied to any type of graph. One of its various applications is to find the path with minimum edges from a given source to any arbitrary destination. It has a linear time complexity of O(V + E).
+I have added Topological Sort algorithm and Transitive Closure algorithms to
+pgRouting during this GSoC period.
 
-*Binary Breadth-First Search* is a modification of the standard Breadth-First Search algorithm and can calculate single-source minimum cost paths in a weighted graph where weights of all edges are either zero or some constant C. It has a linear time complexity of O(V+E) compared to O(E + V log V) of Dijkstra’s algorithm.
+*Implemented functions:*
+ - * pgr_topologicalSort*
+ - * pgr_transitiveClosure*
 
-**State of the Project Before GSoC** -
-pgRouting did not have any of the proposed algorithms implemented.
+*State of the art before the project: *pgRouting didn't have above functionalities before my GSoC. *Addition that my project brought to pgRouting: * *The deliverables are code, documentation, documentation tests, pgTap of above functions.* 
 
-pgRouting lacked a single standard function for Breadth-First Search graph traversal, which is used in various other implemented algorithms. This led to the repetition of code as well as sub-standard internal implementations.
+* Future Directions: * - Due to time constraints, the mentors decided that the third planned function was not to be developed. But the two developed functions are going to be included in the next release of pgRouting as experimental functions.
+   - Design the third function, pgr_lengauer_tarjan_dominator_tree().
 
-pgRouting has a variety of least-cost path algorithms implemented but these algorithms are suited for general use. For specific situations, faster algorithms exist that produce equivalent results.
+*Links:*
+   - *Wiki: *
+   https://github.com/pgRouting/pgrouting/wiki/GSoC-2019-GRAPH-C---Boost-graph-algorithms-for-pgRouting
+   - *Last Pull Request:* 
+pgRouting/GSoC-pgRouting#26
+pgRouting/GSoC-pgRouting#30
+https://github.com/pgRouting/pgrouting/pull/1238
+   - *Slide: *
+   https://docs.google.com/presentation/d/e/2PACX-1vSz6R0yP5qCcVA8hdV6eE_okREzebolAJ95Oq5AvRFmn_I9SMd_kFVvz3HpuQP6_nL28c3PfL5XQyeO/pub?start=false&loop=false&delayms=3000
+   - *Tag:* https://github.com/pgRouting/GSoC-pgRouting/releases/tag/GSoC-nike0good-2019
+   - *Video:* https://www.youtube.com/watch?v=NnlXh0gB3yg
 
-**Value of Project to pgRouting**
-The 'Breadth-First Search' algorithm is now a function of its own and is meant for general use. Since it is a common sub-step in different algorithms, this function reduces repetition of code across different implementations as well as provides a one-stop, efficient solution. 
-
-The 'Binary Breadth-First Search' algorithm allows users to quickly process very large graphs when their graphs meet a specific set of conditions rather than use a slower, all-purpose function.
-
-The 'Edward Moore's' algorithm can be extended as the 'all-purpose' least-cost path finding algorithm when pgRouting enables support for graphs with negative weights. Currently, it can be used as a replacement for Dijkstra's algorithm since the average running time of Edward Moore's algorithm is faster by a log factor.
-
-**Potential Future Work**
-
-- A 'cost' version of pgr_binaryBreadthFirstSearch as well pgr_edwardMoore. A 'cost' version of the algorithm extracts only the aggregate cost of the shortest path(s) found, for the combination of vertices given rather than printing the path.
-- Extend pgr_edwardMoore to support negative-weighted graphs once pgRouting supports the same.
-
-
-**Links**
-- **Code Documentation**
-  - Breadth First Search (pgr_breadthFirstSearch) - https://docs.pgrouting.org/dev/en/pgr_breadthFirstSearch.html
-  - Binary Breadth First Search (pgr_binaryBreadthFirstSearch) - https://docs.pgrouting.org/dev/en/pgr_binaryBreadthFirstSearch.html
-  - Edward Moore (pgr_edwardMoore) - https://docs.pgrouting.org/dev/en/pgr_edwardMoore
-- **Pull Requests**
-   - Final pull request - https://github.com/pgRouting/pgrouting/pull/1240 
-   - Intermediate pull requests - https://github.com/pgRouting/GSoC-pgRouting/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+author%3Avicennial
-- **Project Documentation (Wiki Page)** - https://github.com/pgRouting/pgrouting/wiki/GSoC-2019-Edward-Moore's-Algorithm,-Breadth-First-Search-and-Binary-Breadth-First-Search  
-
-**Media**
-- **Slide Demonstration** - https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6mV6u9xifi4SGjlnMWhCOZ_F8Ulr2dqjdoaO8Ssi6bRvNlXd/pub?start=false&loop=false&delayms=3000&slide=id.g5fc0475bda_1_54 
-- **Video of Contributions** - https://www.youtube.com/watch?v=3DJNHBzjY4s
+Best Regards, Hang Wu
