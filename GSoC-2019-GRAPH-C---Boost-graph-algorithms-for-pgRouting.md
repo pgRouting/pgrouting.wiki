@@ -306,7 +306,7 @@ Each implemented function will include relevant documentation and tests.
  7. "pgRouting Sample Data", https://docs.pgrouting.org/dev/en/sampledata.html
 
 # Final Report
-(The below report was sent to the GSoC mailing list of OSGeo which can be found [here](https://lists.osgeo.org/pipermail/soc/2019-August/004373.html))
+(The below report was sent to the GSoC mailing list of OSGeo which can be found [here](https://lists.osgeo.org/pipermail/soc/2019-August/004376.html))
 
 Hi all,
 
