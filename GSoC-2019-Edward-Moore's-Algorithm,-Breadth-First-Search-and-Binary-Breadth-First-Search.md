@@ -141,21 +141,21 @@ https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
-| [#33](https://github.com/pgRouting/GSoC-pgRouting/pull/33) | GSOC-2019 week 12 - Documentation |16 August 2019 | Merged |
-| [#32](https://github.com/pgRouting/GSoC-pgRouting/pull/32) | GSOC-2019 week 12 - Tests |16 August 2019 | Merged |
-| [#31](https://github.com/pgRouting/GSoC-pgRouting/pull/31) | GSOC-2019 week 11 - Doc/Tests |11 August 2019 | Merged |
-| [#29](https://github.com/pgRouting/GSoC-pgRouting/pull/29) | GSOC-2019 week 11 - Lint/Misc Changes| 9 August 2019 | Merged |
-| [#27](https://github.com/pgRouting/GSoC-pgRouting/pull/27) | GSOC-2019 week 11 - Pre Week Changes|5 August 2019 | Merged |
-| [#25](https://github.com/pgRouting/GSoC-pgRouting/pull/25) | GSOC-2019 week 10 work|3 August 2019 | Merged |
-| [#23](https://github.com/pgRouting/GSoC-pgRouting/pull/23) | GSOC-2019 week 9 work| 28 July 2019 | Merged |
-| [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 week 8 work| 21 July 2019 | Merged |
-| [#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18) | GSOC-2019 week 7 work| 14 July 2019 | Merged |
-| [#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17) | GSOC-2019 week 6 work| 07 July 2019 | Merged |
-| [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 week 5 work| 28 June 2019 | Merged |
-| [#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12) | GSOC-2019 week 4 work| 19 June 2019 | Merged |
-| [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 week 3 work| 10 June 2019 | Merged |
-| [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 week 2 work| 5 June 2019 | Merged |
-| [#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5) | GSOC-2019 week 1 work| 28 May 2019 | Merged |
+| [#33](https://github.com/pgRouting/GSoC-pgRouting/pull/33) | GSOC-2019 Week 12 - Documentation |16 August 2019 | Merged |
+| [#32](https://github.com/pgRouting/GSoC-pgRouting/pull/32) | GSOC-2019 Week 12 - pgr_edwardMoore Tests |16 August 2019 | Merged |
+| [#31](https://github.com/pgRouting/GSoC-pgRouting/pull/31) | GSOC-2019 Week 11 - pgr_edwardMoore - Doc/Tests |11 August 2019 | Merged |
+| [#29](https://github.com/pgRouting/GSoC-pgRouting/pull/29) | GSOC-2019 Week 11 - pgr_edwardMoore - Lint/Misc Changes| 9 August 2019 | Merged |
+| [#27](https://github.com/pgRouting/GSoC-pgRouting/pull/27) | GSOC-2019 Week 11 - pgr_edwardMoore - Pre Week Changes|5 August 2019 | Merged |
+| [#25](https://github.com/pgRouting/GSoC-pgRouting/pull/25) | GSOC-2019 Week 10 - pgr_edwardMoore|3 August 2019 | Merged |
+| [#23](https://github.com/pgRouting/GSoC-pgRouting/pull/23) | GSOC-2019 Week 9 - pgr_edwardMoore| 28 July 2019 | Merged |
+| [#20](https://github.com/pgRouting/GSoC-pgRouting/pull/20) | GSOC-2019 Week 8 - pgr_binaryBreadthFirstSearch| 21 July 2019 | Merged |
+| [#18](https://github.com/pgRouting/GSoC-pgRouting/pull/18) | GSOC-2019 Week 7 - pgr_binaryBreadthFirstSearch| 14 July 2019 | Merged |
+| [#17](https://github.com/pgRouting/GSoC-pgRouting/pull/17) | GSOC-2019 Week 6 - pgr_binaryBreadthFirstSearch| 07 July 2019 | Merged |
+| [#15](https://github.com/pgRouting/GSoC-pgRouting/pull/15) | GSOC-2019 Week 5 - pgr_binaryBreadthFirstSearch| 28 June 2019 | Merged |
+| [#12](https://github.com/pgRouting/GSoC-pgRouting/pull/12) | GSOC-2019 Week 4 - pgr_breadthFirstSearch| 19 June 2019 | Merged |
+| [#10](https://github.com/pgRouting/GSoC-pgRouting/pull/10) | GSOC-2019 Week 3 - pgr_breadthFirstSearch| 10 June 2019 | Merged |
+| [#8](https://github.com/pgRouting/GSoC-pgRouting/pull/8) | GSOC-2019 Week 2 - pgr_breadthFirstSearch| 5 June 2019 | Merged |
+| [#5](https://github.com/pgRouting/GSoC-pgRouting/pull/5) | GSOC-2019 Week 1 - pgr_breadthFirstSearch| 28 May 2019 | Merged |
 | [#1197](https://github.com/pgRouting/pgrouting/pull/1197) | Pre-Bonding period documentation improvement | 29 March 2019 | Merged |
 | [#1](https://github.com/pgRouting/GSoC-pgRouting/pull/1) | GSoC pgRouting Application Requirements | 27 March 2019 | Merged |
 
