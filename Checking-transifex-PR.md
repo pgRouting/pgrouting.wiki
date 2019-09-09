@@ -26,3 +26,4 @@ If bootstrap is not installed
 cmake -DWITH_DOC=ON -DES=ON ..
 ```
 
+If there are not errors, aproove the pr
