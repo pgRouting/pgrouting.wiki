@@ -15,4 +15,12 @@ rm -rf build/*
 
 cd build
 
+Building the documentation to look like in the web page
+```
+cmake  -DDOC_USE_BOOTSTRAP=ON -DWITH_DOC=ON -DES=ON ..
+```
+If bootstrap is not installed
+```
+cmake -DWITH_DOC=ON -DES=ON ..
+```
 
