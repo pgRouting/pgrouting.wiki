@@ -34,6 +34,20 @@ Install the transifex client
 ```
 pip install transifex-client
 ```
+
+To automatically work with transifex
+```
+vi ~/.transifexrc 
+```
+and add the following contents
+```
+[https://www.transifex.com]
+api_hostname = https://api.transifex.com
+password = <your transifex password>
+username = <your transifex username>
+```
+
+
 Download all the transaltions in spanish
 ```
 tx pull -l es
