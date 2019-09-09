@@ -34,3 +34,7 @@ Install the transifex client
 ```
 pip install transifex-client
 ```
+Download all the transaltions in spanish
+```
+tx pull -l es
+```
