@@ -10,6 +10,8 @@ git checkout -b "filename"
 
  source py-env/bin/activate
 
+pip install -r requirements.txt
+
 mkdir -p build
 rm -rf build/*
 
