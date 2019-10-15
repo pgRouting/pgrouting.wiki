@@ -66,7 +66,7 @@ tx pull -l es
 work on build:
 ```
 cd build
-rm -r build
+rm -f build
 ```
 
 
