@@ -60,7 +60,7 @@ username = <your transifex username>
 
 Download all the transaltions in spanish
 ```
-tx pull -l es
+tx pull -l es -f
 ```
 
 work on build:
