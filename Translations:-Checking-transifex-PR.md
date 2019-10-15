@@ -34,6 +34,12 @@ If there are not errors, approve the pr
 
 ## How to check one language
 
+python environment activate
+```
+ source py-env/bin/activate
+```
+
+
 Install the transifex client
 ```
 pip install transifex-client
