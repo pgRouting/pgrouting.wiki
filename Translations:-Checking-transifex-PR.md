@@ -62,3 +62,7 @@ Download all the transaltions in spanish
 ```
 tx pull -l es
 ```
+
+Follow this instructions
+
+https://github.com/pgRouting/pgrouting/tree/master/locale
