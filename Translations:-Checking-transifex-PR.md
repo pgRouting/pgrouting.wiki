@@ -72,3 +72,7 @@ rm -f build
 
 Follow this [instructions](https://github.com/pgRouting/pgrouting/tree/master/locale#building-the-documentation)
 
+Pull one translated file:
+```
+tx pull  -l es -r pgrouting.drivingdistance-category-po--master
+```
