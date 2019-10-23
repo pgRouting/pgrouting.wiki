@@ -34,18 +34,21 @@ If there are not errors, approve the pr
 
 ## How to check one language
 
+### python environment
 python environment activate
 ```
  source py-env/bin/activate
 ```
-
-
+Install the software for generating the documentation
+```
+pip install -r requirements.txt
+```
 Install the transifex client
 ```
 pip install transifex-client
 ```
 
-To automatically work with transifex
+### To automatically work with transifex
 ```
 vi ~/.transifexrc 
 ```
@@ -57,7 +60,7 @@ password = <your transifex password>
 username = <your transifex username>
 ```
 
-
+### work with the language
 Download all the transaltions in spanish
 ```
 tx pull -l es -f
@@ -72,6 +75,7 @@ rm -f build
 
 Follow this [instructions](https://github.com/pgRouting/pgrouting/tree/master/locale#building-the-documentation)
 
+### work with one file
 Pull one translated file:
 ```
 tx pull  -l es -r pgrouting.drivingdistance-category-po--master
