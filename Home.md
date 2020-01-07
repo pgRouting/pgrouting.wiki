@@ -11,7 +11,7 @@
 | Bessie32 | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie32) |
 | Bessie | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie) |
 
-
+## [[Using pgRouting]]
 
 ## Learning pgRouting
 
@@ -19,12 +19,10 @@
 * [[Writing Functions and user contributed functions - GISTS|Third-Party-Resources-and-Writing-functions]]
 * [[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
 
-## Using pgRouting
 
-* [[Paris]] By [Remi-C](https://github.com/Remi-C)
-* [Pedestrian Routing with Synthesized Footways](https://github.com/Nathanael-L/pedro)
-* [Criando um aplicativo de rotas com pgrouting](http://www.fernandoquadro.com.br/html/2016/06/08/criando-um-aplicativo-de-rotas-com-pgrouting-parte-1)
-* [OpenLayers Routing, with a little help from my friends](http://crschmidt.net/blog/categories/pgrouting)
+
+
+
 
 ## Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
