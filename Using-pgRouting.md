@@ -10,6 +10,7 @@
 * [Bike routing service for the city of Milan](http://BikeDistrict.org)
 * [geoSDI routing demo](http://routing.geosdi.org)
 * [SBB fault monitor application, Switzerland](http://geops.de/blog/moco)
+* [Accessible paths in Pinhel](http://percursos.pinhel.proasolutions.pt)
 
 # Commercial usages: 
 
