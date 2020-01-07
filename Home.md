@@ -11,7 +11,7 @@
 | Bessie32 | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie32) |
 | Bessie | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie) |
 
-## [[Using pgRouting]]
+## [[Gallery]]
 
 ## Learning pgRouting
 
