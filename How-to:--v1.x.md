@@ -6,10 +6,36 @@ pgRouting v1.x
 Here you can find the "How to" for that version.
 
 
+# Collection of useful SQL commands
 
+* Author: Daniel Kastl
+* License: Creative Commons
 
+JOIN two tables
+---------------
 
+```
+	SELECT 
+		count(gid) AS links, 
+		sum(a.cost) AS cost, 
+		sum(length) AS length
 
+	FROM shortest_path(
+		'SELECT gid AS id, 
+			source::integer, 
+			target::integer, 
+			length::double precision AS cost 
+		FROM <TABLE A> 
+		WHERE <...>, 
+		false, 
+		false
+	) AS a LEFT JOIN <TABLE B> ON (a.gid = gid)
+```
+
+.. note::
+
+	If you have some SQL commands to share, that are useful for pgRouting, 
+	send an email to project@pgrouting.org for further information.
 
 
 # Network data validation
