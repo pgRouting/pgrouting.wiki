@@ -32,10 +32,9 @@ JOIN two tables
 	) AS a LEFT JOIN <TABLE B> ON (a.gid = gid)
 ```
 
-.. note::
+Note
 
-	If you have some SQL commands to share, that are useful for pgRouting, 
-	send an email to project@pgrouting.org for further information.
+If you have some SQL commands to share, that are useful for pgRouting,send an email to project@pgrouting.org for further information.
 
 
 # Network data validation
