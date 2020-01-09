@@ -5,6 +5,7 @@ pgRouting v2.0
 
 Here you can find the "How to" for that version.
 
+Table of Contents:
 * [Creating Data for Routing Applications](creating-data-for-routing-applications)
 
 # Creating Data for Routing Applications
