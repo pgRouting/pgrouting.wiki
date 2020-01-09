@@ -5,6 +5,9 @@ pgRouting v1.x
 
 Here you can find the "How to" for that version.
 
+* [Collection of useful SQL commands](#collection-of-useful-sql-commands)
+* [Network data validation](#network-data-validation)
+
 
 # Collection of useful SQL commands
 
