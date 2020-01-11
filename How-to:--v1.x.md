@@ -5,9 +5,87 @@ pgRouting v1.x
 
 Here you can find the "How to" for that version.
 
-Table of Contents:
-* [Collection of useful SQL commands](#collection-of-useful-sql-commands)
-* [Network data validation](#network-data-validation)
+
+
+# Working with OpenStreetMap data
+
+* Author: Kai Behncke (edited by Daniel Kastl)
+* License: Creative Commons
+
+In that case as an example from Osnabrück ... (in lower Saxony(Germany))
+
+Getting your own OpenStreetMap-Routing-data is not the easiest step in the world.
+Do you know that you need data with a real topology?
+
+In general, Shapefiles should have one, but be very careful with OSM-Shapefiles.
+For most thing they work very nice, you get them e.g. from here:
+http://download.geofabrik.de/osm/
+
+But please don`t use these Shapefiles (and shp2pgsql) for a routing and have a 
+look at that discussion:
+
+http://lists.postlbs.org/pipermail/pgrouting-users/2009-April/000096.html
+
+Many thanks to Daniel KASTL who brought the needed information:
+```
+... shp2pgsql imports the geometry correctly, but the topology function will not work with how OSM represents their ways, because ways consist (can consist) of more than one edge often.
+
+osm2pgrouting cares about this and splits a way into more edges if they cross each other. It then automatically does the assign_vertex topology script and adds a few more tables to keep information about road types and classes.
+```
+
+To get your own data you need to work with .osm (XML) files.
+
+Please download the .osm-data from lower Saxony (Niedersachsen.osm.bz2), e.g. from here:
+
+http://download.geofabrik.de/osm/europe/germany/
+
+And then install osmosis, a very nice tool to work with osm-data, 
+The wiki-site for osmosis you find here:
+
+http://wiki.openstreetmap.org/wiki/Osmosis
+
+You need to extract the data from Osnabrück out of Lower Saxony, it works like that:
+
+```
+	osmosis --read-xml niedersachsen.osm --bb left=7.917 right=8.1694 \
+					top=52.3537 bottom=52.3537 --write-xml osnabrueck.osm
+```
+
+Now, you have the "real"-OSM-XML-Data from Osnabrück but without a topology.
+
+For that, you need the tool "osm2pgrouting". After you have loaded the .osm-File 
+in the database via osm2pgrouting, the table-structure should look like:
+
+.. image:: img/database.png
+  :scale: 100%
+  :align: center
+
+
+# Working with Shapefiles
+
+* Author: Kai Behncke (edited by Daniel Kastl)
+* License: Creative Commons
+
+Nearly a standard are the well-known ESRI-Shapefiles that consist of -at least - 
+a .dbf-File, a .shp-File and a .shx-File.
+
+These files mostly have already a topology.
+
+If you have installed postgresql a tool called "shp2pgsql" will exist on your 
+computer. You can transform your data into the sql-format doing:
+
+```
+	shp2pgsql /home/mydata/roads.shp newtable >/home/mydata/roads.sql“
+```
+
+For test-purposes you can take data from British Columbia (nrn_rrn_bc_shp_en.zip).
+You get it from the `GeoBase <http://geobase.ca/geobase/en/data/nrn/index.html>`_
+"National Road Network" dataset.
+
+Please be aware: Don`t use OpenStreetMap-Shapefiles, as thew will create some 
+problems because of their structure.
+
+That sql-file that was created by shp2pgsql you need to bring in your routing-database.
 
 
 # Collection of useful SQL commands
@@ -36,7 +114,7 @@ JOIN two tables
 	) AS a LEFT JOIN <TABLE B> ON (a.gid = gid)
 ```
 
-Note
+**Note:**
 
 If you have some SQL commands to share, that are useful for pgRouting,send an email to project@pgrouting.org for further information.
 
