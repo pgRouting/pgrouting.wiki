@@ -7,6 +7,8 @@ Here you can find the "How to" for that version.
 
 
 
+
+
 # Working with OpenStreetMap data
 
 * Author: Kai Behncke (edited by Daniel Kastl)
