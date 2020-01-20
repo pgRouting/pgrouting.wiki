@@ -6,8 +6,9 @@ pgRouting v2.0
 Here you can find the "How to" for that version.
 
 Table of Contents:
-* [Creating Data for Routing Applications](creating-data-for-routing-applications)
 * [How to handle one-way streets](how-to-handle-one-way-streets)
+* [Creating Data for Routing Applications](creating-data-for-routing-applications)
+
 
 
 # How to handle one-way streets
