@@ -217,11 +217,9 @@ Here are some new java programs are written by myself, that make it very easy to
 
 **Download:**
 
-* [nodes2postgis.jar](download/nodes2postgis.jar)
-
-* [lines2postgis.jar](download/lines2postgis.jar)
-
-* [latlon2google.jar](download/latlon2google.jar)
+* [nodes2postgis.jar](https://pgrouting.org/_downloads/nodes2postgis.jar)
+* [lines2postgis.jar](https://pgrouting.org/_downloads/lines2postgis.jar)
+* [latlon2google.jar](https://pgrouting.org/_downloads/latlon2google.jar)
 
 The use of the programs is as follows:
 
