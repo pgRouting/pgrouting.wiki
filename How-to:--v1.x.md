@@ -4,7 +4,7 @@ pgRouting v1.x
 * This page is Historical
 
 Table of Contents:
-* [Build pgRouting for Windows](build-pgrouting-for-windows)
+* [Build pgRouting for Windows](#build-pgrouting-for-windows)
 
 
 # Build pgRouting for Windows
