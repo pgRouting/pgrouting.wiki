@@ -5,6 +5,16 @@ pgRouting v1.x
 
 Table of Contents:
 * [Build pgRouting for Windows](#build-pgrouting-for-windows)
+* [Converting OSM-Files into PostgreSQL-Scripts](#converting-osm-files-into-postgresql-scripts)
+* [Diagnostic Tools](#diagnostic-tools)
+  * [View just the streets in the routing database](#view-just-the-streets-in-the-routing-database)
+  * [View intersections and detect deadends](#view-intersections-and-detect-deadends)
+* [How to show the route with Mapserver](#how-to-show-the-route-with-mapserver)
+* [Working with OpenStreetMap data](#working-with-openstreetmap-data)
+* [Working with Shapefiles](#working-with-shapefiles)
+* [Collection of useful SQL commands](#collection-of-useful-sql-commands)
+  * [JOIN two tables](#join-two-tables)
+* [Network data validation](#network-data-validation)
 
 
 # Build pgRouting for Windows
