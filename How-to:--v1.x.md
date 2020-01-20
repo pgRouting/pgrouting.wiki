@@ -476,7 +476,7 @@ Now, you have the "real"-OSM-XML-Data from Osnabrück but without a topology.
 For that, you need the tool "osm2pgrouting". After you have loaded the .osm-File 
 in the database via osm2pgrouting, the table-structure should look like:
 
-https://user-images.githubusercontent.com/39493413/72738059-5eb75e80-3b66-11ea-8dd5-a5e64b80d6a0.png
+![](https://user-images.githubusercontent.com/39493413/72738059-5eb75e80-3b66-11ea-8dd5-a5e64b80d6a0.png)
 
 
 # Working with Shapefiles
