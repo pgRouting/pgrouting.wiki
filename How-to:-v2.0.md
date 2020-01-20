@@ -17,11 +17,11 @@ Table of Contents:
 
 Both Dijkstra and A-Star algorithms have the ability to compute the cost for both sides of an edge of a graph, which can be very useful when finding a route with a road network that has one-way streets.
 
-This little example will illustrate how this is done. The sample data was created using `OpenJump <http://openjump.org>`_ and then was saved in a `PostGIS <http://www.postgis.net>`_ database where pgRouting was also installed.
+This little example will illustrate how this is done. The sample data was created using [OpenJump](http://openjump.org) and then was saved in a [PostGIS](http://www.postgis.net) database where pgRouting was also installed.
 
 The graph looks like this; note that edge !#2 was digitized from right to left, unlike most of the edges which were digitized left to right. This was done to simulate a one way street.
 
-https://pgrouting.org/_images/howto_onewaystreets_1.png [WIP]
+![](https://user-images.githubusercontent.com/39493413/72738447-34b26c00-3b67-11ea-9013-08acff25e9a5.png)
 
 When computing for the cost of both sides of the edge, a reverse_cost field is necessary to be passed to the routing algorithm.
 
@@ -68,7 +68,7 @@ When set to false, both algorithms will search using only the cost parameter, wh
 	(3 rows)
 ```
 
-https://pgrouting.org/_images/howto_onewaystreets_2.png [WIP]
+![](https://user-images.githubusercontent.com/39493413/72738616-92df4f00-3b67-11ea-90f4-cfc3322f3f0c.png)
 
 Now, if the reverse parameter is set to true, the algorithms will use the 
 reverse_cost and see that node 2 of edge #2 has a very high cost and will look 
@@ -89,7 +89,7 @@ for another route.
 	(5 rows)
 ```
 
-https://pgrouting.org/_images/howto_onewaystreets_2.png [WIP]
+![](https://user-images.githubusercontent.com/39493413/72738705-c326ed80-3b67-11ea-944a-819263a7c986.png)
 
 Although having the ability to compute the cost of both sides of the edge is a 
 very nifty feature, it come with a heavy price since it will impact performance 
@@ -174,10 +174,7 @@ There is other software, that can be used to create a topology:
 PostGIS
 -------
 
-As of this writing, the latest `PostGIS <http://www.postgis.net>`_ 1.1.2, has 
-started adding a topology functionality. But it is still in a very alpha stage 
-and there are very little documentation yet on how to create the topology. This 
-page will be updated once the topology functionality becomes stable enough to use.
+As of this writing, the latest [PostGIS](http://www.postgis.net) 1.1.2, has started adding a topology functionality. But it is still in a very alpha stage and there is very little documentation yet on how to create the topology. This page will be updated once the topology functionality becomes stable enough to use.
 
 ArcInfo
 -------
@@ -197,7 +194,7 @@ the intial cost.
 GRASS
 -----
 
-`GRASS <http://grass.itc.it>`_ can be used also to create a topology, but 
+[GRASS](http://grass.itc.it) can be used also to create a topology, but 
 extracting the topology information and bringing it into PostgreSQL is not as 
 simple as that of !ArcInfo's since the topolgy information is not included into 
 with the data set when it is exported to a shape file.
@@ -235,8 +232,5 @@ The output will be like this;
 	N,S,E,W,T,B: 35.672010, 35.671649, 139.755285, 139.755014, 0.000000, 0.000000
 ```
  
-A perl program like :download:`table_topo.pl <download/table_topo.pl>` 
-can be used to convert GRASS output into SQL files that will create node and 
-line tables containing the topological information. These tables can then be 
-linked into the PostGIS network table to create the source-target node 
+A perl program like [table_topo.pl](download/table_topo.pl) can be used to convert GRASS output into SQL files that will create node and line tables containing the topological information. These tables can then be linked into the PostGIS network table to create the source-target node 
 information.
