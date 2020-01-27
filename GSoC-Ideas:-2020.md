@@ -41,14 +41,14 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
 |3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
 |4|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-4)|[test](#pgrouting-application-requirements)|
-|5|VRP with Multiple Trips|[Design & implement](#-details-of-idea-5)|[test](#pgrouting-application-requirements)|
-|6|VRP Truck & Trailer routing problem|[Design & implement](#-details-of-idea-6)|[test](#pgrouting-application-requirements)|
+|5|VRP with Multiple Trips|[Design & implement](#details-of-idea-5)|[test](#pgrouting-application-requirements)|
+|6|VRP Truck & Trailer routing problem|[Design & implement](#details-of-idea-6)|[test](#pgrouting-application-requirements)|
 |7|VRP Capacitated location routing problem|[Design & implement](#details-of-idea-7)|[test](#pgrouting-application-requirements)|
 |8|VRP Support for multiple capacities|[Design & implement](#details-of-idea-8)|[test](#pgrouting-application-requirements)|
 |9|VRP Museum visitor routing problem|[Design & implement](#details-of-idea-9)|[test](#pgrouting-application-requirements)|
-|10|GRAPH  Contraction|[Design & implement](###-details-of-idea-10)|[test](#pgrouting-application-requirements)|
+|10|GRAPH  Contraction|[Design & implement](#details-of-idea-10)|[test](#pgrouting-application-requirements)|
 |11|GRAPH Asymmetric TSP|[Design & implement](#details-of-idea-11)|[test](#pgrouting-application-requirements)|
-|12|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](###-details-of-idea-12)|[test](#pgrouting-application-requirements)|
+|12|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](#details-of-idea-12)|[test](#pgrouting-application-requirements)|
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
