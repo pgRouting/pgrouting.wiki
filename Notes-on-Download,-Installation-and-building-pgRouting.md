@@ -4,7 +4,14 @@
 More information can be found in:
 https://wiki.postgresql.org/wiki/Apt
 
-pgRouting on Ubuntu can be installed using packages from a PostgreSQL repository:
+pgRouting on Ubuntu can be installed using packages in the main archive (Ubuntu 18.04).
+Using a terminal window:
+
+```
+sudo apt install postgres-10-pgrouting
+```
+
+pgRouting on Ubuntu can also be installed using packages from a PostgreSQL repository, which gives access to newer versions.
 
 Using a terminal window:
 
