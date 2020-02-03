@@ -64,7 +64,7 @@ Our mentors can mentor any project.
 [Daniel Kastl](https://github.com/dkastl) | | 2009~2098 | PSC
 [Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2019 | PSC
 [Rohith Reddy](https://github.com/iamrohith94)|  | 2017~2018 | GSoC-student 2016 + PSC
-[Cayetano Benavent](https://github.com/cayetanobv)| | 2018~2019 | PSC
+[Cayetano Benavent](https://github.com/cayetanobv)| YES | 2018~2019 | PSC
 [Vidhan Jain](https://github.com/vidhan13j07)|  | 2018 | GSoC-student 2017
 [Sourabh Garg](https://github.com/codesg)| | 2019 | GSoC-student 2018
 
