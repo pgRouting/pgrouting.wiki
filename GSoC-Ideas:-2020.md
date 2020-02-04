@@ -37,7 +37,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 
 | # | Title | Description | Test |
 |---|-----|-----|----|
-|1|Add fucntionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
+|1|Add functionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)|[test](#pgrouting-application-requirements)|
 |2|Improve osm2pgrouting import tool for OpenStreetMap data|[Rewrite Using libosmium](#details-of-idea-2)|[test](#pgrouting-application-requirements)|
 |3|Create a pgrouting2osm export tool so data can be moved to OSRM engine|[Design & implement](#details-of-idea-3)|[test](#pgrouting-application-requirements)|
 |4|Implement generic driving directions add-on to pgRouting|[Design & implement](#details-of-idea-4)|[test](#pgrouting-application-requirements)|
@@ -61,7 +61,7 @@ Our mentors can mentor any project.
 | name | 2020 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
 [Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 |
-[Daniel Kastl](https://github.com/dkastl) | | 2009~2098 | PSC
+[Daniel Kastl](https://github.com/dkastl) | YES | 2009~2019 | PSC
 [Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2019 | PSC
 [Rohith Reddy](https://github.com/iamrohith94)|  | 2017~2018 | GSoC-student 2016 + PSC
 [Cayetano Benavent](https://github.com/cayetanobv)| YES | 2018~2019 | PSC
