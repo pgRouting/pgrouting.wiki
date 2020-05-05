@@ -24,6 +24,7 @@ Table of Contents
          * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th)
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
+   * [Log of Pull Requests](#log-of-pull-requests)
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
@@ -42,6 +43,7 @@ Table of Contents
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
+   * [Final Report](#final-report)
    * [References](#references)
 
 # Proposal
@@ -199,47 +201,50 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 - Preparation of final report.
 
+# Log of Pull Requests
+| Pull Request  |  Description | Date  | Status  |
+|---|---|---|---|
 # Weekly Reports
 
-## Third Evaluation Period (July 27th - August 24th)
+### Third Evaluation Period (July 27th - August 24th)
 
-### Week 12 (August 17th - August 24th)
-
-
-
-### Week 11 (August 10th - August 17th)
+#### Week 12 (August 17th - August 24th)
 
 
 
-### Week 10 (August 3rd - August 10th)
+#### Week 11 (August 10th - August 17th)
 
 
 
-### Week 9 (July 27th - August 3rd)
+#### Week 10 (August 3rd - August 10th)
 
 
 
-## Second Evaluation Period (June 29th - July 27th)
-
-### Week 8 (July 20th - July 27th)
+#### Week 9 (July 27th - August 3rd)
 
 
 
-### Week 7 (July 13th - July 20th)
+### Second Evaluation Period (June 29th - July 27th)
+
+#### Week 8 (July 20th - July 27th)
 
 
 
-### Week 6 (July 6th - July 13th)
+#### Week 7 (July 13th - July 20th)
 
 
 
-### Week 5 (June 29th - July 6th)
+#### Week 6 (July 6th - July 13th)
 
 
 
-## First Evaluation Period (June 1st - June 29th)
+#### Week 5 (June 29th - July 6th)
 
-### Week 4 (June 22nd - June 29th)
+
+
+### First Evaluation Period (June 1st - June 29th)
+
+#### Week 4 (June 22nd - June 29th)
 
 
 
@@ -247,15 +252,15 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 
 
-### Week 2 (June 8th - June 15th)
+#### Week 2 (June 8th - June 15th)
 
 
 
-### Week 1 (June 1st - June 8th) 
+#### Week 1 (June 1st - June 8th) 
 
 
 
-## Community Bonding Period (May 4th - June 1st)
+### Community Bonding Period (May 4th - June 1st)
 
 - [ ] Initial research and analysis of algorithms and requirements.
 - [ ] Set up the development environment.
@@ -268,11 +273,13 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [ ] Learn to create unit tests using pgTap.
 - [ ] Implement simple dummy functions to better understand pgRouting.
 
-## Pre-Bonding Period (February 25th - March 31st)
+### Pre-Bonding Period (February 25th - March 31st)
 
 - [ ] [Have experience with GitHub & Git](https://github.com/prakashupes/GSoC-pgRouting/issues/1)
 - [ ] [Build locally pgRouting](https://github.com/prakashupes/GSoC-pgRouting/issues/2)
 - [ ] [Get familiar with C++](https://github.com/prakashupes/GSoC-pgRouting/issues/3)
+
+# Final Report
 
 # References
 
