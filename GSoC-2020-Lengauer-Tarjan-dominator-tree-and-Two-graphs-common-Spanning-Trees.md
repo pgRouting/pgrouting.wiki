@@ -1,0 +1,283 @@
+Table of Contents
+=================
+
+   * [Proposal](#proposal)
+      * [Brief Project Description](#brief-project-description)
+      * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+      * [Deliverables](#deliverables)
+      * [Detailed Proposal](#detailed-proposal)
+   * [Participants](#participants)
+   * [Timeline](#timeline)
+      * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
+      * [First Coding Period (June 1st - June 29th)](#first-coding-period-june-1st---june-29th)
+         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th)
+         * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th)
+         * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd)
+         * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th)
+      * [Second Coding Period (June 29th - July 27th)](#second-coding-period-june-29th---july-27th)
+         * [Week 5 (June 29th - July 6th)](#week-5-june-29th---july-6th)
+         * [Week 6 (July 6th - July 13th)](#week-6-july-6th---july-13th)
+         * [Week 7 (July 13th - July 20th)](#week-7-july-13th---july-20th)
+         * [Week 8 (July 20th - July 27th)](#week-8-july-20th---july-27th)
+      * [Third Coding Period (July 27th - August 24th)](#third-coding-period-july-27th---august-24th)
+         * [Week 9 (July 27th - August 3rd)](#week-9-july-27th---august-3rd)
+         * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th)
+         * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
+         * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
+   * [Weekly Reports](#weekly-reports)
+      * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
+         * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
+         * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th-1)
+         * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th-1)
+         * [Week 9 (July 27th - August 3rd)](#week-9-july-27th---august-3rd-1)
+      * [Second Evaluation Period (June 29th - July 27th)](#second-evaluation-period-june-29th---july-27th)
+         * [Week 8 (July 20th - July 27th)](#week-8-july-20th---july-27th-1)
+         * [Week 7 (July 13th - July 20th)](#week-7-july-13th---july-20th-1)
+         * [Week 6 (July 6th - July 13th)](#week-6-july-6th---july-13th-1)
+         * [Week 5 (June 29th - July 6th)](#week-5-june-29th---july-6th-1)
+      * [First Evaluation Period (June 1st - June 29th)](#first-evaluation-period-june-1st---june-29th)
+         * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th-1)
+         * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
+         * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
+         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
+      * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
+      * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
+   * [References](#references)
+
+# Proposal
+
+## Brief Project Description
+
+The project consists of the implementation of two algorithms:
+* Lengauer Tarjan Dominator Tree
+* Two Graphs Common Spanning Trees <br/>
+The algorithms are going to be taken from Boost Graph Library (BGL). ​ The first part of
+this project is ​ to provide support for Lengauer Tarjan Dominator Tree in pgRouting.
+Lengauer Tarjan Dominator Tree ​ is applied in many routing applications, such as if the
+user wants to go from city A to city B and there are multiple routes but all the routes are
+diverting from city X then the user can find out city X by using this algorithm.
+And the second part of this project is to provide support for Two Graphs Common
+Spanning Trees in pgRouting. Mint, Read and Tarjan (MRT) algorithm is used to
+calculate Two Graphs Common Spanning Trees.
+
+* **Lengauer Tarjan dominator tree** <br/>
+In a directed graph G = ( V , E , r ) where V is set of vertices, E is set of edges and r is
+starting vertex, a vertex v is dominated by vertex w if every possible path from starting
+vertex r to the vertex v goes through the vertex w . Vertex ​ w is the immediate
+dominator of v, denoted as idom(v) = w if w dominates v and other dominators of v
+dominate w. By making every idom ​ of each vertex as its parent, the dominator tree can
+be built.
+    * Boost implemented the Lengauer-Tarjan algorithm whose time complexity is O ((V + E )log(V + E )).
+    * Lengauer-Tarjan algorithm utilizes two techniques:
+      * Find a semi dominator.
+      * Path Compression.
+
+- **Two graphs common spanning trees** <br/>
+A spanning tree is a subset of Graph G, which has all the vertices covered with the minimum possible number of edges. Hence, a spanning tree does not have cycles and it cannot be disconnected.Now, imagine there are two graphs that are represented as lists of edges. A common spanning tree is a set of indices that identifies a spanning tree for both the first and for the second of the two graphs. Both graphs can have multiple common spanning trees.
+   * The algorithm, based on an academic article of ​ Mint​ , ​ Read and ​ Tarjan​ , called ​ MRT, is
+an efficient algorithm for the common spanning tree problem.
+
+* **Bipartite graph**<br/>
+**(The algorithm for Bipartite graph, is an additional idea for implementing during
+the GSoC period if time allows.)**<br/>
+A bipartite graph is a graph with two sets of vertices which are connected to each other,but not within themselves. A bipartite graph G = (U, V, E), consists of a set of vertices U a disjoint set of vertices V and a set of edges E ⊂ U × V. A bipartite graph is possible if the graph coloring is possible using two colors such that vertices in a set are colored with the same color.​
+    * The time complexity for the algorithm is O (V + E).
+
+## State of the Project Before GSoC
+pgRouting currently does not have these algorithms implemented.
+* Current state of pgRouting ​ doesn’t support any algorithm for finding a dominator tree. A single standard function does not exist​ .
+* pgRouting has the algorithms to find the minimum cost spanning tree using Prim’s and Kruskal’s algorithm but ​ doesn’t support any algorithm for ​ Two Graphs Common Spanning Trees.
+* And also a single standard function does not exist to check whether any graph is Bi-partite or not.
+
+## Deliverables
+1. **Implementation of ​ Lengauer tarjan dominator tree for pgRouting :** I need to construct a function `pgr_lengauer_tarjan_dominator_tree()` and it will return ​ the dominator tree where parents are each child's immediate dominator. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
+2. **Implementation of Two graphs common spanning trees​ for pgRouting :** I need to construct a function `pgr_two_graphs_common_spanning_trees()` ​ and it will return a vector in_L in which the edges are marked as belonging to the common spanning tree​ . Create all helper functions and header files. ​ Create documentation and
+tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.<br/>
+3​. **Implementation of Bipartite graph ​for pgRouting :** I need to construct a function ​ pgr_bipartite() ​ and it will return a vector which contains color of each node such that the color of two adjacent vertices are not same,if the graph is bipartite. Else it will return an empty set which shows the graph is not bipartite. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
+
+## Detailed Proposal 
+
+[Detailed Proposal in PDF format](https://drive.google.com/open?id=1S7M4jeBn-nGbjGJWeYFGtX_y2qYdUJhq)
+
+## Participants
+
+| Title | GitHub Handle | Name |
+| ----- | ------------- | ---- |
+| 1st Mentor | [cvvergara](https://github.com/cvvergara) | Vicky Vergara |
+| 2nd Mentor | [AasheeshT](https://github.com/AasheeshT) | Aasheesh Tiwari |
+| Student Developer | [prakashupes](https://github.com/prakashupes) | Prakash Tiwari |
+
+# Timeline
+
+## Community Bonding Period (May 4th - June 1st)
+
+- Initial research and analysis of algorithms and requirements.
+- Set up the development environment.  
+- Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.  
+- Set up a wiki page to keep track of weekly progress.  
+- Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.  
+- Learn to create unit tests using pgTap.  
+- Implement simple dummy functions to better understand pgRouting.  
+
+## First Coding Period (June 1st - June 29th)
+
+### Week 1 (June 1st - June 8th)
+
+- Developing `pgr_​ lengauer_tarjan_dominator_tree()`.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+
+### Week 2 (June 8th - June 15th)
+
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for using with Boost.
+
+### Week 3 (June 15th - June 22nd)
+
+- Create the necessary class wrappers for the Boost function.
+- Process the data with the Boost function.
+- Transform results to C containers suitable for passing to PostgreSQL.
+
+### Week 4 (June 22nd - June 29th)
+
+- Prepare user documentation.
+- Create suitable queries using the sample data of the pgRouting documentation.
+- Create the first term report.
+
+## Second Coding Period (June 29th - July 27th)
+
+### Week 5 (June 29th - July 6th)
+
+- Work on feedback provided from the first evaluation.
+- Developing `pgr_two_graphs_common_spanning_trees()` starts.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+
+### Week 6 (July 6th - July 13th)
+
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for using with Boost.
+
+### Week 7 (July 13th - July 20th)
+
+- Create the necessary class wrappers for the Boost function.
+- Process the data with the Boost function.
+- Transform results to C containers suitable for passing to PostgreSQL.
+
+### Week 8 (July 20th - July 27th)
+
+- Prepare user documentation.
+- Create suitable queries using the sample data of the pgRouting documentation.
+- Create the first term report.
+
+## Third Coding Period (July 27th - August 24th)
+
+### Week 9 (July 27th - August 3rd)
+
+- Work on feedback provided from the second evaluation.
+- Tests for function `pgr_​ lengauer_tarjan_dominator_tree()`.
+    - create pgTap tests to check no server crash.
+    - create pgTap unit tests for expected results for different small graphs:
+        - one vertex graph
+        - one edge graph
+        - two edge graph
+        - cycle graph with 3 edges
+### Week 10 (August 3rd - August 10th) 
+
+- Tests for function `pgr_two_graphs_common_spanning_trees()`.
+    - create pgTap tests to check no server crash.
+    - create pgTap unit tests for expected results for different small graphs:
+        - one vertex graph
+        - one edge graph
+        - two edge graph
+        - cycle graph with 3 edges
+
+### Week 11 (August 10th - August 17th) 
+
+- Integration to the [develop branch](https://github.com/pgRouting/GSoC-pgRouting/tree/develop) in the main repository.
+
+### Week 12 (August 17th - August 24th)
+
+- Preparation of final report.
+
+# Weekly Reports
+
+## Third Evaluation Period (July 27th - August 24th)
+
+### Week 12 (August 17th - August 24th)
+
+
+
+### Week 11 (August 10th - August 17th)
+
+
+
+### Week 10 (August 3rd - August 10th)
+
+
+
+### Week 9 (July 27th - August 3rd)
+
+
+
+## Second Evaluation Period (June 29th - July 27th)
+
+### Week 8 (July 20th - July 27th)
+
+
+
+### Week 7 (July 13th - July 20th)
+
+
+
+### Week 6 (July 6th - July 13th)
+
+
+
+### Week 5 (June 29th - July 6th)
+
+
+
+## First Evaluation Period (June 1st - June 29th)
+
+### Week 4 (June 22nd - June 29th)
+
+
+
+### Week 3 (June 15th - June 22nd)
+
+
+
+### Week 2 (June 8th - June 15th)
+
+
+
+### Week 1 (June 1st - June 8th) 
+
+
+
+## Community Bonding Period (May 4th - June 1st)
+
+- [ ] Initial research and analysis of algorithms and requirements.
+- [ ] Set up the development environment.
+- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [ ] Set up a wiki page to keep track of weekly progress.
+- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTap.
+- [ ] Implement simple dummy functions to better understand pgRouting.
+
+## Pre-Bonding Period (February 25th - March 31st)
+
+- [ ] [Have experience with GitHub & Git](https://github.com/prakashupes/GSoC-pgRouting/issues/1)
+- [ ] [Build locally pgRouting](https://github.com/prakashupes/GSoC-pgRouting/issues/2)
+- [ ] [Get familiar with C++](https://github.com/prakashupes/GSoC-pgRouting/issues/3)
+
+# References
+
+[1]. [Thomas Lengauer and Robert Endre Tarjan](https://www.cs.princeton.edu/courses/archive/fall03/cs528/handouts/a%20fast%20algorithm%20for%20finding.pdf)​ , A fast algorithm for finding dominators flowgraph ​ ACM Transactions on Programming Language and Systems, 1(1):121-141,1979.
+
+[2]. [Lengauer Tarjan Dominator Tree](https://www.boost.org/doc/libs/1_50_0/libs/graph/doc/lengauer_tarjan_dominator.htm) , Boost C++ Libraries Official Documentation.
+
+[3]. ​[Schach, S. R. (1983)](https://sci-hub.tw/10.1049/el:19830240), Efficient algorithm for common spanning tree problem,Electronics Letters, 19(9), 346.
