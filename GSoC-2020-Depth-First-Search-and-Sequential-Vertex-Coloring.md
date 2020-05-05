@@ -184,7 +184,7 @@ Each implemented function will be delivered with the relevant documentation and 
 
 # Weekly Reports
 
-## Third Evaluation Period (July 27th - August 24th)'
+## Third Evaluation Period (July 27th - August 24th)
 
 ### Week 12 (August 17th - August 24th)
 
@@ -255,5 +255,4 @@ Each implemented function will be delivered with the relevant documentation and 
 - [Have experience with GitHub & Git](https://github.com/krashish8/GSoC-pgRouting/issues/1)
 - [Build locally pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/2)
 - [Get familiar with C++](https://github.com/krashish8/GSoC-pgRouting/issues/3)
-- [Get familiar with pgRouting on Github](https://github.com/krashish8/GSoC-pgRouting/issues/5)
 
