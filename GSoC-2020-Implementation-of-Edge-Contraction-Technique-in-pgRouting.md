@@ -24,8 +24,8 @@ Table of Contents
          * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th)
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
-   * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
+      * [Weekly Reports](#weekly-reports)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th-1)
          * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th-1)
@@ -46,56 +46,32 @@ Table of Contents
 # Proposal
 
 ## Brief Description
+- **Edge Contraction:** ​The edge-contraction is a simple process, whereby two nodes are merged to form a super-node. The edges between two super node sare called super edges which are the set of all the edges between those two set of super nodes. The algorithm will randomly find two nodes and merge them to create a super-node and perform this step until there are only two super nodes left.<br/><br/>
+- **Karger’s Edge Contraction Algorithm Algorithm:** ​Karger’s algorithm is a randomized algorithm to compute a minimum cut of a connected graph. The fundamental operation of Karger’s algorithm is a form of edge contraction. The algorithm iteratively contracts randomly chosen edges until only two nodes remain; those nodes represent a cut in the original graph. By iterating this basic algorithm a sufficient number of times, a minimum cut can be found with high probability.The ​edge contraction​ operation occurs relative to a particular edge, ​e​. The edge ​e​ is removed and its two incident vertices, ​u​ and ​v​, are merged into anew vertex ​w​, where the edges incident to ​w​ each correspond to an edge incident to either ​u​ or ​v​. More generally, the operation may be performed on a set of edges by contracting each edge (in any order). The resulting induced graph is sometimes written as G / e. (Contrast this with G \ e which means removing the edge e.)<br/><br/>
+Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algorithm and it’s helper functions into pgRouting during the GSoC period.
 
-I propose to add the following algorithms in pgRouting during the GSoC ‘20 period:
-
-   - **Depth First Search**
-      - It is the implementation of a standard graph traversal algorithm for both directed graphs and undirected graphs.
-      - It has been implemented in Boost Graph Library as two different algorithms - **Boost::Depth First Search** for directed graphs and **Boost::Undirected DFS** for undirected graphs.
-      - One of its applications is to find any path in the graph from a source vertex to all other vertices.
-      - It has a linear time complexity of **O(|V| + |E|)**.
-
-   - **Sequential Vertex Coloring**
-      - It is an algorithm to compute the vertex coloring of a graph. This involves assigning colors to the vertices of a graph sequentially in such a way that no two adjacent vertices have the same color.
-      - It has been implemented in the Boost Graph Library as **Boost::Sequential Vertex Coloring** for undirected graphs.
-      - One of its applications is to check if a graph is [bipartite](https://en.wikipedia.org/wiki/Bipartite_graph).
-      - It has a time complexity of **O(|V| * (|d| + |k|))**, where |d| and |k| are the maximum degree and the number of colors used in the graph, respectively.
-
-   - **Maximum Adjacency Search (additional idea for implementing during the GSoC period if time allows)**
-      - It is an algorithm for undirected graphs, that performs a traversal of the vertices in the graph such that the next vertex visited will be that vertex which has the maximum visited neighbors at any time.
-      - It has been implemented in the Boost Graph Library as **Boost::Maximum Adjacency Search** for undirected graphs.
-      - One of its applications is to compute a [minimum cut](https://en.wikipedia.org/wiki/Minimum_cut) of a graph.
-      - It has a linear time complexity of **O(|V| + |E|)**.
 
 ## State of the Project Before GSoC
 
-pgRouting currently does not have these algorithms implemented.
-
-   - **Depth First Search** is a standard graph searching algorithm and is used in various other already implemented algorithms such as Prim’s and Kruskal’s algorithm for finding MST. However, not a single standard function exists in pgRouting, either for directed graphs or for undirected graphs, i.e., pgRouting does not have it in the PostgreSQL functionality.
-
-   - **Sequential Vertex Coloring** is not implemented before in pgRouting, and a single standard function does not exist.
-
-   - **Maximum Adjacency Search** is also not implemented in pgRouting. The min-cut algorithm was implemented by [Aditya Pratap Singh during GSoC 2018](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut), however, this search algorithm wasn’t implemented separately, which has several other applications too, apart from finding a minimum cut of the graph.
+- pgRouting currently does not have Karger’s algorithm for edge contraction implemented.
 
 ## Deliverables
 
-1. **Implementation of Depth First Search algorithm:** The function `pgr_depthFirstSearch()` must be constructed which will be applicable for both directed and undirected graphs, and it will return a possible ordering of the vertices of the graph during depth-first search traversal.
-
-2. **Implementation of the Sequential Vertex Coloring algorithm:** The function ​ `pgr_sequentialVertexColoring()` must be constructed, and it will return the colors to be assigned to the vertices of the graph, in sequential order.
-
-Each implemented function will be delivered with the relevant documentation and the tests included.
+1. Implementation of Karger’s Algorithm for pgRouting.
+2. Implementation of helper functions for working of Karger’s Algorithm.
+3. Documentation, test, pgTap of above implemented functions.
 
 ## Detailed Proposal 
 
-[Detailed Proposal in PDF format](https://drive.google.com/open?id=16PHHqPQkPakPDHe2pDihwqusOZ1cKvM6)
+[Detailed Proposal in PDF format](https://drive.google.com/file/d/1rPbksCXtZuYiMP-U837Yabxm3tEoPqnV/view?usp=sharing)
 
 ## Participants
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
-| 2nd Mentor | [@cayetanobv](https://github.com/cayetanobv) | Cayetano Benavent |
-| Student Developer | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara) | Vicky Vergara |
+| 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
+| Student Developer | [@rajhim2](https://github.com/rajhim2) | Himanshu Raj |
 
 # Timeline
 
@@ -103,9 +79,12 @@ Each implemented function will be delivered with the relevant documentation and 
 
 - Set up the development environment.  
 - Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.  
-- Set up a wiki page to keep track of weekly progress.  
+-  Make a wiki page for setting up TODO lists and weekly reports.  
+- Getting familiar with the community, the BGL docs.
+- Get familiar with the PgRouting architecture.
 - Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.  
+- Get familiar with postgreSQL procedural language.
+- Go through pgTap to create unit tests for PostgreSQL.
 - Learn to create unit tests using pgTap.  
 - Implement simple dummy functions to better understand pgRouting.  
 
@@ -113,37 +92,36 @@ Each implemented function will be delivered with the relevant documentation and 
 
 ### Week 1 (June 1st - June 8th)
 
-- Developing `pgr_depthFirstSearch()` starts.
-- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+- Design `pgr_KargersContraction()` function.
+- Create a basic skeleton for C, C++, SQL code.
 
 ### Week 2 (June 8th - June 15th)
 
-- Read data from PostgreSQL.
+- Reading data from PostgreSQL.
 - Transform data to C++ containers suitable for using with Boost.
 
 ### Week 3 (June 15th - June 22nd)
 
-- Create the necessary class wrappers for the Boost function.
-- Process the data with the Boost function.
-- Transform results to C containers suitable for passing to PostgreSQL.
+- Implement pgr_KargersContraction() function for small graphs along with its helper files.
+- Transform results to C++ containers suitable for passing to postgreSQL.
+- Basic Testing.
 
 ### Week 4 (June 22nd - June 29th)
-
-- Prepare user documentation.
+- Create a basic skeleton for documentation and testing of `pgr_KargersContraction()` function
 - Create suitable queries using the sample data of the pgRouting documentation.
-- Create the first term report.
+- Prepare a report for First Evaluation.
 
 ## Second Coding Period (June 29th - July 27th)
 
 ### Week 5 (June 29th - July 6th)
 
-- Developing `pgr_sequentialVertexColoring()` starts.
-- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+- Work on feedback provided from the first evaluation.
+- Design pgr_KargersContraction() function.
 
 ### Week 6 (July 6th - July 13th)
 
-- Read data from PostgreSQL.
-- Transform data to C++ containers suitable for using with Boost.
+- Completion of  helper functions for `pgr_KargersContraction()` function.
+- Transform data to C++ containers suitable for use with Boost.
 
 ### Week 7 (July 13th - July 20th)
 
@@ -153,37 +131,25 @@ Each implemented function will be delivered with the relevant documentation and 
 
 ### Week 8 (July 20th - July 27th)
 
-- Prepare user documentation.
+- Prepare documentation for the pgr_KargersContraction()  function.
 - Create suitable queries using the sample data of the pgRouting documentation.
-- Create the first term report.
+- Prepare a report for Second Evaluation.
 
 ## Third Coding Period (July 27th - August 24th)
 
 ### Week 9 (July 27th - August 3rd)
 
-- Tests for function `pgr_depthFirstSearch()`.
+- Work on feedback provided from the second evaluation.
+- Tests for function `​pgr_KargersContraction()`.
     - create pgTap tests to check no server crash.
     - create pgTap unit tests for expected results for different small graphs:
-        - one vertex graph
-        - one edge graph
-        - two edge graph
-        - cycle graph with 3 edges
-- Work on the feedback provided from the second evaluation.
-- Basic implementation of the function.
-- Basic testing.
+        - graph with 3 edges
+        - graph with 4 edges
 
 ### Week 10 (August 3rd - August 10th) 
 
-- Tests for function `pgr_sequentialVertexColoring()`.
-    - create pgTap tests to check no server crash.
-    - create pgTap unit tests for expected results for different small graphs:
-        - one vertex graph
-        - one edge graph
-        - two edge graph
-        - cycle graph with 3 edges
-- Work on the feedback provided from the second evaluation.
-- Basic implementation of the function.
-- Basic testing.
+- Tests for ​pgr_KargersContraction() ​function.
+    - create pgTap unit tests for expected results for dense and small graphs.
 
 ### Week 11 (August 10th - August 17th) 
 
@@ -191,11 +157,12 @@ Each implemented function will be delivered with the relevant documentation and 
 
 ### Week 12 (August 17th - August 24th)
 
-- Preparation of final report.
+- Preparation of the final report.
 
+# Final Evaluation Period
+- Submit a complete project with all required functions, documentation and unit tests.
+- Submit final report and evaluation of mentors.
 # Weekly Reports
-
-## Third Evaluation Period (July 27th - August 24th)
 
 ### Week 12 (August 17th - August 24th)
 
@@ -247,15 +214,12 @@ Each implemented function will be delivered with the relevant documentation and 
 
 ### Week 1 (June 1st - June 8th) 
 
-
-
 ## Community Bonding Period (May 4th - June 1st)
-
-- [ ] Set up the development environment.
-- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- [ ] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
-- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTap.
@@ -263,7 +227,6 @@ Each implemented function will be delivered with the relevant documentation and 
 
 ## Pre-Bonding Period (February 25th - March 31st)
 
-- [Have experience with GitHub & Git](https://github.com/krashish8/GSoC-pgRouting/issues/1)
-- [Build locally pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/2)
-- [Get familiar with C++](https://github.com/krashish8/GSoC-pgRouting/issues/3)
+- [Have experience with GitHub & Git](https://github.com/rajhim2/GSoC-pgRouting/issues/1)
+- [Build locally pgRouting](https://github.com/rajhim2/GSoC-pgRouting/issues/2)
 
