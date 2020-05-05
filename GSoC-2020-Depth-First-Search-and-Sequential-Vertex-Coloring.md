@@ -1,0 +1,259 @@
+Table of Contents
+=================
+
+   * [Proposal](#proposal)
+      * [Brief Description](#brief-description)
+      * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+      * [Deliverables](#deliverables)
+      * [Timeline](#timeline)
+         * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
+         * [First Coding Period (June 1st - June 29th)](#first-coding-period-june-1st---june-29th)
+            * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th)
+            * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th)
+            * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd)
+            * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th)
+         * [Second Coding Period (June 29th - July 27th)](#second-coding-period-june-29th---july-27th)
+            * [Week 5 (June 29th - July 6th)](#week-5-june-29th---july-6th)
+            * [Week 6 (July 6th - July 13th)](#week-6-july-6th---july-13th)
+            * [Week 7 (July 13th - July 20th)](#week-7-july-13th---july-20th)
+            * [Week 8 (July 20th - July 27th)](#week-8-july-20th---july-27th)
+         * [Third Coding Period (July 27th - August 24th)](#third-coding-period-july-27th---august-24th)
+            * [Week 9 (July 27th - August 3rd)](#week-9-july-27th---august-3rd)
+            * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th)
+            * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
+            * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
+      * [Participants](#participants)
+      * [Detailed Proposal](#detailed-proposal)
+   * [Weekly Reports](#weekly-reports)
+      * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
+         * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
+         * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th-1)
+         * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th-1)
+         * [Week 9 (July 27th - August 3rd)](#week-9-july-27th---august-3rd-1)
+      * [Second Evaluation Period (June 29th - July 27th)](#second-evaluation-period-june-29th---july-27th)
+         * [Week 8 (July 20th - July 27th)](#week-8-july-20th---july-27th-1)
+         * [Week 7 (July 13th - July 20th)](#week-7-july-13th---july-20th-1)
+         * [Week 6 (July 6th - July 13th)](#week-6-july-6th---july-13th-1)
+         * [Week 5 (June 29th - July 6th)](#week-5-june-29th---july-6th-1)
+      * [First Evaluation Period (June 1st - June 29th)](#first-evaluation-period-june-1st---june-29th)
+         * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th-1)
+         * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
+         * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
+         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
+      * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
+      * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
+
+# Proposal
+
+## Brief Description
+
+I propose to add the following algorithms in pgRouting during the GSoC ‘20 period:
+
+**Depth First Search** algorithm is the implementation of a standard graph traversal algorithm for both directed graphs (those graphs in which every edge has a fixed direction) and undirected graphs (edges do not have any direction). It has been implemented in Boost Graph Library as two different algorithms - **Boost:: Depth First Search** for directed graphs and **Boost:: Undirected DFS** for undirected graphs. One of its applications is to find any path in the graph from a source vertex to all other vertices or to check if a vertex is connected to any other vertex in the graph. Also, it is used to find a topological sort of the graph, which can be used in scheduling a sequence of jobs or tasks based on their dependencies. It has a linear time complexity of **O(|V| + |E|)**.
+
+**Sequential Vertex Coloring** is an algorithm to compute the vertex coloring of a graph. Vertex Coloring involves assigning colors to the vertices of a graph sequentially in such a way that no two adjacent vertices have the same color. It has been implemented in the Boost Graph Library as **Boost:: Sequential Vertex Coloring** for undirected graphs. One of its applications is to check if a graph is bipartite, i.e., to check whether a graph can be divided into two disjoint sets such that no edge connects vertices from the same set. It has a time complexity of **O(|V|*(|d| + |k|))**, where |d| and |k| are the maximum degree and the number of colors used in the graph, respectively.
+
+**Maximum Adjacency Search** is an algorithm for undirected graphs **(is an additional idea for implementing during the GSoC period if time allows)** that performs a traversal of the vertices in the graph such that the next vertex visited will be that vertex which has the maximum visited neighbors at any time. It has been implemented in the Boost Graph Library as **Boost:: Maximum Adjacency Search** for undirected graphs. One of its applications is to compute a minimum cut of a graph, i.e., to find the minimum sum of weights of edges in a graph, which when removed from the graph divides the graph into two groups. It has a linear time complexity of **O(|V| + |E|)**.
+
+## State of the Project Before GSoC
+
+pgRouting currently does not have these algorithms implemented.
+
+**Depth First Search** is a standard graph searching algorithm and is used in various other already implemented algorithms such as Prim’s and Kruskal’s algorithm for finding MST. However, not a single standard function exists in pgRouting, either for directed graphs or for undirected graphs, i.e., pgRouting does not have it in the PostgreSQL functionality.
+
+**Sequential Vertex Coloring** is not implemented before in pgRouting, and a single standard function does not exist.
+
+**Maximum Adjacency Search** is also not implemented in pgRouting. The min-cut algorithm was implemented by [Aditya Pratap Singh during GSoC 2018](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut), however, this search algorithm wasn’t implemented separately, which has several other applications too, apart from finding a minimum cut of the graph.
+
+## Deliverables
+
+1. Implementation of Depth First Search algorithm for pgRouting: For that, the function `pgr_depthFirstSearch()` must be constructed which will be applicable for both directed and undirected graphs, and it will return a possible ordering of the vertices of the graph during depth-first search traversal.
+
+2. Implementation of the Sequential Vertex Coloring algorithm for pgRouting: For that, the function ​ `pgr_sequentialVertexColoring()` must be constructed, and it will return the colors to be assigned to the vertices of the graph, in sequential order.
+
+Each implemented function will be delivered with the relevant documentation and the tests included.
+
+
+## Timeline
+
+### Community Bonding Period (May 4th - June 1st)
+
+- Set up the development environment.  
+- Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.  
+- Set up a wiki page to keep track of weekly progress.  
+- Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.  
+- Learn to create unit tests using pgTap.  
+- Implement simple dummy functions to better understand pgRouting.  
+
+### First Coding Period (June 1st - June 29th)
+
+#### Week 1 (June 1st - June 8th)
+
+- Developing `pgr_depthFirstSearch()` starts.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+
+#### Week 2 (June 8th - June 15th)
+
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for using with Boost.
+
+#### Week 3 (June 15th - June 22nd)
+
+- Create the necessary class wrappers for the Boost function.
+- Process the data with the Boost function.
+- Transform results to C containers suitable for passing to PostgreSQL.
+
+#### Week 4 (June 22nd - June 29th)
+
+- Prepare user documentation.
+- Create suitable queries using the sample data of the pgRouting documentation.
+- Create the first term report.
+
+### Second Coding Period (June 29th - July 27th)
+
+#### Week 5 (June 29th - July 6th)
+
+- Developing `pgr_sequentialVertexColoring()` starts.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+
+#### Week 6 (July 6th - July 13th)
+
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for using with Boost.
+
+#### Week 7 (July 13th - July 20th)
+
+- Create the necessary class wrappers for the Boost function.
+- Process the data with the Boost function.
+- Transform results to C containers suitable for passing to PostgreSQL.
+
+#### Week 8 (July 20th - July 27th)
+
+- Prepare user documentation.
+- Create suitable queries using the sample data of the pgRouting documentation.
+- Create the first term report.
+
+### Third Coding Period (July 27th - August 24th)
+
+#### Week 9 (July 27th - August 3rd)
+
+- Tests for function `pgr_depthFirstSearch()`.
+    - create pgTap tests to check no server crash.
+    - create pgTap unit tests for expected results for different small graphs:
+        - one vertex graph
+        - one edge graph
+        - two edge graph
+        - cycle graph with 3 edges
+- Work on the feedback provided from the second evaluation.
+- Basic implementation of the function.
+- Basic testing.
+
+#### Week 10 (August 3rd - August 10th) 
+
+- Tests for function `pgr_sequentialVertexColoring()`.
+    - create pgTap tests to check no server crash.
+    - create pgTap unit tests for expected results for different small graphs:
+        - one vertex graph
+        - one edge graph
+        - two edge graph
+        - cycle graph with 3 edges
+- Work on the feedback provided from the second evaluation.
+- Basic implementation of the function.
+- Basic testing.
+
+#### Week 11 (August 10th - August 17th) 
+
+- Integration to the [develop branch](https://github.com/pgRouting/GSoC-pgRouting/tree/develop) in the main repository.
+
+#### Week 12 (August 17th - August 24th)
+
+- Preparation of final report.
+
+## Participants
+
+| Title | GitHub Handle | Name |
+| --- | --- | --- |
+| 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
+| 2nd Mentor | [@cayetanobv](https://github.com/cayetanobv) | Cayetano Benavent |
+| Student Developer | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
+
+## Detailed Proposal 
+
+[Detailed Proposal in PDF format](https://drive.google.com/open?id=16PHHqPQkPakPDHe2pDihwqusOZ1cKvM6)
+
+# Weekly Reports
+
+## Third Evaluation Period (July 27th - August 24th)'
+
+### Week 12 (August 17th - August 24th)
+
+
+
+### Week 11 (August 10th - August 17th)
+
+
+
+### Week 10 (August 3rd - August 10th)
+
+
+
+### Week 9 (July 27th - August 3rd)
+
+
+
+## Second Evaluation Period (June 29th - July 27th)
+
+### Week 8 (July 20th - July 27th)
+
+
+
+### Week 7 (July 13th - July 20th)
+
+
+
+### Week 6 (July 6th - July 13th)
+
+
+
+### Week 5 (June 29th - July 6th)
+
+
+
+## First Evaluation Period (June 1st - June 29th)
+
+### Week 4 (June 22nd - June 29th)
+
+
+
+### Week 3 (June 15th - June 22nd)
+
+
+
+### Week 2 (June 8th - June 15th)
+
+
+
+### Week 1 (June 1st - June 8th) 
+
+
+
+## Community Bonding Period (May 4th - June 1st)
+
+- [ ] Set up the development environment.
+- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [ ] Set up a wiki page to keep track of weekly progress.
+- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTap.
+- [ ] Implement simple dummy functions to better understand pgRouting.
+
+## Pre-Bonding Period (February 25th - March 31st)
+
+- [Have experience with GitHub & Git](https://github.com/krashish8/GSoC-pgRouting/issues/1)
+- [Build locally pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/2)
+- [Get familiar with C++](https://github.com/krashish8/GSoC-pgRouting/issues/3)
+- [Get familiar with pgRouting on Github](https://github.com/krashish8/GSoC-pgRouting/issues/5)
+
