@@ -4,6 +4,8 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
+
+* Ashish Kumar ([[GSoC 2020 Depth First Search and Sequential Vertex Coloring | GSoC-2020-Depth-First-Search-and-Sequential-Vertex-Coloring]]) IIT (BHU) Varanasi
 * Hang Wu ([[GSoC 2019 GRAPH C++ Boost graph algorithms for pgRouting | GSoC-2019-GRAPH-C++-Boost-graph-algorithms-for pgRouting]]) Xi'an Jiaotong University
 * Gudesa Venkata Sai Akhil ([[GSoC 2019 Edward Moore's Algorithm, Breadth First Search and Binary Breadth First Search | GSoC-2019-Edward-Moore's-Algorithm,-Breadth-First-Search-and-Binary-Breadth-First-Search]]) IIT Indore
 * Maoguang Wang ([[GSoC 2018 Minimum cost flow and ChPP | GSoC-2018-Minimum-cost-flow-and-ChPP]]) Xi'an Jiaotong University
