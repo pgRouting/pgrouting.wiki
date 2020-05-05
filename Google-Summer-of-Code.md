@@ -4,7 +4,7 @@
 * [[GsoC FAQ]]
 
 ## GSoC students
-
+* Himanshu Raj ([[GSoC 2020 Implementation of Edge Contraction Technique in pgRouting | GSoC-2020-Implementation-of-Edge-Contraction-Technique-in-pgRouting]]) NIT Srinagar
 * Ashish Kumar ([[GSoC 2020 Depth First Search and Sequential Vertex Coloring | GSoC-2020-Depth-First-Search-and-Sequential-Vertex-Coloring]]) IIT (BHU) Varanasi
 * Hang Wu ([[GSoC 2019 GRAPH C++ Boost graph algorithms for pgRouting | GSoC-2019-GRAPH-C++-Boost-graph-algorithms-for pgRouting]]) Xi'an Jiaotong University
 * Gudesa Venkata Sai Akhil ([[GSoC 2019 Edward Moore's Algorithm, Breadth First Search and Binary Breadth First Search | GSoC-2019-Edward-Moore's-Algorithm,-Breadth-First-Search-and-Binary-Breadth-First-Search]]) IIT Indore
