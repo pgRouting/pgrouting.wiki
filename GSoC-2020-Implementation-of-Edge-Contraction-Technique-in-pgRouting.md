@@ -42,6 +42,7 @@ Table of Contents
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
+      * [References](#references)
 
 # Proposal
 
@@ -229,4 +230,9 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 - [Have experience with GitHub & Git](https://github.com/rajhim2/GSoC-pgRouting/issues/1)
 - [Build locally pgRouting](https://github.com/rajhim2/GSoC-pgRouting/issues/2)
+
+# References
+1. ​[Edge Contraction​](https://en.wikipedia.org/wiki/Edge_contraction) From Wikipedia, the free encyclopedia.
+2. ​[Karger's Edge Contraction Algorithm](https://en.wikipedia.org/wiki/Karger%27s_algorithm)​ From Wikipedia, the free encyclopedia.
+3. [​pgRouting Sample Data​](https://docs.pgrouting.org/dev/en/sampledata.html).
 
