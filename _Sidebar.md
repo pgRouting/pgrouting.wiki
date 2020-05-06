@@ -3,6 +3,7 @@
 ### pgRouting Project
 
 * [Website](https://pgrouting.org)
+* [Documentation](https://docs.pgrouting.org)
 * [Workshop](https://workshop.pgrouting.org)
 * [[Sponsors]]
 
