@@ -1,4 +1,4 @@
-![pgRouting Project](https://avatars1.githubusercontent.com/u/324933?s=300&v=4)
+![pgRouting Project](https://avatars1.githubusercontent.com/u/324933?s=200&v=4)
 
 ### pgRouting Project
 
