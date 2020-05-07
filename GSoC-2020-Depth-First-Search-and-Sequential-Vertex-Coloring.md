@@ -9,6 +9,8 @@ Table of Contents
    * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
+         * [Week -1 (May 18th - May 25th)](#week--1-may-18th---may-25th)
+         * [Week 0 (May 25th - June 1st)](#week-0-may-25th---june-1st)
       * [First Coding Period (June 1st - June 29th)](#first-coding-period-june-1st---june-29th)
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th)
@@ -41,6 +43,9 @@ Table of Contents
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
+         * [Week 0 (May 25th - June 1st)](#week-0-may-25th---june-1st-1)
+         * [Week -1 (May 18th - May 25th)](#week--1-may-18th---may-25th-1)
+         * [Tasks](#tasks)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
    * [References](#references)
 
@@ -110,17 +115,33 @@ Each implemented function will be delivered with the relevant documentation and 
 - Learn to create unit tests using pgTap.  
 - Implement simple dummy functions to better understand pgRouting.  
 
-## First Coding Period (June 1st - June 29th)
+#### Note:
 
-### Week 1 (June 1st - June 8th)
+Due to the Coronavirus pandemic, the University Exams have been shifted. As per the current schedule, the exams are **likely to occur between June 1st - June 17th (Week 1 and Week 2)** in my college. Therefore, I need to have a buffer time of those 2 weeks to utilize for the exams, and the amount of work accomplished in those weeks will be dependent on how much free time I get. 
+
+So, in order to ensure that the project is completed before the deadline, I plan to work during the latter part of the Community Bonding Period and **complete the tasks of Week 1 and Week 2 during the Week -1 and Week 0** of the Community Bonding Period.
+
+### Week -1 (May 18th - May 25th)
 
 - Developing `pgr_depthFirstSearch()` starts.
 - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
-### Week 2 (June 8th - June 15th)
+### Week 0 (May 25th - June 1st)
 
 - Read data from PostgreSQL.
 - Transform data to C++ containers suitable for using with Boost.
+
+## First Coding Period (June 1st - June 29th)
+
+### Week 1 (June 1st - June 8th)
+
+- Work on the feedback from the previous weeks, and complete any pending work.
+- Prepare for the forthcoming weeks.
+
+### Week 2 (June 8th - June 15th)
+
+- Work on the feedback from the previous weeks, and complete any pending work.
+- Prepare for the forthcoming weeks.
 
 ### Week 3 (June 15th - June 22nd)
 
@@ -251,6 +272,16 @@ Each implemented function will be delivered with the relevant documentation and 
 
 
 ## Community Bonding Period (May 4th - June 1st)
+
+### Week 0 (May 25th - June 1st)
+
+
+
+### Week -1 (May 18th - May 25th)
+
+
+
+### Tasks
 
 - [ ] Set up the development environment.
 - [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
