@@ -45,6 +45,7 @@ Table of Contents
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
          * [Week 0 (May 25th - June 1st)](#week-0-may-25th---june-1st-1)
          * [Week -1 (May 18th - May 25th)](#week--1-may-18th---may-25th-1)
+         * [Meeting Dicussions](#meeting-discussions)
          * [Tasks](#tasks)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
    * [References](#references)
@@ -281,13 +282,18 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 
 
+### Meeting Discussions
+
+- **May 7th**: The testing schema of pgRouting, involving pgTAP and docqueries, and designing a test.
+- **May 6th**: The file structure for the functions of pgRouting, and the analysis of code sequence.
+
 ### Tasks
 
-- [ ] Set up the development environment.
-- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- [ ] Set up a wiki page to keep track of weekly progress.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
 - [ ] Add a wiki link to OSGeo's accepted student's wiki page.
-- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTap.
