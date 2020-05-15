@@ -284,6 +284,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Meeting Discussions
 
+- **May 12th**: Creating a dummy function - sql and src directory (`pgr_funnyDijkstra`, `pgr_span2trees`).
+- **May 10th**: Designing a function, and interpretation of how the graph is stored in the database.
 - **May 7th**: The testing schema of pgRouting, involving pgTAP and docqueries, and designing a test.
 - **May 6th**: The file structure for the functions of pgRouting, and the analysis of code sequence.
 
@@ -292,7 +294,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
