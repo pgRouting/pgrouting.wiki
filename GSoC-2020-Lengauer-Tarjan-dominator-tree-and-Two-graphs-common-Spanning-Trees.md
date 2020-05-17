@@ -111,7 +111,8 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 # Timeline
 
-## Community Bonding Period (May 4th - June 1st)
+## Community Bonding Period (May 4th - May 17th)
+### (*Note: After discussing with mentors timeline has updated and get 2-weeks buffer for the end semester examination)
 
 - Initial research and analysis of algorithms and requirements.
 - Set up the development environment.  
