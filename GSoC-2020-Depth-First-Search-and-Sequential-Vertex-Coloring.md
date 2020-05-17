@@ -284,10 +284,35 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Meeting Discussions
 
-- **May 12th**: Creating a dummy function - sql and src directory (`pgr_funnyDijkstra`, `pgr_span2trees`).
-- **May 10th**: Designing a function, and interpretation of how the graph is stored in the database.
-- **May 7th**: The testing schema of pgRouting, involving pgTAP and docqueries, and designing a test.
-- **May 6th**: The file structure for the functions of pgRouting, and the analysis of code sequence.
+1. **May 6th**
+    - Understood the file structure of the functions of pgRouting - sql, src, include, pgtap, doc, docqueries.
+    - Analyzed the code sequence of the pgr_dijkstra function, so that any other function developed would follow the same code sequence.
+
+2. **May 7th**
+    - Understood the testing schema of pgRouting.
+    - Understood how is a test designed, and how to do the testing using pgTAP (types-check, inner-query, no-crash-test, edge-cases) and docqueries (creating custom tests and verifying).
+
+3. **May 10th**
+    - Understood how to design a function.
+    - Analyzed how to store the graph in the database and the functions related to that (e.g. functions in `edges_input.c`).
+
+4. **May 12th**
+    - Set up a branch named `gsoc-ashish` on the pgRouting GSoC-repository for sending pull requests.
+    - Learned how to create a simple dummy function (`pgr_funnyDijkstra`, `pgr_span2trees`).
+
+5. **May 15th**
+    - Understood the releases of pgRouting (alpha, beta, rc1) and that v3.0.0 will be released later.
+    - Understood the Continuous Integration on Travis CI, Appveyor and GitHub build, and how to report the build problems, if encountered.
+
+* **What did I plan to do the next week?**
+
+    - Start coding my first function `pgr_depthFirstSearch` in a separate branch in my forked repository.
+    - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+    - Try to understand pgRouting better and adding Boost's functionality to the function.
+
+* **Am I blocked on anything?**
+
+    - No, currently I don't have any blocking issue.
 
 ### Tasks
 
@@ -296,10 +321,10 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTap.
-- [ ] Implement simple dummy functions to better understand pgRouting.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTAP.
+- [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (February 25th - March 31st)
 
