@@ -112,7 +112,6 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 # Timeline
 
 ## Community Bonding Period (May 4th - May 17th)
-### (*Note: After discussing with mentors timeline has updated and get 2-weeks buffer for the end semester examination)
 
 - Initial research and analysis of algorithms and requirements.
 - Set up the development environment.  
@@ -122,18 +121,29 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.  
 - Learn to create unit tests using pgTap.  
 - Implement simple dummy functions to better understand pgRouting.  
-
+ 
+(<b>Note:</b> After discussing with mentors I have planned to complete the work of the official coding period in the community bonding period and get 2-weeks buffer for the end semester examination. The tentative week for the examination is <b>Week-6 and Week-7</b>)
+### Week 1 (May 18th - May 25th)
+- Developing `pgr_​ lengauer_tarjan_dominator_tree()`.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+### Week 2 (May 25th - June 1st)
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for using with Boost.
 ## First Coding Period (June 1st - June 29th)
 
 ### Week 1 (June 1st - June 8th)
 
-- Developing `pgr_​ lengauer_tarjan_dominator_tree()`.
-- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+- Create the necessary class wrappers for the Boost function.
+- Process the data with the Boost function.
+- Transform results to C containers suitable for passing to PostgreSQL.
 
 ### Week 2 (June 8th - June 15th)
 
-- Read data from PostgreSQL.
-- Transform data to C++ containers suitable for using with Boost.
+
+- Prepare user documentation.
+- Create suitable queries using the sample data of the pgRouting documentation.
+- Create the first term report.
+
 
 ### Week 3 (June 15th - June 22nd)
 
@@ -263,22 +273,22 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 ### Community Bonding Period (May 4th - June 1st)
 
-- [ ] Initial research and analysis of algorithms and requirements.
-- [ ] Set up the development environment.
-- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- [ ] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
-- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTap.
-- [ ] Implement simple dummy functions to better understand pgRouting.
+- [x] Initial research and analysis of algorithms and requirements.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTap.
+- [x] Implement simple dummy functions to better understand pgRouting.
 
 ### Pre-Bonding Period (February 25th - March 31st)
 
-- [ ] [Have experience with GitHub & Git](https://github.com/prakashupes/GSoC-pgRouting/issues/1)
-- [ ] [Build locally pgRouting](https://github.com/prakashupes/GSoC-pgRouting/issues/2)
-- [ ] [Get familiar with C++](https://github.com/prakashupes/GSoC-pgRouting/issues/3)
+- [x] [Have experience with GitHub & Git](https://github.com/prakashupes/GSoC-pgRouting/issues/1)
+- [x] [Build locally pgRouting](https://github.com/prakashupes/GSoC-pgRouting/issues/2)
+- [x] [Get familiar with C++](https://github.com/prakashupes/GSoC-pgRouting/issues/3)
 
 # Final Report
 
