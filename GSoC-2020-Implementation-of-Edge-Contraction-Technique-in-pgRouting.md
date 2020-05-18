@@ -40,6 +40,7 @@ Table of Contents
          * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
+      * [Community Bonding Meeting Discussions](#community-bonding-meeting-discussions)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
       * [References](#references)
@@ -103,7 +104,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ### Week 3 (June 15th - June 22nd)
 
-- Implement pgr_KargersContraction() function for small graphs along with its helper files.
+- Implement `pgr_KargersContraction()` function for small graphs along with its helper files.
 - Transform results to C++ containers suitable for passing to postgreSQL.
 - Basic Testing.
 
@@ -117,7 +118,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 ### Week 5 (June 29th - July 6th)
 
 - Work on feedback provided from the first evaluation.
-- Design pgr_KargersContraction() function.
+- Design `pgr_KargersContraction()` function.
 
 ### Week 6 (July 6th - July 13th)
 
@@ -132,7 +133,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ### Week 8 (July 20th - July 27th)
 
-- Prepare documentation for the pgr_KargersContraction()  function.
+- Prepare documentation for the `pgr_KargersContraction()`  function.
 - Create suitable queries using the sample data of the pgRouting documentation.
 - Prepare a report for Second Evaluation.
 
@@ -149,7 +150,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ### Week 10 (August 3rd - August 10th) 
 
-- Tests for ​pgr_KargersContraction() ​function.
+- Tests for ​`pgr_KargersContraction()` ​function.
     - create pgTap unit tests for expected results for dense and small graphs.
 
 ### Week 11 (August 10th - August 17th) 
@@ -215,21 +216,44 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ### Week 1 (June 1st - June 8th) 
 
+## Community Bonding Meeting Discussions
+
+1. **May 6th**
+    - Understood the file structure of the functions of pgRouting - sql, src, include, pgtap, doc, docqueries.
+    - Analyzed the code sequence of the pgr_dijkstra function, so that any other function developed would follow the same code sequence.
+
+2. **May 7th**
+    - Understood the testing schema of pgRouting.
+    - Understood how is a test designed, and how to do the testing using pgTAP (types-check, inner-query, no-crash-test, edge-cases) and docqueries (creating custom tests and verifying).
+
+3. **May 10th**
+    - Understood how to design a function.
+    - Analyzed how to store the graph in the database and the functions related to that (e.g. functions in `edges_input.c`).
+
+4. **May 12th**
+    - Set up a branch named `edgeContract` on the pgRouting GSoC-repository for sending pull requests.
+    - Learned how to create a simple dummy function (`pgr_funnyDijkstra`, `pgr_span2trees`).
+
+5. **May 15th**
+    - Understood the releases of pgRouting (alpha, beta, rc1) and that v3.0.0 will be released later.
+    - Understood the Continuous Integration on Travis CI, Appveyor and GitHub build, and how to report the build problems, if encountered.
+
 ## Community Bonding Period (May 4th - June 1st)
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTap.
-- [ ] Implement simple dummy functions to better understand pgRouting.
+- [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (February 25th - March 31st)
 
 - [Have experience with GitHub & Git](https://github.com/rajhim2/GSoC-pgRouting/issues/1)
 - [Build locally pgRouting](https://github.com/rajhim2/GSoC-pgRouting/issues/2)
+- [Get Familiar with C++](https://github.com/rajhim2/GSoC-pgRouting/issues/3)
 
 # References
 1. ​[Edge Contraction​](https://en.wikipedia.org/wiki/Edge_contraction) From Wikipedia, the free encyclopedia.
