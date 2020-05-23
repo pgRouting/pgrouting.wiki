@@ -280,7 +280,27 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week -1 (May 18th - May 25th)
 
+* **What did I complete this week?**
 
+    - Started coding my first function `pgr_depthFirstSearch` in a branch named [pgr_depthFirstSearch](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_depthFirstSearch) in my forked repository.
+    - Added all the required files for the implementation of this function:
+      - `doc/depthFirstSearch/` - CMakeLists.txt, pgr_depthFirstSearch.rst
+      - `docqueries/depthFirstSearch/` - CMakeLists.txt, doc-pgr_depthFirstSearch.result, doc-pgr_depthFirstSearch.test.sql, test.conf
+      - `include/drivers/depthFirstSearch/` - depthFirstSearch_driver.h
+      - `pgtap/depthFirstSearch/`- depthFirstSearch-edge-cases.sql, depthFirstSearch-innerQuery.sql, depthFirstSearch-types-check.sql, no_crash_test-depthFirstSearch.sql
+      - `sql/depthFirstSearch/` - CMakeLists.txt, _depthFirstSearch.sql, depthFirstSearch.sql
+      - `src/depthFirstSearch/` - CMakeLists.txt, depthFirstSearch.c, depthFirstSearch_driver.cpp
+      - Added the function name in `configuration.conf`
+      - Added the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
+    - Made a pull request with all these changes ([#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34)).
+
+* **What did I plan to do the next week?**
+
+    - Currently, the function returns an empty row for every query. So, I will first transform the data to C++ containers suitable for using with boost and will try to add the boost functionality to this function.
+
+* **Am I blocked on anything?**
+
+    - No, currently I don't have any blocking issue.
 
 ### Meeting Discussions
 
