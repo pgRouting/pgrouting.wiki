@@ -26,6 +26,7 @@ Table of Contents
          * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th)
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
+   * [Log of Pull Requests](#log-of-pull-requests)
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
@@ -215,6 +216,12 @@ So, in order to ensure that the project is completed before the deadline, I plan
 ### Week 12 (August 17th - August 24th)
 
 - Preparation of final report.
+
+# Log of Pull Requests
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week [-1] | May 19th, 2020 | Not Merged |
 
 # Weekly Reports
 
