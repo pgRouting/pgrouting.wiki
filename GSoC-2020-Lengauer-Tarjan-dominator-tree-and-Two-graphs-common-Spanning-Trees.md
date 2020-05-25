@@ -214,7 +214,8 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
-|---|---|---|---|
+|--|--|--|--|
+|[#35](https://github.com/pgRouting/GSoC-pgRouting/pull/35) |Rebase to 3.0.0 and some basic dummy function|20th May|Not Merged|
 # Weekly Reports
 
 ### Third Evaluation Period (July 27th - August 24th)
