@@ -41,7 +41,7 @@ Table of Contents
          * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
-      * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
+      * [Community Bonding Period (May 4th - June 1st)](#Community-Bonding-Period-(May-4th---June 1st))
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
    * [Final Report](#final-report)
    * [References](#references)
