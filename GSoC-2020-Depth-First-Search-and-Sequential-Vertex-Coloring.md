@@ -8,44 +8,44 @@ Table of Contents
       * [Detailed Proposal](#detailed-proposal)
    * [Participants](#participants)
    * [Timeline](#timeline)
-      * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
-         * [Week -1 (May 18th - May 25th)](#week--1-may-18th---may-25th)
-         * [Week 0 (May 25th - June 1st)](#week-0-may-25th---june-1st)
-      * [First Coding Period (June 1st - June 29th)](#first-coding-period-june-1st---june-29th)
-         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th)
-         * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th)
-         * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd)
-         * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th)
-      * [Second Coding Period (June 29th - July 27th)](#second-coding-period-june-29th---july-27th)
-         * [Week 5 (June 29th - July 6th)](#week-5-june-29th---july-6th)
-         * [Week 6 (July 6th - July 13th)](#week-6-july-6th---july-13th)
-         * [Week 7 (July 13th - July 20th)](#week-7-july-13th---july-20th)
-         * [Week 8 (July 20th - July 27th)](#week-8-july-20th---july-27th)
-      * [Third Coding Period (July 27th - August 24th)](#third-coding-period-july-27th---august-24th)
-         * [Week 9 (July 27th - August 3rd)](#week-9-july-27th---august-3rd)
-         * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th)
-         * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
-         * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
+      * [Community Bonding Period (May 4th - May 31st)](#community-bonding-period-may-4th---may-31st)
+         * [Week -1 (May 18th - May 24th)](#week--1-may-18th---may-24th)
+         * [Week 0 (May 25th - May 31st)](#week-0-may-25th---may-31st)
+      * [First Coding Period (June 1st - June 28th)](#first-coding-period-june-1st---june-28th)
+         * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th)
+         * [Week 2 (June 8th - June 14th)](#week-2-june-8th---june-14th)
+         * [Week 3 (June 15th - June 21nd)](#week-3-june-15th---june-21nd)
+         * [Week 4 (June 22nd - June 28th)](#week-4-june-22nd---june-28th)
+      * [Second Coding Period (June 29th - July 26th)](#second-coding-period-june-29th---july-26th)
+         * [Week 5 (June 29th - July 5th)](#week-5-june-29th---july-5th)
+         * [Week 6 (July 6th - July 12th)](#week-6-july-6th---july-12th)
+         * [Week 7 (July 13th - July 19th)](#week-7-july-13th---july-19th)
+         * [Week 8 (July 20th - July 26th)](#week-8-july-20th---july-26th)
+      * [Third Coding Period (July 27th - August 23rd)](#third-coding-period-july-27th---august-23rd)
+         * [Week 9 (July 27th - August 2nd)](#week-9-july-27th---august-2nd)
+         * [Week 10 (August 3rd - August 9th)](#week-10-august-3rd---august-9th)
+         * [Week 11 (August 10th - August 16th)](#week-11-august-10th---august-16th)
+         * [Week 12 (August 17th - August 23rd)](#week-12-august-17th---august-23rd)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Weekly Reports](#weekly-reports)
-      * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
-         * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
-         * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th-1)
-         * [Week 10 (August 3rd - August 10th)](#week-10-august-3rd---august-10th-1)
-         * [Week 9 (July 27th - August 3rd)](#week-9-july-27th---august-3rd-1)
-      * [Second Evaluation Period (June 29th - July 27th)](#second-evaluation-period-june-29th---july-27th)
-         * [Week 8 (July 20th - July 27th)](#week-8-july-20th---july-27th-1)
-         * [Week 7 (July 13th - July 20th)](#week-7-july-13th---july-20th-1)
-         * [Week 6 (July 6th - July 13th)](#week-6-july-6th---july-13th-1)
-         * [Week 5 (June 29th - July 6th)](#week-5-june-29th---july-6th-1)
-      * [First Evaluation Period (June 1st - June 29th)](#first-evaluation-period-june-1st---june-29th)
-         * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th-1)
-         * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
-         * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
-         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
-      * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
-         * [Week 0 (May 25th - June 1st)](#week-0-may-25th---june-1st-1)
-         * [Week -1 (May 18th - May 25th)](#week--1-may-18th---may-25th-1)
+      * [Third Evaluation Period (July 27th - August 23rd)](#third-evaluation-period-july-27th---august-23rd)
+         * [Week 12 (August 17th - August 23rd)](#week-12-august-17th---august-23rd-1)
+         * [Week 11 (August 10th - August 16th)](#week-11-august-10th---august-16th-1)
+         * [Week 10 (August 3rd - August 9th)](#week-10-august-3rd---august-9th-1)
+         * [Week 9 (July 27th - August 2nd)](#week-9-july-27th---august-2nd-1)
+      * [Second Evaluation Period (June 29th - July 26th)](#second-evaluation-period-june-29th---july-26th)
+         * [Week 8 (July 20th - July 26th)](#week-8-july-20th---july-26th-1)
+         * [Week 7 (July 13th - July 19th)](#week-7-july-13th---july-19th-1)
+         * [Week 6 (July 6th - July 12th)](#week-6-july-6th---july-12th-1)
+         * [Week 5 (June 29th - July 5th)](#week-5-june-29th---july-5th-1)
+      * [First Evaluation Period (June 1st - June 28th)](#first-evaluation-period-june-1st---june-28th)
+         * [Week 4 (June 22nd - June 28th)](#week-4-june-22nd---june-28th-1)
+         * [Week 3 (June 15th - June 21st)](#week-3-june-15th---june-21st-1)
+         * [Week 2 (June 8th - June 14th)](#week-2-june-8th---june-14th-1)
+         * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th-1)
+      * [Community Bonding Period (May 4th - May 31st)](#community-bonding-period-may-4th---may-31st-1)
+         * [Week 0 (May 25th - May 31st)](#week-0-may-25th---may-31st-1)
+         * [Week -1 (May 18th - May 24th)](#week--1-may-18th---may-24th-1)
          * [Meeting Dicussions](#meeting-discussions)
          * [Tasks](#tasks)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
@@ -107,7 +107,7 @@ Each implemented function will be delivered with the relevant documentation and 
 
 # Timeline
 
-## Community Bonding Period (May 4th - June 1st)
+## Community Bonding Period (May 4th - May 31st)
 
 - Set up the development environment.  
 - Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
@@ -123,59 +123,59 @@ Due to the Coronavirus pandemic, the University Exams have been shifted. As per 
 
 So, in order to ensure that the project is completed before the deadline, I plan to work during the latter part of the Community Bonding Period and **complete the tasks of Week 1 and Week 2 during the Week -1 and Week 0** of the Community Bonding Period.
 
-### Week -1 (May 18th - May 25th)
+### Week -1 (May 18th - May 24th)
 
 - Developing `pgr_depthFirstSearch()` starts.
 - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
-### Week 0 (May 25th - June 1st)
+### Week 0 (May 25th - May 31st)
 
 - Read data from PostgreSQL.
 - Transform data to C++ containers suitable for using with Boost.
 
-## First Coding Period (June 1st - June 29th)
+## First Coding Period (June 1st - June 28th)
 
-### Week 1 (June 1st - June 8th)
-
-- Work on the feedback from the previous weeks, and complete any pending work.
-- Prepare for the forthcoming weeks.
-
-### Week 2 (June 8th - June 15th)
+### Week 1 (June 1st - June 7th)
 
 - Work on the feedback from the previous weeks, and complete any pending work.
 - Prepare for the forthcoming weeks.
 
-### Week 3 (June 15th - June 22nd)
+### Week 2 (June 8th - June 14th)
+
+- Work on the feedback from the previous weeks, and complete any pending work.
+- Prepare for the forthcoming weeks.
+
+### Week 3 (June 15th - June 21st)
 
 - Create the necessary class wrappers for the Boost function.
 - Process the data with the Boost function.
 - Transform results to C containers suitable for passing to PostgreSQL.
 
-### Week 4 (June 22nd - June 29th)
+### Week 4 (June 22nd - June 28th)
 
 - Prepare user documentation.
 - Create suitable queries using the sample data of the pgRouting documentation.
 - Create the first term report.
 
-## Second Coding Period (June 29th - July 27th)
+## Second Coding Period (June 29th - July 26th)
 
-### Week 5 (June 29th - July 6th)
+### Week 5 (June 29th - July 5th)
 
 - Developing `pgr_sequentialVertexColoring()` starts.
 - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
-### Week 6 (July 6th - July 13th)
+### Week 6 (July 6th - July 12th)
 
 - Read data from PostgreSQL.
 - Transform data to C++ containers suitable for using with Boost.
 
-### Week 7 (July 13th - July 20th)
+### Week 7 (July 13th - July 19th)
 
 - Create the necessary class wrappers for the Boost function.
 - Process the data with the Boost function.
 - Transform results to C containers suitable for passing to PostgreSQL.
 
-### Week 8 (July 20th - July 27th)
+### Week 8 (July 20th - July 26th)
 
 - Prepare user documentation.
 - Create suitable queries using the sample data of the pgRouting documentation.
@@ -183,7 +183,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ## Third Coding Period (July 27th - August 24th)
 
-### Week 9 (July 27th - August 3rd)
+### Week 9 (July 27th - August 2nd)
 
 - Tests for function `pgr_depthFirstSearch()`.
     - create pgTap tests to check no server crash.
@@ -196,7 +196,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - Basic implementation of the function.
 - Basic testing.
 
-### Week 10 (August 3rd - August 10th) 
+### Week 10 (August 3rd - August 9th) 
 
 - Tests for function `pgr_sequentialVertexColoring()`.
     - create pgTap tests to check no server crash.
@@ -209,11 +209,11 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - Basic implementation of the function.
 - Basic testing.
 
-### Week 11 (August 10th - August 17th) 
+### Week 11 (August 10th - August 16th) 
 
 - Integration to the [develop branch](https://github.com/pgRouting/GSoC-pgRouting/tree/develop) in the main repository.
 
-### Week 12 (August 17th - August 24th)
+### Week 12 (August 17th - August 23rd)
 
 - Preparation of final report.
 
@@ -225,67 +225,67 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 # Weekly Reports
 
-## Third Evaluation Period (July 27th - August 24th)
+## Third Evaluation Period (July 27th - August 23rd)
 
-### Week 12 (August 17th - August 24th)
-
-
-
-### Week 11 (August 10th - August 17th)
+### Week 12 (August 17th - August 23rd)
 
 
 
-### Week 10 (August 3rd - August 10th)
+### Week 11 (August 10th - August 16th)
 
 
 
-### Week 9 (July 27th - August 3rd)
+### Week 10 (August 3rd - August 9th)
 
 
 
-## Second Evaluation Period (June 29th - July 27th)
-
-### Week 8 (July 20th - July 27th)
+### Week 9 (July 27th - August 2nd)
 
 
 
-### Week 7 (July 13th - July 20th)
+## Second Evaluation Period (June 29th - July 26th)
+
+### Week 8 (July 20th - July 26th)
 
 
 
-### Week 6 (July 6th - July 13th)
+### Week 7 (July 13th - July 19th)
 
 
 
-### Week 5 (June 29th - July 6th)
+### Week 6 (July 6th - July 12th)
 
 
 
-## First Evaluation Period (June 1st - June 29th)
-
-### Week 4 (June 22nd - June 29th)
+### Week 5 (June 29th - July 5th)
 
 
 
-### Week 3 (June 15th - June 22nd)
+## First Evaluation Period (June 1st - June 28th)
+
+### Week 4 (June 22nd - June 28th)
 
 
 
-### Week 2 (June 8th - June 15th)
+### Week 3 (June 15th - June 21st)
 
 
 
-### Week 1 (June 1st - June 8th) 
+### Week 2 (June 8th - June 14th)
 
 
 
-## Community Bonding Period (May 4th - June 1st)
-
-### Week 0 (May 25th - June 1st)
+### Week 1 (June 1st - June 7th) 
 
 
 
-### Week -1 (May 18th - May 25th)
+## Community Bonding Period (May 4th - May 31st)
+
+### Week 0 (May 25th - May 31st)
+
+
+
+### Week -1 (May 18th - May 24th)
 
 * **What did I complete this week?**
 
