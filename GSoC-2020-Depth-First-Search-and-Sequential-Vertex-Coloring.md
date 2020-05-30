@@ -283,11 +283,28 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 0 (May 25th - May 31st)
 
+* **What did I get done this week?**
 
+    - Studied the corresponding boost function (`boost::depth_first_search` and `boost::undirected_dfs`), and how to implement it in pgRouting.
+    - Modified `depthFirstSearch_driver.cpp` to call the main function present in the `.hpp` file.
+    - Added `pgr_depthFirstSearch.hpp` file.
+    - Removed the old docqueries and pgTAP tests. (previously, they contained the tests when the function returned empty rows)
+    - Added the boost function `boost::depth_first_search` in the `.hpp` file, and did the implementation for both undirected and directed graphs by calling this function.
+    - Merged a pull request with all these changes ([#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38)).
+
+* **What do I plan on doing next week?**
+
+    - I have used only `boost::depth_first_search` for doing the implementation of both the directed and undirected graphs. Though this function produces the correct output in both the cases, I plan to call `boost::undirected_dfs` using if-then-else in case of undirected graphs.
+    - Since the implementation is complete, I plan to add the documentation of the function `pgr_depthFirstSearch`.
+    - I also plan to add the docqueries test of the corresponding function using the sample data, as well as using another sample table created by me. (queries mentioned in [#1348](https://github.com/pgRouting/pgrouting/issues/1348)).
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week -1 (May 18th - May 24th)
 
-* **What did I complete this week?**
+* **What did I get done this week?**
 
     - Started coding my first function `pgr_depthFirstSearch` in a branch named [pgr_depthFirstSearch](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_depthFirstSearch) in my forked repository.
     - Added all the required files for the implementation of this function:
@@ -301,7 +318,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
       - Added the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
     - Made a pull request with all these changes ([#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34)).
 
-* **What did I plan to do the next week?**
+* **What do I plan on doing next week?**
 
     - Currently, the function returns an empty row for every query. So, I will first transform the data to C++ containers suitable for using with boost and will try to add the boost functionality to this function.
 
