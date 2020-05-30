@@ -181,7 +181,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - Create suitable queries using the sample data of the pgRouting documentation.
 - Create the first term report.
 
-## Third Coding Period (July 27th - August 24th)
+## Third Coding Period (July 27th - August 23rd)
 
 ### Week 9 (July 27th - August 2nd)
 
