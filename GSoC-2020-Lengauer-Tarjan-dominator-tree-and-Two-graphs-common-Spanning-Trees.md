@@ -41,6 +41,7 @@ Table of Contents
          * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
          * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
+         * [Week 0 (May 25 - May 31st)](#week-0-may-25th---may-31st)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
    * [Final Report](#final-report)
@@ -260,7 +261,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 
 
-### Week 3 (June 15th - June 22nd)
+#### Week 3 (June 15th - June 22nd)
 
 
 
@@ -271,6 +272,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 #### Week 1 (June 1st - June 8th) 
 
 
+#### Week 0 (May 25th - May 31st)
 
 ### Community Bonding Period (May 4th - June 1st)
 
