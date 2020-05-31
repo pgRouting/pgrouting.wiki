@@ -216,6 +216,19 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ### Week 1 (June 1st - June 8th) 
 
+### Community Bonding Week 3 ( May 17 - May 24)
+- Added some basic dummy sql functions on my fork`pgr_funnyDijkstra` , `pgr_funnyContraction`
+- To perform rebase on my forked repository :  I executed these commands on my forked repository. <br/>
+         `git checkout him` <br/>
+         `git fetch upstream`<br/>
+         `git rebase upstream/master` <br/>
+         `git push -f` <br/>
+- Now I want to merge these basic dummy changes in my GSoC-pgRouting repo branch edgeContract: https://github.com/pgRouting/GSoC-pgRouting/tree/edgeContract. This is just being done to check how this whole system works.
+- Week 1 Coding Period
+  - [x] Designing of  `pgr_kargersContraction` function.
+  - [x] Created a basic skeleton for C, C++, SQL code.
+
+
 ## Community Bonding Meeting Discussions
 
 1. **May 6th**
@@ -253,7 +266,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTap.
+- [x] Learn to create unit tests using pgTap.
 - [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (February 25th - March 31st)
