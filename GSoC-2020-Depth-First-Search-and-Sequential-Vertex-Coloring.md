@@ -46,7 +46,7 @@ Table of Contents
       * [Community Bonding Period (May 4th - May 31st)](#community-bonding-period-may-4th---may-31st-1)
          * [Week 0 (May 25th - May 31st)](#week-0-may-25th---may-31st-1)
          * [Week -1 (May 18th - May 24th)](#week--1-may-18th---may-24th-1)
-         * [Meeting Dicussions](#meeting-discussions)
+         * [Meeting Discussions](#meeting-discussions)
          * [Tasks](#tasks)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
    * [References](#references)
@@ -348,15 +348,24 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - Understood the releases of pgRouting (alpha, beta, rc1) and that v3.0.0 will be released later.
     - Understood the Continuous Integration on Travis CI, Appveyor and GitHub build, and how to report the build problems, if encountered.
 
-* **What did I plan to do the next week?**
+    * **What did I plan to do the next week?**
 
-    - Start coding my first function `pgr_depthFirstSearch` in a separate branch in my forked repository.
-    - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
-    - Try to understand pgRouting better and adding Boost's functionality to the function.
+      - Start coding my first function `pgr_depthFirstSearch` in a separate branch in my forked repository.
+      - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+      - Try to understand pgRouting better and adding Boost's functionality to the function.
 
-* **Am I blocked on anything?**
+    * **Am I blocked on anything?**
 
-    - No, currently I don't have any blocking issue.
+      - No, currently I don't have any blocking issue.
+
+6. **May 18th**
+    - Discussion regarding combinations SQL for Mobility DB.
+
+7. **May 26th**
+    - More discussions regarding the functionality request of the `pgr_dijkstra` with the combinations SQL.
+
+8. **May 28th**
+    - Discussion regarding Contraction Techniques in pgRouting.
 
 ### Tasks
 
