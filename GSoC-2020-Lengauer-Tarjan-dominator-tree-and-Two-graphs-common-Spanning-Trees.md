@@ -216,7 +216,8 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |--|--|--|--|
-|[#35](https://github.com/pgRouting/GSoC-pgRouting/pull/35) |Rebase to 3.0.0 and some basic dummy function|20th May|Not Merged|
+|[#35](https://github.com/pgRouting/GSoC-pgRouting/pull/35) |Rebase to 3.0.0 and some basic dummy function|20th May|Merged|
+|[#37](https://github.com/pgRouting/GSoC-pgRouting/pull/37) |GSoC-2020 pgr_LTDTree() [Official coding week 0] |25th May|Merged|
 # Weekly Reports
 
 ### Third Evaluation Period (July 27th - August 24th)
@@ -273,6 +274,12 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 
 #### Week 0 (May 25th - May 31st)
+- [x] Started coding my first function `pgr_LTDTree` and `_pgr_LTDTree`.
+- [x] Added all the required files for the implementation of this function:
+
+* `sql/ltdtree/` - CMakeLists.txt, _LTDTree.sql, LTDTree.sql
+* Added the directory in `configuration.conf` and Added the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
+- [x] Created all files of c,c++,headers, do,docqueries,pgTap.
 
 ### Community Bonding Period (May 4th - June 1st)
 
