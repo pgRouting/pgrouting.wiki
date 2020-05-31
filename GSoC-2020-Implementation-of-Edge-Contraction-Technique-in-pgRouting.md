@@ -238,6 +238,13 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
     - Understood the releases of pgRouting (alpha, beta, rc1) and that v3.0.0 will be released later.
     - Understood the Continuous Integration on Travis CI, Appveyor and GitHub build, and how to report the build problems, if encountered.
 
+5. **May 28th**
+    - Discussion regarding Contraction documentation in pgRouting.
+    - Discussion about existing Contraction techniques dead end and linear contraction.
+    - How to process the contracted graph to use other functions available in pgRouting 
+    - What changes need to be done to edge_table and edge_table_vertices_pgr to use contracted graph with other functions.  
+
+
 ## Community Bonding Period (May 4th - June 1st)
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
