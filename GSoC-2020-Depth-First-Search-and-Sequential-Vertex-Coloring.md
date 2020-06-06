@@ -303,7 +303,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
     - No blocking issues.
 
-* **Meetings in this week**
+* **Meetings attended in this week**
 
     - **May 26th**: More discussions regarding the functionality request of the `pgr_dijkstra` with the combinations SQL.
     - **May 28th**: Discussion regarding Contraction Techniques in pgRouting.
@@ -333,7 +333,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - No, currently I don't have any blocking issue.
 
 
-* **Meetings in this week**
+* **Meetings attended in this week**
 
     - **May 18th**: Discussion regarding combinations SQL for Mobility DB.
 
