@@ -305,7 +305,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 * **Meetings attended in this week**
 
     - **June 2nd**: Discussions regarding contraction algorithms and techniques.
-    - **June 6th**: More Discussion regarding contraction, particularly area contraction. Also, learned how to use the `run.sh` file effectively for building and testing the files locally.
+    - **June 5th**: More Discussion regarding contraction, particularly area contraction. Also, learned how to use the `run.sh` file effectively for building and testing the files locally.
 
 ## Community Bonding Period (May 4th - May 31st)
 
