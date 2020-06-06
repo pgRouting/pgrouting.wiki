@@ -91,6 +91,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 - Learn to create unit tests using pgTap.  
 - Implement simple dummy functions to better understand pgRouting.  
 
+
+**Note:** Due to COVID-19 our Institute exams have been shifted. After discussing with mentors I have planned to complete some work of the official coding period in the community bonding period. So I will be having some buffer time when exams are held. 
 ## First Coding Period (June 1st - June 29th)
 
 ### Week 1 (June 1st - June 7th)
