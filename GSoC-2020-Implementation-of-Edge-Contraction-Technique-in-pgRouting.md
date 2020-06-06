@@ -41,7 +41,7 @@ Table of Contents
          * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
          * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th-1)
-      * [Community Bonding Meeting Discussions](#community-bonding-meeting-discussions)
+      * [Meeting Discussions](#meeting-discussions)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
       * [References](#references)
@@ -263,7 +263,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 - Merged a pull request with all these changes ([#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36)).
 
 
-## Community Bonding Meeting Discussions
+## Meeting Discussions
 
 1. **May 6th**
     - Understood the file structure of the functions of pgRouting - sql, src, include, pgtap, doc, docqueries.
