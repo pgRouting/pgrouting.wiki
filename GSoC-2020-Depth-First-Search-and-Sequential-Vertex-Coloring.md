@@ -303,6 +303,11 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
     - No blocking issues.
 
+* **Meetings in this week**
+
+    - **May 26th**: More discussions regarding the functionality request of the `pgr_dijkstra` with the combinations SQL.
+    - **May 28th**: Discussion regarding Contraction Techniques in pgRouting.
+
 ### Week -1 (May 18th - May 24th)
 
 * **What did I get done this week?**
@@ -326,6 +331,11 @@ So, in order to ensure that the project is completed before the deadline, I plan
 * **Am I blocked on anything?**
 
     - No, currently I don't have any blocking issue.
+
+
+* **Meetings in this week**
+
+    - **May 18th**: Discussion regarding combinations SQL for Mobility DB.
 
 ### Meeting Discussions
 
@@ -358,15 +368,6 @@ So, in order to ensure that the project is completed before the deadline, I plan
     * **Am I blocked on anything?**
 
       - No, currently I don't have any blocking issue.
-
-6. **May 18th**
-    - Discussion regarding combinations SQL for Mobility DB.
-
-7. **May 26th**
-    - More discussions regarding the functionality request of the `pgr_dijkstra` with the combinations SQL.
-
-8. **May 28th**
-    - Discussion regarding Contraction Techniques in pgRouting.
 
 ### Tasks
 
