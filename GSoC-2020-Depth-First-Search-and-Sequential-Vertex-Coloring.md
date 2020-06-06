@@ -221,6 +221,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week [1] | June 6th, 2020 | Merged |
 | [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week [0] | May 29th, 2020 | Merged |
 | [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week [-1] | May 25th, 2020 | Merged |
 
@@ -278,7 +279,33 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 1 (June 1st - June 7th) 
 
+* **What did I get done this week?**
 
+    - Added boost functionality for undirected graphs by calling `boost::undirected_dfs`.
+    - Removed some redundant code from the files.
+    - Completed the documentation for `pgr_depthFirstSearch` in the `pgr_depthFirstSearch.rst` file.
+    - Added docqueries for the documentation using the [pgRouting Sample Data](https://docs.pgrouting.org/latest/en/sampledata.html).
+    - Included the docqueries in the documentation file (.rst).
+    - Generated documentation locally and deployed it for preview [[deployed link](https://krashish8.github.io/GSoC-pgRouting/dev/en/pgr_depthFirstSearch.html)].
+    - Added extra test queries using the sample table mentioned in Issue [#1348](https://github.com/pgRouting/pgrouting/issues/1348) - Usage section.
+    - Added my name in `pgRouting-introduction.rst` file - Contributors section.
+    - Updated the `configuration.conf` file to generate the documentation for the function `pgr_depthFirstSearch`.
+    - Merged a pull request with all these changes ([#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39)).
+
+* **What do I plan on doing next week?**
+
+    - The implementation of the function along with its documentation is complete. Only the pgTAP tests are remaining. So, in the coming week, I plan to add all the pgTAP tests - Server no crash test for null parameters, parameters type check, inner query tests, and the unit tests - one vertex, one edge, two edges, cycle with 3 edges, etc.
+    - I will also be refactoring the code a bit, wherever required, and will make sure the code is up to the pgRouting standards and should adhere to the Google C++ Style Guide, which I will ensure using the `code_checker.sh` file. If necessary, I would be renaming variables, removing unnecessary lines, and adding comments.
+    - The goal of the coming week would be to submit a working `pgr_depthFirstSearch` function along with its documentation and pgTAP tests included.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
+
+* **Meetings attended in this week**
+
+    - **June 2nd**: Discussions regarding contraction algorithms and techniques.
+    - **June 6th**: More Discussion regarding contraction, particularly area contraction. Also, learned how to use the `run.sh` file effectively for building and testing the files locally.
 
 ## Community Bonding Period (May 4th - May 31st)
 
