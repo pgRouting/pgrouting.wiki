@@ -10,7 +10,7 @@ Table of Contents
    * [Timeline](#timeline)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
       * [First Coding Period (June 1st - June 29th)](#first-coding-period-june-1st---june-29th)
-         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th)
+         * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th)
          * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd)
          * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th)
@@ -25,6 +25,7 @@ Table of Contents
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
+      * [Log of Pull Requests](#log-of-pull-requests)
       * [Weekly Reports](#weekly-reports)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th-1)
@@ -39,7 +40,7 @@ Table of Contents
          * [Week 4 (June 22nd - June 29th)](#week-4-june-22nd---june-29th-1)
          * [Week 3 (June 15th - June 22nd)](#week-3-june-15th---june-22nd-1)
          * [Week 2 (June 8th - June 15th)](#week-2-june-8th---june-15th-1)
-         * [Week 1 (June 1st - June 8th)](#week-1-june-1st---june-8th-1)
+         * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th-1)
       * [Community Bonding Meeting Discussions](#community-bonding-meeting-discussions)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st-1)
       * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
@@ -92,7 +93,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ## First Coding Period (June 1st - June 29th)
 
-### Week 1 (June 1st - June 8th)
+### Week 1 (June 1st - June 7th)
 
 - Design `pgr_KargersContraction()` function.
 - Create a basic skeleton for C, C++, SQL code.
@@ -161,6 +162,12 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 - Preparation of the final report.
 
+# Log of Pull Requests
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | edgeContract GSoC-2020 Week [1] | June 06th, 2020 | Merged |
+| [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and pgr_kargersContraction GSoC 2020 Week [0] | May 25th, 2020 | Merged |
 # Final Evaluation Period
 - Submit a complete project with all required functions, documentation and unit tests.
 - Submit final report and evaluation of mentors.
@@ -214,7 +221,31 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 
-### Week 1 (June 1st - June 8th) 
+### Week 1 (June 1st - June 7th) 
+
+* **What did I get done this week?**
+
+    - Continued coding on my function `pgr_kargersContraction` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. Completed with designing the skeleton of the function. Able to read data from postgresql. Currently it is returning (0 rows) on the query.
+    - Modified and added all the required files for the implementation of my function:
+      - `doc/kargersContraction/` - CMakeLists.txt, pgr_kargersContraction.rst
+      - `docqueries/kargersContraction/` - CMakeLists.txt, doc-pgr_kargersContraction.result, doc-pgr_kargersContraction.test.sql, test.conf
+      - `include/drivers/kargersContraction/` - kargersContraction.h
+      - `pgtap/kargersContraction/`- kargersContraction-edge-cases.sql, kargersContraction-innerQuery.sql, kargersContraction-types-check.sql, no_crash_test-kargersContraction.sql
+      - Modified `sql/kargersContraction/` - CMakeLists.txt, _kargersContraction.sql, kargersContraction.sql
+      - Modified `src/kargersContraction/` - CMakeLists.txt, kargersContraction.c, kargersContraction_driver.cpp
+      - Modified the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
+    - Merged a pull request with all these changes ([#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41)).
+    - Fixed all the Travis-CI warnings and errors.
+    - Discussed about the areaContraction technique and its algorithm in the meeting discussions June 5th and June 6th.
+* **What do I plan on doing next week?**
+    - Based on the discussion of June 5th and June 6th with my mentor I will start coding a new boost function which will give support of planar graph algorithms in pgRouting.
+    - I will be designing the skeleton and C++ containers of this new boost function in the coming week.
+    - Meanwhile, I will be verifying and designing the contraction function pgTap Tests manually. I will be planning the pseudo-code of the function.
+    - I will be modifying the name of my contraction function from pgr_kargersContraction() to pgr_areaContraction() and do the same for all the header/c/c++ files.
+
+* **Am I blocked on anything?**
+
+    - No, currently I don't have any blocking issue.
 
 ### Community Bonding Week 3 ( May 17 - May 24)
 - Added some basic dummy sql functions on my fork`pgr_funnyDijkstra` , `pgr_funnyContraction`
@@ -227,6 +258,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 - Week 1 Coding Period
   - [x] Designing of  `pgr_kargersContraction` function.
   - [x] Created a basic skeleton for C, C++, SQL code.
+- Merged a pull request with all these changes ([#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36)).
 
 
 ## Community Bonding Meeting Discussions
@@ -255,7 +287,20 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
     - Discussion regarding Contraction documentation in pgRouting.
     - Discussion about existing Contraction techniques dead end and linear contraction.
     - How to process the contracted graph to use other functions available in pgRouting 
-    - What changes need to be done to edge_table and edge_table_vertices_pgr to use contracted graph with other functions.  
+    - What changes need to be done to edge_table and edge_table_vertices_pgr to use contracted graph with other functions.
+
+6. **June 1st**
+    - Discussion about `pgr_dijkstra` with SQL combinations.
+    - How we should be approaching the GSoC-2020. 
+      - When mentors are not available do documentation of your functions and code.
+      - It is a full time commitment and community expects 40 hrs of work from us.
+      - Merge our generated pull requests by the end of the week.
+7. **June 5th**
+    - Thorough discussion about areaContraction technique and algorithm.
+    - How to use the small contracted graphs to make the contracted graph of bigger size.
+8. **June 6th**
+    - `pgr_dijkstra` many to many as a way to get the results of areaContraction.
+    - Coding for a new boost function planar graph algorithms in pgRouting. 
 
 
 ## Community Bonding Period (May 4th - June 1st)
