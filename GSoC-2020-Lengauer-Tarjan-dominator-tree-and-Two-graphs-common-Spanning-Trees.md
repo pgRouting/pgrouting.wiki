@@ -218,6 +218,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |--|--|--|--|
 |[#35](https://github.com/pgRouting/GSoC-pgRouting/pull/35) |Rebase to 3.0.0 and some basic dummy function|20th May|Merged|
 |[#37](https://github.com/pgRouting/GSoC-pgRouting/pull/37) |GSoC-2020 pgr_LTDTree() [Official coding week 0] |25th May|Merged|
+|[#40](https://github.com/pgRouting/GSoC-pgRouting/pull/40) | Coding of week [1] | June 1st | Merged|
 # Weekly Reports
 
 ### Third Evaluation Period (July 27th - August 24th)
@@ -271,7 +272,12 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 
 #### Week 1 (June 1st - June 8th) 
-
+- [x] complete the work of sql
+- [x] complete c/c++ coding.
+- [x] Structure of result tuples.
+- [x] C/C++ headers.
+- [x] Functions templates.
+- [x] Basic functionalities and exceptions.
 
 #### Week 0 (May 25th - May 31st)
 - [x] Started coding my first function `pgr_LTDTree` and `_pgr_LTDTree`.
