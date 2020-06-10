@@ -223,9 +223,9 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week [1] | June 6th, 2020 | Merged |
-| [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week [0] | May 29th, 2020 | Merged |
-| [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week [-1] | May 25th, 2020 | Merged |
+| [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week 1 | June 6th, 2020 | Merged |
+| [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week 0 | May 29th, 2020 | Merged |
+| [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week -1 | May 25th, 2020 | Merged |
 
 # Weekly Reports
 
