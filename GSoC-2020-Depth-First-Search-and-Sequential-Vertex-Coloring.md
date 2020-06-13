@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#43](https://github.com/pgRouting/GSoC-pgRouting/pull/43) | pgr_depthFirstSearch GSoC-2020 Week 2 | June 13th, 2020 | Merged |
 | [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week 1 | June 6th, 2020 | Merged |
 | [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week 0 | May 29th, 2020 | Merged |
 | [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week -1 | May 25th, 2020 | Merged |
@@ -277,7 +278,28 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 2 (June 8th - June 14th)
 
+* **What did I get done this week?**
 
+    - Added pgTAP test - server no-crash-test - `no_crash_test-depthFirstSearch.sql`.
+    - Added pgTAP test - parameter types check - `depthFirstSearch-types-check.sql`.
+    - Added pgTAP test - inner query test - `depthFirstSearch-innerQuery.sql`.
+    - Added pgTAP unit tests for different small graphs - `depthFirstSearch-edge-cases.sql` (empty graph, vertex not present in graph, negative depths, one vertex graph, two vertices graph, three vertices graph, four vertices graph)
+    - Refactored the code, to meet the pgRouting guidelines and Google C++ Style Guide.
+    - Changed named notation from `:=` to `=>` everywhere (A newer syntax starting from PostgreSQL v9.4).
+    - Added relevant docstrings and comments in all the C, CPP, and HPP files for better display of Developer's documentation using Doxygen.
+    - The first function `pgr_depthFirstSearch` is complete along with all the documentation and tests.
+    - Merged a pull request with all these changes ([#43](https://github.com/pgRouting/GSoC-pgRouting/pull/43)).
+
+* **What do I plan on doing next week?**
+
+    - The implementation of the first function `pgr_depthFirstSearch` is complete, along with all the documentation and tests. So, I plan to start developing the next function `pgr_sequentialVertexColoring()` from the next week.
+    - I will create a separate branch named `pgr_sequentialVertexColoring` in my forked repository, for starting the implementation of this function. (This branch will be created by checking out from the previous `pgr_depthFirstSearch` branch).
+    - I will be opening an issue for the discussion of the new functionality, containing the function's name, signature, description and usage.
+    - After deciding the relevant characteristics of the function, I will be creating a basic skeleton for C, C++, SQL code, and for the documentation and tests. For this, I will be adding all the required files in their required directories, containing basic code related with the new function. I will also add the function name in the configuration file and update the signature file accordingly.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 1 (June 1st - June 7th) 
 
