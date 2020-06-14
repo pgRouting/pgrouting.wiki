@@ -168,6 +168,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | edgeContract GSoC-2020 Week [2] | June 14th, 2020 | Merged |
 | [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | edgeContract GSoC-2020 Week [1] | June 06th, 2020 | Merged |
 | [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and pgr_kargersContraction GSoC 2020 Week [0] | May 25th, 2020 | Merged |
 # Final Evaluation Period
@@ -220,7 +221,26 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 2 (June 8th - June 15th)
+* **What did I get done this week?**
 
+    - Started coding on my boost planar Graph function `pgr_boyerMyrvold` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. Completed with coding of the function. Able to read data from postgresql. Currently the data which returns after the query is not getting displayed properly.
+    - Modified and added all the required files for the implementation of my function:
+      - `include/drivers/planarGraph/` - boyerMyrvold.h
+      - `pgtap/planarGraph/`- boyerMyrvold-edge-cases.sql, boyerMyrvold-innerQuery.sql, boyerMyrvold-types-check.sql, no_crash_test-boyerMyrvold.sql
+      - Modified `sql/planarGraph/` - CMakeLists.txt, _boyerMyrvold.sql, boyerMyrvold.sql
+      - Modified `src/planarGraph/` - CMakeLists.txt, boyerMyrvold.c, boyerMyrvold_driver.cpp
+      - Modified the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
+    - Merged a pull request with all these changes ([#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42)).
+    - Fixed all the Travis-CI warnings and errors.
+* **What do I plan on doing next week?**
+    - Currently the data returned after the query is displayed incorrectly at the respective columns. I will be fixing this bug.
+    - The pgTAP tests of `pgr_boyerMyrvold` are remaining. So, in the coming week, I plan to add all the pgTAP tests - Server no crash test for null parameters, parameters type check, inner query tests, and the unit tests - one vertex, one edge, two edges, cycle with 3 edges, etc after the above bug is removed.
+    - I will also be working on the documentation of this function.
+
+* **Am I blocked on anything?**
+
+    - Currently the data returned after the query is displayed incorrectly at the respective columns. One of the columns is showing garbage values. I am trying to fix this bug.
+    - Apart from this I don't have any blocking issues.
 
 
 ### Week 1 (June 1st - June 7th) 
