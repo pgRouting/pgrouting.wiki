@@ -231,7 +231,6 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
       - Modified `src/planarGraph/` - CMakeLists.txt, boyerMyrvold.c, boyerMyrvold_driver.cpp
       - Modified the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
     - Merged a pull request with all these changes ([#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42)).
-    - Fixed all the Travis-CI warnings and errors.
 * **What do I plan on doing next week?**
     - Currently the data returned after the query is displayed incorrectly at the respective columns. I will be fixing this bug.
     - The pgTAP tests of `pgr_boyerMyrvold` are remaining. So, in the coming week, I plan to add all the pgTAP tests - Server no crash test for null parameters, parameters type check, inner query tests, and the unit tests - one vertex, one edge, two edges, cycle with 3 edges, etc after the above bug is removed.
