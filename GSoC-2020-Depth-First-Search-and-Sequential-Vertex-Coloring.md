@@ -299,7 +299,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 * **Am I blocked on anything?**
 
-    - No blocking issues.
+    - This isn't actually a "blocking" issue, but it would be great if it is fixed. The GitHub build is always failing, probably because the postgresql on port 5433 is down. The builds on Travis and Appveyor are successfully passing.
 
 ### Week 2 (June 8th - June 14th)
 
