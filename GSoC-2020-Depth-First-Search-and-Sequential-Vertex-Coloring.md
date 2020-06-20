@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#46](https://github.com/pgRouting/GSoC-pgRouting/pull/46) | pgr_sequentialVertexColoring GSoC-2020 Week 3 | June 19th, 2020 | Merged |
 | [#43](https://github.com/pgRouting/GSoC-pgRouting/pull/43) | pgr_depthFirstSearch GSoC-2020 Week 2 | June 13th, 2020 | Merged |
 | [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week 1 | June 6th, 2020 | Merged |
 | [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week 0 | May 29th, 2020 | Merged |
@@ -274,7 +275,30 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 3 (June 15th - June 21st)
 
+* **What did I get done this week?**
 
+    - Started coding my second function `pgr_sequentialVertexColoring` in a branch named [pgr_sequentialVertexColoring](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_sequentialVertexColoring) in my forked repository.
+    - Created a separate branch [`pgr_sequentialVertexColoring`](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_sequentialVertexColoring) in my forked repository for doing the implementation of this function. This branch is checked out from the previous [`pgr_depthFirstSearch`](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_depthFirstSearch) branch.
+    - Opened an issue in pgRouting's [main repository](https://github.com/pgRouting/pgrouting/) for the discussion of the new functionality, containing the function's name, signature, description, and usage. - [Issue #1362](https://github.com/pgRouting/pgrouting/issues/1362)
+    - Created a basic skeleton for C, C++, SQL code, and for the documentation and tests. Add all the required files:
+      - `doc/graphColoring/` - CMakeLists.txt, pgr_sequentialVertexColoring.rst
+      - `docqueries/graphColoring/` - CMakeLists.txt, doc-pgr_sequentialVertexColoring.result, doc-pgr_sequentialVertexColoring.test.sql, test.conf
+      - `include/drivers/graphColoring/` - sequentialVertexColoring_driver.h
+      - `pgtap/graphColoring/` - sequentialVertexColoring-edge-cases.sql, sequentialVertexColoring-innerQuery.sql, sequentialVertexColoring-types-check.sql, no_crash_test-sequentialVertexColoring.sql
+      - `sql/graphColoring/` - CMakeLists.txt, _sequentialVertexColoring.sql, sequentialVertexColoring.sql
+      - `src/graphColoring/` - CMakeLists.txt, sequentialVertexColoring.c, sequentialVertexColoring_driver.cpp
+    - Modified the files for the current implementation of the function.
+    - Added the function name in the configuration file - `configuration.conf`.
+    - Updated the signatures file to contain the signature of the new function - `sql/sigs/pgrouting--3.0.0.sig`.
+    - Merged a pull request with all these changes ([#46](https://github.com/pgRouting/GSoC-pgRouting/pull/46)).
+
+* **What do I plan on doing next week?**
+
+    - Currently, the function returns an empty row for every query. So, I will add the C++ Header file which will call the boost function boost::sequential_vertex_coloring and will modify the driver file to call the function defined in the HPP file.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 2 (June 8th - June 14th)
 
