@@ -293,7 +293,9 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 * **What do I plan on doing next week?**
 
-    - Currently, the function returns an empty row for every query. So, I will add the C++ Header file which will call the boost function boost::sequential_vertex_coloring and will modify the driver file to call the function defined in the HPP file.
+    - Currently, the function returns an empty row for every query. So, I need to complete the implementation of the function, so that it returns correct results.
+    - I will be studying the boost function `boost::sequential_vertex_coloring`, its source code and will study how it can be implemented efficiently in pgRouting.
+    - I will add the C++ Header file which will call the boost function `boost::sequential_vertex_coloring` and will modify the driver file to call the function defined in the HPP file.
 
 * **Am I blocked on anything?**
 
