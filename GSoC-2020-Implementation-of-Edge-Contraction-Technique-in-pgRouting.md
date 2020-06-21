@@ -229,7 +229,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
       - Modified the files in this directory `pgtap/planarGraph/`- boyerMyrvold-edge-cases.sql, boyerMyrvold-innerQuery.sql, boyerMyrvold-types-check.sql, no_crash_test-boyerMyrvold.sql
     - Merged a pull request with all these changes ([#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47)).
 * **What do I plan on doing next week?**
-    - The documentation of pgr_boyerMyrvold is remaining. So, in the comming week, I plan to add all the documentation files for my function.
+    - The documentation of pgr_boyerMyrvold is remaining. So, in the coming week, I plan to add all the documentation files for my function.
     - Meanwhile, I will also start preparation for my next planar Graph boost algorithm.
  
 * **Am I blocked on anything?**
