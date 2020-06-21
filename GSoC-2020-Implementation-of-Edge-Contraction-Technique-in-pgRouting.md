@@ -168,6 +168,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | edgeContract GSoC-2020 Week [3] | June 21th, 2020 | Merged |
 | [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | edgeContract GSoC-2020 Week [2] | June 14th, 2020 | Merged |
 | [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | edgeContract GSoC-2020 Week [1] | June 06th, 2020 | Merged |
 | [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and pgr_kargersContraction GSoC 2020 Week [0] | May 25th, 2020 | Merged |
@@ -217,6 +218,26 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 3 (June 15th - June 22nd)
+* **What did I get done this week?**
+
+    - Previously the data returned after the query was displayed incorrectly at the respective columns. One of the columns was showing garbage values. I finally fixed this bug.
+    - Added all the pgTap Tests for my function pgr_boyerMyrvold:
+      - Completed function input/output parameter type-check pgTap tests.
+      - Completed algorithm edge-cases pgTap tests.
+      - Completed additional inner-query pgTap tests.
+      - Completed additional no crash pgTap tests.
+      - Modified the files in this directory `pgtap/planarGraph/`- boyerMyrvold-edge-cases.sql, boyerMyrvold-innerQuery.sql, boyerMyrvold-types-check.sql, no_crash_test-boyerMyrvold.sql
+    - Merged a pull request with all these changes ([#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47)).
+* **What do I plan on doing next week?**
+    - The documentation of pgr_boyerMyrvold is remaining. So, in the comming week, I plan to add all the documentation files for my function.
+    - Meanwhile, I will also start preparation for my next planar Graph boost algorithm.
+ 
+* **Am I blocked on anything?**
+
+    - Currently I am getting error on doxygen dot files on my pc.
+    - Error: /home/himanshu/GSoC-pgRouting/build/doxygen/html/inline_dotgraph_2.dot: syntax error in line 14 near '-'
+    - Apart from this I don't have any blocking issues.
+
 
 
 
@@ -322,6 +343,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 8. **June 6th**
     - `pgr_dijkstra` many to many as a way to get the results of areaContraction.
     - Coding for a new boost function planar graph algorithms in pgRouting. 
+    - Based on this discussion I will be coding the planar graph algorithms till the time my mentor tells me to resume the contraction work. So , I will be working on planar graph algorithms for now.
 
 
 ## Community Bonding Period (May 4th - June 1st)
