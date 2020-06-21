@@ -168,8 +168,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | edgeContract GSoC-2020 Week [3] | June 21th, 2020 | Merged |
-| [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | edgeContract GSoC-2020 Week [2] | June 14th, 2020 | Merged |
+| [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | pgr_boyerMyrvold GSoC-2020 Week [3] | June 21th, 2020 | Merged |
+| [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | pgr_boyerMyrvold GSoC-2020 Week [2] | June 14th, 2020 | Merged |
 | [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | edgeContract GSoC-2020 Week [1] | June 06th, 2020 | Merged |
 | [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and pgr_kargersContraction GSoC 2020 Week [0] | May 25th, 2020 | Merged |
 # Final Evaluation Period
