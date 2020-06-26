@@ -275,7 +275,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 3 (June 15th - June 21st)
 
-* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004509.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002083.html)
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004509.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002083.html)
 
 * **What did I get done this week?**
 
@@ -305,7 +305,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 2 (June 8th - June 14th)
 
-* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004499.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002080.html)
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004499.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002080.html)
 
 * **What did I get done this week?**
 
@@ -332,7 +332,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 1 (June 1st - June 7th) 
 
-* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004488.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002078.html)
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004488.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002078.html)
 
 * **What did I get done this week?**
 
