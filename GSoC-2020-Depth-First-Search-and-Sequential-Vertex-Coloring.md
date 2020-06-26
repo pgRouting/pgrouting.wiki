@@ -275,6 +275,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 3 (June 15th - June 21st)
 
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004509.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002083.html)
+
 * **What did I get done this week?**
 
     - Started coding my second function `pgr_sequentialVertexColoring` in a branch named [pgr_sequentialVertexColoring](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_sequentialVertexColoring) in my forked repository. This branch is checked out from the previous [`pgr_depthFirstSearch`](https://github.com/krashish8/GSoC-pgRouting/tree/pgr_depthFirstSearch) branch.
@@ -303,6 +305,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 2 (June 8th - June 14th)
 
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004499.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002080.html)
+
 * **What did I get done this week?**
 
     - Added pgTAP test - server no-crash-test - `no_crash_test-depthFirstSearch.sql`.
@@ -327,6 +331,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - No blocking issues.
 
 ### Week 1 (June 1st - June 7th) 
+
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004488.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002078.html)
 
 * **What did I get done this week?**
 
@@ -358,7 +364,12 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ## Community Bonding Period (May 4th - May 31st)
 
+- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004438.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002040.html)
+- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004450.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002045.html)
+
 ### Week 0 (May 25th - May 31st)
+
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004477.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002062.html)
 
 * **What did I get done this week?**
 
@@ -385,6 +396,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - **May 28th**: Discussion regarding Contraction Techniques in pgRouting.
 
 ### Week -1 (May 18th - May 24th)
+
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004465.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002057.html)
 
 * **What did I get done this week?**
 
@@ -458,6 +471,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - [x] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (February 25th - March 31st)
+
+- Proposal Mail - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-March/004420.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-March/002032.html)
 
 - [Have experience with GitHub & Git](https://github.com/krashish8/GSoC-pgRouting/issues/1)
 - [Build locally pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/2)
