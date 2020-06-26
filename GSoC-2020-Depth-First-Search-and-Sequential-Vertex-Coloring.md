@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50) | pgr_sequentialVertexColoring GSoC-2020 Week 4 | June 26th, 2020 | Merged |
 | [#46](https://github.com/pgRouting/GSoC-pgRouting/pull/46) | pgr_sequentialVertexColoring GSoC-2020 Week 3 | June 19th, 2020 | Merged |
 | [#43](https://github.com/pgRouting/GSoC-pgRouting/pull/43) | pgr_depthFirstSearch GSoC-2020 Week 2 | June 13th, 2020 | Merged |
 | [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week 1 | June 6th, 2020 | Merged |
@@ -287,12 +288,12 @@ So, in order to ensure that the project is completed before the deadline, I plan
 * **What do I plan on doing next week?**
 
     - Since the implementation is complete, I plan to add the documentation of the function `pgr_sequentialVertexColoring`.
-    - I also plan to add the docqueries test of the corresponding function using the sample data.
+    - I also plan to add the docqueries test of the corresponding function using the pgRouting's sample data.
     - In case some extra time remains, I will add some basic pgTAP tests like inner query types and parameter types check.
 
 * **Am I blocked on anything?**
 
-    - This isn't a blocking issue, but I could not figure out how to create a graph with isolated vertices in pgRouting
+    - This isn't a blocking issue, but I could not figure out how to create a graph with isolated vertices in pgRouting using the `insert_edges` function present. Creating a graph with isolated vertices may be needed in future.
 
 ### Week 3 (June 15th - June 21st)
 
