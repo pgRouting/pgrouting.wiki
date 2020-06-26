@@ -462,6 +462,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - [Have experience with GitHub & Git](https://github.com/krashish8/GSoC-pgRouting/issues/1)
 - [Build locally pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/2)
 - [Get familiar with C++](https://github.com/krashish8/GSoC-pgRouting/issues/3)
+- [Animations of the Proposed Algorithms](https://github.com/krashish8/GSoC-pgRouting/issues/7)
 
 # References
 
