@@ -272,7 +272,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 4 (June 22nd - June 28th)
 
-
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004522.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002086.html)
 
 * **What did I get done this week?**
 
