@@ -273,6 +273,27 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 
 
+* **What did I get done this week?**
+
+    - Studied the corresponding boost function (`boost::sequential_vertex_coloring`), and how to implement it in pgRouting.
+    - Modified `sequentialVertexColoring_driver.cpp` to call the main function present in the `.hpp` file.
+    - Added `pgr_sequentialVertexColoring.hpp` file.
+    - Added the boost function `boost::depth_first_search` in the `.hpp` file, and did the implementation of the Sequential Vertex Coloring algorithm by calling this function. For this:
+      - Created the necessary class wrappers for the Boost function.
+      - Processed the data with the Boost function.
+      - Returned the resulting set of rows.
+    - Merged a pull request with all these changes ([#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50)).
+
+* **What do I plan on doing next week?**
+
+    - Since the implementation is complete, I plan to add the documentation of the function `pgr_sequentialVertexColoring`.
+    - I also plan to add the docqueries test of the corresponding function using the sample data.
+    - In case some extra time remains, I will add some basic pgTAP tests like inner query types and parameter types check.
+
+* **Am I blocked on anything?**
+
+    - This isn't a blocking issue, but I could not figure out how to create a graph with isolated vertices in pgRouting
+
 ### Week 3 (June 15th - June 21st)
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004509.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002083.html)
