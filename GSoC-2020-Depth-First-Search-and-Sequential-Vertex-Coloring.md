@@ -279,7 +279,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - Studied the corresponding boost function (`boost::sequential_vertex_coloring`), and how to implement it in pgRouting.
     - Modified `sequentialVertexColoring_driver.cpp` to call the main function present in the `.hpp` file.
     - Added `pgr_sequentialVertexColoring.hpp` file.
-    - Added the boost function `boost::depth_first_search` in the `.hpp` file, and did the implementation of the Sequential Vertex Coloring algorithm by calling this function. For this:
+    - Added the boost function `boost::sequential_vertex_coloring` in the `.hpp` file, and did the implementation of the Sequential Vertex Coloring algorithm by calling this function. For this:
       - Created the necessary class wrappers for the Boost function.
       - Processed the data with the Boost function.
       - Returned the resulting set of rows.
