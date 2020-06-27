@@ -61,7 +61,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 ## Deliverables
 
 1. Implementation of Karger’s Algorithm for pgRouting.
-2. Implementation of helper functions for working of Karger’s Algorithm.
+2. Implementation of `pgr_boyerMyrvold()` for pgRouting.
+3. Implementation of `pgr_makeConnected()` for pgRouting.
 3. Documentation, test, pgTap of above implemented functions.
 
 ## Detailed Proposal 
@@ -168,6 +169,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#49](https://github.com/pgRouting/GSoC-pgRouting/pull/49) | pgr_boyerMyrvold GSoC-2020 Week [4] | June 28th, 2020 | Merged |
 | [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | pgr_boyerMyrvold GSoC-2020 Week [3] | June 21th, 2020 | Merged |
 | [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | pgr_boyerMyrvold GSoC-2020 Week [2] | June 14th, 2020 | Merged |
 | [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | edgeContract GSoC-2020 Week [1] | June 06th, 2020 | Merged |
@@ -214,6 +216,27 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 ## First Evaluation Period (June 1st - June 29th)
 
 ### Week 4 (June 22nd - June 29th)
+* **What did I get done this week?**
+
+    - Removed unnecessary header files, redundant code and comments from the files.
+    - Added name to the contributors list in pgRouting.
+    - Added documentation for the function `pgr_boyerMyrvold()` which provides a short description of the function, sample usage of the function through sample queries and results, tables that explain the input parameters as well as output parameters and finally reference links to Boost's Boyer Myrvold planarity documentation as well as Wikipedia's explanation of the Planarity explanation.
+    - Modified the doc file in this directory `doc/planarGraph/`- pgr_boyerMyrvold.rst, CMakeLists.txt
+    - Modified the docqueries files in this directory `docqueries/planarGraph/`- doc-pgr_boyerMyrvold.test.sql, doc-pgr_boyerMyrvold.result, test.conf, CMakeLists.txt.
+    - Completed the `pgr_boyerMyrvold()` function with coding, documentation and  pgTap Tests. 
+    - Started designing my next planar graph boost function `boost::make_connected()`.
+      - Added sql files in this directory `sql/makeConnected` - makeConnected.sql, _makeConnected.sql, CMakeLists.txt
+    - Merged a pull request with all these changes ([#49](https://github.com/pgRouting/GSoC-pgRouting/pull/49)).
+    - Fixed all Travis CI, Appveyor warnings and errors.
+* **What do I plan on doing next week?**
+    - Complete designing of next boost function `boost::make_connected()`.
+    - I will be creating a basic skeleton for C, C++, SQL code, and for the documentation and tests. For this, I will be adding all the required files in their required directories, containing basic code related with the new function. I will also add the function name in the configuration file and update the signature file accordingly.
+ 
+* **Am I blocked on anything?**
+
+    - Currently I am getting error on doxygen dot files on my pc.
+    - Error: /home/himanshu/GSoC-pgRouting/build/doxygen/html/inline_dotgraph_2.dot: syntax error in line 14 near '-'
+    - Apart from this I don't have any blocking issues.
 
 
 
