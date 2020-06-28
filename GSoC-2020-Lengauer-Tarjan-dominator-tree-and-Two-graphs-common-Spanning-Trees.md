@@ -275,7 +275,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [x] Create docqueries file.
 - [x] Complete documentation of uptill work.
 
-#### Week 1 (June 1st - June 8th) 
+### Week 1 (June 1st - June 8th) 
 - [x] complete the work of sql
 - [x] complete c/c++ coding.
 - [x] Structure of result tuples.
@@ -283,15 +283,46 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [x] Functions templates.
 - [x] Basic functionalities and exceptions.
 
-#### Week 0 (May 25th - May 31st)
-- [x] Started coding my first function `pgr_LTDTree` and `_pgr_LTDTree`.
-- [x] Added all the required files for the implementation of this function:
-
+### Week 0 (May 25th - May 31st)
+**What did I get done this week?**
+- [x] Read and understand the coding style and required files of pgRouting library.
+- [x] Started coding my SQL function `pgr_LTDTree` and `_pgr_LTDTree`.
+- [x] Added all the required files for the implementation of `pgr_LTDTree` and `_pgr_LTDTree` function ie: 
 * `sql/ltdtree/` - CMakeLists.txt, _LTDTree.sql, LTDTree.sql
 * Added the directory in `configuration.conf` and Added the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
-- [x] Created all files of c,c++,headers, do,docqueries,pgTap.
+- [x] Created all files of c,c++,headers, doc,docqueries,pgTap. The files are:
+* C/C++ Headers and files:
+  * ltdtree.c
+  * ltdtree_driver.cpp
+  * ltdtree_driver.h
+  * pgr_ltdtree_driver.hpp
+* pgTap Test files:
+  * no_crash_test-ltdtree.sql
+  * ltdtree-inner-query.sql
+  * ltdtree-types-check.sql
+  * ltdtree-edges-sql.sql
+* Doc and Docqueries:
+  * pgr_ltdtree.rst
+  * doc-ltdtree.result
+  * doc-ltdtree.test.sql
+  * test.config
 
-### Community Bonding Period (May 4th - June 1st)
+**What do I plan on doing next week?**
+   - Complete the coding of sql functions.
+   - Read data from postgreSql.
+   - Transform data into c++ containers suitable for using Boost C++.
+
+**Am I blocked on anything?**
+ 
+ No blocking issues.
+
+**Meetings attended in this week**
+
+May 26th: More discussions regarding the functionality request of the pgr_dijkstra with the combinations SQL.
+
+May 28th: Discussion regarding Contraction Techniques in pgRouting.
+
+### Community Bonding Period (May 4th - May 25th)
 
 - [x] Initial research and analysis of algorithms and requirements.
 - [x] Set up the development environment.
