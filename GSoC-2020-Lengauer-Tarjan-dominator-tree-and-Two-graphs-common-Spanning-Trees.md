@@ -261,20 +261,59 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 ### First Evaluation Period (June 1st - June 29th)
 
-#### Week 4 (June 22nd - June 29th)
+### Week 4 (June 22nd - June 29th)
+**What did I get done this week?**
+ -[x] Fixed the server got crashed when user entered any query.
+ -[x] 
 
 
+### Week 3 (June 15th - June 22nd)
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Created the necessary containers for boost functions in ```pgr_ltdtree_driver.hpp``` file. And return the results vector which is type of ```pgr_ltdtree_rt```  and contains ```vid``` (vertex id) and ```idom``` (immediate dominator)
+- [x] Created pgTap test which includes :
+  * no_crash_test-ltdtree.sql
+  * ltdtree-inner-query.sql
+  * ltdtree-edges-sql.sql
+- [x] Competed user documentation of up till work.
 
-#### Week 3 (June 15th - June 22nd)
+ **What do I plan on doing next week?**
+ 
+ - I have completed the boost work but server got crashed when user entered any query so fix the issue in next week.
+ - Create more pgTap tests.
+ - Add docqueries for the documentation using the pgRouting Sample Data.
+ 
+ **Am I blocked on anything?**
+  
+  No blocking issues.
+ 
+ **Meetings attended in this week**
+ 
+ No meetings are scheduled.
+### Week 2 (June 8th - June 15th)
 
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Start coding of ```pgr_ltdtree_driver.hpp``` file. In which function template function name ```pgr_ltdree``` is defined which will return the vector of result which will further proceed in ```ltdtree_driver.cpp``` file.
+- [x] Understand the parameters of ```boost::lengauer_tarjan_dominator_tree```. And I planned to used the boost version in which it takes three parameters:
+  * const graph: The graph object on which the algorithm will be applied.
+  * vertex_descriptor entry : The dominator tree will be rooted at this vertex.
+  * DomTreePredMap: The predecessor map where parents are each children's immediate dominator.
+- [x] Extracted vertices of ```pgr_base_graph``` to make use in boost algorithm. 
+- [x] Completed documentation of uptil work.
 
+**What do I plan on doing next week?**
 
-#### Week 2 (June 8th - June 15th)
-- [x] Add the boost c++ algorithms.
-- [x] Create basic tests.
-- [x] Create docqueries file.
-- [x] Complete documentation of uptill work.
+- Complete the requirements of ```boost::lengauer_tarjan_dominator_tree``` and make the The predecessor map.
+- Create basic tests and complete the user documentation.
 
+**Am I blocked on anything?**
+ 
+ No blocking issues.
+
+**Meetings attended in this week**
+
+No meetings are scheduled.
 ### Week 1 (June 1st - June 8th) 
 **What did I get done this week?**
 - [x] Created the pull request in which my weekly progress can be reviewed.
@@ -285,12 +324,20 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [x] Created function template and exceptions handling inside the ```ltdtree_driver.cpp``` file.
 
 **What do I plan on doing next week?**
+
+- Start coding of ```pgr_ltdtree_driver.hpp``` file. 
+- Till now I haven't started the coding for ```boost::lengauer_tarjan_dominator_tree``` so in this week make suitable c++ containers to provide parameter for boost algorithm.
+  
+
 **Am I blocked on anything?**
  
  No blocking issues.
 
 **Meetings attended in this week**
 
+June 2nd: Discussions regarding contraction algorithms and techniques.
+
+June 5th: More Discussion regarding contraction, particularly area contraction. Also, learned how to use the run.sh file effectively for building and testing the files locally.
 
 ### Week 0 (May 25th - May 31st)
 **What did I get done this week?**
