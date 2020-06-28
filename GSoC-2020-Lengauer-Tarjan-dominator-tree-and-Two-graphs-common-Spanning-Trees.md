@@ -263,9 +263,10 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 ### Week 4 (June 22nd - June 29th)
 **What did I get done this week?**
- -[x] Fixed the server got crashed when user entered any query.
- -[x] 
-
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Fixed the server got crashed when user entered any query.
+- [x] Created function ```is_valid_root``` to handle negative vertex and vertex that are not present in the graph. Also raised exception in ```LTDTree.sql``` file.
+- [x] Written 
 
 ### Week 3 (June 15th - June 22nd)
 **What did I get done this week?**
