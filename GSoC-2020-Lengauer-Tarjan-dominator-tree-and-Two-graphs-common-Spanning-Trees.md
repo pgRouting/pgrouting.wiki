@@ -276,15 +276,25 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [x] Complete documentation of uptill work.
 
 ### Week 1 (June 1st - June 8th) 
-- [x] complete the work of sql
-- [x] complete c/c++ coding.
-- [x] Structure of result tuples.
-- [x] C/C++ headers.
-- [x] Functions templates.
-- [x] Basic functionalities and exceptions.
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Completed the code of sql function and make it capable to read data from postgres. 
+- [x] Transform the data of sql function into c++ container.
+- [x] Created the structure name ```pgr_ltdtree_rt``` of the result tuples to store the result and transform back into sql.
+- [x] Completed the coding of ```ltdtree_driver.h ``` file in which ```do_pgr_ltdtree``` function is defined.
+- [x] Created function template and exceptions handling inside the ```ltdtree_driver.cpp``` file.
+
+**What do I plan on doing next week?**
+**Am I blocked on anything?**
+ 
+ No blocking issues.
+
+**Meetings attended in this week**
+
 
 ### Week 0 (May 25th - May 31st)
 **What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
 - [x] Read and understand the coding style and required files of pgRouting library.
 - [x] Started coding my SQL function `pgr_LTDTree` and `_pgr_LTDTree`.
 - [x] Added all the required files for the implementation of `pgr_LTDTree` and `_pgr_LTDTree` function ie: 
