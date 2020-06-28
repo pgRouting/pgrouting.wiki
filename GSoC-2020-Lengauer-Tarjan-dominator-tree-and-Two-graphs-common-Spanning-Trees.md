@@ -220,6 +220,8 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#37](https://github.com/pgRouting/GSoC-pgRouting/pull/37) |GSoC-2020 pgr_LTDTree() [Official coding week 0] |25th May|Merged|
 |[#40](https://github.com/pgRouting/GSoC-pgRouting/pull/40) | Coding of week [1] | June 1st | Merged|
 |[#44](https://github.com/pgRouting/GSoC-pgRouting/pull/44) | Coding of week [2] | June 7th-14th | Merged|
+|[#48](https://github.com/pgRouting/GSoC-pgRouting/pull/48) | Coding of week [3] | June 14th- 21st | Merged|
+|[#51](https://github.com/pgRouting/GSoC-pgRouting/pull/51) | Coding of week[4]  | June 21-28th | Merged|
 
 # Weekly Reports
 
@@ -266,7 +268,29 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [x] Created the pull request in which my weekly progress can be reviewed.
 - [x] Fixed the server got crashed when user entered any query.
 - [x] Created function ```is_valid_root``` to handle negative vertex and vertex that are not present in the graph. Also raised exception in ```LTDTree.sql``` file.
-- [x] Written 
+- [x] Written ```ltdtree-edges-cases``` pgTap tests. Which includes:
+  * 0 edge 0 vertex tests
+  * Root not present tests
+  * Negative root tests
+  * Id constrained tests
+- [x] Add docqueries for the documentation using the pgRouting Sample Data.
+- [x] Completed user documentaion with suitable example. 
+
+ **What do I plan on doing next week?**
+ 
+ - Create more pgTap tests.
+ - Add more suitable example in documentation.
+ - Complete first term evaluation and work on feedback provided from the mentors.
+ - Open an issue to discuss about the signature of next function ```Two Graph Common Spannig Trees```.
+ - Add initial ```sql and c\c++``` files to be required to develop the function.
+ 
+ **Am I blocked on anything?**
+  
+  No blocking issues.
+ 
+ **Meetings attended in this week**
+ 
+ No meetings are scheduled.
 
 ### Week 3 (June 15th - June 22nd)
 **What did I get done this week?**
@@ -275,7 +299,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 - [x] Created pgTap test which includes :
   * no_crash_test-ltdtree.sql
   * ltdtree-inner-query.sql
-  * ltdtree-edges-sql.sql
+  * ltdtree-edges-cases.sql
 - [x] Competed user documentation of up till work.
 
  **What do I plan on doing next week?**
