@@ -283,6 +283,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
       - Included the docqueries in the documentation file (.rst).
       - Generated documentation locally and deployed it for preview [[deployed link](https://krashish8.github.io/GSoC-pgRouting/dev/en/pgr_sequentialVertexColoring.html)].
       - Updated the `configuration.conf` file to generate the documentation for the function `pgr_sequentialVertexColoring`.
+    - Updated the GitHub Actions workflow (Build for Ubuntu) to run proper checks on every commit, which initially gave some errors.
     - Merged a pull request with all these changes ([#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54)).
 
 * **What do I plan on doing next week?**
