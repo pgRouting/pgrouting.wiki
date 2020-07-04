@@ -267,7 +267,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 5 (June 29th - July 5th)
 
-* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004535.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002094.html)
 
 * **What did I get done this week?**
     - Modified implementation of `pgr_sequentialVertexColoring` and `pgr_depthFirstSearch` based on the mentor's reviews.
