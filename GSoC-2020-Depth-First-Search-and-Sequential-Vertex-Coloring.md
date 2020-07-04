@@ -296,6 +296,13 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
     - No blocking issues.
 
+* **Meetings attended in this week**
+
+    - These meetings were a part of the Bolsena Online Code Sprint 2020:
+
+      - **June 30th**: Discussed and presented all the work I had done so far, for the GSoC '20 program, with the mentor, who reviewed the work and suggested some modifications.
+      - **July 2nd**: Attended and reviewed the workshop of MobilityDB team with pgRouting and PostGIS.
+
 ## First Evaluation Period (June 1st - June 28th)
 
 ### Week 4 (June 22nd - June 28th)
