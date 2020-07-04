@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54) | pgr_sequentialVertexColoring GSoC-2020 Week 5 | July 4th, 2020 | Merged |
 | [#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50) | pgr_sequentialVertexColoring GSoC-2020 Week 4 | June 26th, 2020 | Merged |
 | [#46](https://github.com/pgRouting/GSoC-pgRouting/pull/46) | pgr_sequentialVertexColoring GSoC-2020 Week 3 | June 19th, 2020 | Merged |
 | [#43](https://github.com/pgRouting/GSoC-pgRouting/pull/43) | pgr_depthFirstSearch GSoC-2020 Week 2 | June 13th, 2020 | Merged |
@@ -266,7 +267,34 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 5 (June 29th - July 5th)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+    - Modified implementation of `pgr_sequentialVertexColoring` and `pgr_depthFirstSearch` based on the mentor's reviews.
+      - Removed seq column from the output of `pgr_sequentialVertexColoring`.
+      - Sorted the edges of both `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` in an ascending order of their id before creating the graph, so that always the same set of rows will be returned.
+      - Sorted results in an ascending order of the node id.
+    - Edited documentation of `pgr_depthFirstSearch`
+      - Added "experimental" in index, edited "See Also" section
+      - Removed the "Vertex Out of Graph" section.
+      - Added some points in the description section.
+    - Completed the documentation for `pgr_sequentialVertexColoring` in the `pgr_sequentialVertexColoring.rst` file.
+      - Added docqueries for the documentation using the [pgRouting Sample Data](https://docs.pgrouting.org/latest/en/sampledata.html).
+      - Included the docqueries in the documentation file (.rst).
+      - Generated documentation locally and deployed it for preview [[deployed link](https://krashish8.github.io/GSoC-pgRouting/dev/en/pgr_sequentialVertexColoring.html)].
+      - Updated the `configuration.conf` file to generate the documentation for the function `pgr_sequentialVertexColoring`.
+    - Merged a pull request with all these changes ([#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54)).
+
+* **What do I plan on doing next week?**
+
+    - The implementation of the function along with its documentation is complete. Only the pgTAP tests are remaining. So, in the coming week, I plan to add all the pgTAP tests - Server no crash test for null parameters, parameters type check, inner query tests, and the unit tests - one vertex, one edge, two edges, cycle with 3 edges, etc.
+    - For `pgr_depthFirstSearch` function, I will be adding and modifying some pgTAP tests, based on the mentor's reviews (testing prepared statements, adding test to check whether same set of rows are returned).
+    - I will also be refactoring the code a bit, wherever required, and will make sure the code is up to the pgRouting standards and should adhere to the Google C++ Style Guide, which I will ensure using the `code_checker.sh` file. If necessary, I would be renaming variables, removing unnecessary lines, and adding comments.
+    - The goal of the coming week would be to submit a working `pgr_sequentialVertexColoring` function along with its documentation and pgTAP tests included.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ## First Evaluation Period (June 1st - June 28th)
 
