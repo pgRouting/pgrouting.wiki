@@ -169,6 +169,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#52](https://github.com/pgRouting/GSoC-pgRouting/pull/52) | pgr_makeConnected GSoC-2020 Week [5] | July 05th, 2020 | Merged |
 | [#49](https://github.com/pgRouting/GSoC-pgRouting/pull/49) | pgr_boyerMyrvold GSoC-2020 Week [4] | June 28th, 2020 | Merged |
 | [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | pgr_boyerMyrvold GSoC-2020 Week [3] | June 21th, 2020 | Merged |
 | [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | pgr_boyerMyrvold GSoC-2020 Week [2] | June 14th, 2020 | Merged |
@@ -210,7 +211,27 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 5 (June 29th - July 6th)
+* **What did I get done this week?**
 
+    - Completed designing my next boost Graph function `pgr_makeConnected` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. Completed with designing of the function. Able to read data from postgresql. Currently the data returned after the query is 0 row.
+    - Modified and added all the required files for the implementation of my function:
+      - `include/drivers/makeConnected/` - makeConnected.h
+      - `pgtap/makeConnected/`- makeConnected-edge-cases.sql, makeConnected-innerQuery.sql, makeConnected-types-check.sql, no_crash_test-makeConnected.sql
+      - Modified `sql/makeConnected/` - CMakeLists.txt, _makeConnected.sql, makeConnected.sql
+      - Modified `src/makeConnected/` - CMakeLists.txt, makeConnected.c, makeConnected_driver.cpp
+      - Modified the function signatures in `sql/sigs/pgrouting--3.0.0.sig`
+      - Modified the configuration.conf file in the root of the repository
+    - Merged a pull request with all these changes ([#52](https://github.com/pgRouting/GSoC-pgRouting/pull/52)).
+    - Attended meetings which were a part of the Bolsena Online Code Sprint 2020:
+        - **June 30th:** Discussed and presented all the functions, code, documentation, pgTap Tests which I had done during the first phase evaluations for the GSoC '20 program, with the mentor and pgRouting community who reviewed the work and suggested some modifications.
+        - **July 2nd:** Attended and reviewed the workshop of MobilityDB team with pgRouting and PostGIS. It came under pgRouting release 3.0.1
+* **What do I plan on doing next week?**
+    - Currently the data returned after the query for my new function `pgr_makeConnected()` is 0 row.
+    - The coding of .hpp file in the directory `include/makeConnected` for function `pgr_makeConnected()` is remaining. So, in the coming week, I plan to study and implement the function `boost::make_connected()` in .hpp file.
+    - I will also be modifying the pgTap tests implementation, documentation of my previous function `pgr_boyerMyrvold()` based on my mentor's reviews which was given during the Bolsena Code Spirint.
+* **Am I blocked on anything?** 
+
+    - No, I don't have any blocking issues.
 
 
 ## First Evaluation Period (June 1st - June 29th)
@@ -367,6 +388,12 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
     - `pgr_dijkstra` many to many as a way to get the results of areaContraction.
     - Coding for a new boost function planar graph algorithms in pgRouting. 
     - Based on this discussion I will be coding the planar graph algorithms till the time my mentor tells me to resume the contraction work. So , I will be working on planar graph algorithms for now.
+
+9. **June 30**
+    - Discussed and presented all the functions, code, documentation, pgTap Tests which I had done during the first phase evaluations for the GSoC '20 program, with the mentor and pgRouting community who reviewed the work and suggested some modifications.
+
+10. **July 2nd**
+    - Attended and reviewed the workshop of MobilityDB team with pgRouting and PostGIS. It came under pgRouting release 3.0.1 .
 
 
 ## Community Bonding Period (May 4th - June 1st)
