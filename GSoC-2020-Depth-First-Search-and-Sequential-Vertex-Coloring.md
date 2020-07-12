@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59) | pgr_sequentialVertexColoring GSoC-2020 Week 6 | July 11th, 2020 | Merged |
 | [#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54) | pgr_sequentialVertexColoring GSoC-2020 Week 5 | July 4th, 2020 | Merged |
 | [#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50) | pgr_sequentialVertexColoring GSoC-2020 Week 4 | June 26th, 2020 | Merged |
 | [#46](https://github.com/pgRouting/GSoC-pgRouting/pull/46) | pgr_sequentialVertexColoring GSoC-2020 Week 3 | June 19th, 2020 | Merged |
@@ -263,7 +264,27 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 6 (July 6th - July 12th)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - Added pgTAP test - server no-crash-test - `no_crash_test-sequentialVertexColoring.sql`.
+    - Added pgTAP test - parameter types check - `sequentialVertexColoring-types-check.sql`.
+    - Added pgTAP test - inner query test - `sequentialVertexColoring-innerQuery.sql`.
+    - Added pgTAP unit tests for different small graphs - `sequentialVertexColoring-edge-cases.sql` (empty graph, one vertex graph, two vertices graph, three vertices graph, four vertices graph)
+    - Added prepared statement in the queries and tested all prepared statements - `depthFirstSearch-edge-cases.sql`.
+    - Added test to check whether the same set of rows are returned always - `depthFirstSearch-rows-check.sql` and `sequentialVertexColoring-rows-check.sql`.
+    - So, now both the functions `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` are complete along with all the documentation and tests.
+    - Merged a pull request with all these changes ([#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59)).
+
+* **What do I plan on doing next week?**
+
+    - It has been found that around 15-20% (maybe more) of the pgRouting functions produce different output for different ordering of the input rows. e.g.: pgr_primDFS, pgr_bdDijkstra, pgr_drivingDistance, pgr_breadthFirstSearch, pgr_edwardMoore, etc. They should return same set of rows irrespective of the ordering, since PostgreSQL rows are a set.
+    - So, this week, I will be adding the pgTAP tests for all the function already implemented in pgRouting to check whether they satisfy this requirement. If the test fails, then I'll do the fix in the code, by ordering the rows internally in a particular order.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 5 (June 29th - July 5th)
 
