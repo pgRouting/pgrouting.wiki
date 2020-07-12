@@ -223,6 +223,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#48](https://github.com/pgRouting/GSoC-pgRouting/pull/48) | Coding of week [3] | June 14th- 21st | Merged|
 |[#51](https://github.com/pgRouting/GSoC-pgRouting/pull/51) | Coding of week[4]  | June 21-28th | Merged|
 |[#55](https://github.com/pgRouting/GSoC-pgRouting/pull/55) | Coding of week[5]  | June 29-Jul 6th | Merged|
+|[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) |Coding of week[6]  | Jul 7th-Jul 13th | Merged|
 
 # Weekly Reports
 
@@ -257,9 +258,31 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 #### Week 6 (July 6th - July 13th)
 
 
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Completed the coding of SQL functions that are ```pgr_mrt.sql``` and ```_pgr_mrt.sql```.
+- [x] Fix the signature of Lengauer Tarjan dominator Tree. (Rename from LTDTree to ```lengauer_tarjan_dominator_tree```).
+     - [x] Changed the name of the function in ```LTDTree.c``` file to solve the errors.
+     - [x] Changed the name of functions in ```pgTap tests``` to proper testing.
+     - [x] Changed the signature of function in ```pgrouting--3.0.0.sig``` file.
+- [x] Able to read data from postgreSql for ```pgr_mrt()```.
+- [x] Made the c++ containers and added ```boost::lengauer_tarjan_dominator_tree``` algorithm for undirected graph.But till now it returns 0 rows.
+- [x] Added pgTap tests files with zero tests in ```spanningTree/mrt``` directory that contains: 
+* `mrt-edge-cases.sql`
+* `mrt-innerQuery.sql`
+* `no_crash_test-mrt.sql`
+* `pgr_mrt_types_check.sql`
+
+**What do I plan on doing next week?**
+   - Complete coding of c++ containers and add ```boost::lengauer_tarjan_dominator_tree``` for both undirected graph and directed graph.
+   - Write some tests for `no_crash_test-mrt.sql` and `mrt-edge-cases.sql`
+   - Prepare user documentation for ```two graph common spanning tree```.
+
+**Meetings attended in this week**
+
+No meeting was scheduled.
 
 #### Week 5 (June 29th - July 6th)
-
 
 **What did I get done this week?**
 - [x] Created the pull request in which my weekly progress can be reviewed.
