@@ -276,7 +276,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - Added test to check whether the same set of rows are returned always - `depthFirstSearch-rows-check.sql` and `sequentialVertexColoring-rows-check.sql`.
     - So, now both the functions `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` are complete along with all the documentation and tests.
     - Merged a pull request with all these changes ([#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59)).
-    - Created an issue in pgRouting/GSoC-pgRouting repository ([#62](https://github.com/pgRouting/GSoC-pgRouting/issues/62)) listing the steps to be followed for the next week's work.
+    - Created an issue in pgRouting/GSoC-pgRouting repository ([#62](https://github.com/pgRouting/GSoC-pgRouting/issues/62)) listing the steps to be followed for the next week's work - Fixing pgRouting functions so that same set of rows are returned for any ordering of input rows
 
 * **What do I plan on doing next week?**
 
