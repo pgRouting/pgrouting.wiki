@@ -169,6 +169,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#58](https://github.com/pgRouting/GSoC-pgRouting/pull/58) | pgr_makeConnected GSoC-2020 Week [6] | July 12th, 2020 | Merged |
 | [#52](https://github.com/pgRouting/GSoC-pgRouting/pull/52) | pgr_makeConnected GSoC-2020 Week [5] | July 05th, 2020 | Merged |
 | [#49](https://github.com/pgRouting/GSoC-pgRouting/pull/49) | pgr_boyerMyrvold GSoC-2020 Week [4] | June 28th, 2020 | Merged |
 | [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | pgr_boyerMyrvold GSoC-2020 Week [3] | June 21th, 2020 | Merged |
@@ -207,7 +208,26 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 6 (July 6th - July 13th)
+* **What did I get done this week?**
 
+    - Completed with coding implementation of boost Graph function `pgr_makeConnected` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. The correct set of rows are getting returned at the ouput.
+    - Modified the coding implementation of my previous function `pgr_boyerMyrvold()` based on my mentor's reviews during Bolsena Code Spirint. 
+    - Modified and added all the required files for the implementation of my function:
+      - `include/drivers/makeConnected/` - makeConnected.h
+      - `pgtap/makeConnected/`- makeConnected-edge-cases.sql, makeConnected-innerQuery.sql, makeConnected-types-check.sql, no_crash_test-makeConnected.sql
+      - Modified `sql/makeConnected/` - CMakeLists.txt, _makeConnected.sql, makeConnected.sql
+      - Modified `src/makeConnected/` - CMakeLists.txt, makeConnected.c, makeConnected_driver.cpp
+      - Modified the configuration.conf file in the root of the repository
+    - Modified the `.github/workflows/ubuntu.yml` to fix the ubuntu build error.
+    - Fixed all Travis CI and Appveyor warnings and errors. 
+    - Merged a pull request with all these changes ([#58](https://github.com/pgRouting/GSoC-pgRouting/pull/58)).
+* **What do I plan on doing next week?**
+    - The pgTAP tests of `pgr_makeConnected` are remaining. So, in the coming week, I plan to add all the pgTAP tests - Server no crash test for null parameters, parameters type check, inner query tests, and the unit tests - one vertex, one edge, two edges, cycle with 3 edges, etc.
+    - I will also be working on the documentation of this function.
+    - I will also be modifying the pgTap tests implementation, documentation of my previous function `pgr_boyerMyrvold()` based on my mentor's reviews which was given during the Bolsena Code Spirint.
+* **Am I blocked on anything?** 
+
+    - No, I don't have any blocking issues.
 
 
 ### Week 5 (June 29th - July 6th)
@@ -394,6 +414,10 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 10. **July 2nd**
     - Attended and reviewed the workshop of MobilityDB team with pgRouting and PostGIS. It came under pgRouting release 3.0.1 .
+
+
+11. **July 12th**
+    - During mobilityDB workshop I installed postgresql 12. And when I started working on my function nothing got updated on database. So in this meeting on jitsi my mentor helped me to reconfigure the build and setup postgresql 12.
 
 
 ## Community Bonding Period (May 4th - June 1st)
