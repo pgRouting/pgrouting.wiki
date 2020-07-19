@@ -169,6 +169,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#66](https://github.com/pgRouting/GSoC-pgRouting/pull/66) | pgr_makeConnected GSoC-2020 Week [7] Part 2 | July 19th, 2020 | Merged |
+| [#63](https://github.com/pgRouting/GSoC-pgRouting/pull/63) | pgr_makeConnected GSoC-2020 Week [7] | July 14th, 2020 | Merged |
 | [#58](https://github.com/pgRouting/GSoC-pgRouting/pull/58) | pgr_makeConnected GSoC-2020 Week [6] | July 12th, 2020 | Merged |
 | [#52](https://github.com/pgRouting/GSoC-pgRouting/pull/52) | pgr_makeConnected GSoC-2020 Week [5] | July 05th, 2020 | Merged |
 | [#49](https://github.com/pgRouting/GSoC-pgRouting/pull/49) | pgr_boyerMyrvold GSoC-2020 Week [4] | June 28th, 2020 | Merged |
@@ -204,13 +206,39 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 7 (July 13th - July 20th)
+* **What did I get done this week?**
+
+    - Removed all the redundant debug files, comments and headers and headers.
+    - Added all the pgTap Tests for my function pgr_makeConnected:
+      - Completed function input/output parameter type-check pgTap tests.
+      - Completed algorithm edge-cases pgTap tests.
+      - Completed additional inner-query pgTap tests.
+      - Completed additional no crash pgTap tests.
+      - Completed additional rows consistency pgTap tests.
+      - Modified the files in this directory `pgtap/makeConnected/`- makeConnected-edge-cases.sql, makeConnected-innerQuery.sql, makeConnected-types-check.sql, no_crash_test-makeConnected.sql
+    - Modified and completed the documentation of my previous function `pgr_boyerMyrvold()` based on the recommendations given by my mentor during Bolsena Code Spirint.
+    - Modified the doc file in this directory `doc/planarGraph/`- pgr_boyerMyrvold.rst, CMakeLists.txt
+    - Modified the docqueries files in this directory `docqueries/planarGraph/`- doc-pgr_boyerMyrvold.test.sql, doc-pgr_boyerMyrvold.result.
+    - Performed the rebase to 3.1.0 and resolved all code conflicts.
+    - Merged a pull request with all these changes ([#63](https://github.com/pgRouting/GSoC-pgRouting/pull/63)).
+    - Merged another pull request after rebase with all these changes ([#66](https://github.com/pgRouting/GSoC-pgRouting/pull/66)).
+* **What do I plan on doing next week?**
+    - The documentation of pgr_makeConnected is remaining. So, in the coming week, I plan to add all the documentation files for my function.
+    - In next week, I will also make a doc file in which I will show the possible applications of my functions that could be implemented within pgRouting. My mentor will be reviewing my code next week. I will also refine the code based on my mentor's recommendations.
+ 
+* **Am I blocked on anything?**
+
+    - No
+
+* **Meetings Attended**
+   - **July 14:** Performed the rebase to 3.1.0 and resolved all code conflicts.
 
 
 
 ### Week 6 (July 6th - July 13th)
 * **What did I get done this week?**
 
-    - Completed with coding implementation of boost Graph function `pgr_makeConnected` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. The correct set of rows are getting returned at the ouput.
+    - Completed with coding implementation of boost Graph function `pgr_makeConnected`. The correct set of rows are getting returned at the ouput.
     - Modified the coding implementation of my previous function `pgr_boyerMyrvold()` based on my mentor's reviews during Bolsena Code Spirint. 
     - Modified and added all the required files for the implementation of my function:
       - `include/drivers/makeConnected/` - makeConnected.h
@@ -233,7 +261,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 ### Week 5 (June 29th - July 6th)
 * **What did I get done this week?**
 
-    - Completed designing my next boost Graph function `pgr_makeConnected` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. Completed with designing of the function. Able to read data from postgresql. Currently the data returned after the query is 0 row.
+    - Completed designing my next boost Graph function `pgr_makeConnected`. Completed with designing of the function. Able to read data from postgresql. Currently the data returned after the query is 0 row.
     - Modified and added all the required files for the implementation of my function:
       - `include/drivers/makeConnected/` - makeConnected.h
       - `pgtap/makeConnected/`- makeConnected-edge-cases.sql, makeConnected-innerQuery.sql, makeConnected-types-check.sql, no_crash_test-makeConnected.sql
@@ -308,7 +336,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 ### Week 2 (June 8th - June 15th)
 * **What did I get done this week?**
 
-    - Started coding on my boost planar Graph function `pgr_boyerMyrvold` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. Completed with coding of the function. Able to read data from postgresql. Currently the data which returns after the query is not getting displayed properly.
+    - Started coding on my boost planar Graph function `pgr_boyerMyrvold`. Completed with coding of the function. Able to read data from postgresql. Currently the data which returns after the query is not getting displayed properly.
     - Modified and added all the required files for the implementation of my function:
       - `include/drivers/planarGraph/` - boyerMyrvold.h
       - `pgtap/planarGraph/`- boyerMyrvold-edge-cases.sql, boyerMyrvold-innerQuery.sql, boyerMyrvold-types-check.sql, no_crash_test-boyerMyrvold.sql
@@ -331,7 +359,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 * **What did I get done this week?**
 
-    - Continued coding on my function `pgr_kargersContraction` in the branch named [him](https://github.com/rajhim2/GSoC-pgRouting/tree/him) in my forked repository. Completed with designing the skeleton of the function. Able to read data from postgresql. Currently it is returning (0 rows) on the query.
+    - Continued coding on my function `pgr_kargersContraction`. Completed with designing the skeleton of the function. Able to read data from postgresql. Currently it is returning (0 rows) on the query.
     - Modified and added all the required files for the implementation of my function:
       - `doc/kargersContraction/` - CMakeLists.txt, pgr_kargersContraction.rst
       - `docqueries/kargersContraction/` - CMakeLists.txt, doc-pgr_kargersContraction.result, doc-pgr_kargersContraction.test.sql, test.conf
@@ -419,6 +447,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 11. **July 12th**
     - During mobilityDB workshop I installed postgresql 12. And when I started working on my function nothing got updated on database. So in this meeting on jitsi my mentor helped me to reconfigure the build and setup postgresql 12.
 
+12. **July 14th**
+    - Performed the rebase to 3.1.0 and resolved all code conflicts.
 
 ## Community Bonding Period (May 4th - June 1st)
 - [x] Set up the development environment.
