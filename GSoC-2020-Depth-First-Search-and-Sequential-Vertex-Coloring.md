@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65) | pgr_sequentialVertexColoring GSoC-2020 Week 7 | July 18th, 2020 | Merged |
 | [#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59) | pgr_sequentialVertexColoring GSoC-2020 Week 6 | July 11th, 2020 | Merged |
 | [#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54) | pgr_sequentialVertexColoring GSoC-2020 Week 5 | July 4th, 2020 | Merged |
 | [#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50) | pgr_sequentialVertexColoring GSoC-2020 Week 4 | June 26th, 2020 | Merged |
@@ -260,7 +261,27 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 7 (July 13th - July 19th)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - Added the pgTAP tests for all the functions already implemented in pgRouting.
+    - These tests check whether the same set of rows are returned for any ordering of the input rows `edges_sql`.
+    - It was found that a lot of pgRouting functions failed these tests. So, I tried to fix the code of those functions.
+    - For fixing most of the problems, I added a function `insert_edges_sorted` in the `pgr_base_graph.hpp` file, and used it wherever required, so that always the same graph will get created internally for any ordering of the input rows.
+    - For some other functions which were directly coded in pgRouting, I sorted the rows in the order of id, source, target where the function was implemented to fix the problem.
+    - Merged a pull request with all these changes ([#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65)).
+    - Merged two pull requests (squash & merge) - [#72](https://github.com/pgRouting/GSoC-pgRouting/pull/72) and [#73](https://github.com/pgRouting/GSoC-pgRouting/pull/73) to the `demo-master` branch, to understand how to merge these changes to the main pgRouting repository's master branch.
+
+* **What do I plan on doing next week?**
+
+    - I will be creating issues on the main pgRouting repository to fix the ordering problem of the functions.
+    - For every directory, I will be making pull requests to the master branch to add the pgTAP test.
+    - If the pgTAP tests fail for the official and proposed functions, I will be fixing their code.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 6 (July 6th - July 12th)
 
