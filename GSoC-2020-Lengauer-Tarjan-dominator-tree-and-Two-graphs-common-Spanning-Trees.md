@@ -223,7 +223,8 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#48](https://github.com/pgRouting/GSoC-pgRouting/pull/48) | Coding of week [3] | June 14th- 21st | Merged|
 |[#51](https://github.com/pgRouting/GSoC-pgRouting/pull/51) | Coding of week[4]  | June 21-28th | Merged|
 |[#55](https://github.com/pgRouting/GSoC-pgRouting/pull/55) | Coding of week[5]  | June 29-Jul 6th | Merged|
-|[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) |Coding of week[6]  | Jul 7th-Jul 13th | Merged|
+|[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) | Coding of week[6]  | Jul 7th-Jul 13th | Merged|
+|[#64](https://github.com/pgRouting/GSoC-pgRouting/pull/64) | Coding of week[7]  | Jul 13th-Jul 19th | Merged|
 
 # Weekly Reports
 
@@ -254,6 +255,24 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 #### Week 7 (July 13th - July 20th)
 
 
+
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Completed the user documentation of ```lengauer_tarjan_dominator_tree```.
+- [x] Fix the errors of Lengauer Tarjan dominator Tree docqueries.
+- [x] Changed the signature of Two Graphs Common Spanning Trees from ```pgr_mrt``` to ```pgr_two_graphs_common_spanning_trees``` and changed all the files related to this that are ```mrt.c``` and ```pgrouting--3.0.0.sig```.
+- [x] Made the c++ containers and added ```boost::two_graphs_common_spanning_trees``` algorithm for undirected graph.But till now it gives a lot of errors.
+- [x] Added docqueries files inside the ```doc/spanningTree``` folder containing ```doc-mrt.test.sql``` and ```doc-mrt.result```.
+- [x] Completed the user documentation of ```pgr_two_graphs_common_spanning_trees``` up till work.
+
+**What do I plan on doing next week?**
+   - Complete coding of c++ containers and add ```boost::lengauer_tarjan_dominator_tree``` for both undirected graph and directed graph and fix all errors.
+   - Write some tests for `no_crash_test-mrt.sql` and `mrt-edge-cases.sql`
+   - Prepare user documentation for ```two graph common spanning tree```.
+
+**Meetings attended in this week**
+
+No meetings attended.
 
 #### Week 6 (July 6th - July 13th)
 
