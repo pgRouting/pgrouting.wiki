@@ -223,7 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65) | pgr_sequentialVertexColoring GSoC-2020 Week 7 | July 18th, 2020 | Merged |
+| [#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65) | Fixing ordering issues in v3 GSoC-2020 Week 7 | July 18th, 2020 | Merged |
 | [#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59) | pgr_sequentialVertexColoring GSoC-2020 Week 6 | July 11th, 2020 | Merged |
 | [#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54) | pgr_sequentialVertexColoring GSoC-2020 Week 5 | July 4th, 2020 | Merged |
 | [#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50) | pgr_sequentialVertexColoring GSoC-2020 Week 4 | June 26th, 2020 | Merged |
