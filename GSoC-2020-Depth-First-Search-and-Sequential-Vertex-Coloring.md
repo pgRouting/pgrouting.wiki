@@ -283,6 +283,10 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
     - No blocking issues.
 
+* **Meetings attended in this week**
+
+    - **June 14th**: Rebased the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` branch to the develop branch of pgRouting repository and the `fixing-ordering-issues-in-v3` branch to the master branch of pgRouting repository.
+
 ### Week 6 (July 6th - July 12th)
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004545.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002100.html)
