@@ -1,4 +1,4 @@
-## Introduction (aka why we thought it was a problem, its a problem here)
+## Introduction
 
 - The PostgreSQL rows are a set, so the output of any algorithm should not depend on the ordering of the input rows.
 - Moreover, a function is a ONE to ONE mapping and not ONE to MANY, which is a relation.
@@ -45,4 +45,67 @@ This C++ code does the sorting in the way mentioned above, equivalent to the SQL
 Stable sorts preserve the physical order of semantically equivalent values. Therefore, first, normal sorting is done on the target column, and then the stable sort is done on the source column (preserving the relative order of two equal values in the source column). Then, the stable sort is done on the id column (preserving the relative order of two equal values in the id column) to get the final result.
 
 ## The pgTAP tests
+
+The pgTAP tests are added per function, to check whether the same set of rows is always returned, for any ordering of the input rows.
+
+E.g.: For the `pgr_dijkstra` function, a file `dijkstra-rows-check.sql` is created in the `pgtap/dijkstra/` directory with the following tests:
+
+The below explanation is mentioned for DIRECTED graphs. A similar test is performed for UNDIRECTED graphs.
+
+```sql
+-- Check whether the same set of rows is always returned
+
+PREPARE expectedOutputDirected AS
+SELECT * FROM pgr_dijkstra(
+    'SELECT id, source, target, cost, reverse_cost
+    FROM edge_table
+    ORDER BY id',
+    ARRAY[7, 2], ARRAY[3, 12]
+);
+
+PREPARE descendingOrderDirected AS
+SELECT * FROM pgr_dijkstra(
+    'SELECT id, source, target, cost, reverse_cost
+    FROM edge_table
+    ORDER BY id DESC',
+    ARRAY[7, 2], ARRAY[3, 12]
+);
+
+PREPARE randomOrderDirected AS
+SELECT * FROM pgr_dijkstra(
+    'SELECT id, source, target, cost, reverse_cost
+    FROM edge_table
+    ORDER BY RANDOM()',
+    ARRAY[7, 2], ARRAY[3, 12]
+);
+
+SELECT set_eq('expectedOutputDirected', 'descendingOrderDirected', '1: Should return same set of rows');
+SELECT set_eq('expectedOutputDirected', 'randomOrderDirected', '2: Should return same set of rows');
+SELECT set_eq('expectedOutputDirected', 'randomOrderDirected', '3: Should return same set of rows');
+SELECT set_eq('expectedOutputDirected', 'randomOrderDirected', '4: Should return same set of rows');
+SELECT set_eq('expectedOutputDirected', 'randomOrderDirected', '5: Should return same set of rows');
+``` 
+
+Then, in order to do the same test with edges having different cost, the following line is used to update the cost of the edges (according to the edge id):
+
+```sql
+UPDATE edge_table SET cost = cost + 0.001 * id * id, reverse_cost = reverse_cost + 0.001 * id * id;
+```
+
+and then all the 5 pgTAP tests are performed to do a simple set comparison of your result sets.
+
+In the pgTAP tests mentioned above, three prepared statements are made with the rows ordered:
+(i) As expected
+(ii) In decreasing order of the edge id
+(iii) Randomly
+
+Then, a single test is done to check whether (i) and (ii) return the same set of rows (i.e. checking the result with the graph having ascending order of id and descending order of id). The last 4 tests check whether (i) and (iii) return the same set of rows when the rows are ordered randomly.
+
+These tests ensure that the OUTPUT will be the same regardless of any ordering of the INPUT (because the input rows are a set)
+
+## Why this isn't a problem?
+
+
+
+## How a user can control which edge will be returned (when edges have the same costs)
 
