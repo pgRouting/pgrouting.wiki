@@ -117,3 +117,9 @@ As an example, if a user wants to route from his house to store and if there are
 ## How a user can control which edge will be returned (when edges have the same costs)
 
 The user can control this by ordering the rows in a particular way depending upon his requirement. The graph gets created in the sequential order of the rows. So, whichever row comes first, that edge will get added first in the graph. So, based on the algorithm, the user can determine the output and can order the `edges_sql` rows initially for a particular choice of an edge in the output.
+
+## Links
+
+- Tag created on GSoC-pgRouting: https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-krashish8-input-ordering-tests-and-fixes
+- PRs and Issues linked with ordering: https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering
+- [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
