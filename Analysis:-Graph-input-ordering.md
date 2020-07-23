@@ -95,17 +95,25 @@ UPDATE edge_table SET cost = cost + 0.001 * id * id, reverse_cost = reverse_cost
 and then all the 5 pgTAP tests are performed to do a simple set comparison of your result sets.
 
 In the pgTAP tests mentioned above, three prepared statements are made with the rows ordered:
-(i) As expected
-(ii) In decreasing order of the edge id
-(iii) Randomly
+1. As expected (In increasing order of the edge id)
+2. In decreasing order of the edge id
+3. Randomly
 
-Then, a single test is done to check whether (i) and (ii) return the same set of rows (i.e. checking the result with the graph having ascending order of id and descending order of id). The last 4 tests check whether (i) and (iii) return the same set of rows when the rows are ordered randomly.
+Then, a single test is done to check whether (1) and (2) return the same set of rows, i.e., checking the result with the graph having ascending order of id and descending order of id. The last 4 tests check whether (1) and (3) return the same set of rows when the rows are ordered randomly.
 
 These tests ensure that the OUTPUT will be the same regardless of any ordering of the INPUT (because the input rows are a set)
 
 ## Why this isn't a problem?
 
+This is because:
 
+- When the in/out edges of a vertex have different costs, then in general, it will not matter the ordering of the initial data. The resulting rows will be mostly the same irrespective of initial ordering.
+- The tests mainly fail when every edge has the same cost.
+
+The sorting of the input rows has an issue that sorting takes time. It adds an extra n*log(n) term to the running time of the function. So, even though sorting isn't generally required, extra time will be taken by the algorithm to execute because of the sorting of the input rows.
+
+As an example, if a user wants to route from his house to store and if there are 1 million rows for the whole country, the whole country will have to be loaded, and those million rows will get sorted before routing, which will add considerable time to the routing algorithm.
 
 ## How a user can control which edge will be returned (when edges have the same costs)
 
+The user can control this by ordering the rows in a particular way depending upon his requirement. The graph gets created in the sequential order of the rows. So, whichever row comes first, that edge will get added first in the graph. So, based on the algorithm, the user can determine the output and can order the `edges_sql` rows initially for a particular choice of an edge in the output.
