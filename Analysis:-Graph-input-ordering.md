@@ -21,7 +21,7 @@ The equivalent SQL statement for this ordering is:
 ORDER BY id, source, target
 ```
 
-So, the following function can be created in the (`include/cpp_common/pgr_base_graph.hpp`)[https://github.com/pgRouting/pgrouting/blob/master/include/cpp_common/pgr_base_graph.hpp] file, and it can be called before inserting the edges in the graph, so that the edges always have a fixed ordering before the graph gets created:
+So, the following function can be created in the [`include/cpp_common/pgr_base_graph.hpp`](https://github.com/pgRouting/pgrouting/blob/master/include/cpp_common/pgr_base_graph.hpp) file, and it can be called before inserting the edges in the graph, so that the edges always have a fixed ordering before the graph gets created:
 
 ```cpp
 void sort_edges(std::vector<T> &edges) {
