@@ -169,6 +169,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#74](https://github.com/pgRouting/GSoC-pgRouting/pull/74) | Himanshu GSoC-2020 Week [8] | July 25th, 2020 | Merged |
 | [#66](https://github.com/pgRouting/GSoC-pgRouting/pull/66) | pgr_makeConnected GSoC-2020 Week [7] Part 2 | July 19th, 2020 | Merged |
 | [#63](https://github.com/pgRouting/GSoC-pgRouting/pull/63) | pgr_makeConnected GSoC-2020 Week [7] | July 14th, 2020 | Merged |
 | [#58](https://github.com/pgRouting/GSoC-pgRouting/pull/58) | pgr_makeConnected GSoC-2020 Week [6] | July 12th, 2020 | Merged |
@@ -202,7 +203,23 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 ## Second Evaluation Period (June 29th - July 27th)
 
 ### Week 8 (July 20th - July 27th)
+* **What did I get done this week?**
 
+    - Added documentation for the function `pgr_makeConnected()` which provides a short description of the function, sample usage of the function through sample queries and results, tables that explain the input parameters as well as output parameters and finally reference links to Boost's make_connected() documentation.
+         - Modified the doc file in this directory `doc/makeConnected/`- pgr_makeConnected.rst, CMakeLists.txt
+         - Modified the docqueries files in this directory `docqueries/makeConnected/`- doc-pgr_makeConnected.test.sql, doc-pgr_makeConnected.result, test.conf, CMakeLists.txt.
+    - Prepared a shared doc file to show possible applications of my implemented functions to my mentor. My mentor suggested some changes to the doc file and my functions.
+    - My mentor reviewed my code till now and suggested the changes to the function `pgr_boyerMyvold( )`.The suggested changes were - a true/false function instead of returning whole graph, pgTAP tests for 2 edges disconnected graphs and smaller non-planar graphs. 
+    - So, I made copies of the directories of `pgr_boyerMyrvold()` to have a backup function. Started working for the suggested changes on the backup function. 
+    - Merged a pull request with all these changes ([#74](https://github.com/pgRouting/GSoC-pgRouting/pull/74)).
+* **What do I plan on doing next week?**
+    - Implement the suggested changes for the function `pgr_boyerMyrvold()` i.e. a true false function, pgTAP tests for 2 edges disconnected graphs and smaller non-planar graphs.
+    - Complete the remaining documentation of the function `pgr_makeConnected()` i.e. complete the Additional Examples section of the doc.
+    - Finalize the shared doc file of implemented functions report and move it to the wiki. 
+ 
+* **Am I blocked on anything?**
+
+    - No
 
 
 ### Week 7 (July 13th - July 20th)
