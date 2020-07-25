@@ -259,7 +259,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 8 (July 20th - July 26th)
 
-* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004569.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002110.html)
 
 * **What did I get done this week?**
 
