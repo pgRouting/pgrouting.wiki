@@ -223,6 +223,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#108](https://github.com/pgRouting/GSoC-pgRouting/pull/108) | Ashish GSoC-2020 Week 8 | July 24th, 2020 | Merged |
+| [List of PRs](https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering) | PRs and Issues labeled ordering | July 24th, 2020 | Merged |
 | [#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65) | Fixing ordering issues in v3 GSoC-2020 Week 7 | July 18th, 2020 | Merged |
 | [#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59) | pgr_sequentialVertexColoring GSoC-2020 Week 6 | July 11th, 2020 | Merged |
 | [#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54) | pgr_sequentialVertexColoring GSoC-2020 Week 5 | July 4th, 2020 | Merged |
@@ -257,7 +259,25 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 8 (July 20th - July 26th)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - The PR I made in week 7 contained the tests & fixes for almost all the functions of pgRouting, all done in a single PR.
+    - I organized that PR and made separate PRs for the separate directories.
+    - After the PRs were reviewed, they were merged one by one (squash & merge) to the `demo-master` branch in the GSoC-pgRouting repository.
+    - Created the tag in GSoC-pgRouting (input ordering tests & fixes): https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-krashish8-input-ordering-tests-and-fixes
+    - Wrote a wiki page regarding the analysis of Graph Input ordering: https://github.com/pgRouting/pgrouting/wiki/Analysis:-Graph-input-ordering
+    - All the PRs and Issues linked with ordering: https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering
+
+* **What do I plan on doing next week?**
+
+    - There are two issues opened in the GSoC-pgRouting repository, regarding the "Named Parameters ordering" (https://github.com/pgRouting/GSoC-pgRouting/issues/109) and "Documenting the Parameters" (https://github.com/pgRouting/GSoC-pgRouting/issues/110)
+    - I plan to think over these issues and based on the decision, I'll fix the functions.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 7 (July 13th - July 19th)
 
