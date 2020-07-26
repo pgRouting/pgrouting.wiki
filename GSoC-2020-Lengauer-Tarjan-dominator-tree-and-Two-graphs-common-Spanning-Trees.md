@@ -217,14 +217,15 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 | Pull Request  |  Description | Date  | Status  |
 |--|--|--|--|
 |[#35](https://github.com/pgRouting/GSoC-pgRouting/pull/35) |Rebase to 3.0.0 and some basic dummy function|20th May|Merged|
-|[#37](https://github.com/pgRouting/GSoC-pgRouting/pull/37) |GSoC-2020 pgr_LTDTree() [Official coding week 0] |25th May|Merged|
-|[#40](https://github.com/pgRouting/GSoC-pgRouting/pull/40) | Coding of week [1] | June 1st | Merged|
-|[#44](https://github.com/pgRouting/GSoC-pgRouting/pull/44) | Coding of week [2] | June 7th-14th | Merged|
-|[#48](https://github.com/pgRouting/GSoC-pgRouting/pull/48) | Coding of week [3] | June 14th- 21st | Merged|
-|[#51](https://github.com/pgRouting/GSoC-pgRouting/pull/51) | Coding of week[4]  | June 21-28th | Merged|
-|[#55](https://github.com/pgRouting/GSoC-pgRouting/pull/55) | Coding of week[5]  | June 29-Jul 6th | Merged|
-|[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) | Coding of week[6]  | Jul 7th-Jul 13th | Merged|
+|[#37](https://github.com/pgRouting/GSoC-pgRouting/pull/37) |[Official coding week 0] |25th May-June 1st|Merged|
+|[#40](https://github.com/pgRouting/GSoC-pgRouting/pull/40) | Coding of week [1] | June 1st-June 7th | Merged|
+|[#44](https://github.com/pgRouting/GSoC-pgRouting/pull/44) | Coding of week [2] | June 7th-June 14th | Merged|
+|[#48](https://github.com/pgRouting/GSoC-pgRouting/pull/48) | Coding of week [3] | June 14th-Jun 21st | Merged|
+|[#51](https://github.com/pgRouting/GSoC-pgRouting/pull/51) | Coding of week[4]  | June 21-June 28th | Merged|
+|[#55](https://github.com/pgRouting/GSoC-pgRouting/pull/55) | Coding of week[5]  | June 29- Jul 6th  | Merged|
+|[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) | Coding of week[6]  | Jul 7th- Jul 13th | Merged|
 |[#64](https://github.com/pgRouting/GSoC-pgRouting/pull/64) | Coding of week[7]  | Jul 13th-Jul 19th | Merged|
+|[#80](https://github.com/pgRouting/GSoC-pgRouting/pull/80) | Coding of week[8]  | Jul 19th-Jul 26th | Merged|
 
 # Weekly Reports
 
@@ -248,11 +249,62 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 ### Second Evaluation Period (June 29th - July 27th)
 
-#### Week 8 (July 20th - July 27th)
+### Week 8 (July 20th - July 27th)
 
 
 
-#### Week 7 (July 13th - July 20th)
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Found the problem in ```boost::two_graph_common_spanning_trees``` it was not returning the output as they were expected, So mailed the issue to the boost mailing list regarding this.
+- [x] Created an issue in pgRouting to discuss the signature of new function that is ```pgr_bipartite```.
+- [x] Improved the c++ containers of ```pgr_lengauer_tarjan_dominator_tree``` by removing manual mapping and made suitable containers that can work with ```Base Graph```.
+- [x] Rebase my working branch ```gsoc-prakash``` with ```upstream/develop``` where upstream is remote of pgRouting main repository. 
+- [x] Started coding of new function ```boost::is_bipartite()``` in the ```pgr_bipartite``` for that made following files:
+* SQL files (the main signature)
+  * bipartite.sql
+  * _bipartite.sql
+* C/C++ Headers and files:
+  * bipartite.c
+  * bipartite_driver.cpp
+  * bipartite_driver.h
+  * pgr_bipartite_driver.hpp
+  * pgr_bipartite_rt.h
+* pgTap Test files:
+  * no_crash_test-bipartite.sql
+  * bipartite-inner-query.sql
+  * bipartite-types-check.sql
+  * bipartite-edges-sql.sql
+* Doc and Docqueries:
+  * pgr_bipartite.rst
+  * doc-bipartite.result
+  * doc-bipartite.test.sql
+  * test.bipartite
+
+- [x] Started and completed the coding of bipartite.sql and _bipartite.sql with the signature of ```pgr_bipartite(edge_sql)``` which returns ```set of (vid,color)```.
+- [x] Started and completed the coding of ```bipartite.c```file by making and including suitable headers and functions.
+- [x] Started and completed the coding of ```bipartite_driver.cpp``` file. Which converted the data_edge into undirected graph and also it includes all the necessary exceptions and headers.
+- [x] Started and completed the coding of ```pgr_bipartite_driver.hpp```. In which created proper c++ containers that can work with boost and base graph. Also called the ```boost::is_bipartite()``` algorithm. And converted the result into a vector.
+- [x] Merged the pull request of this week.
+
+**What do I plan on doing next week?**
+   - Complete the GSoC evaluation.
+   - Complete the pgTap tests of ```pgr_bipartite``` which includes 
+     * no_crash_test-bipartite.sql
+     * bipartite-inner-query.sql
+     * bipartite-types-check.sql
+     * bipartite-edges-sql.sql
+   - Prepare user documentation with additional example of ```pgr_bipartite```.
+
+
+**Blocking Issues**
+
+It is not a blocking of pgRouting. But I found the problem in ```boost::two_graph_common_spanning_trees``` it was not returning the output as they were expected, So I mailed the issue to the boost mailing list regarding this. As they will response I will continue with my rest of coding part. Till then I started working in my next function (After discussing with mentors)that is ```bipartite``` it was an additional idea.
+
+**Meetings attended in this week**
+
+No meeting was scheduled.
+
+### Week 7 (July 13th - July 20th)
 
 
 
@@ -274,7 +326,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 No meetings attended.
 
-#### Week 6 (July 6th - July 13th)
+### Week 6 (July 6th - July 13th)
 
 
 **What did I get done this week?**
@@ -301,7 +353,7 @@ No meetings attended.
 
 No meeting was scheduled.
 
-#### Week 5 (June 29th - July 6th)
+### Week 5 (June 29th - July 6th)
 
 **What did I get done this week?**
 - [x] Created the pull request in which my weekly progress can be reviewed.
