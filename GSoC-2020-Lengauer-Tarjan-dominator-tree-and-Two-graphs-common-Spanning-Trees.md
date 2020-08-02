@@ -226,6 +226,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) | Coding of week[6]  | Jul 7th- Jul 13th | Merged|
 |[#64](https://github.com/pgRouting/GSoC-pgRouting/pull/64) | Coding of week[7]  | Jul 13th-Jul 19th | Merged|
 |[#80](https://github.com/pgRouting/GSoC-pgRouting/pull/80) | Coding of week[8]  | Jul 19th-Jul 26th | Merged|
+|[#112](https://github.com/pgRouting/GSoC-pgRouting/pull/112) | Coding of week[9]  | Jul 19th-Jul 26th | Merged|
 
 # Weekly Reports
 
