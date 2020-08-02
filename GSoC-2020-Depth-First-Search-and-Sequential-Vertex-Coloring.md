@@ -223,6 +223,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#114](https://github.com/pgRouting/GSoC-pgRouting/pull/114) | pgr_depthFirstSearch and code review GSoC-2020 Week 9 | August 2nd, 2020 | Merged |
 | [#108](https://github.com/pgRouting/GSoC-pgRouting/pull/108) | Ashish GSoC-2020 Week 8 | July 24th, 2020 | Merged |
 | [List of PRs](https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering) | PRs and Issues labeled ordering | July 24th, 2020 | Merged |
 | [#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65) | Fixing ordering issues in v3 GSoC-2020 Week 7 | July 18th, 2020 | Merged |
@@ -253,7 +254,28 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 9 (July 27th - August 2nd)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - Modified the implementation of `pgr_depthFirstSearch` for both directed and undirected graphs, by creating a new DFS visitor file.
+    - Added the statement to catch cancelation from Postgres user
+    - Added extra pgTAP tests to test the modified implementation, to test the equivalence of DFS with BFS and Single Vertex with Multiple Vertices signature of the function.
+    - Removed the redundant pgTAP tests, and separated the edge_cases into two files - for undirected and directed graphs.
+    - Changed `color` to `color_id` in the `pgr_sequentialVertexColoring` algorithm.
+    - Changed the ordering of the named parameters and updated the signatures file.
+    - Renamed `edges_sql` and `start_vid` to `Edges SQL` and `Root vid` everywhere, and `source/start` vertex to `root`.
+    - Fixed minor styling issues and removed the comments which over-documented the code.
+    - Modified the documentation and docqueries of the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` algorithm, based on the review.
+    - Merged a pull request with all these changes ([#114](https://github.com/pgRouting/GSoC-pgRouting/pull/114)).
+
+* **What do I plan on doing next week?**
+
+    - I will be making the required changes to the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` function based on the mentor's review.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ## Second Evaluation Period (June 29th - July 26th)
 
