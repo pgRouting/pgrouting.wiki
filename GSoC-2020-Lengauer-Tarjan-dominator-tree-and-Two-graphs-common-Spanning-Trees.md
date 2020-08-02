@@ -247,6 +247,36 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 
 
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Completed the GSoC second evaluation.
+- [x] Complete the pgTap tests of ```pgr_bipartite``` which includes 
+     * no_crash_test-bipartite.sql
+     * bipartite-inner-query.sql
+     * bipartite-types-check.sql
+     * bipartite-edges-sql.sql
+- [x] Prepare user documentation with additional example of ```pgr_bipartite```.
+- [x] Renamed files of pgTap tests according to mentor suggationa.
+- [x] Refined the code of c++ files.  
+- [x] Rebase my working branch ```gsoc-prakash``` with ```upstream/develop``` where upstream is remote of pgRouting main repository. 
+- [x] Merged the pull request of this week.
+
+**What do I plan on doing next week?**
+   - Refine and review the code of implemented algorithms.
+   - Add more pgTap tests of ```pgr_bipartite``` and ```pgr_lengauer_tarjan_dominator_tree```
+   
+   - Prepare user documentation with additional example of ```pgr_bipartite``` and ```pgr_lengauer_tarjan_dominator_tree```.
+
+
+**Blocking Issues**
+
+It is not a blocking of pgRouting. But I found the problem in ```boost::two_graph_common_spanning_trees``` it was not returning the output as they were expected, So I mailed the issue to the boost mailing list regarding this. As they will response I will continue with my rest of coding part. Till then I started working in my next function (After discussing with mentors)that is ```bipartite``` it was an additional idea.
+
+**Meetings attended in this week**
+
+No meeting was scheduled.
+
+
 ### Second Evaluation Period (June 29th - July 27th)
 
 ### Week 8 (July 20th - July 27th)
