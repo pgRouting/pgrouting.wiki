@@ -60,9 +60,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 ## Deliverables
 
-1. Implementation of Karger’s Algorithm for pgRouting.
-2. Implementation of `pgr_boyerMyrvold()` for pgRouting.
-3. Implementation of `pgr_makeConnected()` for pgRouting.
+1. Implementation of `pgr_isPlanar()` for pgRouting.
+2. Implementation of `pgr_makeConnected()` for pgRouting.
 3. Documentation, test, pgTap of above implemented functions.
 
 ## Detailed Proposal 
@@ -169,6 +168,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#115](https://github.com/pgRouting/GSoC-pgRouting/pull/115) | Himanshu GSoC-2020 Week [9] | August 2nd, 2020 | Merged |
 | [#74](https://github.com/pgRouting/GSoC-pgRouting/pull/74) | Himanshu GSoC-2020 Week [8] | July 25th, 2020 | Merged |
 | [#66](https://github.com/pgRouting/GSoC-pgRouting/pull/66) | pgr_makeConnected GSoC-2020 Week [7] Part 2 | July 19th, 2020 | Merged |
 | [#63](https://github.com/pgRouting/GSoC-pgRouting/pull/63) | pgr_makeConnected GSoC-2020 Week [7] | July 14th, 2020 | Merged |
@@ -177,8 +177,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 | [#49](https://github.com/pgRouting/GSoC-pgRouting/pull/49) | pgr_boyerMyrvold GSoC-2020 Week [4] | June 28th, 2020 | Merged |
 | [#47](https://github.com/pgRouting/GSoC-pgRouting/pull/47) | pgr_boyerMyrvold GSoC-2020 Week [3] | June 21th, 2020 | Merged |
 | [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | pgr_boyerMyrvold GSoC-2020 Week [2] | June 14th, 2020 | Merged |
-| [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | edgeContract GSoC-2020 Week [1] | June 06th, 2020 | Merged |
-| [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and pgr_kargersContraction GSoC 2020 Week [0] | May 25th, 2020 | Merged |
+| [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | Himanshu GSoC-2020 Week [1] | June 06th, 2020 | Merged |
+| [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and GSoC 2020 Week [0] | May 25th, 2020 | Merged |
 # Final Evaluation Period
 - Submit a complete project with all required functions, documentation and unit tests.
 - Submit final report and evaluation of mentors.
@@ -197,7 +197,28 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 9 (July 27th - August 3rd)
+* **What did I get done this week?**
+    - Completed with coding implementation of the function `pgr_isPlanar()`. It is now working as a true/false function.
+         - Modified the .hpp file in this directory `include/planar/`- pgr_boyerMyrvold.hpp
+    - Completed the documentation of `pgr_isPlanar()` which provides a short description of the function, sample usage of the function through sample queries and results, tables that explain the input parameters as well as output parameters and finally reference links to Boost's boyerMyrvold documentation. Also added the additional examples section in the documentation.
+         - Modified the doc file in this directory `doc/isPlanar/`- pgr_isPlanar.rst, CMakeLists.txt
+         - Modified the docqueries files in this directory `docqueries/isPlanar/`- doc-pgr_isPlanar.test.sql, doc-pgr_isPlanar.result, test.conf, CMakeLists.txt.
+    - Completed documentation for the function `pgr_makeConnected()` which provides a short description of the function, sample usage of the function through sample queries and results, tables that explain the input parameters as well as output parameters and finally reference links to Boost's make_connected() documentation.
+         - Modified the doc file in this directory `doc/makeConnected/`- pgr_makeConnected.rst, CMakeLists.txt
+         - Modified the docqueries files in this directory `docqueries/makeConnected/`- doc-pgr_makeConnected.test.sql, doc-pgr_makeConnected.result, test.conf, CMakeLists.txt. 
+    - Modified the pgTAP directory structure for my functions which may become the standard directory structure for pgRouting in future. Modified the names of pgTAP test files because earlier it was redundant to include name of function in every file.
+         - Modified the pgtap tests file in this directory `pgtap/planar/isPlanar/`- edge_cases.sql, inner_query.sql, types_check.sql, no_crash_test.sql .
+         - Modified the pgtap tests file in this directory `pgtap/makeConnected/makeConected/`- edge_cases.sql, inner_query.sql, types_check.sql, no_crash_test.sql .      
+  
+    - Merged a pull request with all these changes ([#115](https://github.com/pgRouting/GSoC-pgRouting/pull/115)).
+* **What do I plan on doing next week?**
+    - Implement the suggested changes for pgtap tests for the functions `pgr_isPlanar()` and `pgr_makeConnected()`.
+    - Add the `CHECK_FOR_INTERRUPTS()` snippet before the boost calls to catch cancellation from  postgres user.
+    - Use .editorconfig to make my code as it is required in pgRouting coding style.
+ 
+* **Am I blocked on anything?**
 
+    - No
 
 
 ## Second Evaluation Period (June 29th - July 27th)
@@ -213,7 +234,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
     - So, I made copies of the directories of `pgr_boyerMyrvold()` to have a backup function. Started working for the suggested changes on the backup function. 
     - Merged a pull request with all these changes ([#74](https://github.com/pgRouting/GSoC-pgRouting/pull/74)).
 * **What do I plan on doing next week?**
-    - Implement the suggested changes for the function `pgr_boyerMyrvold()` i.e. a true false function, pgTAP tests for 2 edges disconnected graphs and smaller non-planar graphs.
+    - Implement the suggested changes for the function `pgr_boyerMyrvold()` i.e. a true / false function, pgTAP tests for 2 edges disconnected graphs and smaller non-planar graphs.
     - Complete the remaining documentation of the function `pgr_makeConnected()` i.e. complete the Additional Examples section of the doc.
     - Finalize the shared doc file of implemented functions report and move it to the wiki. 
  
