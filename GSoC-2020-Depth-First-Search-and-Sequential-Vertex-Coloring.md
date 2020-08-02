@@ -254,7 +254,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 9 (July 27th - August 2nd)
 
-* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-August/004580.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002112.html)
 
 * **What did I get done this week?**
 
@@ -266,7 +266,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - Changed the ordering of the named parameters and updated the signatures file.
     - Renamed `edges_sql` and `start_vid` to `Edges SQL` and `Root vid` everywhere, and `source/start` vertex to `root`.
     - Fixed minor styling issues and removed the comments which over-documented the code.
-    - Modified the documentation and docqueries of the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` algorithm, based on the review.
+    - Modified the documentation and docqueries of the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` function, based on the review.
     - Merged a pull request with all these changes ([#114](https://github.com/pgRouting/GSoC-pgRouting/pull/114)).
 
 * **What do I plan on doing next week?**
