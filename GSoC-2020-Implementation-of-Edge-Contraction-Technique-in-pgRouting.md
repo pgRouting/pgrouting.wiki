@@ -168,6 +168,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#119](https://github.com/pgRouting/GSoC-pgRouting/pull/119) | Himanshu GSoC-2020 Week [10] | August 7th, 2020 | Merged |
 | [#115](https://github.com/pgRouting/GSoC-pgRouting/pull/115) | Himanshu GSoC-2020 Week [9] | August 2nd, 2020 | Merged |
 | [#74](https://github.com/pgRouting/GSoC-pgRouting/pull/74) | Himanshu GSoC-2020 Week [8] | July 25th, 2020 | Merged |
 | [#66](https://github.com/pgRouting/GSoC-pgRouting/pull/66) | pgr_makeConnected GSoC-2020 Week [7] Part 2 | July 19th, 2020 | Merged |
@@ -193,7 +194,31 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 10 (August 3rd - August 10th)
+* **What did I get done this week?**
+    - Modified the coding implementation of the function `pgr_makeConnected()` . Included the `CHECK_FOR_INTERRUPTS()` to before boost calls to catch cancellation from user.
+         - Modified the .hpp file in this directory `include/makeConnected/`- pgr_makeConnected.hpp
+    - Modified the documentation of `pgr_isPlanar()`. Included the image of non-planar graph in Additional Example of documentation. The image of non-planar graph was generated using QGIS. I used three layers to generate the image i.e., planar, Edges, and Vertices.
+         - Modified the doc file in this directory `doc/isPlanar/`- pgr_isPlanar.rst, CMakeLists.txt
+         - Modified the docqueries files in this directory `docqueries/isPlanar/`- doc-pgr_isPlanar.test.sql, doc-pgr_isPlanar.result, test.conf, CMakeLists.txt.
+         - Added the image in the directory `doc/isPlanar/images` - nonPlanar.png, CMakeLists.txt
+    - Modified documentation for the function `pgr_makeConnected()`. Earlier it had too many example queries in the documentation. Removed the addtional queries.
+         - Modified the doc file in this directory `doc/makeConnected/`- pgr_makeConnected.rst, CMakeLists.txt
+         - Modified the docqueries files in this directory `docqueries/makeConnected/`- doc-pgr_makeConnected.test.sql, doc-pgr_makeConnected.result, test.conf, CMakeLists.txt. 
+    - Modified the pgTAP tests of `pgr_isPlanar()` to include `types_check` and `no_crash_test` in TODO.
+         - Modified the pgtap tests file in this directory `pgtap/planar/isPlanar/`- edge_cases.sql, inner_query.sql, types_check.sql, no_crash_test.sql .
+    - Modified the pgTAP tests of `pgr_makeConnected()` to include new format of `types_check`.
+         - Modified the pgtap tests file in this directory `pgtap/makeConnected/makeConected/`- types_check.sql.     
+  
+    - Merged a pull request with all these changes ([#119](https://github.com/pgRouting/GSoC-pgRouting/pull/119)).
+* **What do I plan on doing next week?**
+    - Implement the remaining pgTAP tests of `pgr_isPlanar()` that are currently in todo.
+    - Generate a video of my contributions using `gsource` and `ffmpeg`.
+    - Make a presentation of my work and functions which I have Implemented. 
+    - Complete my work product of the program and make a PR to the `develop` branch with all files.
+ 
+* **Am I blocked on anything?**
 
+    - No
 
 
 ### Week 9 (July 27th - August 3rd)
