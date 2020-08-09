@@ -226,7 +226,8 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#60](https://github.com/pgRouting/GSoC-pgRouting/pull/60) | Coding of week[6]  | Jul 7th- Jul 13th | Merged|
 |[#64](https://github.com/pgRouting/GSoC-pgRouting/pull/64) | Coding of week[7]  | Jul 13th-Jul 19th | Merged|
 |[#80](https://github.com/pgRouting/GSoC-pgRouting/pull/80) | Coding of week[8]  | Jul 19th-Jul 26th | Merged|
-|[#112](https://github.com/pgRouting/GSoC-pgRouting/pull/112) | Coding of week[9]  | Jul 19th-Jul 26th | Merged|
+|[#112](https://github.com/pgRouting/GSoC-pgRouting/pull/112) | Coding of week[9]  | Jul 27th- Aug 2nd | Merged|
+|[#130](https://github.com/pgRouting/GSoC-pgRouting/pull/130) | Coding of week[10]  | Aug 3rd- Aug 10th | Merged|
 
 # Weekly Reports
 
@@ -242,7 +243,26 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 #### Week 10 (August 3rd - August 10th)
 
+**What did I get done this week?**
 
+- [x] Created the pull request in which my weekly progress can be reviewed.
+- [x] Fixed the rebase from the main repository.
+- [x] Started work on the final submission of work.
+- [x] Prepare user documentation with an additional example of pgr_bipartite.
+- [x] Renamed the directory of the function Lengauer Tarjan dominator Tree from  LTDTRee to lengauerTarjanDominatorTree.
+- [x] Fixed the coding style according to code checker.
+What do I plan on doing next week?
+- [x] Refine and review the code of implemented algorithms.
+- [x] Add more pgTap tests of pgr_bipartite and pgr_lengauer_tarjan_dominator_treePrepare user documentation with additional example of pgr_bipartite and pgr_lengauer_tarjan_dominator_tree.
+- [x] Work on suggestions given by mentors.
+
+**Blocking Issues**
+
+It is not blocking of pgRouting. But I found the problem in boost::two_graph_common_spanning_trees it was not returning the output as they were expected, So I mailed the issue to the boost mailing list regarding this. As they will response I will continue with my rest of the coding part. Till then I started working in my next function (After discussing with mentors)that is bipartite it was an additional idea.
+
+**Meetings attended in this week**
+
+No meeting was scheduled.
 
 #### Week 9 (July 27th - August 3rd)
 
