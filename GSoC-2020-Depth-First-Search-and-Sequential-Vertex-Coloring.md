@@ -223,6 +223,8 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#1599](https://github.com/pgRouting/pgrouting/pull/1599) | [GSoC-2020] Experimental Functions - pgr_depthFirstSearch, pgr_sequentialVertexColoring | August 6th, 2020 | In Progress |
+| [#121](https://github.com/pgRouting/GSoC-pgRouting/pull/121) | Code review GSoC-2020 Week 10 | August 6th, 2020 | Merged |
 | [#114](https://github.com/pgRouting/GSoC-pgRouting/pull/114) | pgr_depthFirstSearch and code review GSoC-2020 Week 9 | August 2nd, 2020 | Merged |
 | [#108](https://github.com/pgRouting/GSoC-pgRouting/pull/108) | Ashish GSoC-2020 Week 8 | July 24th, 2020 | Merged |
 | [List of PRs](https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering) | PRs and Issues labeled ordering | July 24th, 2020 | Merged |
@@ -250,7 +252,25 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 10 (August 3rd - August 9th)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - Modified the documentation and docqueries of the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` function, based on the review.
+    - Renamed node to vertex_id everywhere for sequentialVertexColoring.
+    - Created traversal directory and moved depthFirstSearch to it. Also renamed graphColoring directory to coloring.
+    - Created documentation for coloring family and traversal family.
+    - Merged a pull request with all these changes ([#121](https://github.com/pgRouting/GSoC-pgRouting/pull/121)).
+    - Made a pull request to the main pgRouting repository's develop branch ([#1599](https://github.com/pgRouting/pgrouting/pull/1599)), containing the code for these two experimental functions - pgr_depthFirstSearch and pgr_sequentialVertexColoring.
+
+* **What do I plan on doing next week?**
+
+    - I will be merging the pull request made to the main repository after it gets properly reviewed.
+    - I will wrap up my work and make the presentation for the functions which I implemented.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 9 (July 27th - August 2nd)
 
