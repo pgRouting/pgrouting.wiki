@@ -168,6 +168,8 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#1605](https://github.com/pgRouting/pgrouting/pull/1605) | [GSoC-2020] Experimental Functions - pgr_makeConnected, pgr_isPlanar | August 15th, 2020 | In Progress |
+| [#132](https://github.com/pgRouting/GSoC-pgRouting/pull/132) | Himanshu GSoC-2020 Week [11] | August 15th, 2020 | Merged |
 | [#119](https://github.com/pgRouting/GSoC-pgRouting/pull/119) | Himanshu GSoC-2020 Week [10] | August 7th, 2020 | Merged |
 | [#115](https://github.com/pgRouting/GSoC-pgRouting/pull/115) | Himanshu GSoC-2020 Week [9] | August 2nd, 2020 | Merged |
 | [#74](https://github.com/pgRouting/GSoC-pgRouting/pull/74) | Himanshu GSoC-2020 Week [8] | July 25th, 2020 | Merged |
@@ -190,7 +192,33 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 
 
 ### Week 11 (August 10th - August 17th)
+* **What did I get done this week?**
+    - Moved the contents of makeConnected directory into components directory. This was done because makeConnected function is more related to the components directory.
+    - Modified the coding implementation of the function `pgr_makeConnected()` and `pgr_isPlanar`. Included the try catch block for boost calls. Included  `CHECK_FOR_INTERRUPTS()` snippet for `pgr_isPlanar()`  before boost calls to catch cancellation from user.
+         - Modified the .hpp file in this directory `include/makeConnected/`- pgr_makeConnected.hpp
+         - Modified the .hpp file in this directory `include/planar/` - pgr_boyerMyrvold.hpp 
+    - Modified the documentation of `pgr_makeConnected()`. Renamed the output columns to `seq`, `start_vid` and `end_vid`. This was done to make the output columns similar to the already existing functions in the pgRouting.
+         - Modified the doc file in this directory `doc/components/`- pgr_makeConnected.rst, CMakeLists.txt
+         - Modified the docqueries files in this directory `docqueries/components/`- doc-pgr_makeConnected.test.sql, doc-pgr_makeConnected.result, test.conf, CMakeLists.txt.
+    - Modified documentation for the function `components-family`. Added the function `pgr_makeConnected()` in the experimental section of components-family.
+         - Modified the doc file in this directory `doc/components/`- pgr_components-family.rst.
+         - Modified the experimental section files in this directory `doc/src/`- experimental.rst. 
+    - Completed the pgTAP tests of `pgr_isPlanar()` in `types_check` which were earlier in TODO list. 
+         - Modified the pgtap tests file in this directory `pgtap/planar/isPlanar/`- types_check.sql.
+    - Modified the pgTAP tests of `pgr_makeConnected()` according to the new modified documentation.
+         - Modified the pgtap tests file in this directory `pgtap/components/makeConected/`- types_check.sql.
+    - Created a tag [2020-rajhim2-isPlanar-makeConnected](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-rajhim2-isPlanar-makeConnected) of the work product done till week 11.      
+    - Merged a pull request with all these changes ([#132](https://github.com/pgRouting/GSoC-pgRouting/pull/132)).
+    - Opened a pull request with my final work product to be merged in `develop` branch of pgRouting ([#1605](https://github.com/pgRouting/pgrouting/pull/1605)). 
+* **What do I plan on doing next week?**
+    - Merge the pull request ([#1605](https://github.com/pgRouting/pgrouting/pull/1605)) after all the mentors review and approve.
+    - Implement the remaining pgTAP tests of `pgr_isPlanar()` that are currently in todo.
+    - Generate a video of my contributions using `gsource` and `ffmpeg`. 
+    - Complete my work product of the program and make a PR to the `develop` branch with all the files.
+ 
+* **Am I blocked on anything?**
 
+    - No
 
 
 ### Week 10 (August 3rd - August 10th)
@@ -214,7 +242,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
     - Implement the remaining pgTAP tests of `pgr_isPlanar()` that are currently in todo.
     - Generate a video of my contributions using `gsource` and `ffmpeg`.
     - Make a presentation of my work and functions which I have Implemented. 
-    - Complete my work product of the program and make a PR to the `develop` branch with all files.
+    - Complete my work product of the program and make a PR to the `develop` branch with all the files.
  
 * **Am I blocked on anything?**
 
