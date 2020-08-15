@@ -195,7 +195,7 @@ Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algo
 * **What did I get done this week?**
     - Moved the contents of makeConnected directory into components directory. This was done because makeConnected function is more related to the components directory.
     - Modified the coding implementation of the function `pgr_makeConnected()` and `pgr_isPlanar`. Included the try catch block for boost calls. Included  `CHECK_FOR_INTERRUPTS()` snippet for `pgr_isPlanar()`  before boost calls to catch cancellation from user.
-         - Modified the .hpp file in this directory `include/makeConnected/`- pgr_makeConnected.hpp
+         - Modified the .hpp file in this directory `include/components/`- pgr_makeConnected.hpp
          - Modified the .hpp file in this directory `include/planar/` - pgr_boyerMyrvold.hpp 
     - Modified the documentation of `pgr_makeConnected()`. Renamed the output columns to `seq`, `start_vid` and `end_vid`. This was done to make the output columns similar to the already existing functions in the pgRouting.
          - Modified the doc file in this directory `doc/components/`- pgr_makeConnected.rst, CMakeLists.txt
