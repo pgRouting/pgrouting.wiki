@@ -96,38 +96,41 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 **Note:** Due to COVID-19 our Institute exams have been shifted. After discussing with mentors I have planned to complete some work of the official coding period in the community bonding period. So I will be having some buffer time when exams are held. 
 ## First Coding Period (June 1st - June 29th)
 
-### Week 1 (June 1st - June 7th)
+### Week 1 (June 1st - June 8th)
 
-- Design `pgr_KargersContraction()` function.
-- Create a basic skeleton for C, C++, SQL code.
+- Developing `pgr_isPlanar()` starts.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
 ### Week 2 (June 8th - June 15th)
 
-- Reading data from PostgreSQL.
-- Transform data to C++ containers suitable for using with Boost.
+- Prepare user documentation.
+- Read data from PostgreSQL.
+- Transform results to C++ containers suitable for using with Boost.
 
 ### Week 3 (June 15th - June 22nd)
 
-- Implement `pgr_KargersContraction()` function for small graphs along with its helper files.
-- Transform results to C++ containers suitable for passing to postgreSQL.
-- Basic Testing.
+- Create the necessary class wrappers for the Boost function.
+- Process the data with the Boost function.
+- Transform results to C containers suitable for passing to PostgreSQL.
 
 ### Week 4 (June 22nd - June 29th)
-- Create a basic skeleton for documentation and testing of `pgr_KargersContraction()` function
+
+- Prepare user documentation.
 - Create suitable queries using the sample data of the pgRouting documentation.
-- Prepare a report for First Evaluation.
+- Create the first term report.
 
 ## Second Coding Period (June 29th - July 27th)
 
 ### Week 5 (June 29th - July 6th)
 
 - Work on feedback provided from the first evaluation.
-- Design `pgr_KargersContraction()` function.
+- Developing `pgr_makeConnected()` starts.
+- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
 ### Week 6 (July 6th - July 13th)
 
-- Completion of  helper functions for `pgr_KargersContraction()` function.
-- Transform data to C++ containers suitable for use with Boost.
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for using with Boost.
 
 ### Week 7 (July 13th - July 20th)
 
@@ -137,25 +140,31 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 
 ### Week 8 (July 20th - July 27th)
 
-- Prepare documentation for the `pgr_KargersContraction()`  function.
+- Prepare user documentation.
 - Create suitable queries using the sample data of the pgRouting documentation.
-- Prepare a report for Second Evaluation.
+- Create the first term report.
 
 ## Third Coding Period (July 27th - August 24th)
 
 ### Week 9 (July 27th - August 3rd)
 
 - Work on feedback provided from the second evaluation.
-- Tests for function `​pgr_KargersContraction()`.
+- Tests for function `pgr_​isPlanar()`.
     - create pgTap tests to check no server crash.
     - create pgTap unit tests for expected results for different small graphs:
-        - graph with 3 edges
-        - graph with 4 edges
-
+        - one vertex graph
+        - one edge graph
+        - two edge graph
+        - cycle graph with 3 edges
 ### Week 10 (August 3rd - August 10th) 
 
-- Tests for ​`pgr_KargersContraction()` ​function.
-    - create pgTap unit tests for expected results for dense and small graphs.
+- Tests for function `pgr_makeConnected()`.
+    - create pgTap tests to check no server crash.
+    - create pgTap unit tests for expected results for different small graphs:
+        - one vertex graph
+        - one edge graph
+        - two edge graph
+        - cycle graph with 3 edges
 
 ### Week 11 (August 10th - August 17th) 
 
@@ -163,7 +172,7 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 
 ### Week 12 (August 17th - August 24th)
 
-- Preparation of the final report.
+- Preparation of final report.
 
 # Log of Pull Requests
 
@@ -560,7 +569,9 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 - [Get Familiar with C++](https://github.com/rajhim2/GSoC-pgRouting/issues/3)
 
 # References
-1. ​[Edge Contraction​](https://en.wikipedia.org/wiki/Edge_contraction) From Wikipedia, the free encyclopedia.
-2. ​[Karger's Edge Contraction Algorithm](https://en.wikipedia.org/wiki/Karger%27s_algorithm)​ From Wikipedia, the free encyclopedia.
-3. [​pgRouting Sample Data​](https://docs.pgrouting.org/dev/en/sampledata.html).
+1. ​[Boyer Myrvold Planarity Testing​](https://www.boost.org/libs/graph/doc/boyer_myrvold.html) from Boost Graph Library.
+2. ​[Planar Graphs](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/planar_graphs.html)​ from Boost Graph Library.
+3. ​[Make Connected](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/make_connected.html)​ from Boost Graph Library.
+3. [​pgRouting Sample Data​](https://docs.pgrouting.org/3.1/en/sampledata.html).
+4. [pgRouting Documentation](https://docs.pgrouting.org/3.1/en/index.html).
 
