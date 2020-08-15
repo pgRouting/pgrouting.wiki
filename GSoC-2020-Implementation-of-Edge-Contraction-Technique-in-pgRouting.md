@@ -49,14 +49,15 @@ Table of Contents
 # Proposal
 
 ## Brief Description
-- **Edge Contraction:** ​The edge-contraction is a simple process, whereby two nodes are merged to form a super-node. The edges between two super node sare called super edges which are the set of all the edges between those two set of super nodes. The algorithm will randomly find two nodes and merge them to create a super-node and perform this step until there are only two super nodes left.<br/><br/>
-- **Karger’s Edge Contraction Algorithm Algorithm:** ​Karger’s algorithm is a randomized algorithm to compute a minimum cut of a connected graph. The fundamental operation of Karger’s algorithm is a form of edge contraction. The algorithm iteratively contracts randomly chosen edges until only two nodes remain; those nodes represent a cut in the original graph. By iterating this basic algorithm a sufficient number of times, a minimum cut can be found with high probability.The ​edge contraction​ operation occurs relative to a particular edge, ​e​. The edge ​e​ is removed and its two incident vertices, ​u​ and ​v​, are merged into anew vertex ​w​, where the edges incident to ​w​ each correspond to an edge incident to either ​u​ or ​v​. More generally, the operation may be performed on a set of edges by contracting each edge (in any order). The resulting induced graph is sometimes written as G / e. (Contrast this with G \ e which means removing the edge e.)<br/><br/>
-Time complexity :​ **O(|V|​^2​​)** <br/> I propose to add the above algorithm and it’s helper functions into pgRouting during the GSoC period.
+- **​Boost::boyer_myrvold_planarity_test** A graph is planar if it can be drawn in two-dimensional space with no two of its edges crossing. Such a drawing of a planar graph is called a plane drawing. Every planar graph also admits a straight-line drawing, which is a plane drawing where each edge is represented by a line segment. When a graph has K5 or K3,3 as subgraph then the graph is not planar. This algorithm is only applicable for **undirected** graphs. It has a linear time complexity of **O(|V|)**.
+- **Boost::make_connected** Adds the minimum number of edges needed to make the input graph connected. The algorithm first identifies all of the connected components in the graph, then adds edges to connect those components together in a path. For example, if a graph contains three connected components A, B, and C, make_connected will add two edges. The two edges added might consist of one connecting a vertex in A with a vertex in B and one connecting a vertex in B with a vertex in C. This algorithm is only applicable for **undirected** graphs. It has a linear time complexity of **O(|V| + |E|)**.
+
+I propose to add the above two algorithms to pgRouting during the GSoC period.<br/>
 
 
 ## State of the Project Before GSoC
 
-- pgRouting currently does not have Karger’s algorithm for edge contraction implemented.
+- pgRouting currently does not have these algorithms implemented.
 
 ## Deliverables
 
