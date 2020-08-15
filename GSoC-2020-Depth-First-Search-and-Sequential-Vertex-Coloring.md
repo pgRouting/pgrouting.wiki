@@ -250,7 +250,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 11 (August 10th - August 16th)
 
-* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+* **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-August/004602.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002119.html)
 
 * **What did I get done this week?**
 
@@ -266,7 +266,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 * **Am I blocked on anything?**
 
-    - No blocking issues.
+    - No blocking issues, just my college has opened, so I have to devote some time to the classes and other works related to that.
 
 ### Week 10 (August 3rd - August 9th)
 
