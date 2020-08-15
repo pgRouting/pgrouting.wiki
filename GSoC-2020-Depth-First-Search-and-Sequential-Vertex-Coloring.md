@@ -258,6 +258,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - ([#1599](https://github.com/pgRouting/pgrouting/pull/1599)) - Final merge PR containing the code for the two experimental functions - pgr_depthFirstSearch and pgr_sequentialVertexColoring.
     - ([#1602](https://github.com/pgRouting/pgrouting/pull/1602)) - Removed the generated links from `linkcheck_ignore`.
     - ([#1604](https://github.com/pgRouting/pgrouting/pull/1604)) - Fixed coloring family and pgr_sequentialVertexColoring documentation, by defining the parameters in the coloring family doc and referencing them in the sequentialVertexColoring doc.
+    - Created a tag [2020-krashish8-depthFirstSearch-sequentialVertexColoring](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-krashish8-depthFirstSearch-sequentialVertexColoring) in GSoC-pgRouting containing the code for the two experimental functions - pgr_depthFirstSearch and pgr_sequentialVertexColoring.
 
 * **What do I plan on doing next week?**
 
@@ -326,7 +327,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
     - The PR I made in week 7 contained the tests & fixes for almost all the functions of pgRouting, all done in a single PR.
     - I organized that PR and made separate PRs for the separate directories.
     - After the PRs were reviewed, they were merged one by one (squash & merge) to the `demo-master` branch in the GSoC-pgRouting repository.
-    - Created the tag in GSoC-pgRouting (input ordering tests & fixes): https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-krashish8-input-ordering-tests-and-fixes
+    - Created a tag [2020-krashish8-input-ordering-tests-and-fixes](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-krashish8-input-ordering-tests-and-fixes) in GSoC-pgRouting containing the code for input ordering tests & fixes.
     - Wrote a wiki page regarding the analysis of Graph Input ordering: https://github.com/pgRouting/pgrouting/wiki/Analysis:-Graph-input-ordering
     - All the PRs and Issues linked with ordering: https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering
 
