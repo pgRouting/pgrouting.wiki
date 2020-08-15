@@ -223,7 +223,9 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#1599](https://github.com/pgRouting/pgrouting/pull/1599) | [GSoC-2020] Experimental Functions - pgr_depthFirstSearch, pgr_sequentialVertexColoring | August 6th, 2020 | In Progress |
+| [#1604](https://github.com/pgRouting/pgrouting/pull/1604) | [GSoC-2020] Fixed coloring family and pgr_sequentialVertexColoring documentation | August 14th, 2020 | Merged |
+| [#1602](https://github.com/pgRouting/pgrouting/pull/1602) | [GSoC-2020] Removed the generated links from linkcheck_ignore | August 10th, 2020 | Merged |
+| [#1599](https://github.com/pgRouting/pgrouting/pull/1599) | [GSoC-2020] Experimental Functions - pgr_depthFirstSearch, pgr_sequentialVertexColoring | August 6th, 2020 | Merged |
 | [#121](https://github.com/pgRouting/GSoC-pgRouting/pull/121) | Code review GSoC-2020 Week 10 | August 6th, 2020 | Merged |
 | [#114](https://github.com/pgRouting/GSoC-pgRouting/pull/114) | pgr_depthFirstSearch and code review GSoC-2020 Week 9 | August 2nd, 2020 | Merged |
 | [#108](https://github.com/pgRouting/GSoC-pgRouting/pull/108) | Ashish GSoC-2020 Week 8 | July 24th, 2020 | Merged |
@@ -248,7 +250,23 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 11 (August 10th - August 16th)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - Merged three pull requests to the pgRouting repository's develop branch:
+    - ([#1599](https://github.com/pgRouting/pgrouting/pull/1599)) - Final merge PR containing the code for the two experimental functions - pgr_depthFirstSearch and pgr_sequentialVertexColoring.
+    - ([#1602](https://github.com/pgRouting/pgrouting/pull/1602)) - Removed the generated links from `linkcheck_ignore`.
+    - ([#1604](https://github.com/pgRouting/pgrouting/pull/1604)) - Fixed coloring family and pgr_sequentialVertexColoring documentation, by defining the parameters in the coloring family doc and referencing them in the sequentialVertexColoring doc.
+
+* **What do I plan on doing next week?**
+
+    - I will make the presentation and the video of contributions for the functions which I implemented.
+    - I will also be making the final report as per the guidelines set by Google.
+
+* **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ### Week 10 (August 3rd - August 9th)
 
