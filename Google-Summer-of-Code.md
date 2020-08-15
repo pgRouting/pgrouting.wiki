@@ -7,7 +7,7 @@
 
 ### 2020 Projects
 * Prakash Tiwari ([[GSoC 2020 Lengauer Tarjan dominator tree and Two graphs common Spanning Trees | GSoC-2020-Lengauer-Tarjan-dominator-tree-and-Two-graphs-common-Spanning-Trees]]) UPES, Dehradun
-* Himanshu Raj ([[GSoC 2020 Implementation of Edge Contraction Technique in pgRouting | GSoC-2020-Implementation-of-Edge-Contraction-Technique-in-pgRouting]]) NIT Srinagar
+* Himanshu Raj ([[GSOC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting | GSOC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting]]) NIT Srinagar
 * Ashish Kumar ([[GSoC 2020 Depth First Search and Sequential Vertex Coloring | GSoC-2020-Depth-First-Search-and-Sequential-Vertex-Coloring]]) IIT (BHU) Varanasi
 
 ### 2019 Projects
