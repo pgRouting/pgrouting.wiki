@@ -228,6 +228,7 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#80](https://github.com/pgRouting/GSoC-pgRouting/pull/80) | Coding of week[8]  | Jul 19th-Jul 26th | Merged|
 |[#112](https://github.com/pgRouting/GSoC-pgRouting/pull/112) | Coding of week[9]  | Jul 27th- Aug 2nd | Merged|
 |[#130](https://github.com/pgRouting/GSoC-pgRouting/pull/130) | Coding of week[10]  | Aug 3rd- Aug 10th | Merged|
+|[#134](https://github.com/pgRouting/GSoC-pgRouting/pull/134) | Coding of week[11]  | Aug 10th- Aug 16th | Merged|
 
 # Weekly Reports
 
@@ -238,7 +239,26 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 
 
 #### Week 11 (August 10th - August 17th)
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed. [2]
+- [x] Fixed the rebase from the main repository.
+- [x] Started work on the final submission of work.
+- [x] Prepare user documentation for pgr_bipartite with an additional example of odd length cycle.
+- [x] Created more pgTap tests for  pgr_bipartite that includes tests for odd length cycle and even length cycle.
+- [x] Modified docquaries and output column for bipartite.
 
+**What do I plan on doing next week?**
+
+- [x] Refine and review the code of implemented algorithms.Add more pgTap tests of pgr_bipartite and pgr_lengauer_tarjan_dominator_treePrepare user documentation with additional example of pgr_bipartite and pgr_lengauer_tarjan_dominator_tree.
+- [x] Work on suggestions given by mentors.
+
+**Blocking Issues**
+
+It is not blocking of pgRouting. But I found the problem in boost::two_graph_common_spanning_trees it was not returning the output as they were expected, So I mailed the issue to the boost mailing list regarding this. As they will response I will continue with my rest of the coding part. Till then I started working in my next function (After discussing with mentors)that is bipartite it was an additional idea.
+
+**Meetings attended in this week**
+
+An individual meeting was scheduled for rebasing the branch.
 
 
 #### Week 10 (August 3rd - August 10th)
