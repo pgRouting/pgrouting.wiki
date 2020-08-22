@@ -55,7 +55,7 @@ Table of Contents
 
 ## Brief Description
 
-I propose to add the following algorithms in pgRouting during the GSoC ‘20 period:
+The project aims to add the following algorithms in pgRouting during the GSoC ‘20 period:
 
    - **Depth First Search**
       - It is the implementation of a standard graph traversal algorithm for both directed graphs and undirected graphs.
@@ -69,11 +69,7 @@ I propose to add the following algorithms in pgRouting during the GSoC ‘20 per
       - One of its applications is to check if a graph is [bipartite](https://en.wikipedia.org/wiki/Bipartite_graph).
       - It has a time complexity of **O(|V| * (|d| + |k|))**, where |d| and |k| are the maximum degree and the number of colors used in the graph, respectively.
 
-   - **Maximum Adjacency Search (additional idea for implementing during the GSoC period if time allows)**
-      - It is an algorithm for undirected graphs, that performs a traversal of the vertices in the graph such that the next vertex visited will be that vertex which has the maximum visited neighbors at any time.
-      - It has been implemented in the Boost Graph Library as **Boost::Maximum Adjacency Search** for undirected graphs.
-      - One of its applications is to compute a [minimum cut](https://en.wikipedia.org/wiki/Minimum_cut) of a graph.
-      - It has a linear time complexity of **O(|V| + |E|)**.
+The project also analyzes the behavior of several algorithms after ordering the input rows in a particular order.
 
 ## State of the Project Before GSoC
 
@@ -82,8 +78,6 @@ pgRouting currently does not have these algorithms implemented.
    - **Depth First Search** is a standard graph searching algorithm and is used in various other already implemented algorithms such as Prim’s and Kruskal’s algorithm for finding MST. However, not a single standard function exists in pgRouting, either for directed graphs or for undirected graphs, i.e., pgRouting does not have it in the PostgreSQL functionality.
 
    - **Sequential Vertex Coloring** is not implemented before in pgRouting, and a single standard function does not exist.
-
-   - **Maximum Adjacency Search** is also not implemented in pgRouting. The min-cut algorithm was implemented by [Aditya Pratap Singh during GSoC 2018](https://github.com/pgRouting/pgrouting/wiki/GSoC-2018-MST-and-Mincut), however, this search algorithm wasn’t implemented separately, which has several other applications too, apart from finding a minimum cut of the graph.
 
 ## Deliverables
 
