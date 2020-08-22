@@ -27,6 +27,7 @@ Table of Contents
          * [Week 11 (August 10th - August 16th)](#week-11-august-10th---august-16th)
          * [Week 12 (August 17th - August 23rd)](#week-12-august-17th---august-23rd)
    * [Log of Pull Requests](#log-of-pull-requests)
+   * [Slides](#slides)
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 27th - August 23rd)](#third-evaluation-period-july-27th---august-23rd)
          * [Week 12 (August 17th - August 23rd)](#week-12-august-17th---august-23rd-1)
@@ -55,7 +56,7 @@ Table of Contents
 
 ## Brief Description
 
-The project aims to add the following algorithms in pgRouting during the GSoC ‘20 period:
+The project aims to add the following two algorithms in pgRouting during the GSoC ‘20 period:
 
    - **Depth First Search**
       - It is the implementation of a standard graph traversal algorithm for both directed graphs and undirected graphs.
@@ -234,13 +235,26 @@ So, in order to ensure that the project is completed before the deadline, I plan
 | [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week 0 | May 29th, 2020 | Merged |
 | [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week -1 | May 25th, 2020 | Merged |
 
+# Slides
+
+https://docs.google.com/presentation/d/1E0T8sKlQpSbfrv1xcSqF7GrLQ1JoodtZgZVMJGqW6sY/edit?usp=sharing
+
 # Weekly Reports
 
 ## Third Evaluation Period (July 27th - August 23rd)
 
 ### Week 12 (August 17th - August 23rd)
 
+* **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
+* **What did I get done this week?**
+
+    - Made the [presentation](https://docs.google.com/presentation/d/1E0T8sKlQpSbfrv1xcSqF7GrLQ1JoodtZgZVMJGqW6sY/edit?usp=sharing) for the two functions which I implemented.
+    - Made the final report as per the [guidelines set by Google](https://developers.google.com/open-source/gsoc/help/work-product), and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2020-August/004612.html).
+
+* **What do I plan on doing next week?**
+
+    - I will wrap up my projects and submit the final evaluation of my mentors.
 
 ### Week 11 (August 10th - August 16th)
 
