@@ -93,9 +93,9 @@ pgRouting currently does not have these algorithms implemented.
 
 ## Deliverables
 1. **Implementation of ​ Lengauer tarjan dominator tree for pgRouting :** I need to construct a function `pgr_lengauer_tarjan_dominator_tree()` and it will return ​ the dominator tree where parents are each child's immediate dominator. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
-2. **Implementation of Two graphs common spanning trees​ for pgRouting :** I need to construct a function `pgr_two_graphs_common_spanning_trees()` ​ and it will return a vector in_L in which the edges are marked as belonging to the common spanning tree​ . Create all helper functions and header files. ​ Create documentation and
-tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.<br/>
-3​. **Implementation of Bipartite graph ​for pgRouting :** I need to construct a function ​ pgr_bipartite() ​ and it will return a vector which contains color of each node such that the color of two adjacent vertices are not same,if the graph is bipartite. Else it will return an empty set which shows the graph is not bipartite. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
+
+2​. **Implementation of Bipartite graph ​for pgRouting :** I need to construct a function ​ pgr_bipartite() ​ and it will return a vector which contains color of each node such that the color of two adjacent vertices are not same,if the graph is bipartite. Else it will return an empty set which shows the graph is not bipartite. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
+
 
 ## Detailed Proposal 
 
@@ -228,13 +228,17 @@ tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation a
 |[#112](https://github.com/pgRouting/GSoC-pgRouting/pull/112) | Coding of week[9]  | Jul 27th- Aug 2nd | Merged|
 |[#130](https://github.com/pgRouting/GSoC-pgRouting/pull/130) | Coding of week[10]  | Aug 3rd- Aug 10th | Merged|
 |[#134](https://github.com/pgRouting/GSoC-pgRouting/pull/134) | Coding of week[11]  | Aug 10th- Aug 16th | Merged|
+|[#135](https://github.com/pgRouting/GSoC-pgRouting/pull/135) | Coding of week[12]  | Aug 16th- Aug 23rd | Merged|
 
 # Weekly Reports
 
 ### Third Evaluation Period (July 27th - August 24th)
 
 #### Week 12 (August 17th - August 24th)
-
+**What did I get done this week?**
+- [x] Created the pull request in which my weekly progress can be reviewed. [2]
+- [x] Fixed the rebase from the main repository.
+- [x] Completed the user documentation for pgr_bipartite and pgr_lengaueeTarjanDominatorTree with a lot of suggations and changes these can be reviewed in week 12 PR.
 
 
 #### Week 11 (August 10th - August 17th)
