@@ -203,52 +203,43 @@ Hello everyone,
 
 With GSoC coming to an end, I present to you the final report of my work over the past three months! It has been an incredible experience!
 
-**Title** - Implementation of Edward Moore's Algorithm, Breadth-First Search and Binary Breadth-First Search in pgRouting.
+**Title** - GSoC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting
 
 **Organisation** - pgRouting under OSGeo
 
 **Abstract** - 
-This GSoC project dealt with implementing three new graph algorithms in pgRouting. The algorithms are described as follows:
+This GSoC project dealt with implementing two new graph algorithms in pgRouting. The algorithms are described as follows:
 
-*Edward Moore's Algorithm* is an improvement over Bellman-Ford algorithm and can compute single-source minimum cost paths in weighted (including negative weights) directed graphs. It has an average running time of O(E) on random graphs and the same worst-case complexity as Bellman-Ford's algorithm of O(V*E).
-
-*Boost::Breadth-First Search* is the implementation of the classic Breadth-First Algorithm in the Boost Graph Library. It is a basic graph traversal algorithm which can be applied to any type of graph. One of its various applications is to find the path with minimum edges from a given source to any arbitrary destination. It has a linear time complexity of O(V + E).
-
-*Binary Breadth-First Search* is a modification of the standard Breadth-First Search algorithm and can calculate single-source minimum cost paths in a weighted graph where weights of all edges are either zero or some constant C. It has a linear time complexity of O(V+E) compared to O(E + V log V) of Dijkstra’s algorithm.
+- **​Boost::boyer_myrvold_planarity_test** A graph is planar if it can be drawn in two-dimensional space with no two of its edges crossing. Such a drawing of a planar graph is called a plane drawing. Every planar graph also admits a straight-line drawing, which is a plane drawing where each edge is represented by a line segment. When a graph has K5 or K3,3 as subgraph then the graph is not planar. This algorithm is only applicable for **undirected** graphs. It has a linear time complexity of **O(|V|)**.
+- **Boost::make_connected** Adds the minimum number of edges needed to make the input graph connected. The algorithm first identifies all of the connected components in the graph, then adds edges to connect those components together in a path. For example, if a graph contains three connected components A, B, and C, make_connected will add two edges. The two edges added might consist of one connecting a vertex in A with a vertex in B and one connecting a vertex in B with a vertex in C. This algorithm is only applicable for **undirected** graphs. It has a linear time complexity of **O(|V| + |E|)**.
 
 **State of the Project Before GSoC** -
 pgRouting did not have any of the proposed algorithms implemented.
 
-pgRouting lacked a single standard function for Breadth-First Search graph traversal, which is used in various other implemented algorithms. This led to the repetition of code as well as sub-standard internal implementations.
+**The addition that my project brought to pgRouting:**
+The deliverables are code, documentation, documentation tests, and the pgTAP tests of the two functions.
 
-pgRouting has a variety of least-cost path algorithms implemented but these algorithms are suited for general use. For specific situations, faster algorithms exist that produce equivalent results.
-
-**Value of Project to pgRouting**
-The 'Breadth-First Search' algorithm is now a function of its own and is meant for general use. Since it is a common sub-step in different algorithms, this function reduces repetition of code across different implementations as well as provides a one-stop, efficient solution. 
-
-The 'Binary Breadth-First Search' algorithm allows users to quickly process very large graphs when their graphs meet a specific set of conditions rather than use a slower, all-purpose function.
-
-The 'Edward Moore's' algorithm can be extended as the 'all-purpose' least-cost path finding algorithm when pgRouting enables support for graphs with negative weights. Currently, it can be used as a replacement for Dijkstra's algorithm since the average running time of Edward Moore's algorithm is faster by a log factor.
+- The Boyer Myrvold Planarity Testing Algorithm (pgr_isPlanar) can be used to check the planarity of a graph. It returns a boolean value depending upon the planarity of a graph. This function is applicable only for undirected graph.
+- The Make Connected Algorithm (pgr_makeConnected) can be used to get the minimum list of edges to make a graph connected. This function is also applicable only for undirected graphs.
 
 **Potential Future Work**
 
-- A 'cost' version of pgr_binaryBreadthFirstSearch as well pgr_edwardMoore. A 'cost' version of the algorithm extracts only the aggregate cost of the shortest path(s) found, for the combination of vertices given rather than printing the path.
-- Extend pgr_edwardMoore to support negative-weighted graphs once pgRouting supports the same.
+- More [planar graph functions](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/planar_graphs.html) can be added in the future. The Boyer Myrvold Planarity Testing can be extended to give a planar embedding or a Kuratowski graph in the future work. 
+- A new function [`pgr_make_biconnected_planar`](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/make_biconnected_planar.html) can also be developed which will give the minimum list of edges that can make a given graph biconnected while preserving the planarity  at the same time. 
 
 
 **Links**
 - **Code Documentation**
-  - Breadth First Search (pgr_breadthFirstSearch) - https://docs.pgrouting.org/dev/en/pgr_breadthFirstSearch.html
-  - Binary Breadth First Search (pgr_binaryBreadthFirstSearch) - https://docs.pgrouting.org/dev/en/pgr_binaryBreadthFirstSearch.html
-  - Edward Moore (pgr_edwardMoore) - https://docs.pgrouting.org/dev/en/pgr_edwardMoore
+  - Boyer Myrvold Planarity Testing (`pgr_isPlanar`) - https://docs.pgrouting.org/dev/en/pgr_isPlanar.html
+  - Make Connected (`pgr_makeConnected`) - https://docs.pgrouting.org/dev/en/pgr_makeConnected.html
 - **Pull Requests**
-   - Final pull request - https://github.com/pgRouting/pgrouting/pull/1240 
-   - Intermediate pull requests - https://github.com/pgRouting/GSoC-pgRouting/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+author%3Avicennial
-- **Project Documentation (Wiki Page)** - https://github.com/pgRouting/pgrouting/wiki/GSoC-2019-Edward-Moore's-Algorithm,-Breadth-First-Search-and-Binary-Breadth-First-Search  
+   - Final pull request ([#1605](https://github.com/pgRouting/pgrouting/pull/1605)).
+   - Pull Request for removing links from linkcheck_ignore ([#1606](https://github.com/pgRouting/pgrouting/pull/1606)).
+   - Intermediate pull requests - https://github.com/pgRouting/GSoC-pgRouting/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+author%3Arajhim2
+- **Project Documentation (Wiki Page)** - https://github.com/pgRouting/pgrouting/wiki/GSoC-2020-Implement-Boyer-Myrvold-Planarity-Testing-and-Make-Connected-in-pgRouting
 
 **Media**
-- **Slide Demonstration** - https://docs.google.com/presentation/d/e/2PACX-1vQ3gGxNNlhozU9RBkWGvyBFxSAfFMZt6mV6u9xifi4SGjlnMWhCOZ_F8Ulr2dqjdoaO8Ssi6bRvNlXd/pub?start=false&loop=false&delayms=3000&slide=id.g5fc0475bda_1_54 
-- **Video of Contributions** - https://www.youtube.com/watch?v=3DJNHBzjY4s
+- **Slide Demonstration** - https://docs.google.com/presentation/d/1odtr2sjBNar306gunpWbeghlNHgSLGyZR1S5avMRUOk/edit?usp=sharingslide=id.g5fc0475bda_1_54 
 # Weekly Reports
 ## Third Evaluation Period (July 27th - August 24th)
 ### Week 12 (August 17th - August 24th)
