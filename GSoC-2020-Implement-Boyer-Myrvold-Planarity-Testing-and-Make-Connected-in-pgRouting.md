@@ -219,19 +219,22 @@ pgRouting did not have any of the proposed algorithms implemented.
 **The addition that my project brought to pgRouting:**
 The deliverables are code, documentation, documentation tests, and the pgTAP tests of the two functions.
 
-- The Boyer Myrvold Planarity Testing Algorithm (pgr_isPlanar) can be used to check the planarity of a graph. It returns a boolean value depending upon the planarity of a graph. This function is applicable only for undirected graph.
-- The Make Connected Algorithm (pgr_makeConnected) can be used to get the minimum list of edges to make a graph connected. This function is also applicable only for undirected graphs.
+- The Boyer Myrvold Planarity Testing Algorithm (`pgr_isPlanar`) can be used to check the planarity of a graph. It returns a boolean value depending upon the planarity of a graph. This function is applicable only for undirected graph.
+- The Make Connected Algorithm (`pgr_makeConnected`) can be used to get the minimum list of edges to make a graph connected. This function is also applicable only for undirected graphs.
 
 **Potential Future Work**
 
 - More [planar graph functions](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/planar_graphs.html) can be added in the future. The Boyer Myrvold Planarity Testing can be extended to give a planar embedding or a Kuratowski graph in the future work. 
 - A new function [`pgr_make_biconnected_planar`](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/make_biconnected_planar.html) can also be developed which will give the minimum list of edges that can make a given graph biconnected while preserving the planarity  at the same time. 
+- A new function [`pgr_make_maximal_planar`](https://www.boost.org/doc/libs/1_53_0/libs/graph/doc/make_maximal_planar.html) can also be developed which will give the minimum list of edges that can make a given graph maximal planar. 
 
 
 **Links**
 - **Code Documentation**
   - Boyer Myrvold Planarity Testing (`pgr_isPlanar`) - https://docs.pgrouting.org/dev/en/pgr_isPlanar.html
   - Make Connected (`pgr_makeConnected`) - https://docs.pgrouting.org/dev/en/pgr_makeConnected.html
+- **Tag**
+  - https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-rajhim2-isPlanar-makeConnected
 - **Pull Requests**
    - Final pull request ([#1605](https://github.com/pgRouting/pgrouting/pull/1605)).
    - Pull Request for removing links from linkcheck_ignore ([#1606](https://github.com/pgRouting/pgrouting/pull/1606)).
