@@ -192,7 +192,7 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 | [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and GSoC 2020 Week [0] | May 25th, 2020 | Merged |
 
 # Slides
-
+- https://docs.google.com/presentation/d/1odtr2sjBNar306gunpWbeghlNHgSLGyZR1S5avMRUOk/edit?usp=sharingslide=id.g5fc0475bda_1_54
 
 # Final Report
 
