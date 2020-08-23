@@ -178,7 +178,7 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#1606](https://github.com/pgRouting/pgrouting/pull/1605) | [GSoC-2020] GSoC 2020 Removed links from linkcheck_ignore | August 19th, 2020 | Merged |
+| [#1606](https://github.com/pgRouting/pgrouting/pull/1606) | GSoC 2020 Removed links from linkcheck_ignore | August 19th, 2020 | Merged |
 | [#1605](https://github.com/pgRouting/pgrouting/pull/1605) | [GSoC-2020] Experimental Functions - pgr_makeConnected, pgr_isPlanar | August 18th, 2020 | Merged |
 | [#132](https://github.com/pgRouting/GSoC-pgRouting/pull/132) | Himanshu GSoC-2020 Week [11] | August 15th, 2020 | Merged |
 | [#119](https://github.com/pgRouting/GSoC-pgRouting/pull/119) | Himanshu GSoC-2020 Week [10] | August 7th, 2020 | Merged |
