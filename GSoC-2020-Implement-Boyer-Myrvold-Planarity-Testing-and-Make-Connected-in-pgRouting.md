@@ -5,7 +5,6 @@ Table of Contents
       * [Brief Description](#brief-description)
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
-      * [Detailed Proposal](#detailed-proposal)
    * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period (May 4th - June 1st)](#community-bonding-period-may-4th---june-1st)
@@ -26,6 +25,8 @@ Table of Contents
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
       * [Log of Pull Requests](#log-of-pull-requests)
+      * [Slides](#slides)
+      * [Final Report](#final-report) 
       * [Weekly Reports](#weekly-reports)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th-1)
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th-1)
@@ -64,10 +65,6 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 1. Implementation of `pgr_isPlanar()` for pgRouting.
 2. Implementation of `pgr_makeConnected()` for pgRouting.
 3. Documentation, test, pgTap of above implemented functions.
-
-## Detailed Proposal 
-
-[Detailed Proposal in PDF format](https://drive.google.com/file/d/1rPbksCXtZuYiMP-U837Yabxm3tEoPqnV/view?usp=sharing)
 
 ## Participants
 
@@ -193,9 +190,12 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 | [#42](https://github.com/pgRouting/GSoC-pgRouting/pull/42) | pgr_boyerMyrvold GSoC-2020 Week [2] | June 14th, 2020 | Merged |
 | [#41](https://github.com/pgRouting/GSoC-pgRouting/pull/41) | Himanshu GSoC-2020 Week [1] | June 06th, 2020 | Merged |
 | [#36](https://github.com/pgRouting/GSoC-pgRouting/pull/36) | Rebase to 3.0.0 and GSoC 2020 Week [0] | May 25th, 2020 | Merged |
-# Final Evaluation Period
-- Submit a complete project with all required functions, documentation and unit tests.
-- Submit final report and evaluation of mentors.
+
+# Slides
+
+
+# Final Report
+
 # Weekly Reports
 
 ### Week 12 (August 17th - August 24th)
