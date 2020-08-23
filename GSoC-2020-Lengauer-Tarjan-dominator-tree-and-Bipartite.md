@@ -53,15 +53,13 @@ Table of Contents
 
 The project consists of the implementation of two algorithms:
 * Lengauer Tarjan Dominator Tree
-* Two Graphs Common Spanning Trees <br/>
+* Bipartite <br/>
 The algorithms are going to be taken from Boost Graph Library (BGL). ​ The first part of
 this project is ​ to provide support for Lengauer Tarjan Dominator Tree in pgRouting.
 Lengauer Tarjan Dominator Tree ​ is applied in many routing applications, such as if the
 user wants to go from city A to city B and there are multiple routes but all the routes are
 diverting from city X then the user can find out city X by using this algorithm.
-And the second part of this project is to provide support for Two Graphs Common
-Spanning Trees in pgRouting. Mint, Read and Tarjan (MRT) algorithm is used to
-calculate Two Graphs Common Spanning Trees.
+And the second part of this project is to provide support for check any given graph is bipartite or not. If the graph is bipartite then function returns the node along with two colors 0 and 1 which represents two different sets. If graph is not bipartite then algorithm returns an empty set. The algorithms are going to be taken from the Boost Graph Library (BGL).
 
 * **Lengauer Tarjan dominator tree** <br/>
 In a directed graph G = ( V , E , r ) where V is set of vertices, E is set of edges and r is
@@ -75,16 +73,17 @@ be built.
       * Find a semi dominator.
       * Path Compression.
 
+* **Bipartite graph**<br/>
+A bipartite graph is a graph with two sets of vertices which are connected to each other,but not within themselves. A bipartite graph G = (U, V, E), consists of a set of vertices U a disjoint set of vertices V and a set of edges E ⊂ U × V. A bipartite graph is possible if the graph coloring is possible using two colors such that vertices in a set are colored with the same color.​
+    * The time complexity for the algorithm is O (V + E).
+
+
 - **Two graphs common spanning trees** <br/>
+
+**(This idea was dropped due to bug in boost algorithm. Instead of that implemented Bipartite graph algorithm with the permission of mentors.)**<br/>
 A spanning tree is a subset of Graph G, which has all the vertices covered with the minimum possible number of edges. Hence, a spanning tree does not have cycles and it cannot be disconnected.Now, imagine there are two graphs that are represented as lists of edges. A common spanning tree is a set of indices that identifies a spanning tree for both the first and for the second of the two graphs. Both graphs can have multiple common spanning trees.
    * The algorithm, based on an academic article of ​ Mint​ , ​ Read and ​ Tarjan​ , called ​ MRT, is
 an efficient algorithm for the common spanning tree problem.
-
-* **Bipartite graph**<br/>
-**(The algorithm for Bipartite graph, is an additional idea for implementing during
-the GSoC period if time allows.)**<br/>
-A bipartite graph is a graph with two sets of vertices which are connected to each other,but not within themselves. A bipartite graph G = (U, V, E), consists of a set of vertices U a disjoint set of vertices V and a set of edges E ⊂ U × V. A bipartite graph is possible if the graph coloring is possible using two colors such that vertices in a set are colored with the same color.​
-    * The time complexity for the algorithm is O (V + E).
 
 ## State of the Project Before GSoC
 pgRouting currently does not have these algorithms implemented.
