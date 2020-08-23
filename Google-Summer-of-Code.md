@@ -6,7 +6,7 @@
 ## GSoC Students and Projects
 
 ### 2020 Projects
-* Prakash Tiwari ([[GSoC 2020 Lengauer Tarjan dominator tree and Two graphs common Spanning Trees | GSoC-2020-Lengauer-Tarjan-dominator-tree-and-Two-graphs-common-Spanning-Trees]]) UPES, Dehradun
+* Prakash Tiwari ([[GSoC 2020 Lengauer Tarjan dominator tree and Two graphs common Spanning Trees | GSoC-2020-Lengauer-Tarjan-dominator-tree-and-Bipartite]]) UPES, Dehradun
 * Himanshu Raj ([[GSoC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting | GSoC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting]]) NIT Srinagar
 * Ashish Kumar ([[GSoC 2020 Depth First Search and Sequential Vertex Coloring | GSoC-2020-Depth-First-Search-and-Sequential-Vertex-Coloring]]) IIT (BHU) Varanasi
 
