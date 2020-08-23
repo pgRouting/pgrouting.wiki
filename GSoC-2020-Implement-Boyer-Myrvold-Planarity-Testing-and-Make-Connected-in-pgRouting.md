@@ -196,12 +196,12 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 
 # Final Report
 
-(The below report was sent to the GSoC mailing list of OSGeo which can be found [here](https://lists.osgeo.org/pipermail/soc/2019-August/004373.html))
+(The below report was sent to the GSoC mailing list of OSGeo which can be found here.)
 
 
 Hello everyone, 
 
-With GSoC coming to an end, I present to you the final report of my work over the past three months! It has been an incredible experience!
+With GSoC coming to an end, I present to you the final report of my work over the past three months! It has been an incredible experience! This report is in accordance with the [guidelines set by Google](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2020-August/004612.html).
 
 **Title** - GSoC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting
 
