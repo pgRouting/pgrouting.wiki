@@ -243,6 +243,12 @@ The deliverables are code, documentation, documentation tests, and the pgTAP tes
 
 **Media**
 - **Slide Demonstration** - https://docs.google.com/presentation/d/1odtr2sjBNar306gunpWbeghlNHgSLGyZR1S5avMRUOk/edit?usp=sharingslide=id.g5fc0475bda_1_54 
+
+I am so glad to have such an interesting and exciting adventure with all of you. Thanks for all your support! I will be happy if my code proves beneficial to the community.
+
+Best Regards,
+
+Himanshu Raj
 # Weekly Reports
 ## Third Evaluation Period (July 27th - August 24th)
 ### Week 12 (August 17th - August 24th)
