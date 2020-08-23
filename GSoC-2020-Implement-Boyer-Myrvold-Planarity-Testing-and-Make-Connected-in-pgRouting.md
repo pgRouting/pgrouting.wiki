@@ -239,7 +239,11 @@ The deliverables are code, documentation, documentation tests, and the pgTAP tes
    - Final pull request ([#1605](https://github.com/pgRouting/pgrouting/pull/1605)).
    - Pull Request for removing links from linkcheck_ignore ([#1606](https://github.com/pgRouting/pgrouting/pull/1606)).
    - Intermediate pull requests - https://github.com/pgRouting/GSoC-pgRouting/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+author%3Arajhim2
-- **Project Documentation (Wiki Page)** - https://github.com/pgRouting/pgrouting/wiki/GSoC-2020-Implement-Boyer-Myrvold-Planarity-Testing-and-Make-Connected-in-pgRouting
+- **Project Documentation (Wiki Page)** 
+   - https://github.com/pgRouting/pgrouting/wiki/GSoC-2020-Implement-Boyer-Myrvold-Planarity-Testing-and-Make-Connected-in-pgRouting
+- **Images**
+   - pgr_isPlanar (https://drive.google.com/file/d/1TRGiKgWOTUlt9CTHYNdnyGimuLaoe-2L/view?usp=sharing)
+   - pgr_makeConnected (https://drive.google.com/file/d/1YpeaC05axnkStnYXjLd8gPUWT7NrMsPS/view?usp=sharing)
 
 **Media**
 - **Slide Demonstration** - https://docs.google.com/presentation/d/1odtr2sjBNar306gunpWbeghlNHgSLGyZR1S5avMRUOk/edit?usp=sharingslide=id.g5fc0475bda_1_54 
