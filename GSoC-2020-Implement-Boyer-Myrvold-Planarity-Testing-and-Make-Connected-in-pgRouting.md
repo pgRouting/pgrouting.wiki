@@ -199,7 +199,16 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 # Weekly Reports
 
 ### Week 12 (August 17th - August 24th)
+* **What did I get done this week?**
+    - Merged the final pull request with all changes ([#1605](https://github.com/pgRouting/pgrouting/pull/1605)).
+    - Merged the pull request to removed links from linkcheck_ignore ([#1606](https://github.com/pgRouting/pgrouting/pull/1606)).
+    - Made the [presentation](https://docs.google.com/presentation/d/1odtr2sjBNar306gunpWbeghlNHgSLGyZR1S5avMRUOk/edit?usp=sharing) for the two functions which I implemented during the program.
+    - Made the final report as per [guidelines set by Google](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2020-August/004612.html).
+* **What do I plan on doing next week?**
+    - Prepare for final evaluation of my mentors.
+* **Am I blocked on anything?** 
 
+    - No, I don't have any blocking issues.
 
 
 ### Week 11 (August 10th - August 17th)
