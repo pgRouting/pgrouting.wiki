@@ -196,7 +196,7 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 
 # Final Report
 
-(The below report was sent to the GSoC mailing list of OSGeo which can be found here.)
+The below report was sent to the GSoC mailing list of OSGeo which can be found in [SoC](https://lists.osgeo.org/pipermail/soc/2020-August/004619.html) and [pgrouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002125.html)
 
 
 Hello everyone, 
