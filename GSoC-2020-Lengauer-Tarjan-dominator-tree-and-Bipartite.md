@@ -206,7 +206,7 @@ pgRouting currently does not have these algorithms implemented.
 
 ### Week 11 (August 10th - August 17th) 
 
-- Integration to the [develop branch](https://github.com/pgRouting/GSoC-pgRouting/tree/develop) in the main repository.
+- Integration to the [develop branch](https://github.com/pgRouting/pgrouting/tree/develop) in the main repository.
 
 ### Week 12 (August 17th - August 24th)
 
