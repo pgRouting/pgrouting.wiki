@@ -165,7 +165,7 @@ I propose to add the above two algorithms to pgRouting during the GSoC period.<b
 
 ### Week 11 (August 10th - August 17th) 
 
-- Integration to the [develop branch](https://github.com/pgRouting/GSoC-pgRouting/tree/develop) in the main repository.
+- Integration to the [develop branch](https://github.com/pgRouting/pgrouting/tree/develop) in the main repository.
 
 ### Week 12 (August 17th - August 24th)
 
