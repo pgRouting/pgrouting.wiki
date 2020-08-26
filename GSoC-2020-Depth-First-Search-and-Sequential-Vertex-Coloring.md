@@ -207,7 +207,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 ### Week 11 (August 10th - August 16th) 
 
-- Integration to the [develop branch](https://github.com/pgRouting/GSoC-pgRouting/tree/develop) in the main repository.
+- Integration to the [develop branch](https://github.com/pgRouting/pgrouting/tree/develop) in the main repository.
 
 ### Week 12 (August 17th - August 23rd)
 
