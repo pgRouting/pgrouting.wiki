@@ -276,11 +276,11 @@ dominates n) of each vertex called idom, once idom of each vertex is calculated 
     - https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2020-prakashupes-common-spanning-tree
 
 - **Pull Requests**
-  - **Final pull request** [#1608)](https://github.com/pgRouting/pgrouting/pull/1608).
+  - **Final pull request** [(#1608)](https://github.com/pgRouting/pgrouting/pull/1608).
  
-  - **Pull Request for removing links from linkcheck_ignore** [#1609](https://github.com/pgRouting/pgrouting/pull/1609).
+  - **Pull Request for removing links from linkcheck_ignore** [(#1609)](https://github.com/pgRouting/pgrouting/pull/1609).
 
-- **Intermediate pull requests -** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+is%3Aclosed+author%3Aprakashupes
+  - **Intermediate pull requests -** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+is%3Aclosed+author%3Aprakashupes
 
 - **Project Documentation (Wiki Page)**
 https://github.com/pgRouting/pgrouting/wiki/GSoC-2020-Lengauer-Tarjan-dominator-tree-and-Bipartite
@@ -293,6 +293,8 @@ Media
 
 **Slide Demonstration**
 https://docs.google.com/presentation/d/1uvQc4GUUYr1pzRH4KfwOg5YoRZ6TFC8bMQw81QUjnfA/edit?usp=drivesdk
+
+
 I am so glad to have such an interesting and exciting adventure with all of you. Thanks for all your support! I will be happy if my code proves beneficial to the community.
 
 Thanks and Regards,
