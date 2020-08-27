@@ -25,7 +25,7 @@ Table of Contents
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
    * [Log of Pull Requests](#log-of-pull-requests)
-   * [Final Report](#Slides)
+   * [Slides](#Slides)
    * [Final Report](#final-report) 
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
