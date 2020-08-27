@@ -229,6 +229,8 @@ pgRouting currently does not have these algorithms implemented.
 |[#130](https://github.com/pgRouting/GSoC-pgRouting/pull/130) | Coding of week[10]  | Aug 3rd- Aug 10th | Merged|
 |[#134](https://github.com/pgRouting/GSoC-pgRouting/pull/134) | Coding of week[11]  | Aug 10th- Aug 16th | Merged|
 |[#135](https://github.com/pgRouting/GSoC-pgRouting/pull/135) | Coding of week[12]  | Aug 16th- Aug 23rd | Merged|
+|[#1608](https://github.com/pgRouting/pgrouting/pull/1608) | Final pull request  | August 25  | Merged|
+|[#1609](https://github.com/pgRouting/pgrouting/pull/1609) | removing links from linkcheck_ignore | August 24th| Merged|
  
 # Final Report
 
