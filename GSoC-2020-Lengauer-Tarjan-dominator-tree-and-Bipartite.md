@@ -25,6 +25,7 @@ Table of Contents
          * [Week 11 (August 10th - August 17th)](#week-11-august-10th---august-17th)
          * [Week 12 (August 17th - August 24th)](#week-12-august-17th---august-24th)
    * [Log of Pull Requests](#log-of-pull-requests)
+   * [Final Report](#Slides)
    * [Final Report](#final-report) 
    * [Weekly Reports](#weekly-reports)
       * [Third Evaluation Period (July 27th - August 24th)](#third-evaluation-period-july-27th---august-24th)
@@ -232,6 +233,10 @@ pgRouting currently does not have these algorithms implemented.
 |[#1608](https://github.com/pgRouting/pgrouting/pull/1608) | Final pull request  | August 23rd | Merged|
 |[#1609](https://github.com/pgRouting/pgrouting/pull/1609) | removing links from linkcheck_ignore | August 24th| Merged|
  
+# Slides
+
+https://docs.google.com/presentation/d/1uvQc4GUUYr1pzRH4KfwOg5YoRZ6TFC8bMQw81QUjnfA/edit?usp=drivesdk
+
 # Final Report
 
 Hello everyone,
