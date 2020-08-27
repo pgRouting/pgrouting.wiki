@@ -229,7 +229,7 @@ pgRouting currently does not have these algorithms implemented.
 |[#130](https://github.com/pgRouting/GSoC-pgRouting/pull/130) | Coding of week[10]  | Aug 3rd- Aug 10th | Merged|
 |[#134](https://github.com/pgRouting/GSoC-pgRouting/pull/134) | Coding of week[11]  | Aug 10th- Aug 16th | Merged|
 |[#135](https://github.com/pgRouting/GSoC-pgRouting/pull/135) | Coding of week[12]  | Aug 16th- Aug 23rd | Merged|
-|[#1608](https://github.com/pgRouting/pgrouting/pull/1608) | Final pull request  | August 25  | Merged|
+|[#1608](https://github.com/pgRouting/pgrouting/pull/1608) | Final pull request  | August 23rd | Merged|
 |[#1609](https://github.com/pgRouting/pgrouting/pull/1609) | removing links from linkcheck_ignore | August 24th| Merged|
  
 # Final Report
@@ -310,10 +310,27 @@ Prakash Tiwari
 
 #### Week 12 (August 17th - August 24th)
 **What did I get done this week?**
-- [x] Created the pull request in which my weekly progress can be reviewed. [2]
-- [x] Fixed the rebase from the main repository.
-- [x] Completed the user documentation for pgr_bipartite and pgr_lengaueeTarjanDominatorTree with a lot of suggations and changes these can be reviewed in week 12 PR.
 
+- [x] Created the pull request in which my weekly progress can be reviewed. [2]
+Completed work for the final submission of code and made the changes suggested by the mentor.
+- [x] Completed the user documentation for pgr_bipartite and pgr_lengaueeTarjanDominatorTree with a lot of suggations and changes these can be reviewed in week 12 PR [2].
+- [x] Rebased my working branch before making PR to pgrouting/develop.
+- [x] Created a pull request to pgrouting-develop from my working branch gsoc-prakash for final integration of the code.[5]
+- [x] Made the presentation for the two functions which I implemented during the program. [4]
+- [x] Created a tag named 2020-prakashupes-lengauerTarjanDominatorTree-bipartite. [3]
+
+**What do I plan on doing next week?**
+- [x] Merge the final pull request which is created to the pgrouting/develop branch.
+- [x] Submit the final report of GSoC work.
+- [x] Complete the mentor evaluation.
+
+**Blocking Issues**
+
+It is not blocking of pgRouting. But I found the problem in boost::two_graph_common_spanning_trees it was not returning the output as they were expected, So I mailed the issue to the boost mailing list regarding this. As they will response I will continue with my rest of the coding part. Till then I started working in my next function (After discussing with mentors)that is bipartite it was an additional idea.
+
+**Meetings attended in this week**
+
+No meeting was scheduled.
 
 #### Week 11 (August 10th - August 17th)
 **What did I get done this week?**
