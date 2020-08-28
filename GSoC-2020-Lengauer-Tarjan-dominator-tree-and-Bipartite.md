@@ -316,13 +316,13 @@ Prakash Tiwari
 #### Week 12 (August 17th - August 24th)
 **What did I get done this week?**
 
-- [x] Created the pull request in which my weekly progress can be reviewed. [2]
+- [x] Created the pull request in which my weekly progress can be reviewed.
 Completed work for the final submission of code and made the changes suggested by the mentor.
-- [x] Completed the user documentation for pgr_bipartite and pgr_lengaueeTarjanDominatorTree with a lot of suggations and changes these can be reviewed in week 12 PR [2].
+- [x] Completed the user documentation for pgr_bipartite and pgr_lengaueeTarjanDominatorTree with a lot of suggations and changes these can be reviewed in week 12 PR.
 - [x] Rebased my working branch before making PR to pgrouting/develop.
-- [x] Created a pull request to pgrouting-develop from my working branch gsoc-prakash for final integration of the code.[5]
-- [x] Made the presentation for the two functions which I implemented during the program. [4]
-- [x] Created a tag named 2020-prakashupes-lengauerTarjanDominatorTree-bipartite. [3]
+- [x] Created a pull request to pgrouting-develop from my working branch gsoc-prakash for final integration of the code.
+- [x] Made the presentation for the two functions which I implemented during the program.
+- [x] Created a tag named 2020-prakashupes-lengauerTarjanDominatorTree-bipartite.
 
 **What do I plan on doing next week?**
 - [x] Merge the final pull request which is created to the pgrouting/develop branch.
@@ -348,7 +348,7 @@ No meeting was scheduled.
 
 **What do I plan on doing next week?**
 
-- [x] Refine and review the code of implemented algorithms.Add more pgTap tests of pgr_bipartite and pgr_lengauer_tarjan_dominator_treePrepare user documentation with additional example of pgr_bipartite and pgr_lengauer_tarjan_dominator_tree.
+- [x] Refine and review the code of implemented algorithms.Add more pgTap tests of pgr_bipartite and pgr_lengauerTarjanDominatorTree Prepare user documentation with additional example of pgr_bipartite and pgr_lengauerTarjanDominatorTree.
 - [x] Work on suggestions given by mentors.
 
 **Blocking Issues**
@@ -372,7 +372,7 @@ An individual meeting was scheduled for rebasing the branch.
 - [x] Fixed the coding style according to code checker.
 What do I plan on doing next week?
 - [x] Refine and review the code of implemented algorithms.
-- [x] Add more pgTap tests of pgr_bipartite and pgr_lengauer_tarjan_dominator_treePrepare user documentation with additional example of pgr_bipartite and pgr_lengauer_tarjan_dominator_tree.
+- [x] Add more pgTap tests of pgr_bipartite and pgr_lengauerTarjanDominatorTree Prepare user documentation with additional example of pgr_bipartite and pgr_lengauerTarjanDominatorTree.
 - [x] Work on suggestions given by mentors.
 
 **Blocking Issues**
@@ -403,9 +403,9 @@ No meeting was scheduled.
 
 **What do I plan on doing next week?**
    - Refine and review the code of implemented algorithms.
-   - Add more pgTap tests of ```pgr_bipartite``` and ```pgr_lengauer_tarjan_dominator_tree```
+   - Add more pgTap tests of ```pgr_bipartite``` and ```pgr_lengauerTarjanDominatorTree```
    
-   - Prepare user documentation with additional example of ```pgr_bipartite``` and ```pgr_lengauer_tarjan_dominator_tree```.
+   - Prepare user documentation with additional example of ```pgr_bipartite``` and ```pgr_lengauerTarjanDominatorTree```.
 
 
 **Blocking Issues**
@@ -427,7 +427,7 @@ No meeting was scheduled.
 - [x] Created the pull request in which my weekly progress can be reviewed.
 - [x] Found the problem in ```boost::two_graph_common_spanning_trees``` it was not returning the output as they were expected, So mailed the issue to the boost mailing list regarding this.
 - [x] Created an issue in pgRouting to discuss the signature of new function that is ```pgr_bipartite```.
-- [x] Improved the c++ containers of ```pgr_lengauer_tarjan_dominator_tree``` by removing manual mapping and made suitable containers that can work with ```Base Graph```.
+- [x] Improved the c++ containers of ```pgr_lengauerTarjanDominatorTree``` by removing manual mapping and made suitable containers that can work with ```Base Graph```.
 - [x] Rebase my working branch ```gsoc-prakash``` with ```upstream/develop``` where upstream is remote of pgRouting main repository. 
 - [x] Started coding of new function ```boost::is_bipartite()``` in the ```pgr_bipartite``` for that made following files:
 * SQL files (the main signature)
@@ -480,7 +480,7 @@ No meeting was scheduled.
 
 **What did I get done this week?**
 - [x] Created the pull request in which my weekly progress can be reviewed.
-- [x] Completed the user documentation of ```lengauer_tarjan_dominator_tree```.
+- [x] Completed the user documentation of ```lengauerTarjanDominatorTree```.
 - [x] Fix the errors of Lengauer Tarjan dominator Tree docqueries.
 - [x] Changed the signature of Two Graphs Common Spanning Trees from ```pgr_mrt``` to ```pgr_two_graphs_common_spanning_trees``` and changed all the files related to this that are ```mrt.c``` and ```pgrouting--3.0.0.sig```.
 - [x] Made the c++ containers and added ```boost::two_graphs_common_spanning_trees``` algorithm for undirected graph.But till now it gives a lot of errors.
