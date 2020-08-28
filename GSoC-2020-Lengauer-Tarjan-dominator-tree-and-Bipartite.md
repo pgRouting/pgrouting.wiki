@@ -732,4 +732,4 @@ May 28th: Discussion regarding Contraction Techniques in pgRouting.
 
 [5]. [Wikipedia: bipartite graph](https://en.wikipedia.org/wiki/Bipartite_graph)
 
-[6]. [Sample Data network.](file:///home/prakash/GSoC/GSoC-pgRouting/build/doc/html/en/sampledata.html)
+[6]. [Sample](http://docs.pgrouting.org/dev/en/sampledata.html) Data network.
