@@ -727,3 +727,9 @@ May 28th: Discussion regarding Contraction Techniques in pgRouting.
 [2]. [Lengauer Tarjan Dominator Tree](https://www.boost.org/doc/libs/1_50_0/libs/graph/doc/lengauer_tarjan_dominator.htm) , Boost C++ Libraries Official Documentation.
 
 [3]. ​[Schach, S. R. (1983)](https://sci-hub.tw/10.1049/el:19830240), Efficient algorithm for common spanning tree problem,Electronics Letters, 19(9), 346.
+
+[4]. [Boost: is_bipartite algorithm documentation](https://www.boost.org/doc/libs/1_50_0/libs/graph/doc/is_bipartite.html)
+
+[5]. [Wikipedia: bipartite graph](https://en.wikipedia.org/wiki/Bipartite_graph)
+
+[6]. [Sample Data network.](file:///home/prakash/GSoC/GSoC-pgRouting/build/doc/html/en/sampledata.html)
