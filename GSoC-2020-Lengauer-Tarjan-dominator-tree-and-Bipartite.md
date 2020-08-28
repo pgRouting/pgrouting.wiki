@@ -125,7 +125,7 @@ pgRouting currently does not have these algorithms implemented.
  
 (<b>Note:</b> After discussing with mentors I have planned to complete the work of the official coding period in the community bonding period and get 2-weeks buffer for the end semester examination. The tentative week for the examination is <b>Week-6 and Week-7</b>)
 ### Week 1 (May 18th - May 25th)
-- Developing `pgr_​ lengauer_tarjan_dominator_tree()`.
+- Developing `pgr_​lengauerTarjanDominatorTree()`.
 - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 ### Week 2 (May 25th - June 1st)
 - Read data from PostgreSQL.
@@ -163,7 +163,7 @@ pgRouting currently does not have these algorithms implemented.
 ### Week 5 (June 29th - July 6th)
 
 - Work on feedback provided from the first evaluation.
-- Developing `pgr_two_graphs_common_spanning_trees()` starts.
+- Developing `pgr_bipartite()` starts.
 - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
 ### Week 6 (July 6th - July 13th)
@@ -188,7 +188,7 @@ pgRouting currently does not have these algorithms implemented.
 ### Week 9 (July 27th - August 3rd)
 
 - Work on feedback provided from the second evaluation.
-- Tests for function `pgr_​ lengauer_tarjan_dominator_tree()`.
+- Tests for function `pgr_​lengauerTarjanDominatorTree()`.
     - create pgTap tests to check no server crash.
     - create pgTap unit tests for expected results for different small graphs:
         - one vertex graph
@@ -197,7 +197,7 @@ pgRouting currently does not have these algorithms implemented.
         - cycle graph with 3 edges
 ### Week 10 (August 3rd - August 10th) 
 
-- Tests for function `pgr_two_graphs_common_spanning_trees()`.
+- Tests for function `pgr_bipartite()`.
     - create pgTap tests to check no server crash.
     - create pgTap unit tests for expected results for different small graphs:
         - one vertex graph
