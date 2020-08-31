@@ -93,9 +93,9 @@ pgRouting currently does not have these algorithms implemented.
 * And also a single standard function does not exist to check whether any graph is Bi-partite or not.
 
 ## Deliverables
-1. **Implementation of ​ Lengauer tarjan dominator tree for pgRouting :** I need to construct a function `pgr_lengauer_tarjan_dominator_tree()` and it will return ​ the dominator tree where parents are each child's immediate dominator. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
+1. **Implementation of ​ Lengauer tarjan dominator tree for pgRouting :** I need to construct a function `pgr_lengauerTarjanDominatorTree()` and it will return ​ the dominator tree where parents are each child's immediate dominator. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
 
-2​. **Implementation of Bipartite graph ​for pgRouting :** I need to construct a function ​ pgr_bipartite() ​ and it will return a vector which contains color of each node such that the color of two adjacent vertices are not same,if the graph is bipartite. Else it will return an empty set which shows the graph is not bipartite. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
+2​. **Implementation of Bipartite graph ​for pgRouting :** I need to construct a function ​ `pgr_bipartite()` ​ and it will return a vector which contains color of each node such that the color of two adjacent vertices are not same,if the graph is bipartite. Else it will return an empty set which shows the graph is not bipartite. Create all helper functions and header files. ​ Create documentation and tests. Prepare a report for Evaluation. ​ And ​ finalize all documentation and tests.
 
 
 ## Detailed Proposal 
