@@ -51,11 +51,14 @@ We like contributions on the pgRouting's products:
 
 ## Important
 * Number of projects to be accepted is based on mentor availability
-* Review the [timeline] https://summerofcode.withgoogle.com/how-it-works/#timeline 
+* Review the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)
 * Regardless of the product, in order for the mentors to consider the proposal, 
 the [pgrouting application requirements](#pgrouting-application-requirements) must be finished and well documented inside the proposal.
   * Help for finishing these tasks will be provided by a mentor starting from February 6 up to March 20 on Saturdays at 15:00 UTC in [gitter](https://gitter.im/pgRouting/pgrouting)
   * It is not forbidden that you guide each other
+  * It is forbidden copy/paste from each other's proposal.
+  * It is forbidden copy/paste from a past year proposal.
+
 
 # Summary of Ideas
 
