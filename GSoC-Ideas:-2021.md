@@ -22,8 +22,8 @@ Our mentors can mentor any project.
 | name | 2020 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
 [Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 |
-[Daniel Kastl](https://github.com/dkastl) |  | 2009~2019 | PSC
-[Vicky Vergara](https://github.com/cvvergara)|  | 2015~2019 | PSC
+[Daniel Kastl](https://github.com/dkastl) | | 2009~2019 | PSC
+[Vicky Vergara](https://github.com/cvvergara)| YES | 2015~2019 | PSC
 [Rohith Reddy](https://github.com/iamrohith94)|  | 2017~2018 | GSoC-student 2016 + PSC
 [Cayetano Benavent](https://github.com/cayetanobv)|  | 2018~2019 | PSC
 [Vidhan Jain](https://github.com/vidhan13j07)|  | 2018 | GSoC-student 2017
