@@ -29,6 +29,7 @@
 * [[Developer - How to debug|Developer---How-to-debug]]
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
 * [[Version Update Signatures]]
+* [[pgRouting - How to make a release|pgRouting---How-to-make-a-release]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 * [[Development Guidelines and Standards]]
 * [[Future Planning and Refactoring]]
