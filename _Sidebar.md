@@ -11,7 +11,6 @@
 
 * [[Migration Guide]]
 * [Contributing](https://github.com/pgRouting/.github/blob/master/CONTRIBUTING.md)
-* [[Google-Code-In]]
 * [[Google Summer of Code]]
 
 
