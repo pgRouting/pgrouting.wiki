@@ -150,7 +150,7 @@ report of each one, Take a picture and add the picture of the report in a commen
 Create a new issue on your fork with the following content
 ```
 - [ ] Follow the [workshop](https://workshop.pgrouting.org/2.6/en/index.html) up to chapter 8
-- [ ] Preferably use OSGeoLive
+- [ ] Use OSGeoLive or your own computer
 - [ ] Instead of `city_routing` use `<your-git-nick>-routing`
 - [ ] Make a 3 screenshots of your work, make sure that `<your-git-nick>-routing` is visible
 - [ ] Put the link of this issue on a comment of the issue of task 1
