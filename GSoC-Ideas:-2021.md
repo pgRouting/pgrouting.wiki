@@ -1,4 +1,4 @@
-## pgRouting's GSoC Ideas for 2020
+## pgRouting's GSoC Ideas for 2021
 
 This page is always work in progress, because we admit new ideas!
 
@@ -19,7 +19,7 @@ Table of Contents
 
 Our mentors can mentor any project.
 
-| name | 2020 Availability | Mentor Years | Other
+| name | 2021 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
 [Stephen Woodbridge](https://github.com/woodbri)| | 2009~2014 | Retired Ex-PSC
 [Daniel Kastl](https://github.com/dkastl) | YES | 2009~2020 | PSC
