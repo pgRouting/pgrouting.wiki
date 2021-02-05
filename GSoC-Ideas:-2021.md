@@ -69,7 +69,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |1|Add functionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)
 |2|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](#details-of-idea-2)
 |3|VRP functionality with VROOM on the database | [Set up the VROOM code & use it on a function](#details-of-idea-3)
-|4|Test driven code improvement on current VRP functions | [Prepare the pgtap tests & improve existing code] (#details-of-idea-4)
+|4|Test driven code improvement on current VRP functions | [Prepare the pgtap tests & improve existing code](#details-of-idea-4)
 
 
 
