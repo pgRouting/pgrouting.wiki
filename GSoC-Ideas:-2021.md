@@ -164,6 +164,8 @@ The section must contain the links to the 5 issues and to the pull request
 # Details of Ideas
 * [Details of idea 1](#details-of-idea-1)
 * [Details of idea 2](#details-of-idea-2)
+* [Details of idea 3](#details-of-idea-3)
+* [Details of idea 4](#details-of-idea-4)
 
 
 ## Details of idea 1
