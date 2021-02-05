@@ -68,6 +68,8 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |---|-----|-----|
 |1|Add functionality to pgRoutingLayer plugin |[Design & implement](#details-of-idea-1)
 |2|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](#details-of-idea-2)
+|3|VRP functionality with VROOM on the database | [Set up the VROOM code & use it on a function](#details-of-idea-3)
+|4|Test driven code improvement on current VRP functions | [Prepare the pgtap tests & improve existing code] (#details-of-idea-4)
 
 
 
@@ -245,8 +247,51 @@ SELECT * FROM pgr_dijkstra('SELECT * FROM foo', 1, 7);
 ``` 
 .
 
+## Details of idea 3
+**VRP functionality with VROOM on the database**
+
+[VROMM](https://github.com/VROOM-Project/vroom/) is a "well known" project for VRP problem
+The use of the heuristics used by VROOM using data from the database is of great interest.
+
+In your proposal:
+* You will use VROOM terminology and port it into a function design in the [vrpRouting](https://github.com/pgRouting/vrprouting) extension
+* The details of the idea will be in the form of Proposed User's Documentation.
+* Be clear of the limits of the proposal.
+* To make your pgtap tests use a 5 pick & deliver set of orders from the [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) benchmark tests. Get the smallest test lc101.txt port the [information](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/documentation/) to a suitable graph. You can use a graph tool of your preference to plot the nodes, their position and join with a line the pickup with the delivery. 
+
+### Notes:
+From this [list](https://github.com/pgRouting/vrprouting/blob/main/sql/sigs/vrprouting--0.0.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of pgRouting.
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 4
+**Test driven code improvement on current VRP functions**
+
+In your proposal:
+* You will use VROOM terminology and port it into a test driven function design in the [vrpRouting](https://github.com/pgRouting/vrprouting) extension.
+* The focus will be to improve `vrp_pgr_pickDeliver` function, with a different name & parameters names & types using VROOM terminology
+* The details of the idea will be in the form of Proposed User's Documentation.
+* A first stage is to create the pgtap tests that will drive the SQL code functionality, and the fixes on the existing base code that will make the tests pass
+* Consider
+  * [date/time](https://www.postgresql.org/docs/13/datatype-datetime.html) types as part of your design.
+  * To make your pgtap tests use a 5 pick & deliver set of orders from the [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) benchmark tests. Get the smallest test lc101.txt port the [information](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/documentation/) to a suitable graph. You can use a graph tool of your preference to plot the nodes, their position and join with a line the pickup with the delivery. 
 
 
 
+### Notes:
+From this [list](https://github.com/pgRouting/vrprouting/blob/main/sql/sigs/vrprouting--0.0.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of pgRouting.
 
+Consider that at the expected products at the end of GSoC are:
 
+- pgtap tests that will drive the development of the code
+- Self Documented Code (SQL, C, C++)
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
