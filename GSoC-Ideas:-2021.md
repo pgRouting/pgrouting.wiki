@@ -91,7 +91,7 @@ If you're interested, you you should introduce yourself and your project idea on
 * Open an issue on [GSoC-pgRouting](https://github.com/pgRouting/GSoC-pgRouting) repository
 Put the following Content inside the Issue:
 ```
-- [ ] Intent of application
+- [ ] Intent of application 
 - [ ] Experience with GitHub & Git
 - [ ] Build locally pgRouting
 - [ ] Get familiar with C++
