@@ -70,12 +70,10 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |2|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](#details-of-idea-2)
 |3|VRP functionality with VROOM on the database | [Set up the VROOM code & use it on a function](#details-of-idea-3)
 |4|Test driven code improvement on current VRP functions | [Prepare the pgtap tests & improve existing code](#details-of-idea-4)
-
+|5|Workshop for Jupyter Notebook | Develop an interactive pgRouting workshop using Jupyter Notebook
 
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
-
-
 
 
 ## Completed in prior years
