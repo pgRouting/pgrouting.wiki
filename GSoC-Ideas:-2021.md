@@ -70,7 +70,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |2|GRAPH C++ Boost graph algorithms |[Set up the algorithms to be used with pgRouting](#details-of-idea-2)
 |3|VRP functionality with VROOM on the database | [Set up the VROOM code & use it on a function](#details-of-idea-3)
 |4|Test driven code improvement on current VRP functions | [Prepare the pgtap tests & improve existing code](#details-of-idea-4)
-|5|Workshop for Jupyter Notebook | Develop an interactive pgRouting workshop using Jupyter Notebook
+|5|Workshop for Jupyter Notebook | [Develop an interactive pgRouting workshop using Jupyter Notebook](#details-of-idea-5)
 
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
@@ -282,8 +282,6 @@ In your proposal:
   * [date/time](https://www.postgresql.org/docs/13/datatype-datetime.html) types as part of your design.
   * To make your pgtap tests use a 5 pick & deliver set of orders from the [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) benchmark tests. Get the smallest test lc101.txt port the [information](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/documentation/) to a suitable graph. You can use a graph tool of your preference to plot the nodes, their position and join with a line the pickup with the delivery. 
 
-
-
 ### Notes:
 From this [list](https://github.com/pgRouting/vrprouting/blob/main/sql/sigs/vrprouting--0.0.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of pgRouting.
 
@@ -295,3 +293,9 @@ Consider that at the expected products at the end of GSoC are:
 - Comments on code when needed
 
 Languages needed for this idea: C/C++/SQL
+
+## Details of idea 4
+**Develop an interactive pgRouting workshop using Jupyter Notebook**
+
+[TBD]
+
