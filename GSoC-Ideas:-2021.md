@@ -297,5 +297,23 @@ Languages needed for this idea: C/C++/SQL
 ## Details of idea 5
 **Develop an interactive pgRouting workshop using Jupyter Notebook**
 
-[TBD]
+[Jupyter Notebooks](https://jupyter.org/) are a popular tool to do interactive computing across dozens of programming languages.
+
+The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text. This makes it an interesting candidate to learn pgRouting as an alternative to the existing workshop.
+
+In your proposal:
+* Give an overview of the workshop content, the data used, the software used, etc.
+* Demonstrate that you have practical experience with Jupyter Notebooks and that you know how to run interactive SQL queries on PostgreSQL/PostGIS/pgRouting.
+* The details of the idea will be in the form of Proposed User's Documentation.
+* Be clear of the limits of the proposal.
+
+### Notes:
+From this [list](https://github.com/pgRouting/vrprouting/blob/main/sql/sigs/vrprouting--0.0.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of pgRouting.
+
+Consider that at the expected products at the end of GSoC are:
+
+- A Jupyter Notebook with an interactive workshop to learn pgRouting
+- Notebook ready to be published and shared
+- User's documentation
+
 
