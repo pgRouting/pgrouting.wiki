@@ -294,7 +294,7 @@ Consider that at the expected products at the end of GSoC are:
 
 Languages needed for this idea: C/C++/SQL
 
-## Details of idea 4
+## Details of idea 5
 **Develop an interactive pgRouting workshop using Jupyter Notebook**
 
 [TBD]
