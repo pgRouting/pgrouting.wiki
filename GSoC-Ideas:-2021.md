@@ -71,6 +71,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 |3|VRP functionality with VROOM on the database | [Set up the VROOM code & use it on a function](#details-of-idea-3)
 |4|Test driven code improvement on current VRP functions | [Prepare the pgtap tests & improve existing code](#details-of-idea-4)
 |5|Workshop for Jupyter Notebook | [Develop an interactive pgRouting workshop using Jupyter Notebook](#details-of-idea-5)
+|6|Tour recommendation algorithm | [Implement an algorithm that recommends routes/tours](#details-of-idea-6)
 
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
@@ -250,7 +251,7 @@ SELECT * FROM pgr_dijkstra('SELECT * FROM foo', 1, 7);
 ## Details of idea 3
 **VRP functionality with VROOM on the database**
 
-[VROMM](https://github.com/VROOM-Project/vroom/) is a "well known" project for VRP problem
+[VROOM](https://github.com/VROOM-Project/vroom/) is a "well known" project for VRP problem
 The use of the heuristics used by VROOM using data from the database is of great interest.
 
 In your proposal:
@@ -316,4 +317,25 @@ Consider that at the expected products at the end of GSoC are:
 - Notebook ready to be published and shared
 - User's documentation
 
+## Details of idea 6
+**Tour recommendation algorithm**
 
+Think of a use case, where you want to know get a route/tour recommendation of a certain time/length/etc.., for example to do a sightseeing tour, a jogging/cycling course, a patrol route or something similar. 
+This can be a round tour with same start and end point, or the start point can be different from the end point of the tour. 
+
+In your proposal:
+* Provide the design of the tour recommendation algorithm and a plan of the implementation
+* Research about existing implementations, research papers, etc. and document it.
+* The details of the idea will be in the form of Proposed User's Documentation.
+* Be clear of the limits of the proposal. 
+
+### Notes:
+Talk with Vicky and Daniel as Georepublic has implemented such an algorithm for a customer use case, so we can discuss with you about your idea.
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
