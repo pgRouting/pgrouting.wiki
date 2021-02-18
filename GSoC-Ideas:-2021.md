@@ -96,7 +96,6 @@ Put the following Content inside the Issue:
 - [ ] Get familiar with pgRouting
 ```
 
-
 ## Task 2: Experience with GitHub & Git
 Content of Issue:
 ```
@@ -124,7 +123,7 @@ Create a new issue on your fork with the following content
 - [ ] Put the link of this issue on a comment of the issue of task 1
 ```
 
-#### task 4: Get familiar with C++
+## Task 4: Get familiar with C++
 Create a new issue on your fork with the following content:
 ```
 - [ ] https://www.youtube.com/watch?v=eidEEmGLQcU
@@ -146,7 +145,7 @@ View the videos and make a:
 - hand written
 report of each one, Take a picture and add the picture of the report in a comment
 
-## task 5:  Get familiar with pgRouting
+## Task 5:  Get familiar with pgRouting
 Create a new issue on your fork with the following content
 ```
 - [ ] Follow the [workshop](https://workshop.pgrouting.org/2.6/en/index.html) up to chapter 8
