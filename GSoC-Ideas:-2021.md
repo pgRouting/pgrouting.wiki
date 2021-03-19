@@ -29,6 +29,7 @@ Our mentors can mentor any project.
 [Vidhan Jain](https://github.com/vidhan13j07)|  | 2018 | GSoC-student 2017
 [Sourabh Garg](https://github.com/codesg)| | 2019 | GSoC-student 2018
 [Aasheesh Tiwari](https://github.com/aasheesht)| | 2020 | GSoC-student 2018
+[Rahul Chauhan](https://github.com/rahulworld)| YES | 2021 | GSoC-student 2017, 2018
 
 # Introduction
 
