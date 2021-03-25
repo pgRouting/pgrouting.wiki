@@ -17,7 +17,7 @@ Table of Contents
 
 ### pgRouting's GSoC Mentors:
 
-Our mentors can mentor any project.
+Our mentors can mentor any project (unless otherwise stated).
 
 | name | 2021 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
@@ -28,7 +28,7 @@ Our mentors can mentor any project.
 [Cayetano Benavent](https://github.com/cayetanobv)| YES | 2018~2020 | PSC
 [Vidhan Jain](https://github.com/vidhan13j07)|  | 2018 | GSoC-student 2017
 [Sourabh Garg](https://github.com/codesg)| | 2019 | GSoC-student 2018
-[Aasheesh Tiwari](https://github.com/aasheesht)|YES | 2020 | GSoC-student 2018
+[Aasheesh Tiwari](https://github.com/aasheesht)|YES (pgRoutingLayer only) | 2020 | GSoC-student 2018
 [Rahul Chauhan](https://github.com/rahulworld)| YES | 2021 | GSoC-student 2017, 2018
 [Ashraf Hossain](https://github.com/ashrafroni)| YES | | GSoC-student 2009, 2011
 
