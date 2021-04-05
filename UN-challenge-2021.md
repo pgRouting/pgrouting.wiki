@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
-* [pgRouting's GSoC Mentors:](#pgroutings-gsoc-mentors)
+* [pgRouting's UN Challenge Mentors:](#pgroutings-un-challenge-mentors)
 * [Introduction](#introduction)
   * [Important](#important)
 * [pgRouting application requirements](#pgrouting-application-requirements)
