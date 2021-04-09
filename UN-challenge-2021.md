@@ -13,7 +13,7 @@ Table of Contents
 [Daniel Kastl](https://github.com/dkastl) |  | PSC
 [Vicky Vergara](https://github.com/cvvergara)| YES |  PSC
 [Cayetano Benavent](https://github.com/cayetanobv)|  | PSC
-[Rajat Shinde](https://github.com/omshinde)|  | Workshop developer
+[Rajat Shinde](https://github.com/omshinde)| YES | Workshop developer
 
 
 # Introduction
