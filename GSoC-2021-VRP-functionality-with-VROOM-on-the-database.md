@@ -1,0 +1,262 @@
+Table of Contents
+=================
+
+   * [Proposal](#proposal)
+      * [Brief Description](#brief-description)
+      * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+      * [Benefits to the Community](#benefits-to-the-community)
+      * [Deliverables](#deliverables)
+      * [Detailed Proposal](#detailed-proposal)
+   * [Participants](#participants)
+   * [Timeline](#timeline)
+      * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th)
+      * [First Coding Period (June 7th - July 11th)](#first-coding-period-june-7th---july-11th)
+         * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th)
+         * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th)
+         * [Week 3 (June 21st - June 27th)](#week-3-june-21st---june-27th)
+         * [Week 4 (June 28th - July 4th)](#week-4-june-28th---july-4th)
+         * [Week 5 (July 5th - July 11th)](#week-5-july-5th---july-11th)
+      * [Second Coding Period (July 12th - August 15th)](#second-coding-period-july-12th---august-15th)
+         * [Week 6 (July 12th - July 18th)](#week-6-july-12th---july-18th)
+         * [Week 7 (July 19th - July 25th)](#week-7-july-19th---july-25th)
+         * [Week 8 (July 26th - August 1st)](#week-8-july-26th---august-1st)
+         * [Week 9 (August 2nd - August 8th)](#week-9-august-2nd---august-8th)
+         * [Week 10 (August 9th - August 15th)](#week-10-august-9th---august-15th)
+   * [Log of Pull Requests](#log-of-pull-requests)
+   * [Weekly Reports](#weekly-reports)
+      * [Second Coding Period (July 12th - August 15th)](#second-coding-period-july-12th---august-15th-1)
+         * [Week 10 (August 9th - August 15th)](#week-10-august-9th---august-15th-1)
+         * [Week 9 (August 2nd - August 8th)](#week-9-august-2nd---august-8th-1)
+         * [Week 8 (July 26th - August 1st)](#week-8-july-26th---august-1st-1)
+         * [Week 7 (July 19th - July 25th)](#week-7-july-19th---july-25th-1)
+         * [Week 6 (July 12th - July 18th)](#week-6-july-12th---july-18th-1)
+      * [First Coding Period (June 7th - July 11th)](#first-coding-period-june-7th---july-11th-1)
+         * [Week 5 (July 5th - July 11th)](#week-5-july-5th---july-11th-1)
+         * [Week 4 (June 28th - July 4th)](#week-4-june-28th---july-4th-1)
+         * [Week 3 (June 21st - June 27th)](#week-3-june-21st---june-27th-1)
+         * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th-1)
+         * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th-1)
+      * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th-1)
+         * [Meeting Discussions](#meeting-discussions)
+         * [Tasks](#tasks)
+      * [Pre-Bonding Period (March 10th - April 13th)](#pre-bonding-period-march-10th---april-13th)
+   * [References](#references)
+
+# Proposal
+
+## Brief Description
+
+The project aims at implementing the VRP functionality in the [vrprouting](https://github.com/pgRouting/vrprouting/) repository of pgrouting, using VROOM as a library in C++.
+
+[VROOM](https://github.com/VROOM-Project/vroom) is an open-source optimization engine, that aims at providing good solutions to well-known Vehicle Routing Problems (VRP), such as:
+- TSP (Travelling Salesman Problem)
+- CVRP (Capacitated VRP)
+- VRPTW (VRP with Time Windows)
+- MDHVRPTW (Multi-Depot Heterogeneous VRPTW)
+- PDPTW (Pickup-and-Delivery Problem with TW)
+
+I propose to implement this functionality as an extension to PostGIS, the PostgreSQL geospatial database, by porting it to vrprouting, so that this functionality can be used in the PostgreSQL database
+
+## State of the Project Before GSoC
+
+The vrprouting repository has been recently created by extracting the code of the pgrouting repository involving the VRP functions. It currently contains the functions to solve the Pickup-and-Delivery problem (`vrp_pgr_pickDeliver` and `vrp_pgr_pickDeliverEuclidean`) and the Single Depot VRP problem (`vrp_oneDepot`). However, the VROOM functionality is not yet implemented in vrprouting, which if implemented, can provide good solutions to these problems in an efficient way.
+
+## Benefits to the Community
+
+Implementing the VROOM functionality as a postgreSQL extension will be very beneficial to those users who want to use the VROOM functionality in the database. VROOM provides a good solution to well-known vehicle routing problems within small computing times, and it can scale to handle very big instances. It is also customizable and supports user-defined cost matrices. Therefore the VROOM functionality in vrprouting can be of great use to the community, as the users can use it to solve real-world vehicle routing problems efficiently.
+
+## Deliverables
+
+The deliverables at the end of GSoC period are:
+- Implementation of VROOM functionality for vrprouting, as a function in postgreSQL database, where the user will provide the JSON structure expected by VROOM, and get the solution of the problem instance in GeoJSON format.
+- Self-documented code in SQL, C, C++ with comments, wherever required.
+- User’s Documentation for the function.
+- Basic pgTAP tests to check the parameter types, parameter names, and connection with VROOM.
+- Experimentation on the C++20 Modules can be done in this project.
+
+Only if time allows:
+- Additional pgTAP tests can be added, such as the server no crash tests and unit tests.
+- More specific functions can be made using VROOM, where the user can give the input in the form of SQL query (instead of JSON structure), and get the result as a set of rows (instead of the GeoJSON).
+
+## Detailed Proposal 
+
+[Detailed Proposal in PDF format](https://drive.google.com/file/d/10l-JA_TcftFPrejratjTnzb97uUSx-zq/view?usp=sharing)
+
+## Participants
+
+| Title | GitHub Handle | Name |
+| ----- | ------------- | ---- |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara) | Vicky Vergara |
+| 2nd Mentor | [@ashrafroni](https://github.com/ashrafroni) | Ashraf Hossain |
+| 3rd Mentor | [@rahulworld](https://github.com/rahulworld) | Rahul Chauhan |
+| Student Developer | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
+
+# Timeline
+
+## Community Bonding Period (May 17th - June 6th)
+
+- Set up the development environment.
+- Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- Get familiar with pgRouting’s development style and VROOM. Understand expected coding, documentation, and testing standards set by pgRouting.
+- Set up the wiki page to keep track of weekly progress.
+- Develop a better understanding of PostgreSQL, PostGIS, PI/pgSQL, and how they interact with pgRouting.
+- Learn to create unit tests using pgTap.
+
+## First Coding Period (June 7th - July 11th)
+
+### Week 1 (June 7th - June 13th)
+
+- Developing `vrp_vroom()` starts.
+- Create a basic skeleton for C, C++, SQL code, users documentation and pgTAP tests.
+
+### Week 2 (June 14th - June 20th)
+
+- Read data from PostgreSQL.
+- Transform data to C++ containers suitable for calling the VROOM instance.
+
+### Week 3 (June 21st - June 27th)
+
+- Create the scripts for building the OSRM instance and running the OSRM server, on which VROOM runs.
+- Create the necessary class wrappers for making connections to VROOM.
+
+### Week 4 (June 28th - July 4th)
+
+- Make connections to the VROOM instance, and pass the parameters.
+- Transform the solution computed by VROOM to C containers suitable for passing to PostgreSQL.
+
+### Week 5 (July 5th - July 11th)
+
+- Basic testing of the function.
+- Preparation of the report for the First Coding Period.
+
+## Second Coding Period (July 12th - August 15th)
+
+### Week 6 (July 12th - July 18th)
+
+- Work on the feedback provided from the Phase 1 Evaluation.
+- Create the test script and the environment for running the OSRM server before executing the pgTAP tests of the function, and the GitHub Actions script for the same.
+- Create pgTAP tests to check the connection with the server.
+
+### Week 7 (July 19th - July 25th)
+
+- Create pgTAP tests for the function vrp_vroom() to check the parameter types, and parameter names.
+- Fix the bugs, if any, to ensure that the pgTAP tests pass.
+
+### Week 8 (July 26th - August 1st)
+
+- Prepare user’s documentation.
+- Create suitable queries using the examples of the VROOM API documentation.
+
+### Week 9 (August 2nd - August 8th)
+
+- Integration to the `develop` branch of the [vrpRouting](https://github.com/pgRouting/vrprouting/) repository (the branch is not yet created)
+
+### Week 10 (August 9th - August 15th)
+
+- Preparation of the final report.
+
+# Log of Pull Requests
+
+[Link to all the Pull Requests made in GSoC-pgRouting repository for GSoC 2021](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Akrashish8+created%3A%3E2021-01-01)
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#141](https://github.com/pgRouting/GSoC-pgRouting/pull/141) | GSoC Task 2: Adding name in contributor list | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
+
+# Weekly Reports
+
+## Second Coding Period (July 12th - August 15th)
+
+### Week 10 (August 9th - August 15th)
+
+### Week 9 (August 2nd - August 8th)
+
+### Week 8 (July 26th - August 1st)
+
+### Week 7 (July 19th - July 25th)
+
+### Week 6 (July 12th - July 18th)
+
+## First Coding Period (June 7th - July 11th)
+
+### Week 5 (July 5th - July 11th)
+
+### Week 4 (June 28th - July 4th)
+
+### Week 3 (June 21st - June 27th)
+
+### Week 2 (June 14th - June 20th)
+
+### Week 1 (June 7th - June 13th) 
+
+## Community Bonding Period (May 17th - June 6th)
+
+
+<!---
+
+
+- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+### Week 0 (May 25th - May 31st)
+
+### Week -1 (May 18th - May 24th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Meeting Discussions
+
+### Tasks
+
+- [ ] Set up the development environment.
+- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [ ] Set up a wiki page to keep track of weekly progress.
+- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTAP.
+- [ ] Implement simple dummy functions to better understand pgRouting.
+
+## Pre-Bonding Period (March 10th - April 13th)
+
+- Proposal Mail - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-March/004661.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-March/002188.html)
+
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/140)
+- [Task 2: Experience with GitHub & Git](https://github.com/krashish8/GSoC-pgRouting/issues/8)
+  - [Link for the PR](https://github.com/pgRouting/GSoC-pgRouting/pull/141)
+- [Task 3: Build locally pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/9)
+- [Task 4: Get familiar with C++](https://github.com/krashish8/GSoC-pgRouting/issues/10)
+- [Task 5: Get familiar with pgRouting](https://github.com/krashish8/GSoC-pgRouting/issues/11)
+
+# References
+
+1. Vehicle Routing Open-source Optimization Machine: [VROOM-Project/vroom](https://github.com/VROOM-Project/vroom)
+2. vrpRouting - Vehicle Routing problems on PostgreSQL: [pgRouting/vrprouting](https://github.com/pgRouting/vrprouting/)
+3. [Vehicle Routing Problems](https://en.wikipedia.org/wiki/Vehicle_routing_problem) - Wikipedia
+4. [VROOM API Documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
+5. [VROOM Documentation - Examples](https://github.com/VROOM-Project/vroom/tree/master/docs)
+6. OpenStreetMap data for Ile-de-France: [ile-de-france](https://download.geofabrik.de/europe/france/ile-de-france.html)
+7. OpenStreetMap data extracts - [Geofabrik](http://download.geofabrik.de/)
+8. Open Source Routing Machine (OSRM) - Backend: [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend)
+9. Vehicle Routing Functions - Category (Experimental) - [vrpRouting documentation](https://vrp.pgrouting.org/latest/en/VRP-category.html)
+10. [A sequential insertion heuristic for the initial solution to a constrained vehicle routing problem](https://www.researchgate.net/publication/251967746_A_sequential_insertion_heuristic_for_the_initial_solution_to_a_constrained_vehicle_routing_problem)
