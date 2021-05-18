@@ -5,6 +5,9 @@
 
 ## GSoC Students and Projects
 
+### 2021 Projects
+* Ashish Kumar ([[GSoC 2021 VRP functionality with VROOM on the database | GSoC-2021-VRP-functionality-with-VROOM-on-the-database]]) IIT (BHU) Varanasi
+
 ### 2020 Projects
 * Prakash Tiwari ([[GSoC 2020 Lengauer Tarjan dominator tree and Bipartite | GSoC-2020-Lengauer-Tarjan-dominator-tree-and-Bipartite]]) UPES, Dehradun
 * Himanshu Raj ([[GSoC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting | GSoC 2020 Implement Boyer Myrvold Planarity Testing and Make Connected in pgRouting]]) NIT Srinagar
