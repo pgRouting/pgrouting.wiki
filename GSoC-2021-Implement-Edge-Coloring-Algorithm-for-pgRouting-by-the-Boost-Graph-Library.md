@@ -46,7 +46,9 @@ Table of Contents
 
 ## Brief Description
 
-**Edge Coloring** is an algorithm used for coloring of the edges for the vertices in the graph. It is an assignment of colors to the edges of the graph so that no two adjacent edges have the same color. If edges are ordered as e1, e2, ..., en it assigns colors c1, c2, ..., cn in such a way that no vertex connects with 2 edges of the same color.
+**Edge Coloring** is an algorithm used for coloring of the edges for the vertices in the graph. It is an assignment of colors to the edges of the graph so that no two adjacent edges have the same color.
+
+If edges are ordered as e1, e2, ..., en it assigns colors c1, c2, ..., cn in such a way that no vertex connects with 2 edges of the same color.
 
 
 It is used in several representations of real-world systems like traffic signalling, bi-processors, fiber-optic communication, etc. It can also tell us if a graph is **Bipartite**. It is implemented in Boost Graph Library (BGL) as [**Boost::Edge Coloring**](https://www.boost.org/doc/libs/1_76_0/libs/graph/doc/edge_coloring.html). It is applicable for **undirected** and loop-free (i.e no self-loops and no parallel edges) graph. It has a polynomial-time complexity of O(|E| |V|).
@@ -56,12 +58,35 @@ I propose to add the above algorithm into pgRouting during the GSoC period.
 
 ## State of the Project Before GSoC
 
+pgRouting currently does not have the proposed algorithm implemented.
+
+**Edge Coloring** is not implemented before in pgRouting. The Sequential Vertex Coloring has been implemented in pgRouting during the [GSoC 2020 period by Ashish Kumar](https://github.com/pgRouting/pgrouting/wiki/GSoC-2020-Depth-First-Search-and-Sequential-Vertex-Coloring). However, a single standard function does not exist for this coloring algorithm, besides it has various other applications apart from checking if a graph is Bipartite. Also, it helps complete the coloring algorithms part of the Boost Graph Library in pgRouting.
 
 ## Benefits to the Community
+
+- Adding [**Boost::Edge Coloring**](https://www.boost.org/doc/libs/1_76_0/libs/graph/doc/edge_coloring.html) algorithm to pgRouting adds more functionality to it and helps future users and developers to use and integrate it with other routing algorithms. It allows access to the algorithm with a single function. It has applications in traffic signalling, scheduling problems, processors and in frequency assignment for fiber optic networks.
+
+- One of the benefits is, it can tell us whether a graph is Bipartite or not.
+If in a graph (G), the chromatic number χ′(G) i.e. minimum number of colors needed for proper edge coloring of G is equal to degree Δ(G) (largest number of edges incident to any single vertex) of the graph, (i.e. **χ′(G) = Δ(G)**) then G is said to be Bipartite.
+
+- One of the most useful real-world benefits is in **fiber-optic communication**, the Edge Coloring algorithm is the problem of assigning colors (frequencies of light) to pairs of nodes (edges) that wish to communicate with each other, and paths through a fiber-optic communications network for each pair, subject to the restriction that no two paths that share a segment of fiber use the same frequency (color) as each other.
+
+
+    To provide users of pgRouting more functionality I am going to implement this algorithm from Boost Graph Library (BGL).
+As due to new changes in GSoC this year the time has been reduced but if the time permits I intend to create lots of tests and implement more applications. All these algorithms and applications are helpful for future developers, users and development of pgRouting as a whole.
 
 
 ## Deliverables
 
+The deliverables for the proposal would be:
+
+- Implementation of pgr_edgeColoring().
+- SQL, C, C++ code related to the function.
+- A wiki page for the project.
+- User documentation.
+- Example Query for the documentation.
+- Basic pgTap tests.
+- Report for evaluations.
 
 ## Detailed Proposal 
 
