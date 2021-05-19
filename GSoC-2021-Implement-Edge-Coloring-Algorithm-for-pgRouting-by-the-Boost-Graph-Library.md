@@ -59,7 +59,7 @@ Table of Contents
 
 ## Detailed Proposal 
 
-[Detailed Proposal in PDF format](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/5469519968993280_1618065179_OSGeo_GSoC_2021_Proposal_Veenit_Kumar.pdf?Expires=1621493909&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=CUdyys70vHJ6S4WoAlkTEmvhe0WNpp3tQrRNmnBIoAPu3hoQ90VV5Nz13ucwGafnBIRlhRMhXnv3e75FPoPzhcBOWKbGRSnEvAtYfAPlhYe6l9NJXfDnFGbCwm8wOvFWmlxymQPapbLocSIy9hB1EJG7w1cSCiBIjB6elpqzEgr48jqYc6OAcvCPABQjJOc%2FlPIvUeEzBlxKTEQ%2BuEM%2Fi1RnAHTeHBjkbe4yCOy5x1LO2Frxp5AhJ0yH%2Fuz4C4tOPHcePxubJpvJaLoskoZ%2B8MnAqrl2Em%2FoLSnAnMwWQo%2BzVXXNumfPGZ9EMaf2NsEwX46gmMi7kPpM6SEb5MvDOQ%3D%3D)
+[Detailed Proposal in PDF format](https://drive.google.com/file/d/170_XOy3_u7SfvenjheGNZudJo4cG21oa/view?usp=sharing)
 
 ## Participants
 
