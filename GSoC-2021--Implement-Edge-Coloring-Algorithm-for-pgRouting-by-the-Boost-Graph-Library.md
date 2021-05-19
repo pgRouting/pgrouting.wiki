@@ -1,0 +1,234 @@
+Table of Contents
+=================
+
+   * [Proposal](#proposal)
+      * [Brief Description](#brief-description)
+      * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+      * [Benefits to the Community](#benefits-to-the-community)
+      * [Deliverables](#deliverables)
+      * [Detailed Proposal](#detailed-proposal)
+   * [Participants](#participants)
+   * [Timeline](#timeline)
+      * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th)
+      * [First Coding Period (June 7th - July 11th)](#first-coding-period-june-7th---july-11th)
+         * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th)
+         * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th)
+         * [Week 3 (June 21st - June 27th)](#week-3-june-21st---june-27th)
+         * [Week 4 (June 28th - July 4th)](#week-4-june-28th---july-4th)
+         * [Week 5 (July 5th - July 11th)](#week-5-july-5th---july-11th)
+      * [Second Coding Period (July 12th - August 15th)](#second-coding-period-july-12th---august-15th)
+         * [Week 6 (July 12th - July 18th)](#week-6-july-12th---july-18th)
+         * [Week 7 (July 19th - July 25th)](#week-7-july-19th---july-25th)
+         * [Week 8 (July 26th - August 1st)](#week-8-july-26th---august-1st)
+         * [Week 9 (August 2nd - August 8th)](#week-9-august-2nd---august-8th)
+         * [Week 10 (August 9th - August 15th)](#week-10-august-9th---august-15th)
+   * [Log of Pull Requests](#log-of-pull-requests)
+   * [Weekly Reports](#weekly-reports)
+      * [Second Coding Period (July 12th - August 15th)](#second-coding-period-july-12th---august-15th-1)
+         * [Week 10 (August 9th - August 15th)](#week-10-august-9th---august-15th-1)
+         * [Week 9 (August 2nd - August 8th)](#week-9-august-2nd---august-8th-1)
+         * [Week 8 (July 26th - August 1st)](#week-8-july-26th---august-1st-1)
+         * [Week 7 (July 19th - July 25th)](#week-7-july-19th---july-25th-1)
+         * [Week 6 (July 12th - July 18th)](#week-6-july-12th---july-18th-1)
+      * [First Coding Period (June 7th - July 11th)](#first-coding-period-june-7th---july-11th-1)
+         * [Week 5 (July 5th - July 11th)](#week-5-july-5th---july-11th-1)
+         * [Week 4 (June 28th - July 4th)](#week-4-june-28th---july-4th-1)
+         * [Week 3 (June 21st - June 27th)](#week-3-june-21st---june-27th-1)
+         * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th-1)
+         * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th-1)
+      * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th-1)
+         * [Meeting Discussions](#meeting-discussions)
+         * [Tasks](#tasks)
+      * [Pre-Bonding Period (March 10th - April 13th)](#pre-bonding-period-march-10th---april-13th)
+   * [References](#references)
+
+# Proposal
+
+## Brief Description
+
+
+
+## State of the Project Before GSoC
+
+
+## Benefits to the Community
+
+
+## Deliverables
+
+
+## Detailed Proposal 
+
+[Detailed Proposal in PDF format](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/5469519968993280_1618065179_OSGeo_GSoC_2021_Proposal_Veenit_Kumar.pdf?Expires=1621493909&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=CUdyys70vHJ6S4WoAlkTEmvhe0WNpp3tQrRNmnBIoAPu3hoQ90VV5Nz13ucwGafnBIRlhRMhXnv3e75FPoPzhcBOWKbGRSnEvAtYfAPlhYe6l9NJXfDnFGbCwm8wOvFWmlxymQPapbLocSIy9hB1EJG7w1cSCiBIjB6elpqzEgr48jqYc6OAcvCPABQjJOc%2FlPIvUeEzBlxKTEQ%2BuEM%2Fi1RnAHTeHBjkbe4yCOy5x1LO2Frxp5AhJ0yH%2Fuz4C4tOPHcePxubJpvJaLoskoZ%2B8MnAqrl2Em%2FoLSnAnMwWQo%2BzVXXNumfPGZ9EMaf2NsEwX46gmMi7kPpM6SEb5MvDOQ%3D%3D)
+
+## Participants
+
+| Title | GitHub Handle | Name |
+| ----- | ------------- | ---- |
+| 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
+| 2nd Mentor | [@ashrafroni](https://github.com/ashrafroni) | Ashraf Hossain |
+| 3rd Mentor | [@rahulworld](https://github.com/rahulworld) | Rahul Chauhan |
+| Student Developer | [@Veenits123](https://github.com/Veenits123) | Veenit Kumar |
+
+# Timeline
+
+## Community Bonding Period (May 17th - June 6th)
+
+- Set up the development environment.
+- Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- Set up a wiki page to keep track of weekly progress.
+- Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- Learn to create unit tests using pgTap.
+- Implement simple dummy functions to better understand pgRouting.
+
+## First Coding Period (June 7th - July 11th)
+
+### Week 1 (June 7th - June 13th)
+
+
+
+### Week 2 (June 14th - June 20th)
+
+
+### Week 3 (June 21st - June 27th)
+
+
+
+### Week 4 (June 28th - July 4th)
+
+
+### Week 5 (July 5th - July 11th)
+
+
+
+## Second Coding Period (July 12th - August 16th)
+
+### Week 6 (July 12th - July 18th)
+
+
+### Week 7 (July 19th - July 25th)
+
+
+
+### Week 8 (July 26th - August 1st)
+
+
+
+### Week 9 (August 2nd - August 8th)
+
+
+### Week 10 (August 9th - August 15th)
+
+
+# Log of Pull Requests
+
+[Link to all the Pull Requests made in GSoC-pgRouting repository for GSoC 2021](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3AVeenits123)
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/142) |  Task 2: Experience with GitHub & Git | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
+
+# Weekly Reports
+
+## Second Coding Period (July 12th - August 15th)
+
+### Week 10 (August 9th - August 15th)
+
+### Week 9 (August 2nd - August 8th)
+
+### Week 8 (July 26th - August 1st)
+
+### Week 7 (July 19th - July 25th)
+
+### Week 6 (July 12th - July 18th)
+
+## First Coding Period (June 7th - July 11th)
+
+### Week 5 (July 5th - July 11th)
+
+### Week 4 (June 28th - July 4th)
+
+### Week 3 (June 21st - June 27th)
+
+### Week 2 (June 14th - June 20th)
+
+### Week 1 (June 7th - June 13th) 
+
+## Community Bonding Period (May 17th - June 6th)
+
+
+<!---
+
+
+- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+### Week 0 (May 25th - May 31st)
+
+### Week -1 (May 18th - May 24th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Meeting Discussions
+
+### Tasks
+
+- [ ] Set up the development environment.
+- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [ ] Set up a wiki page to keep track of weekly progress.
+- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTAP.
+- [ ] Implement simple dummy functions to better understand pgRouting.
+
+## Pre-Bonding Period (March 10th - April 13th)
+
+- Proposal Mail - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-March/004660.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-March/002187.html)
+
+- [Task 1: Intent of application]()
+- [Task 2: Experience with GitHub & Git]()
+  - [Link for the PR]()
+- [Task 3: Build locally pgRouting]()
+- [Task 4: Get familiar with C++]()
+- [Task 5: Get familiar with pgRouting]()
+
+# References
+
+[1]. Misra & Gries Edge Coloring Algorithmhttps://en.wikipedia.org/wiki/Misra_%26_Gries_edge_coloring_algorithm
+[2]. Edge coloringhttps://en.wikipedia.org/wiki/Edge_coloring
+[3].https://www.cs.utexas.edu/users/misra/psp.dir/vizing.pdfMisra, Jayadev; Gries, David(1992). "A constructive proof of Vizing's theorem"[4].https://github.com/pgRouting/pgrouting/tree/master
+[5].https://github.com/pgRouting/pgrouting/tree/develop
+[6]. Graph Coloringhttps://en.wikipedia.org/wiki/Graph_coloring
+[7]. Graph Bandwidthhttps://en.wikipedia.org/wiki/Graph_bandwidth
+[8].https://codeforces.com/blog/entry/75431Storyabout Edge Coloring of Graph
+[9]. pgRouting queries on Stack Overflowhttps://stackoverflow.com/search?q=pgrouting
+[10]. pgRouting GSoC Ideas: 2021https://github.com/pgRouting/pgrouting/wiki/GSoC-Ideas:-2021
+[11].https://github.com/pgRouting/GSoC-pgRouting/wiki/Creating-a-GSoC-schedule
+[12]. pgRouting Workshophttps://workshop.pgrouting.org/2.6/en/index.html
+[13].https://docs.pgrouting.org/3.2/en/genindex.htmlpgRouting Documentation
+[14]. MIT 6.042J Mathematics for Computer Science, Fall 2010http://www.youtube.com/watch?v=h9wxtqoa1jY
+[15].https://www.youtube.com/watch?v=_3-XbvYqMEo2019 - Shortest path in the database and more with pgRouting
+[16]. Google Summer of Code Recommendations for Studentshttps://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
+[17].https://www.openstreetmap.org/OpenStreetMap
