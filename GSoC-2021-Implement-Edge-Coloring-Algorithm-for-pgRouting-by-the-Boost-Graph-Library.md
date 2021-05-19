@@ -216,19 +216,20 @@ Table of Contents
 
 # References
 
-[1]. Misra & Gries Edge Coloring Algorithmhttps://en.wikipedia.org/wiki/Misra_%26_Gries_edge_coloring_algorithm
-[2]. Edge coloringhttps://en.wikipedia.org/wiki/Edge_coloring
-[3].https://www.cs.utexas.edu/users/misra/psp.dir/vizing.pdfMisra, Jayadev; Gries, David(1992). "A constructive proof of Vizing's theorem"[4].https://github.com/pgRouting/pgrouting/tree/master
-[5].https://github.com/pgRouting/pgrouting/tree/develop
-[6]. Graph Coloringhttps://en.wikipedia.org/wiki/Graph_coloring
-[7]. Graph Bandwidthhttps://en.wikipedia.org/wiki/Graph_bandwidth
-[8].https://codeforces.com/blog/entry/75431Storyabout Edge Coloring of Graph
-[9]. pgRouting queries on Stack Overflowhttps://stackoverflow.com/search?q=pgrouting
-[10]. pgRouting GSoC Ideas: 2021https://github.com/pgRouting/pgrouting/wiki/GSoC-Ideas:-2021
-[11].https://github.com/pgRouting/GSoC-pgRouting/wiki/Creating-a-GSoC-schedule
-[12]. pgRouting Workshophttps://workshop.pgrouting.org/2.6/en/index.html
-[13].https://docs.pgrouting.org/3.2/en/genindex.htmlpgRouting Documentation
-[14]. MIT 6.042J Mathematics for Computer Science, Fall 2010http://www.youtube.com/watch?v=h9wxtqoa1jY
-[15].https://www.youtube.com/watch?v=_3-XbvYqMEo2019 - Shortest path in the database and more with pgRouting
-[16]. Google Summer of Code Recommendations for Studentshttps://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
-[17].https://www.openstreetmap.org/OpenStreetMap
+1. Misra & Gries Edge Coloring Algorithm https://en.wikipedia.org/wiki/Misra_%26_Gries_edge_coloring_algorithm
+2. Edge coloring https://en.wikipedia.org/wiki/Edge_coloring
+3. https://www.cs.utexas.edu/users/misra/psp.dir/vizing.pdf Misra, Jayadev; Gries, David(1992). "A constructive proof of Vizing's theorem"
+4. https://github.com/pgRouting/pgrouting/tree/master
+5. https://github.com/pgRouting/pgrouting/tree/develop
+6. Graph Coloring https://en.wikipedia.org/wiki/Graph_coloring
+7. Graph Bandwidth https://en.wikipedia.org/wiki/Graph_bandwidth
+8. https://codeforces.com/blog/entry/75431 Story about Edge Coloring of Graph
+9. pgRouting queries on Stack Overflow https://stackoverflow.com/search?q=pgrouting
+10. pgRouting GSoC Ideas: 2021 https://github.com/pgRouting/pgrouting/wiki/GSoC-Ideas:-2021
+11. https://github.com/pgRouting/GSoC-pgRouting/wiki/Creating-a-GSoC-schedule
+12. pgRouting Workshop https://workshop.pgrouting.org/2.6/en/index.html
+13. https://docs.pgrouting.org/3.2/en/genindex.html pgRouting Documentation
+14. MIT 6.042J Mathematics for Computer Science, Fall 2010 http://www.youtube.com/watch?v=h9wxtqoa1jY
+15. https://www.youtube.com/watch?v=_3-XbvYqMEo 2019 - Shortest path in the database and more with pgRouting
+16. Google Summer of Code Recommendations for Students https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
+17. https://www.openstreetmap.org/ OpenStreetMap
