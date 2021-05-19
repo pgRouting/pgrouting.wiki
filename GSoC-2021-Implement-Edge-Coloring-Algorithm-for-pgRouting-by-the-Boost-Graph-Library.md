@@ -142,7 +142,7 @@ Table of Contents
 
 ### Week 9 (August 2nd - August 8th)
 
-- Integration to the [develop](https://github.com/pgRouting/pgrouting/tree/develop) branch in the main repository of pgRouting.
+- Integration to the [`develop`](https://github.com/pgRouting/pgrouting/tree/develop) branch in the main repository of pgRouting.
 
 ### Week 10 (August 9th - August 15th)
 
