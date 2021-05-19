@@ -207,17 +207,17 @@ Table of Contents
 
 - Proposal Mail - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-March/004660.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-March/002187.html)
 
-- [Task 1: Intent of application]()
-- [Task 2: Experience with GitHub & Git]()
-  - [Link for the PR]()
-- [Task 3: Build locally pgRouting]()
-- [Task 4: Get familiar with C++]()
-- [Task 5: Get familiar with pgRouting]()
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/138)
+- [Task 2: Experience with GitHub & Git](https://github.com/Veenits123/GSoC-pgRouting/issues/1)
+  - [Link for the PR](https://github.com/pgRouting/GSoC-pgRouting/pull/142)
+- [Task 3: Build locally pgRouting](https://github.com/Veenits123/GSoC-pgRouting/issues/2)
+- [Task 4: Get familiar with C++](https://github.com/Veenits123/GSoC-pgRouting/issues/3)
+- [Task 5: Get familiar with pgRouting](https://github.com/Veenits123/GSoC-pgRouting/issues/4)
 
 # References
 
 1. Misra & Gries Edge Coloring Algorithm https://en.wikipedia.org/wiki/Misra_%26_Gries_edge_coloring_algorithm
-2. Edge coloring https://en.wikipedia.org/wiki/Edge_coloring
+2. Edge Coloring https://en.wikipedia.org/wiki/Edge_coloring
 3. https://www.cs.utexas.edu/users/misra/psp.dir/vizing.pdf Misra, Jayadev; Gries, David(1992). "A constructive proof of Vizing's theorem"
 4. https://github.com/pgRouting/pgrouting/tree/master
 5. https://github.com/pgRouting/pgrouting/tree/develop
