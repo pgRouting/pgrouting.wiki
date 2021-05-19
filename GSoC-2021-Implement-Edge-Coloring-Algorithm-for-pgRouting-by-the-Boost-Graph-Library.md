@@ -56,11 +56,13 @@ It is used in several representations of real-world systems like traffic signall
 
 I propose to add the above algorithm into pgRouting during the GSoC period.
 
+
 ## State of the Project Before GSoC
 
 pgRouting currently does not have the proposed algorithm implemented.
 
 **Edge Coloring** is not implemented before in pgRouting. The Sequential Vertex Coloring has been implemented in pgRouting during the [GSoC 2020 period by Ashish Kumar](https://github.com/pgRouting/pgrouting/wiki/GSoC-2020-Depth-First-Search-and-Sequential-Vertex-Coloring). However, a single standard function does not exist for this coloring algorithm, besides it has various other applications apart from checking if a graph is Bipartite. Also, it helps complete the coloring algorithms part of the Boost Graph Library in pgRouting.
+
 
 ## Benefits to the Community
 
@@ -72,8 +74,7 @@ If in a graph (G), the chromatic number χ′(G) i.e. minimum number of colors n
 - One of the most useful real-world benefits is in **fiber-optic communication**, the Edge Coloring algorithm is the problem of assigning colors (frequencies of light) to pairs of nodes (edges) that wish to communicate with each other, and paths through a fiber-optic communications network for each pair, subject to the restriction that no two paths that share a segment of fiber use the same frequency (color) as each other.
 
 
-    To provide users of pgRouting more functionality I am going to implement this algorithm from Boost Graph Library (BGL).
-As due to new changes in GSoC this year the time has been reduced but if the time permits I intend to create lots of tests and implement more applications. All these algorithms and applications are helpful for future developers, users and development of pgRouting as a whole.
+To provide users of pgRouting more functionality I am going to implement this algorithm from Boost Graph Library (BGL). As due to new changes in GSoC this year the time has been reduced but if the time permits I intend to create lots of tests and implement more applications. All these algorithms and applications are helpful for future developers, users and development of pgRouting as a whole.
 
 
 ## Deliverables
@@ -87,6 +88,7 @@ The deliverables for the proposal would be:
 - Example Query for the documentation.
 - Basic pgTap tests.
 - Report for evaluations.
+
 
 ## Detailed Proposal 
 
