@@ -46,9 +46,11 @@ Table of Contents
 
 ## Brief Description
 
-**Edge Coloring** is an algorithm used for coloring of the edges for the vertices in the graph. It is an assignment of colors to the edges of the graph so that no two adjacent edges have the same color.
-If edges are ordered as e1, e2, ..., en it assigns colors c1, c2, ..., cn in such a way that no vertex connects with 2 edges of the same color.
-It is used in several representations of real-world systems like traffic signalling, bi-processors, fiber-optic communication, etc. It can also tell us if a graph is **Bipartite**. It is implemented in Boost Graph Library (BGL) as [**Boost::Edge Coloring**](https://www.boost.org/doc/libs/1_76_0/libs/graph/doc/edge_coloring.html). It is applicable for undirected and loop-free (i.e no self-loops and no parallel edges) graph. It has a polynomial-time complexity of O(|E| |V|).
+**Edge Coloring** is an algorithm used for coloring of the edges for the vertices in the graph. It is an assignment of colors to the edges of the graph so that no two adjacent edges have the same color. If edges are ordered as e1, e2, ..., en it assigns colors c1, c2, ..., cn in such a way that no vertex connects with 2 edges of the same color.
+
+
+It is used in several representations of real-world systems like traffic signalling, bi-processors, fiber-optic communication, etc. It can also tell us if a graph is **Bipartite**. It is implemented in Boost Graph Library (BGL) as [**Boost::Edge Coloring**](https://www.boost.org/doc/libs/1_76_0/libs/graph/doc/edge_coloring.html). It is applicable for **undirected** and loop-free (i.e no self-loops and no parallel edges) graph. It has a polynomial-time complexity of O(|E| |V|).
+
 
 I propose to add the above algorithm into pgRouting during the GSoC period.
 
