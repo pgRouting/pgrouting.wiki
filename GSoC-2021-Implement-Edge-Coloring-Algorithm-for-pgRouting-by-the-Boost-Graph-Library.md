@@ -86,40 +86,68 @@ Table of Contents
 
 ### Week 1 (June 7th - June 13th)
 
-
+- Design `pgr_edgeColoring()` function.
+- Create a basic skeleton for documentation and tests.
+- Create code skeleton of SQL and C code which allows the C++ implementation of the function to work with PostgreSQL.
 
 ### Week 2 (June 14th - June 20th)
 
+- Design the detailed signature for the `pgr_edgeColoring()` function.
+- Go through the Boost related work in pgRouting for a better understanding and skills on the implementation.
+- Implement `pgr_edgeColoring()` function along with its helper files.
 
 ### Week 3 (June 21st - June 27th)
 
-
+- Read data from PostgreSQL.
+- Transfer data to C++ containers suitable for use with Boost Graph Library.
 
 ### Week 4 (June 28th - July 4th)
 
+- Create the necessary class wrapper for the Boost function.
+- Process the data with the Boost Function.
+- Transform result to C containers suitable for executing with PostgreSQL queries.
 
 ### Week 5 (July 5th - July 11th)
 
-
+- Prepare user documentation.
+- Create suitable queries using the [sample data](https://docs.pgrouting.org/latest/en/sampledata.html) provided on pgRouting documentation.
+- Work on the submissions required as part of the first evaluation.
+- Prepare the First Coding Period report.
 
 ## Second Coding Period (July 12th - August 16th)
 
 ### Week 6 (July 12th - July 18th)
 
+- Work on the feedback as provided from the First Evaluation.
+- Finalize the above coding part (if remaining) to get an overall solution.
+- Prepare Second Coding Period synopsis.
+- Prepare a basic outline and framework for the pgTap tests.
 
 ### Week 7 (July 19th - July 25th)
 
-
+- Create units and internal tests for the `pgr_edgeColoring()` function.
+     - Create pgTap tests to check no server crash.
+     - Create pgTap unit tests for expected results for different small graphs:
+         - One vertex graph.
+         - One edge graph.
+         - Two edge graph.
+         - Cyclic graph with 3 edges.
+     - Test all the critical edge cases.
+- Fix bugs if found (any).
 
 ### Week 8 (July 26th - August 1st)
 
-
+- Fix all the bugs and documentation details.
+- Review, complete and finalize all the tests and documentation for all the functions implemented.
 
 ### Week 9 (August 2nd - August 8th)
 
+- Integration to the [develop](https://github.com/pgRouting/pgrouting/tree/develop) branch in the main repository of pgRouting.
 
 ### Week 10 (August 9th - August 15th)
 
+- Prepare final submission along with final user documentation.
+- Create a detailed final report.
 
 # Log of Pull Requests
 
