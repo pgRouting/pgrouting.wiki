@@ -59,7 +59,7 @@ Table of Contents
 
 ## Detailed Proposal 
 
-[Detailed Proposal in PDF format](https://drive.google.com/file/d/170_XOy3_u7SfvenjheGNZudJo4cG21oa/view?usp=sharing)
+[Detailed Proposal in PDF format](https://drive.google.com/file/d/170_XOy3_u7SfvenjheGNZudJo4cG21oa/view?usp=sharing){:target="_blank" rel="noopener"}
 
 ## Participants
 
