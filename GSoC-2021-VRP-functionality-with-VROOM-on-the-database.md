@@ -191,7 +191,7 @@ Only if time allows:
 
 ## Community Bonding Period (May 17th - June 6th)
 
-- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May/004666.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May/002194.html)
 <!---
 - **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
