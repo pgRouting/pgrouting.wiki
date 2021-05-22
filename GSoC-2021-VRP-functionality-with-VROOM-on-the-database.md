@@ -191,11 +191,8 @@ Only if time allows:
 
 ## Community Bonding Period (May 17th - June 6th)
 
-
-<!---
-
-
 - **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+<!---
 - **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 ### Week 0 (May 25th - May 31st)
@@ -225,13 +222,16 @@ Only if time allows:
 
 ### Meeting Discussions
 
+1. **May 21st**
+    - Introductory meeting with the mentors for the future plans of the GSoC period.
+
 ### Tasks
 
-- [ ] Set up the development environment.
-- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- [ ] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
-- [ ] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Introduce myself and my project on OSGeo's SOC mailing list.
 - [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTAP.
