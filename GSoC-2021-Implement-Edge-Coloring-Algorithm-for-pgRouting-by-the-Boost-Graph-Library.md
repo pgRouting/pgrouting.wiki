@@ -259,8 +259,8 @@ The deliverables for the proposal would be:
 
 3. **3rd Meeting June 1st**
      - Basic Repository preparation of pgRouting.
-     - Understood the files and structures `sql, src, include, pgtap, doc, docqueries` of the functions.
-     - Understood and analyzed the coding style of pgr_dijkstra, pgr_bdDijkstra, pgr_bipartite, etc.
+     - Understood the files and structures: `sql, src, include, pgtap, doc, docqueries` of various functions.
+     - Understood and analyzed the coding style of `pgr_dijkstra`, `pgr_bdDijkstra`, `pgr_bipartite`, etc.
 
 
 ### Tasks
