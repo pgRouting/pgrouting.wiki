@@ -250,9 +250,17 @@ The deliverables for the proposal would be:
 
 ### Meeting Discussions
 
-1. **May 21st**
+1. **1st Meeting May 21st**
      - Introduction meeting with the mentors.
      - Discussion on the future plans of the GSoC period.
+
+2. **2nd Meeting May 28th**
+     - Cancelled due to Cyclone in my area.
+
+3. **3rd Meeting June 1st**
+     - Basic Repository preparation of pgRouting.
+     - Understood the files and structures `sql, src, include, pgtap, doc, docqueries` of the functions.
+     - Understood and analyzed the coding style of pgr_dijkstra, pgr_bdDijkstra, pgr_bipartite, etc.
 
 
 ### Tasks
