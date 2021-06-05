@@ -37,7 +37,7 @@ Table of Contents
          * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th-1)
          * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th-1)
       * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th-1)
-         * [Tasks fulfilled](#tasks-fulfilled)
+         * [Tasks](#tasks)
          * [Meetings](#meetings)
       * [Pre-Bonding Period (March 10th - April 13th)](#pre-bonding-period-march-10th---april-13th)
    * [References](#references)
@@ -219,7 +219,9 @@ Only if time allows:
 
 - **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
-### Tasks fulfilled
+### Tasks
+
+**What did I get done during the Community Bonding period?**
 
 - Set up the development environment.
 - Interacted with mentors, introduce myself to the community, and actively get involved in the discussion.
@@ -236,13 +238,13 @@ Only if time allows:
 
 **What do I plan on doing next week?**
 
-    - Start coding my function vrp_vroom.
-    - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
-    - Read the data from PostgreSQL and transform it to a suitable form, to create a basic skeleton for calling the VROOM functions.
+   - Start coding my function vrp_vroom.
+   - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+   - Read the data from PostgreSQL and transform it to a suitable form, to create a basic skeleton for calling the VROOM functions.
 
 **Am I blocked on anything?**
 
-    - No, currently I don't have any blocking issue.
+   - No, currently I don't have any blocking issue.
 
 ### Meetings
 
