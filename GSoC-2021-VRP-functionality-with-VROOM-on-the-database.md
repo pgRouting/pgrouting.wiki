@@ -217,32 +217,32 @@ Only if time allows:
 
 - **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May/004666.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May/002194.html)
 
-- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004681.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002197.html)
 
 ### Tasks
 
-**What did I get done during the Community Bonding period?**
+- **What did I get done during the Community Bonding period?**
 
-- Set up the development environment.
-- Interacted with mentors, introduce myself to the community, and actively get involved in the discussion.
-- Set up a wiki page to keep track of weekly progress.
-- Studied Google's GSoC students guide and the OSGeo's specific instructions.
-- Added a wiki link to OSGeo's accepted student's wiki page.
-- Introduced myself and my project on OSGeo's SOC mailing list.
-- Got familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- Developed a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- Learned to create unit tests using pgTAP.
-- Got familiar with the VROOM and its codebase. Also, built VROOM locally, tested it using the sample queries, and tried to call the VROOM functions using C++ via libvroom.
-- Created a new branch named ashish-2021 in the GSoC-pgRouting repository, where I will be merging weekly pull requests.
-- Merged the first pull request in the Bonding Period, consisting of the proposed documentation of vrp_vroom.
+   - Set up the development environment.
+   - Interacted with mentors, introduce myself to the community, and actively get involved in the discussion.
+   - Set up a wiki page to keep track of weekly progress.
+   - Studied Google's GSoC students guide and the OSGeo's specific instructions.
+   - Added a wiki link to OSGeo's accepted student's wiki page.
+   - Introduced myself and my project on OSGeo's SOC mailing list.
+   - Got familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+   - Developed a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+   - Learned to create unit tests using pgTAP.
+   - Got familiar with the VROOM and its codebase. Also, built VROOM locally, tested it using the sample queries, and tried to call the VROOM functions using C++ via libvroom.
+   - Created a new branch named ashish-2021 in the GSoC-pgRouting repository, where I will be merging weekly pull requests.
+   - Merged the first pull request in the Bonding Period, consisting of the proposed documentation of vrp_vroom.
 
-**What do I plan on doing next week?**
+- **What do I plan on doing next week?**
 
    - Start coding my function vrp_vroom.
    - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
    - Read the data from PostgreSQL and transform it to a suitable form, to create a basic skeleton for calling the VROOM functions.
 
-**Am I blocked on anything?**
+- **Am I blocked on anything?**
 
    - No, currently I don't have any blocking issue.
 
