@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#165](https://github.com/pgRouting/GSoC-pgRouting/pull/165) | vrp_vroom GSoC-2021 Bonding Period | June 5th, 2021 | Merged |
 | [#141](https://github.com/pgRouting/GSoC-pgRouting/pull/141) | GSoC Task 2: Adding name in contributor list | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
 
 # Weekly Reports
