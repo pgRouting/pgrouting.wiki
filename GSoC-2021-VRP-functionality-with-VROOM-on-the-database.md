@@ -190,16 +190,7 @@ Only if time allows:
 
 ### Week 1 (June 7th - June 13th) 
 
-## Community Bonding Period (May 17th - June 6th)
-
-- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May/004666.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May/002194.html)
-
-- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
-
 <!---
-### Week 0 (May 25th - May 31st)
-
-### Week -1 (May 18th - May 24th)
 
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
@@ -222,6 +213,12 @@ Only if time allows:
     - **Date**: Summary of the meeting.
 -->
 
+## Community Bonding Period (May 17th - June 6th)
+
+- **Introduction Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May/004666.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May/002194.html)
+
+- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
 ### Tasks fulfilled
 
 - Set up the development environment.
@@ -236,6 +233,16 @@ Only if time allows:
 - Got familiar with the VROOM and its codebase. Also, built VROOM locally, tested it using the sample queries, and tried to call the VROOM functions using C++ via libvroom.
 - Created a new branch named ashish-2021 in the GSoC-pgRouting repository, where I will be merging weekly pull requests.
 - Merged the first pull request in the Bonding Period, consisting of the proposed documentation of vrp_vroom.
+
+**What do I plan on doing next week?**
+
+    - Start coding my function vrp_vroom.
+    - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+    - Read the data from PostgreSQL and transform it to a suitable form, to create a basic skeleton for calling the VROOM functions.
+
+**Am I blocked on anything?**
+
+    - No, currently I don't have any blocking issue.
 
 ### Meetings
 
