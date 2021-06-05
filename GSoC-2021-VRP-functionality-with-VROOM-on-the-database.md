@@ -37,8 +37,8 @@ Table of Contents
          * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th-1)
          * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th-1)
       * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th-1)
-         * [Meeting Discussions](#meeting-discussions)
-         * [Tasks](#tasks)
+         * [Meetings](#meetings)
+         * [Tasks fulfilled](#tasks-fulfilled)
       * [Pre-Bonding Period (March 10th - April 13th)](#pre-bonding-period-march-10th---april-13th)
    * [References](#references)
 
