@@ -216,13 +216,8 @@ The deliverables for the proposal would be:
 
 ### Week 1 (June 7th - June 13th) 
 
-## Community Bonding Period (May 17th - June 6th)
-
-- **Introductory Email** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May/004667.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May/002195.html)
 
 <!---
-- **Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
-
 ### Week 0 (May 25th - May 31st)
 
 ### Week -1 (May 18th - May 24th)
@@ -248,6 +243,13 @@ The deliverables for the proposal would be:
     - **Date**: Summary of the meeting.
 -->
 
+
+## Community Bonding Period (May 17th - June 6th)
+
+- **Introductory Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May/004667.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May/002195.html)
+
+- **Commmunity Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004683.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002198.html)
+
 ### Meeting Discussions
 
 1. **1st Meeting May 21st**
@@ -262,6 +264,11 @@ The deliverables for the proposal would be:
      - Understood the files and structures: `sql, src, include, pgtap, doc, docqueries` of various functions.
      - Understood and analyzed the coding style of `pgr_dijkstra`, `pgr_bdDijkstra`, `pgr_bipartite`, etc.
 
+4. **4th Meeting June 4th**
+     - Learned how to design the functions, create various tests, run tests, etc.
+     - Understood how is a test designed and how to do the testing using pgTAP like types-check, inner-query, no-crash-test, edge-cases.
+     - Understood the development and coding style of C++, SQL and C files of the functions.
+     - Learned how and where to create Pull Request, how to commit, etc.
 
 ### Tasks
 
@@ -270,10 +277,10 @@ The deliverables for the proposal would be:
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Introduce myself and my project on OSGeo's SOC mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTAP.
-- [ ] Implement simple dummy functions to better understand pgRouting.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [X] Learn to create unit tests using pgTAP.
+- [X] Implement simple dummy functions to better understand pgRouting.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
