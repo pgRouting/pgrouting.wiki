@@ -250,37 +250,40 @@ The deliverables for the proposal would be:
 
 - **Commmunity Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004683.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002198.html)
 
-### Meeting Discussions
-
-1. **1st Meeting May 21st**
-     - Introduction meeting with the mentors.
-     - Discussion on the future plans of the GSoC period.
-
-2. **2nd Meeting May 28th**
-     - Cancelled due to Cyclone in my area.
-
-3. **3rd Meeting June 1st**
-     - Basic Repository preparation of pgRouting.
-     - Understood the files and structures: `sql, src, include, pgtap, doc, docqueries` of various functions.
-     - Understood and analyzed the coding style of `pgr_dijkstra`, `pgr_bdDijkstra`, `pgr_bipartite`, etc.
-
-4. **4th Meeting June 4th**
-     - Learned how to design the functions, create various tests, run tests, etc.
-     - Understood how is a test designed and how to do the testing using pgTAP like types-check, inner-query, no-crash-test, edge-cases.
-     - Understood the development and coding style of C++, SQL and C files of the functions.
-     - Learned how and where to create Pull Request, how to commit, etc.
-
 ### Tasks
 
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
-- [x] Introduce myself and my project on OSGeo's SOC mailing list.
+- [x] Studied GSoC students guide and the OSGeo recommendations for students.
+- [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [X] Learn to create unit tests using pgTAP.
-- [X] Implement simple dummy functions to better understand pgRouting.
+- [X] Created a public repository [`GSoC-pgRouting`](https://github.com/veenits123/GSoC-pgRouting) where all my works are reflected in the GSoC period.
+- [x] Learned how and where to create Pull Request, merge and how to commit, etc.
+- [X] Created a new branch named [`veenit-2021`](https://github.com/pgRouting/GSoC-pgRouting/tree/veenit-2021) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+
+### Meeting Discussions
+
+1. **May 21st**
+     - Introduction meeting with the mentors.
+     - Discussion on the future plans of the GSoC period.
+
+2. **May 28th**
+     - Cancelled due to Cyclone in my area.
+
+3. **June 1st**
+     - Basic Repository preparation of pgRouting.
+     - Understood the files and structures: `sql, src, include, pgtap, doc, docqueries` of various functions.
+     - Understood and analyzed the coding style of `pgr_dijkstra`, `pgr_bdDijkstra`, `pgr_bipartite`, etc.
+
+4. **June 4th**
+     - Learned how to design the functions, create various tests, run tests, etc.
+     - Understood how is a test designed and how to do the testing using pgTAP like types-check, inner-query, no-crash-test, edge-cases.
+     - Understood the development and coding style of C++, SQL and C files of the functions.
+     - Learned how and where to create Pull Request, how to commit, etc.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
