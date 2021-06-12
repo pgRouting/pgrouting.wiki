@@ -188,7 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
+| [#169](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
 | [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/142) |  Task 2: Experience with GitHub & Git | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
 
 # Weekly Reports
