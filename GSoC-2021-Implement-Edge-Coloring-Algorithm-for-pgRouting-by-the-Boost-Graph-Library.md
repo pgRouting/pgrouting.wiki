@@ -184,10 +184,11 @@ The deliverables for the proposal would be:
 
 # Log of Pull Requests
 
-[Link to all the Pull Requests made in GSoC-pgRouting repository for GSoC 2021](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3AVeenits123)
+[Link to all the Pull Requests made in GSoC-pgRouting repository for GSoC 2021](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Aveenits123)
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
 | [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/142) |  Task 2: Experience with GitHub & Git | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
 
 # Weekly Reports
@@ -236,7 +237,7 @@ The deliverables for the proposal would be:
 
 ### Week 1 (June 7th - June 13th) 
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004691.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002203.html)
 
 - **What did I get done this week?**
 
@@ -246,7 +247,7 @@ The deliverables for the proposal would be:
     - Updated `CMakeLists.txt` for `sql, src, doc, docqueries` files.
     - Learned about `license_check`, `News_check`, `shell_check`, `signature_check`, etc.
     - Learned how to use terminal and GitHub Action to check the error while building files.
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/169)).
+    - Made a pull request with all these changes ([#169](https://github.com/pgRouting/GSoC-pgRouting/pull/169)).
 
 - **What do I plan on doing next week?**
 
