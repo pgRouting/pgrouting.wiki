@@ -214,13 +214,7 @@ The deliverables for the proposal would be:
 
 ### Week 2 (June 14th - June 20th)
 
-### Week 1 (June 7th - June 13th) 
-
-
 <!---
-### Week 0 (May 25th - May 31st)
-
-### Week -1 (May 18th - May 24th)
 
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
@@ -237,11 +231,33 @@ The deliverables for the proposal would be:
 
     - <short summary of any blocking issue>
 
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
 -->
+
+
+### Week 1 (June 7th - June 13th) 
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - Started working on the `pgr_edgeColoring` function.
+    - Dummy placements of all the files that I need to create during the GSoC period.
+    - Checked the code after committing using command: `bash tools/scripts/code_checker.sh coloring`
+    - Updated `CMakeLists.txt` for `sql, src, doc, docqueries` files.
+    - Learned about `license_check`, `News_check`, `shell_check`, `signature_check`, etc.
+    - Learned how to use terminal and GitHub Action to check the error while building files.
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/169)).
+
+- **What do I plan on doing next week?**
+
+    - Fix all the Bugs and Errors getting on the building and compiling of files during Week-1.
+    - Design `boost::edge_coloring()`.
+    - Create the necessary class wrapper for the Boost function.
+    - Process the data with the Boost Function.
+
+- **Am I blocked on anything?**
+
+    - No, I have no issues.
 
 
 ## Community Bonding Period (May 17th - June 6th)
@@ -284,6 +300,11 @@ The deliverables for the proposal would be:
      - Understood how is a test designed and how to do the testing using pgTAP like types-check, inner-query, no-crash-test, edge-cases.
      - Understood the development and coding style of C++, SQL and C files of the functions.
      - Learned how and where to create Pull Request, how to commit, etc.
+
+5. **June 11th**
+     - Checked the code after committing using command: `bash tools/scripts/code_checker.sh`
+     - Learned about `license_check`, `News_check`, `shell_check`, `signature_check`, etc.
+     - Learned how to use terminal and GitHub Action to check the error while building files.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
