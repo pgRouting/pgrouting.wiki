@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#167](https://github.com/pgRouting/GSoC-pgRouting/pull/167) | vrp_vroom GSoC-2021 Week 1 | June 12th, 2021 | Merged |
 | [#165](https://github.com/pgRouting/GSoC-pgRouting/pull/165) | vrp_vroom GSoC-2021 Bonding Period | June 5th, 2021 | Merged |
 | [#141](https://github.com/pgRouting/GSoC-pgRouting/pull/141) | GSoC Task 2: Adding name in contributor list | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
 
@@ -169,26 +170,6 @@ Only if time allows:
 ## Second Coding Period (July 12th - August 15th)
 
 ### Week 10 (August 9th - August 15th)
-
-### Week 9 (August 2nd - August 8th)
-
-### Week 8 (July 26th - August 1st)
-
-### Week 7 (July 19th - July 25th)
-
-### Week 6 (July 12th - July 18th)
-
-## First Coding Period (June 7th - July 11th)
-
-### Week 5 (July 5th - July 11th)
-
-### Week 4 (June 28th - July 4th)
-
-### Week 3 (June 21st - June 27th)
-
-### Week 2 (June 14th - June 20th)
-
-### Week 1 (June 7th - June 13th) 
 
 <!---
 
@@ -212,6 +193,234 @@ Only if time allows:
 
     - **Date**: Summary of the meeting.
 -->
+
+### Week 9 (August 2nd - August 8th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 8 (July 26th - August 1st)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 7 (July 19th - July 25th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 6 (July 12th - July 18th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+## First Coding Period (June 7th - July 11th)
+
+### Week 5 (July 5th - July 11th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 4 (June 28th - July 4th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 3 (June 21st - June 27th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 2 (June 14th - June 20th)
+
+<!---
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - <short summary of work done (2 or 3 lines)>
+    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+
+- **What do I plan on doing next week?**
+
+    - <short summary of a general plan (2 or 3 lines)>
+
+- **Am I blocked on anything?**
+
+    - <short summary of any blocking issue>
+
+
+- **Meetings attended in this week**
+
+    - **Date**: Summary of the meeting.
+-->
+
+### Week 1 (June 7th - June 13th) 
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+
+- **What did I get done this week?**
+
+    - Started coding the `vrp_vroom` function.
+    - Added vrp_vroom SQL functions:
+    - Added vroom.c file to convert postgres datatypes to C.
+    - Added vroom driver file and corresponding header file.
+    - Added sample boilerplate for pgTAP test.
+    - Updated typedefs and added vroom types structures.
+    - Updated CMakeLists temporarily so that tests don't fail on warnings.
+    - Updated configuration file, for compilation to include sql and src files of vroom.
+    - Made a pull request with all these changes ([#167](https://github.com/pgRouting/GSoC-pgRouting/pull/167)).
+
+- **What do I plan on doing next week?**
+
+    - Add functions to get the postgres datatypes and convert them to vroom C types.
+    - Pass the data after conversion to the vroom driver function.
+    - Add GitHub actions scripts and update CMakeLists to build and compile vrprouting with vroom.
+
+- **Am I blocked on anything?**
+
+    - No blocking issues.
 
 ## Community Bonding Period (May 17th - June 6th)
 
