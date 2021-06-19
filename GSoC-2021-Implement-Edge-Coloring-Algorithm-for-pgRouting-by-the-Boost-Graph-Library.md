@@ -333,6 +333,7 @@ The deliverables for the proposal would be:
 
 6. **June 18th**
      - Tried to fix the Boost connection error.
+     - Details here: https://gitter.im/pgRouting/pgrouting?at=60cca9c43169e234987242ee
      - Discuss the future work related to the blocking issue in Boost.
      - How to comment in the file so that compiler does not read it: 
 ```
@@ -340,7 +341,6 @@ The deliverables for the proposal would be:
 .....what to comment inside;
 #endif
 ```
-     - Details here: https://gitter.im/pgRouting/pgrouting?at=60cca9c43169e234987242ee
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
