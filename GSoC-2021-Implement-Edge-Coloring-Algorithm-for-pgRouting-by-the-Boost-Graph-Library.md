@@ -235,14 +235,14 @@ The deliverables for the proposal would be:
 
 ### Week 2 (June 14th - June 20th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004691.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002203.html)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004706.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002206.html)
 
 - **What did I get done this week?**
 
     - Created the necessary class wrapper for the Boost function.
     - Worked on `include/coloring/pgr_edgeColoring.hpp` to read data.
     - Worked on documentation for the `pgr_edgeColoring` function.
-    - Updated `doc/coloring/doc`: `pgr_edgeColoring.rst, coloring-family.rst` and `docqueries/coloring/docqueries`: `doc-edgeColoring.result, doc-edgeColoring.test.sql`  files.
+    - Updated `doc/coloring/`: `pgr_edgeColoring.rst, coloring-family.rst` and `docqueries/coloring/`: `doc-edgeColoring.result, doc-edgeColoring.test.sql`  files.
     - Made a pull request with all these changes ([#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171)).
 
 - **What do I plan on doing next week?**
@@ -330,6 +330,17 @@ The deliverables for the proposal would be:
      - Checked the code after committing using command: `bash tools/scripts/code_checker.sh`
      - Learned about `license_check`, `News_check`, `shell_check`, `signature_check`, etc.
      - Learned how to use terminal and GitHub Action to check the error while building files.
+
+6. **June 18th**
+     - Tried to fix the Boost connection error.
+     - Discuss the future work related to the blocking issue in Boost.
+     - How to comment in the file so that compiler does not read it: 
+```
+#if 0
+.....what to comment inside;
+#endif
+```
+     - Details here: https://gitter.im/pgRouting/pgrouting?at=60cca9c43169e234987242ee
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
