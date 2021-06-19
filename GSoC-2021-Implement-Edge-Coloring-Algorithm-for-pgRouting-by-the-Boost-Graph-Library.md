@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171) |  GSoC-2021 Week2: pgr_edgeColoring | June 19th, 2021 | Merged |
 | [#169](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
 | [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/142) |  Task 2: Experience with GitHub & Git | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
 
@@ -213,8 +214,6 @@ The deliverables for the proposal would be:
 
 ### Week 3 (June 21st - June 27th)
 
-### Week 2 (June 14th - June 20th)
-
 <!---
 
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
@@ -234,6 +233,31 @@ The deliverables for the proposal would be:
 
 -->
 
+### Week 2 (June 14th - June 20th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004691.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002203.html)
+
+- **What did I get done this week?**
+
+    - Created the necessary class wrapper for the Boost function.
+    - Worked on `include/coloring/pgr_edgeColoring.hpp` to read data.
+    - Worked on documentation for the `pgr_edgeColoring` function.
+    - Updated `doc/coloring/doc`: `pgr_edgeColoring.rst, coloring-family.rst` and `docqueries/coloring/docqueries`: `doc-edgeColoring.result, doc-edgeColoring.test.sql`  files.
+    - Made a pull request with all these changes ([#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171)).
+
+- **What do I plan on doing next week?**
+
+    - Creating new files for connecting Boost.
+    - Implement my own code for the Graph type and not using `pgr_base_graph`.
+    - Create the necessary class wrapper for the Boost function.
+    - Process the data with the Boost Function.
+    - Details in the Gitter chat: https://gitter.im/pgRouting/pgrouting?at=60ccc7b387848634af29a743
+
+- **Am I blocked on anything?**
+
+    - Yes, I am blocked on connecting Boost Library to pgRouting.
+    - Calling function in `include/coloring/pgr_edgeColoring.hpp` from `src/coloring/edgeColoring_driver.cpp` gives error on compiling.
+    - The error log: https://github.com/pgRouting/GSoC-pgRouting/pull/171/checks?check_run_id=2865466232
 
 ### Week 1 (June 7th - June 13th) 
 
