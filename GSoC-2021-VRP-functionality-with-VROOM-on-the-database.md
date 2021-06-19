@@ -373,28 +373,31 @@ Only if time allows:
 
 ### Week 2 (June 14th - June 20th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Added functions to get the postgres datatypes and convert them to vroom C types.
+      - Breaks input
+      - Steps input
+      - Time Windows input
+      - Jobs input
+      - Shipments input
+      - Vehicles input
+    - Created basic skeleton to take the inputs in `vroom.c` and pass them to the vroom driver function.
+    - Updated CMakeLists to build and compile vrprouting with vroom.
+    - Updated GitHub actions scripts for Ubuntu to build VROOM.
+    - Made a pull request with all these changes ([#170](https://github.com/pgRouting/GSoC-pgRouting/pull/170)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Update GitHub actions scripts for macOS and other jobs.
+    - Add matrix cell input function for vroom
+    - Add or update the functions in array input, and columns input file for taking vroom inputs.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
--->
+    - No blocking issues.
 
 ### Week 1 (June 7th - June 13th) 
 
