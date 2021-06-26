@@ -350,7 +350,7 @@ Only if time allows:
 
 ### Week 3 (June 21st - June 27th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004715.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002210.html)
 
 - **What did I get done this week?**
 
