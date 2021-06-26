@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#174](https://github.com/pgRouting/GSoC-pgRouting/pull/174) | GSoC-2021 Week 3: vrp_vroom | June 26th, 2021 | Merged |
 | [#170](https://github.com/pgRouting/GSoC-pgRouting/pull/170) | GSoC-2021 Week 2: vrp_vroom | June 19th, 2021 | Merged |
 | [#167](https://github.com/pgRouting/GSoC-pgRouting/pull/167) | GSoC-2021 Week 1: vrp_vroom | June 12th, 2021 | Merged |
 | [#165](https://github.com/pgRouting/GSoC-pgRouting/pull/165) | GSoC-2021 Bonding Period: vrp_vroom | June 5th, 2021 | Merged |
@@ -349,28 +350,28 @@ Only if time allows:
 
 ### Week 3 (June 21st - June 27th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Added function to get positive int array input.
+    - Updated all the GitHub actions build for building VROOM with vrprouting: Ubuntu Clang, Boost versions, Check queries, Documentation, Releases. Could not get the macOS build working.
+    - Added functions to get columns data input - Index, MatrixIndex, Duration, Priority, Distance.
+    - Made a pull request with all these changes ([#174](https://github.com/pgRouting/GSoC-pgRouting/pull/174)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - I will be adding various functions to connect VROOM with vrprouting.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
+    - No blocking issues. Could not get the macOS build working, but this can be fixed later on.
 
 
 - **Meetings attended in this week**
 
-    - **Date**: Summary of the meeting.
--->
+    - **June 25th**: Discussion on [PR#1933](https://github.com/pgRouting/pgrouting/pull/1933) regarding update scripts, and actions to check coding style.
+
 
 ### Week 2 (June 14th - June 20th)
 
