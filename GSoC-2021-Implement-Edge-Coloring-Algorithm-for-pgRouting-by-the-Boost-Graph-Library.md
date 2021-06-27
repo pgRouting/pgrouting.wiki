@@ -37,8 +37,8 @@ Table of Contents
          * [Week 2 (June 14th - June 20th)](#week-2-june-14th---june-20th-1)
          * [Week 1 (June 7th - June 13th)](#week-1-june-7th---june-13th-1)
       * [Community Bonding Period (May 17th - June 6th)](#community-bonding-period-may-17th---june-6th-1)
-         * [Meeting Discussions](#meeting-discussions)
          * [Tasks](#tasks)
+      * [Meeting Discussions](#meeting-discussions)
       * [Pre-Bonding Period (March 10th - April 13th)](#pre-bonding-period-march-10th---april-13th)
    * [References](#references)
 
@@ -215,7 +215,7 @@ The deliverables for the proposal would be:
 
 ### Week 3 (June 21st - June 27th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004706.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002206.html)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004717.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002211.html)
 
 - **What did I get done this week?**
 
