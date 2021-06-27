@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/173) |  GSoC-2021 Week3: pgr_edgeColoring | June 27th, 2021 | Merged |
 | [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171) |  GSoC-2021 Week2: pgr_edgeColoring | June 19th, 2021 | Merged |
 | [#169](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
 | [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/142) |  Task 2: Experience with GitHub & Git | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
@@ -214,24 +215,27 @@ The deliverables for the proposal would be:
 
 ### Week 3 (June 21st - June 27th)
 
-<!---
-
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004706.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002206.html)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Created the necessary class wrapper for the Boost function.
+    - Created a new file `src/coloring/pgr_edgeColoring.cpp` containing all the necessary function to be called by the driver file.
+    - Worked on `include/coloring/pgr_edgeColoring.hpp` to read data.
+    - Worked on `src/coloring/edgeColoring_driver.cpp`, the main file responsible for reading data of type SQL.
+    - Updated `doc/conf.py.in` by adding links to ignore so that it gets compiled on GitHub action.
+    - Updated `docqueries/coloring/test.conf` by adding `doc-edgeColoring`.
+    - Made a pull request with all these changes ([#173](https://github.com/pgRouting/GSoC-pgRouting/pull/173)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Update all the pgTap files related to `pgr_edgeColoring`.
+    - Create the tests for handling: `edge Cases, inner Queries, no Crash, types Check`.
+    - Work will be reflected here: https://github.com/pgRouting/GSoC-pgRouting/tree/veenit-2021/pgtap/coloring/edgeColoring
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
--->
+    - No, I am not blocked on anything.
 
 ### Week 2 (June 14th - June 20th)
 
