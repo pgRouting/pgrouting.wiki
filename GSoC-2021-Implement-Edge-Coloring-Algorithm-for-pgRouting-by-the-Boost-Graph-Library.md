@@ -188,7 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/173) |  GSoC-2021 Week3: pgr_edgeColoring | June 27th, 2021 | Merged |
+| [#173](https://github.com/pgRouting/GSoC-pgRouting/pull/173) |  GSoC-2021 Week3: pgr_edgeColoring | June 27th, 2021 | Merged |
 | [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171) |  GSoC-2021 Week2: pgr_edgeColoring | June 19th, 2021 | Merged |
 | [#169](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
 | [#142](https://github.com/pgRouting/GSoC-pgRouting/pull/142) |  Task 2: Experience with GitHub & Git | February 9th, 2021 | GSoC Task Pull Request - Not to Merge |
@@ -310,7 +310,7 @@ The deliverables for the proposal would be:
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
 - [X] Created a new branch named [`veenit-2021`](https://github.com/pgRouting/GSoC-pgRouting/tree/veenit-2021) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
-### Meeting Discussions
+## Meeting Discussions
 
 1. **May 21st**
      - Introduction meeting with the mentors.
@@ -345,6 +345,10 @@ The deliverables for the proposal would be:
 .....what to comment inside;
 #endif
 ```
+7. **June 25th**
+     - Discussed the changes in SQL files of `pgRouting`.
+     - Discussed about OSD - Open Source Day and issues created in regard to that: https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3AOSD.
+     - How to work on the next Week Milestone i.e. pgTap tests.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
