@@ -335,7 +335,7 @@ Only if time allows:
 
 - **What do I plan on doing next week?**
 
-    - Complete the VROOM implementation.
+    - Complete the implementation of the function vrp_vroom.
 
 - **Am I blocked on anything?**
 
