@@ -325,28 +325,25 @@ Only if time allows:
 
 ### Week 4 (June 28th - July 4th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Added vroom types input in CMakeLists.
+    - Added functions to connect VROOM to vrprouting
+    - Made a pull request with all these changes ([#177](https://github.com/pgRouting/GSoC-pgRouting/pull/177)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Complete the VROOM implementation.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
+    - No blocking issues.
 
 - **Meetings attended in this week**
 
-    - **Date**: Summary of the meeting.
--->
+    - **July 2nd**
 
 ### Week 3 (June 21st - June 27th)
 
