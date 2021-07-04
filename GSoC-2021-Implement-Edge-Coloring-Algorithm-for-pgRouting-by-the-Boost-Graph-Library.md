@@ -214,7 +214,7 @@ The deliverables for the proposal would be:
 
 ### Week 4 (June 28th - July 4th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004717.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002211.html)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-July/004734.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-July/002214.html)
 
 - **What did I get done this week?**
 
@@ -238,10 +238,10 @@ The deliverables for the proposal would be:
     - Due to an external situation I will use less time for Week 5 that will be compensated on week 6 as follows:
        - Originally there are 2 objectives for Weeks 5 & 6:
           - Week 5: Objective is to have `tools/testers/doc_queries_generator.pl -alg coloring` working.
-          - Week 6: Objective pgtap test must pass.
+          - Week 6: Objective `pgTap` test must pass.
     - So, because of reducing the time on Week 5 and moving it to week 6:
        - Week 5: Initial work on the objective: `tools/testers/doc_queries_generator.pl -alg coloring` working.
-       - week 6: Final work on the objective: `tools/testers/doc_queries_generator.pl -alg coloring` working and pgtap test must pass.
+       - Week 6: Final work on the objective: `tools/testers/doc_queries_generator.pl -alg coloring` working and `pgTap` test must pass.
 
 ### Week 3 (June 21st - June 27th)
 
