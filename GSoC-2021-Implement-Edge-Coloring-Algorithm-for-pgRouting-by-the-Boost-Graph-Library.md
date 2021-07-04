@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#176](https://github.com/pgRouting/GSoC-pgRouting/pull/176) |  GSoC-2021 Week4: pgr_edgeColoring | July 04th, 2021 | Merged |
 | [#173](https://github.com/pgRouting/GSoC-pgRouting/pull/173) |  GSoC-2021 Week3: pgr_edgeColoring | June 27th, 2021 | Merged |
 | [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171) |  GSoC-2021 Week2: pgr_edgeColoring | June 19th, 2021 | Merged |
 | [#169](https://github.com/pgRouting/GSoC-pgRouting/pull/169) |  GSoC-2021 Week1: pgr_edgeColoring | June 12th, 2021 | Merged |
@@ -212,6 +213,35 @@ The deliverables for the proposal would be:
 ### Week 5 (July 5th - July 11th)
 
 ### Week 4 (June 28th - July 4th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004717.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002211.html)
+
+- **What did I get done this week?**
+
+    - Created the necessary files for pgTap tests.
+    - Worked on **pgtap/coloring/edgeColoring/**
+        - Modified `innerQuery.sql`
+        - Modified `types_check.sql`
+        - Modified `no_crash_test.sql`
+        - Modified `edge-cases.sql`
+    - Made a pull request with all these changes ([#176](https://github.com/pgRouting/GSoC-pgRouting/pull/176)).
+
+- **What do I plan on doing next week?**
+
+    - Make `tools/testers/doc_queries_generator.pl -alg coloring` pass.
+    - Update the required Boost function file and other helper functions files.
+    - Discussion on the objective: https://gitter.im/pgRouting/pgrouting?at=60df1e9e65513b4d91439da7
+
+- **Am I blocked on anything?**
+
+    - Yes, I am blocked.
+    - Due to an external situation I will use less time for Week 5 that will be compensated on week 6 as follows:
+       - Originally there are 2 objectives for Weeks 5 & 6:
+          - Week 5: Objective is to have `tools/testers/doc_queries_generator.pl -alg coloring` working.
+          - Week 6: Objective pgtap test must pass.
+    - So, because of reducing the time on Week 5 and moving it to week 6:
+       - Week 5: Initial work on the objective: `tools/testers/doc_queries_generator.pl -alg coloring` working.
+       - week 6: Final work on the objective: `tools/testers/doc_queries_generator.pl -alg coloring` working and pgtap test must pass.
 
 ### Week 3 (June 21st - June 27th)
 
@@ -349,6 +379,11 @@ The deliverables for the proposal would be:
      - Discussed the changes in SQL files of `pgRouting`.
      - Discussed about OSD - Open Source Day and issues created in regard to that: https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3AOSD.
      - How to work on the next Week Milestone i.e. pgTap tests.
+
+8. **July 2nd**
+     - Discussed what changes needed to make in C++ files.
+     - Discussed next week milestone i.e. to make `docqueries` test pass.
+     - Discussion in the gitter: https://gitter.im/pgRouting/pgrouting?at=60df1e9e65513b4d91439da7
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
