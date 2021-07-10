@@ -161,7 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#177](https://github.com/pgRouting/GSoC-pgRouting/pull/178) | GSoC-2021 Week 5: vrp_vroom | July 10rd, 2021 | Merged |
+| [#178](https://github.com/pgRouting/GSoC-pgRouting/pull/178) | GSoC-2021 Week 5: vrp_vroom | July 10rd, 2021 | Merged |
 | [#177](https://github.com/pgRouting/GSoC-pgRouting/pull/177) | GSoC-2021 Week 4: vrp_vroom | July 3rd, 2021 | Merged |
 | [#174](https://github.com/pgRouting/GSoC-pgRouting/pull/174) | GSoC-2021 Week 3: vrp_vroom | June 26th, 2021 | Merged |
 | [#170](https://github.com/pgRouting/GSoC-pgRouting/pull/170) | GSoC-2021 Week 2: vrp_vroom | June 19th, 2021 | Merged |
