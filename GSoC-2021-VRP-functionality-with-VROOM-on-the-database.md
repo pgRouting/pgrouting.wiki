@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#177](https://github.com/pgRouting/GSoC-pgRouting/pull/178) | GSoC-2021 Week 5: vrp_vroom | July 10rd, 2021 | Merged |
 | [#177](https://github.com/pgRouting/GSoC-pgRouting/pull/177) | GSoC-2021 Week 4: vrp_vroom | July 3rd, 2021 | Merged |
 | [#174](https://github.com/pgRouting/GSoC-pgRouting/pull/174) | GSoC-2021 Week 3: vrp_vroom | June 26th, 2021 | Merged |
 | [#170](https://github.com/pgRouting/GSoC-pgRouting/pull/170) | GSoC-2021 Week 2: vrp_vroom | June 19th, 2021 | Merged |
@@ -301,28 +302,28 @@ Only if time allows:
 
 ### Week 5 (July 5th - July 11th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Added VROOM matrix input in base matrix class, and removed my custom added matrix.
+    - Changed C++14 to C++17 [‘std::optional’ is only available from C++17 onwards]
+    - Added style-lint test and linted the C/C++ code.
+    - Changed vehicle load from BIGINT to BIGINT[].
+    - Adjusted vroom helper functions, and added some functions to get the result.
+    - Completed the basic implementation of vrp_vroom, but may need to do several improvements.
+    - Added one sample docquery for vroom.
+    - Made a pull request with all these changes ([#178](https://github.com/pgRouting/GSoC-pgRouting/pull/178)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Add more docqueries to the vrp_vroom function.
+    - Do a manual testing of the function, fix the todos, warnings or bugs.
+    - If possible, start with creating the pgTAP tests of the function.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
--->
+    - No blocking issues.
 
 ### Week 4 (June 28th - July 4th)
 
