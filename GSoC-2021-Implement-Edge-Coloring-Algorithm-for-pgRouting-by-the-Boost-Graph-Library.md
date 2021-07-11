@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#179](https://github.com/pgRouting/GSoC-pgRouting/pull/179) |  GSoC-2021 Week5: pgr_edgeColoring | July 11th, 2021 | Merged |
 | [#176](https://github.com/pgRouting/GSoC-pgRouting/pull/176) |  GSoC-2021 Week4: pgr_edgeColoring | July 04th, 2021 | Merged |
 | [#173](https://github.com/pgRouting/GSoC-pgRouting/pull/173) |  GSoC-2021 Week3: pgr_edgeColoring | June 27th, 2021 | Merged |
 | [#171](https://github.com/pgRouting/GSoC-pgRouting/pull/171) |  GSoC-2021 Week2: pgr_edgeColoring | June 19th, 2021 | Merged |
@@ -211,6 +212,25 @@ The deliverables for the proposal would be:
 ## First Coding Period (June 7th - July 11th)
 
 ### Week 5 (July 5th - July 11th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-June/004717.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-June/002211.html)
+
+- **What did I get done this week?**
+
+    - Created the necessary class wrapper for the Boost function.
+    - Worked on `include/coloring/pgr_edgeColoring.hpp`.
+    - Worked on `src/coloring/edgeColoring_driver.cpp`.
+    - Worked on `src/coloring/pgr_edgeColoring.cpp`.
+    - Made a pull request with all these changes ([#179](https://github.com/pgRouting/GSoC-pgRouting/pull/179)).
+
+- **What do I plan on doing next week?**
+
+    - Make pgTap tests pass.
+    - Make `tools/testers/doc_queries_generator.pl -alg coloring` pass.
+
+- **Am I blocked on anything?**
+
+    - No, I am not blocked on anything.
 
 ### Week 4 (June 28th - July 4th)
 
@@ -384,6 +404,9 @@ The deliverables for the proposal would be:
      - Discussed what changes needed to make in C++ files.
      - Discussed next week milestone i.e. to make `docqueries` test pass.
      - Discussion in the gitter: https://gitter.im/pgRouting/pgrouting?at=60df1e9e65513b4d91439da7
+
+9. **July 09**
+     - Meeting cancelled and scheduled for July 12.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
