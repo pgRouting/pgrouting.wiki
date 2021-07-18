@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#180](https://github.com/pgRouting/GSoC-pgRouting/pull/180) | GSoC-2021 Week 6: vrp_vroom | July 18th, 2021 | Merged |
 | [#178](https://github.com/pgRouting/GSoC-pgRouting/pull/178) | GSoC-2021 Week 5: vrp_vroom | July 10rd, 2021 | Merged |
 | [#177](https://github.com/pgRouting/GSoC-pgRouting/pull/177) | GSoC-2021 Week 4: vrp_vroom | July 3rd, 2021 | Merged |
 | [#174](https://github.com/pgRouting/GSoC-pgRouting/pull/174) | GSoC-2021 Week 3: vrp_vroom | June 26th, 2021 | Merged |
@@ -275,28 +276,31 @@ Only if time allows:
 
 ### Week 6 (July 12th - July 18th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Created documentation for vroom-category, vrp_vroom, vrp_vroomJobs, vrp_vroomShipments.
+      - [vroom-category](https://krashish8.github.io/GSoC-pgRouting/dev/en/vroom-category.html)
+      - [vrp_vroom](https://krashish8.github.io/GSoC-pgRouting/dev/en/vrp_vroom.html)
+      - [vrp_vroomJobs](https://krashish8.github.io/GSoC-pgRouting/dev/en/vrp_vroomJobs.html)
+      - [vrp_vroomShipments](https://krashish8.github.io/GSoC-pgRouting/dev/en/vrp_vroomShipments.html)
+    - Moved the documentation inside the code (sql/ or src/ directory) as comments.
+    - Added single docquery to each vroom function - vrp_vroom, vrp_vroomJobs, vrp_vroomShipments.
+    - Refactored code:
+      - Changed types/names of certain columns.
+      - Added speed_factor in vehicles SQL.
+      - Removed all logs statements.
+      - Fixed code to prevent potential server crash.
+    - Made a pull request with all these changes ([#180](https://github.com/pgRouting/GSoC-pgRouting/pull/180)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Start creating the pgTAP tests of the functions.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
--->
+    - No blocking issues.
 
 ## First Coding Period (June 7th - July 11th)
 
@@ -319,7 +323,6 @@ Only if time allows:
 
     - Add more docqueries to the vrp_vroom function.
     - Do a manual testing of the function, fix the todos, warnings or bugs.
-    - If possible, start with creating the pgTAP tests of the function.
 
 - **Am I blocked on anything?**
 
