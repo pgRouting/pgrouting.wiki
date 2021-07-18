@@ -276,7 +276,7 @@ Only if time allows:
 
 ### Week 6 (July 12th - July 18th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-July/004754.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-July/002217.html)
 
 - **What did I get done this week?**
 
