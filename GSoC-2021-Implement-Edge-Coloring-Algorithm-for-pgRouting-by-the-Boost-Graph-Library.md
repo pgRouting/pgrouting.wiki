@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#182](https://github.com/pgRouting/GSoC-pgRouting/pull/182) |  GSoC-2021 Week6: pgr_edgeColoring | July 19th, 2021 | Merged |
 | [#179](https://github.com/pgRouting/GSoC-pgRouting/pull/179) |  GSoC-2021 Week5: pgr_edgeColoring | July 11th, 2021 | Merged |
 | [#176](https://github.com/pgRouting/GSoC-pgRouting/pull/176) |  GSoC-2021 Week4: pgr_edgeColoring | July 04th, 2021 | Merged |
 | [#173](https://github.com/pgRouting/GSoC-pgRouting/pull/173) |  GSoC-2021 Week3: pgr_edgeColoring | June 27th, 2021 | Merged |
@@ -208,6 +209,22 @@ The deliverables for the proposal would be:
 ### Week 7 (July 19th - July 25th)
 
 ### Week 6 (July 12th - July 18th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-July/004761.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-July/002218.html)
+
+- **What did I get done this week?**
+
+    - Made `tools/testers/doc_queries_generator.pl -alg coloring` test pass.
+    - Made pgTap tests pass.
+    - Made a pull request with all these changes ([#182](https://github.com/pgRouting/GSoC-pgRouting/pull/182)).
+
+- **What do I plan on doing next week?**
+
+    - Rectify coding styles of C++ files.
+
+- **Am I blocked on anything?**
+
+    - No, I am not blocked on anything.
 
 ## First Coding Period (June 7th - July 11th)
 
@@ -406,7 +423,11 @@ The deliverables for the proposal would be:
      - Discussion in the gitter: https://gitter.im/pgRouting/pgrouting?at=60df1e9e65513b4d91439da7
 
 9. **July 09**
-     - Meeting cancelled and scheduled for July 12.
+     - Meeting was cancelled and scheduled for July 13.
+
+9. **July 13**
+     - Made pgTap and docqueries tests pass.
+     - Discussed new coding styles in C++ files.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
