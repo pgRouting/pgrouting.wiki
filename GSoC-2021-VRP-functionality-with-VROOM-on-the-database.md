@@ -252,7 +252,7 @@ Only if time allows:
 
 ### Week 7 (July 19th - July 25th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-July/004769.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-July/002219.html)
 
 - **What did I get done this week?**
 
@@ -261,7 +261,7 @@ Only if time allows:
     - Added no crash test
     - Added inner query test for vrp_vroom
     - Fixed spi_getText for NULL values
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Made a pull request with all these changes ([#183](https://github.com/pgRouting/GSoC-pgRouting/pull/183)).
 
 - **What do I plan on doing next week?**
 
