@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#183](https://github.com/pgRouting/GSoC-pgRouting/pull/183) | GSoC-2021 Week 7: vrp_vroom | July 24th, 2021 | Merged |
 | [#180](https://github.com/pgRouting/GSoC-pgRouting/pull/180) | GSoC-2021 Week 6: vrp_vroom | July 18th, 2021 | Merged |
 | [#178](https://github.com/pgRouting/GSoC-pgRouting/pull/178) | GSoC-2021 Week 5: vrp_vroom | July 10rd, 2021 | Merged |
 | [#177](https://github.com/pgRouting/GSoC-pgRouting/pull/177) | GSoC-2021 Week 4: vrp_vroom | July 3rd, 2021 | Merged |
@@ -251,28 +252,29 @@ Only if time allows:
 
 ### Week 7 (July 19th - July 25th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
+    - Added vroomdata for pgtap tests
+    - Added types check
+    - Added no crash test
+    - Added inner query test for vrp_vroom
+    - Fixed spi_getText for NULL values
     - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Add the remaining pgTAP tests to the function.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
+    - No blocking issues.
 
 
 - **Meetings attended in this week**
 
     - **Date**: Summary of the meeting.
--->
 
 ### Week 6 (July 12th - July 18th)
 
