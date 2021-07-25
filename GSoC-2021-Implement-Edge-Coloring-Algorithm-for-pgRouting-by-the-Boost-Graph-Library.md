@@ -101,7 +101,7 @@ The deliverables for the proposal would be:
 | 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
 | 2nd Mentor | [@ashrafroni](https://github.com/ashrafroni) | Ashraf Hossain |
 | 3rd Mentor | [@rahulworld](https://github.com/rahulworld) | Rahul Chauhan |
-| Student Developer | [@Veenits123](https://github.com/Veenits123) | Veenit Kumar |
+| Student Developer | [@Veenits123](https://github.com/veenits123) | Veenit Kumar |
 
 # Timeline
 
@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#184](https://github.com/pgRouting/GSoC-pgRouting/pull/184) |  GSoC-2021 Week7: pgr_edgeColoring | July 24th, 2021 | Merged |
 | [#182](https://github.com/pgRouting/GSoC-pgRouting/pull/182) |  GSoC-2021 Week6: pgr_edgeColoring | July 19th, 2021 | Merged |
 | [#179](https://github.com/pgRouting/GSoC-pgRouting/pull/179) |  GSoC-2021 Week5: pgr_edgeColoring | July 11th, 2021 | Merged |
 | [#176](https://github.com/pgRouting/GSoC-pgRouting/pull/176) |  GSoC-2021 Week4: pgr_edgeColoring | July 04th, 2021 | Merged |
@@ -207,6 +208,23 @@ The deliverables for the proposal would be:
 ### Week 8 (July 26th - August 1st)
 
 ### Week 7 (July 19th - July 25th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-July/004771.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-July/002220.html)
+
+- **What did I get done this week?**
+
+    - Refined all the files.
+    - Removed all the unwanted code and comments.
+    - Made a pull request with all these changes ([#184](https://github.com/pgRouting/GSoC-pgRouting/pull/184)).
+
+- **What do I plan on doing next week?**
+
+    - Refine pgTap files.
+    - Make more pgTap tests of various Graphs types.
+
+- **Am I blocked on anything?**
+
+    - No, I am not blocked on anything.
 
 ### Week 6 (July 12th - July 18th)
 
@@ -428,6 +446,9 @@ The deliverables for the proposal would be:
 9. **July 13**
      - Made pgTap and docqueries tests pass.
      - Discussed new coding styles in C++ files.
+
+10. **July 23**
+     - Discussion about how to create pgTap tests on different types of Graphs.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
