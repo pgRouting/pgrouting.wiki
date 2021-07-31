@@ -228,7 +228,7 @@ Only if time allows:
 
 ### Week 8 (July 26th - August 1st)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-July/004781.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-July/002222.html)
 
 - **What did I get done this week?**
 
@@ -238,7 +238,7 @@ Only if time allows:
     - Updated existing pgTAP tests.
     - Added vroomJobs-vroom and vroomShipments-vroom equivalence test
     - Added edge cases test.
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Made a pull request with all these changes ([#185](https://github.com/pgRouting/GSoC-pgRouting/pull/185)).
 
 - **What do I plan on doing next week?**
 
