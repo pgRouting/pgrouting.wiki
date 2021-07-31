@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#185](https://github.com/pgRouting/GSoC-pgRouting/pull/185) | GSoC-2021 Week 8: vrp_vroom | July 31st, 2021 | Merged |
 | [#183](https://github.com/pgRouting/GSoC-pgRouting/pull/183) | GSoC-2021 Week 7: vrp_vroom | July 24th, 2021 | Merged |
 | [#180](https://github.com/pgRouting/GSoC-pgRouting/pull/180) | GSoC-2021 Week 6: vrp_vroom | July 18th, 2021 | Merged |
 | [#178](https://github.com/pgRouting/GSoC-pgRouting/pull/178) | GSoC-2021 Week 5: vrp_vroom | July 10rd, 2021 | Merged |
@@ -227,28 +228,26 @@ Only if time allows:
 
 ### Week 8 (July 26th - August 1st)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
+    - Fixed code checker script.
+    - Created functions for min_version and min_lib_version
+    - Added and updated the documentation/docqueries.
+    - Updated existing pgTAP tests.
+    - Added vroomJobs-vroom and vroomShipments-vroom equivalence test
+    - Added edge cases test.
     - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Modify the signature of the functions and make corresponding changes everywhere, so that an SQL query is not stored inside the database.
+    - If possible, fix the macOS build, and add more pgTAP tests.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
--->
+    - No blocking issues, but need to fix the macOS GitHub Actions Build.
 
 ### Week 7 (July 19th - July 25th)
 
