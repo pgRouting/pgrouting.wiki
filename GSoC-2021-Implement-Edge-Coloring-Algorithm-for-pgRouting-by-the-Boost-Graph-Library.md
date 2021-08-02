@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#186](https://github.com/pgRouting/GSoC-pgRouting/pull/186) |  GSoC-2021 Week8: pgr_edgeColoring | August 2nd, 2021 | Merged |
 | [#184](https://github.com/pgRouting/GSoC-pgRouting/pull/184) |  GSoC-2021 Week7: pgr_edgeColoring | July 24th, 2021 | Merged |
 | [#182](https://github.com/pgRouting/GSoC-pgRouting/pull/182) |  GSoC-2021 Week6: pgr_edgeColoring | July 19th, 2021 | Merged |
 | [#179](https://github.com/pgRouting/GSoC-pgRouting/pull/179) |  GSoC-2021 Week5: pgr_edgeColoring | July 11th, 2021 | Merged |
@@ -206,6 +207,23 @@ The deliverables for the proposal would be:
 ### Week 9 (August 2nd - August 8th)
 
 ### Week 8 (July 26th - August 1st)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-August/004786.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-August/002223.html)
+
+- **What did I get done this week?**
+
+    - Refined the pgTap files.
+    - Added more pgTap tests to the file `edge-cases.sql`.
+    - Made a pull request with all these changes ([#186](https://github.com/pgRouting/GSoC-pgRouting/pull/186)).
+
+- **What do I plan on doing next week?**
+
+    - Refine the similar commits together and merge them in the main repository: https://github.com/pgRouting/GSoC-pgRouting.
+    - Final fixing and updating of files failing on building according to new styles.
+
+- **Am I blocked on anything?**
+
+    - No, I am not blocked on anything.
 
 ### Week 7 (July 19th - July 25th)
 
@@ -449,6 +467,10 @@ The deliverables for the proposal would be:
 
 10. **July 23**
      - Discussion about how to create pgTap tests on different types of Graphs.
+
+
+11. **July 30**
+     - Discussion about how to combine commit together and merge them in the main repository: https://github.com/pgRouting/GSoC-pgRouting.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
