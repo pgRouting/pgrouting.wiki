@@ -251,7 +251,7 @@ The deliverables for the proposal would be:
 - **What did I get done this week?**
 
     - Made `tools/testers/doc_queries_generator.pl -alg coloring` test pass.
-    - Made pgTap tests pass.
+    - Made `tools/developer/taptest.sh coloring/edgeColoring -p 5432` pass.
     - Made a pull request with all these changes ([#182](https://github.com/pgRouting/GSoC-pgRouting/pull/182)).
 
 - **What do I plan on doing next week?**
