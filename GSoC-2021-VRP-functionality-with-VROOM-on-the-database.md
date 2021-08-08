@@ -204,7 +204,7 @@ Only if time allows:
 
 ### Week 9 (August 2nd - August 8th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-Aug), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-Aug)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-August/004794.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-August/002225.html)
 
 - **What did I get done this week?**
 
@@ -217,7 +217,8 @@ Only if time allows:
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Merge the changes to the vrprouting repository develop branch.
+    - Work on creating the presentation.
 
 - **Am I blocked on anything?**
 
