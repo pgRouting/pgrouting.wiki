@@ -188,6 +188,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#188](https://github.com/pgRouting/GSoC-pgRouting/pull/188) |  GSoC-2021 Week9: pgr_edgeColoring | August 6th, 2021 | Merged |
 | [#186](https://github.com/pgRouting/GSoC-pgRouting/pull/186) |  GSoC-2021 Week8: pgr_edgeColoring | August 2nd, 2021 | Merged |
 | [#184](https://github.com/pgRouting/GSoC-pgRouting/pull/184) |  GSoC-2021 Week7: pgr_edgeColoring | July 24th, 2021 | Merged |
 | [#182](https://github.com/pgRouting/GSoC-pgRouting/pull/182) |  GSoC-2021 Week6: pgr_edgeColoring | July 19th, 2021 | Merged |
@@ -205,6 +206,23 @@ The deliverables for the proposal would be:
 ### Week 10 (August 9th - August 15th)
 
 ### Week 9 (August 2nd - August 8th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-August/004792.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-August/002224.html)
+
+- **What did I get done this week?**
+
+    - Refined all the files I have worked on during the GSoC period.
+    - Combined all the commits according to proper files and folders wise.
+    - Made a pull request with all these changes ([#188](https://github.com/pgRouting/GSoC-pgRouting/pull/188)).
+
+- **What do I plan on doing next week?**
+
+    - Create an issue of my GSoC work on: https://github.com/pgRouting/pgrouting/issues
+    - Create a pull request in the `pgRouting` main repository: https://github.com/pgRouting/pgrouting/pulls
+
+- **Am I blocked on anything?**
+
+    - No, I am not blocked on anything.
 
 ### Week 8 (July 26th - August 1st)
 
@@ -468,9 +486,11 @@ The deliverables for the proposal would be:
 10. **July 23**
      - Discussion about how to create pgTap tests on different types of Graphs.
 
-
 11. **July 30**
      - Discussion about how to combine commit together and merge them in the main repository: https://github.com/pgRouting/GSoC-pgRouting.
+
+12. **August 06**
+     - Discussion about how to create issue and final pull request to merge GSoC work in the `pgRouting` main repository: https://github.com/pgRouting/pgrouting.
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
