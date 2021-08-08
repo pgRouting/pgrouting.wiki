@@ -161,6 +161,7 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#189](https://github.com/pgRouting/GSoC-pgRouting/pull/189) | GSoC-2021 Week 9: vrp_vroom | Aug 8th, 2021 | Merged |
 | [#185](https://github.com/pgRouting/GSoC-pgRouting/pull/185) | GSoC-2021 Week 8: vrp_vroom | July 31st, 2021 | Merged |
 | [#183](https://github.com/pgRouting/GSoC-pgRouting/pull/183) | GSoC-2021 Week 7: vrp_vroom | July 24th, 2021 | Merged |
 | [#180](https://github.com/pgRouting/GSoC-pgRouting/pull/180) | GSoC-2021 Week 6: vrp_vroom | July 18th, 2021 | Merged |
@@ -203,14 +204,16 @@ Only if time allows:
 
 ### Week 9 (August 2nd - August 8th)
 
-<!---
-
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-Aug), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-Aug)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Made changes in SQL, code, doc, docqueries, pgTAP tests for new signature.
+    - Made changes in README and CMakeLists.txt
+    - Added more pgTAP tests.
+    - Modified sampledata (vroomdata), and added constraints.
+    - Updated Documentation
+    - Made a pull request with all these changes ([#189](https://github.com/pgRouting/GSoC-pgRouting/pull/189)).
 
 - **What do I plan on doing next week?**
 
@@ -218,13 +221,7 @@ Only if time allows:
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
--->
+    - No blocking issues.
 
 ### Week 8 (July 26th - August 1st)
 
