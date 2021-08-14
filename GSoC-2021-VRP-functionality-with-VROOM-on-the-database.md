@@ -181,7 +181,7 @@ Only if time allows:
 
 ### Week 10 (August 9th - August 15th)
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-August/004805.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-August/002226.html)
 
 - **What did I get done this week?**
 
@@ -192,8 +192,8 @@ Only if time allows:
 
 - **What do I plan on doing next week?**
 
-    - Making the final presentation and report of the work.
-    - Submitting the final evaluation of my mentors.
+    - Make the final presentation and report of the work.
+    - Submit the final evaluation of my mentors.
 
 - **Am I blocked on anything?**
 
