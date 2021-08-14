@@ -161,6 +161,8 @@ Only if time allows:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#11](https://github.com/pgRouting/vrprouting/pull/11) | Updated documentation for develop | Aug 13th, 2021 | Merged |
+| [#10](https://github.com/pgRouting/vrprouting/pull/10) | [GSoC-2021] Experimental VROOM Category functions - vrp_vroom, vrp_vroomJobs, vrp_vroomShipments | Aug 11th, 2021 | Merged |
 | [#189](https://github.com/pgRouting/GSoC-pgRouting/pull/189) | GSoC-2021 Week 9: vrp_vroom | Aug 8th, 2021 | Merged |
 | [#185](https://github.com/pgRouting/GSoC-pgRouting/pull/185) | GSoC-2021 Week 8: vrp_vroom | July 31st, 2021 | Merged |
 | [#183](https://github.com/pgRouting/GSoC-pgRouting/pull/183) | GSoC-2021 Week 7: vrp_vroom | July 24th, 2021 | Merged |
@@ -179,28 +181,23 @@ Only if time allows:
 
 ### Week 10 (August 9th - August 15th)
 
-<!---
-
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-May), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-May)
 
 - **What did I get done this week?**
 
-    - <short summary of work done (2 or 3 lines)>
-    - Made a pull request with all these changes ([#PRNo](https://github.com/pgRouting/GSoC-pgRouting/pull/)).
+    - Merged two pull requests to the vrpRouting repository's develop branch:
+      - [#10](https://github.com/pgRouting/vrprouting/pull/10): Experimental VROOM Category functions - vrp_vroom, vrp_vroomJobs, vrp_vroomShipments
+      - [#11](https://github.com/pgRouting/vrprouting/pull/11): Updated documentation for develop (added name in contributors list, updated release notes)
+    - Created a tag [2021-krashish8-vroom-category](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2021-krashish8-vroom-category) in GSoC-pgRouting containing the code of the experimental VROOM Category functions: vrp_vroom, vrp_vroomJobs, vrp_vroomShipments.
 
 - **What do I plan on doing next week?**
 
-    - <short summary of a general plan (2 or 3 lines)>
+    - Making the final presentation and report of the work.
+    - Submitting the final evaluation of my mentors.
 
 - **Am I blocked on anything?**
 
-    - <short summary of any blocking issue>
-
-
-- **Meetings attended in this week**
-
-    - **Date**: Summary of the meeting.
--->
+    - No blocking issues
 
 ### Week 9 (August 2nd - August 8th)
 
