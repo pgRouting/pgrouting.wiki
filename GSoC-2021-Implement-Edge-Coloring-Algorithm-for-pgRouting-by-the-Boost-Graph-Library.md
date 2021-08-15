@@ -188,6 +188,8 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#2084](https://github.com/pgRouting/pgrouting/pull/2084) |  [GSoC-2021] Updating pgr_edgeColoring Doc | August 13th, 2021 | Merged |
+| [#2061](https://github.com/pgRouting/pgrouting/pull/2061) |  [GSoC-2021] Experimental Function - pgr_edgeColoring | August 11th, 2021 | Merged |
 | [#188](https://github.com/pgRouting/GSoC-pgRouting/pull/188) |  GSoC-2021 Week9: pgr_edgeColoring | August 6th, 2021 | Merged |
 | [#186](https://github.com/pgRouting/GSoC-pgRouting/pull/186) |  GSoC-2021 Week8: pgr_edgeColoring | August 2nd, 2021 | Merged |
 | [#184](https://github.com/pgRouting/GSoC-pgRouting/pull/184) |  GSoC-2021 Week7: pgr_edgeColoring | July 24th, 2021 | Merged |
@@ -204,6 +206,26 @@ The deliverables for the proposal would be:
 ## Second Coding Period (July 12th - August 15th)
 
 ### Week 10 (August 9th - August 15th)
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-August/004807.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-August/002227.html)
+
+- **What did I get done this week?**
+
+    - Merged two Pull Requests in the [pgRouting develop](https://github.com/pgRouting/pgrouting/tree/develop) branch:
+        - [#2061](https://github.com/pgRouting/pgrouting/pull/2061): Experimental Function - pgr_edgeColoring
+        - [#2084](https://github.com/pgRouting/pgrouting/pull/2084): Updating pgr_edgeColoring Doc
+    - Created a issue for adding `pgr_edgeColoring` in pgRouting: 
+        - [#2060](https://github.com/pgRouting/pgrouting/issues/2060): Detailed signature of the new function pgr_edgeColoring to be added in pgRouting
+    - Created a tag in [GSoC-pgRouting](https://github.com/pgRouting/GSoC-pgRouting) containing the code of experimental function `pgr_edgeCOloring`: [GSoC-2021-veenits123-edgeColoring](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/GSoC-2021-veenits123-edgeColoring)
+
+- **What do I plan on doing next week?**
+
+    - Make the final report along with the presentation of the work.
+    - Submit the final evaluation of my mentors.
+
+- **Am I blocked on anything?**
+
+    - No, I am not blocked on anything.
 
 ### Week 9 (August 2nd - August 8th)
 
@@ -490,7 +512,12 @@ The deliverables for the proposal would be:
      - Discussion about how to combine commit together and merge them in the main repository: https://github.com/pgRouting/GSoC-pgRouting.
 
 12. **August 06**
-     - Discussion about how to create issue and final pull request to merge GSoC work in the `pgRouting` main repository: https://github.com/pgRouting/pgrouting.
+     - Discussion about how to create an issue and final pull request to merge GSoC work in the `pgRouting` main repository: https://github.com/pgRouting/pgrouting.
+
+13. **August 10**
+     - Reviewing of the final pull request that needs to get merged in the [`pgRouting` develop](https://github.com/pgRouting/pgrouting/tree/develop) branch: [(#2061)](https://github.com/pgRouting/pgrouting/pull/2061): Experimental Function - pgr_edgeColoring.
+     - Discussion on how to create a tag for the GSoC work.
+
 
 ## Pre-Bonding Period (March 10th - April 13th)
 
