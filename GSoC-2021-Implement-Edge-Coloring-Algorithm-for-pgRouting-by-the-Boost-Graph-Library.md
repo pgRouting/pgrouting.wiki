@@ -209,11 +209,11 @@ https://docs.google.com/presentation/d/1NMg7qBB1QMqyygdzpqZvp6aRlG7iUkGWrpYQy1dd
 
 # Final Report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()(sent to these two mailing lists of OSGeo).
+**Report Mail** - [[SoC]](), [[pgrouting-dev]]() (sent to these two mailing lists of OSGeo).
 
 Hello everyone,
 
-With GSoC coming to an end, I hereby present my final report of the work I have done over the past two and half months. It has been an awesome experience and great learning, working with the pgRouting community and mentors. This report is following the guidelines set by Google and OSGeo GSoC Admins.
+With GSoC coming to an end, I hereby present my final report of the work I have done over the past two and half months. It has been an awesome experience and great learning, working with the pgRouting community and mentors. This report is following the guidelines set by [Google](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2021-August/004804.html).
 
 **Title:** Implement Edge Coloring Algorithm for pgRouting by the Boost Graph Library
 
