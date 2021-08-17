@@ -209,7 +209,7 @@ https://docs.google.com/presentation/d/1NMg7qBB1QMqyygdzpqZvp6aRlG7iUkGWrpYQy1dd
 
 # Final Report
 
-**Report Mail** - [[SoC]](), [[pgrouting-dev]]() (sent to these two mailing lists of OSGeo).
+**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2021-August/004814.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2021-August/002229.html) (sent to these two mailing lists of OSGeo).
 
 Hello everyone,
 
@@ -223,7 +223,7 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
 
 - **Edge Coloring:** It is an algorithm used for coloring the edges for the vertices in the graph. It is an assignment of colors to the edges of the graph so that no two adjacent edges have the same color.
 If edges are ordered as e1, e2, ..., en it assigns colors c1, c2, ..., cn in such a way that no vertex connects with 2 edges of the same color.
-It is used in several representations of real-world systems like traffic signalling, bi-processors, fiber-optic communication, etc. It can also tell us if a graph is Bipartite. It is implemented in Boost Graph Library (BGL) as [`boost::edge_coloring`](https://www.boost.org/doc/libs/1_77_0/libs/graph/doc/edge_coloring.html) . It is applicable for undirected and loop-free (i.e no self-loops and no parallel edges) graphs. It has a polynomial-time complexity of `O(|E| |V|)`.
+It is used in several representations of real-world systems like traffic signaling, bi-processors, fiber-optic communication, etc. It can also tell us if a graph is Bipartite. It is implemented in Boost Graph Library (BGL) as [`boost::edge_coloring`](https://www.boost.org/doc/libs/1_77_0/libs/graph/doc/edge_coloring.html) . It is applicable for undirected and loop-free (i.e no self-loops and no parallel edges) graphs. It has a polynomial-time complexity of `O(|E| |V|)`.
 
 **State of the Project Before GSoC:** pgRouting currently does not have this algorithm implemented. A single standard function does not exist for this coloring algorithm.
 
@@ -262,7 +262,7 @@ It is used in several representations of real-world systems like traffic signall
 
 - **Slide Demonstration:** https://docs.google.com/presentation/d/1NMg7qBB1QMqyygdzpqZvp6aRlG7iUkGWrpYQy1ddK2E/edit?usp=sharing
 
-I am so glad to be a part of the amazing GSoC community. I have learnt a lot during this period and I am sure that will help me in my future development journey. I would be happy if my code proves beneficial to the community. Lastly, thank you everyone for the supports!
+I am so glad to be a part of the amazing GSoC community. I have learned a lot during this period and I am sure that will help me in my future development journey. I would be happy if my code proves beneficial to the community. Lastly, thank you everyone for the supports!
 
 Thanks and Regards,
 
