@@ -205,7 +205,11 @@ The deliverables for the proposal would be:
 
 # Slides
 
+https://docs.google.com/presentation/d/1NMg7qBB1QMqyygdzpqZvp6aRlG7iUkGWrpYQy1ddK2E/edit?usp=sharing
+
 # Final Report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()(sent to these two mailing lists of OSGeo).
 
 Hello everyone,
 
@@ -252,11 +256,11 @@ It is used in several representations of real-world systems like traffic signall
 
 **Images:**
 
-- **pgr_edgeColoring** 
+- **pgr_edgeColoring:** https://drive.google.com/file/d/1cPMjYeNolHJ2YjAsFc4RrOkbxcsheVMY/view?usp=sharing
 
 **Media:**
 
-- **Slide Demonstration:** 
+- **Slide Demonstration:** https://docs.google.com/presentation/d/1NMg7qBB1QMqyygdzpqZvp6aRlG7iUkGWrpYQy1ddK2E/edit?usp=sharing
 
 I am so glad to be a part of the amazing GSoC community. I have learnt a lot during this period and I am sure that will help me in my future development journey. I would be happy if my code proves beneficial to the community. Lastly, thank you everyone for the supports!
 
