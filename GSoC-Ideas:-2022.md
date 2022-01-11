@@ -58,7 +58,7 @@ We like contributions on the pgRouting's products:
 * Review the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)
 * Regardless of the product, in order for the mentors to consider the proposal, 
 the [pgrouting application requirements](#pgrouting-application-requirements) must be finished and well documented inside the proposal.
-  * Help for finishing these tasks will be provided by a mentor starting in pgrouting's [gitter channel](https://gitter.im/pgRouting/pgrouting)
+  * Help for finishing these tasks will be provided by a mentor in pgrouting's [gitter channel](https://gitter.im/pgRouting/pgrouting)
   * It is not forbidden that you guide each other
   * It is forbidden to copy/paste from each other's proposal.
   * It is forbidden to copy/paste from a past year's proposal.
@@ -84,7 +84,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked:
 See a list of projects on [pgRouting's Google Summer of Code site](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code).
 
 ## How to get started
-If you're interested, you should introduce yourself and your project idea on the [pgRouting Developer mailing list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev). Read our wiki pages for developers and debugging and ask for [help](https://gitter.im/pgRouting/pgrouting) if you get stuck.
+If you're interested, you should introduce yourself and your project idea on the [pgRouting Developer mailing list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev) and [pgrouting's gitter channel](https://gitter.im/pgRouting/pgrouting). Read our wiki pages for developers and debugging and ask for [help](https://gitter.im/pgRouting/pgrouting) if you get stuck.
 
 # pgRouting application requirements
 
@@ -100,8 +100,10 @@ Put the following Content inside the Issue:
 - [ ] Get familiar with pgRouting
 ```
 
+For the Intent of Application, please write a paragraph about yourself in a comment of this issue.
+
 ## Task 2: Experience with GitHub & Git
-Content of Issue:
+Create a new issue on your fork with the following content:
 ```
 - [ ] Fork the [GSoC-pgRouting](https://github.com/pgRouting/GSoC-pgRouting) repository
 - [ ] activate issues in your fork
@@ -119,7 +121,7 @@ Note: The pull request will not be honored, it is just for testing your skills u
 
 ## Task 3: Build locally pgRouting
 
-Create a new issue on your fork with the following content
+Create a new issue on your fork with the following content:
 ```
 - [ ] Install requirements
   * Look in the documentation what are the requirements
