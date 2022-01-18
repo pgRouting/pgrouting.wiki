@@ -31,7 +31,7 @@ Our mentors can mentor any project (unless otherwise stated).
 [Aasheesh Tiwari](https://github.com/aasheesht)|  | 2020 | GSoC-student 2018
 [Rahul Chauhan](https://github.com/rahulworld)|  | 2021 | GSoC-student 2017, 2018
 [Ashraf Hossain](https://github.com/ashrafroni)|  | 2021 | GSoC-student 2009, 2011
-[Ashish Kumar](https://github.com/krashish8)|  |  | GSoC-student 2020, 2021
+[Ashish Kumar](https://github.com/krashish8)| YES |  | GSoC-student 2020, 2021
 [Veenit Kumar](https://github.com/veenits123)|  |  | GSoC-student 2021
 
 # Introduction
