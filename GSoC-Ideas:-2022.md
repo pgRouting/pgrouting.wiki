@@ -86,7 +86,7 @@ The projects are of multiple sizes, classified as medium (~175 hours) or large (
 |12| Create a pgrouting2osm export tool so data can be moved to OSRM engine |  | [Design & implement](#details-of-idea-12)
 |13| Graph Asymmetric TRSP |  | [Design & implement](#details-of-idea-13)
 |14| Graph Contraction |  | [Design & implement](#details-of-idea-14)
-|15| Graph C++ VRP Algorithms |  | [Design & implement](#details-of-idea-15)
+|15| Graph C++ VRP Algorithms implementation |  | [Design & implement](#details-of-idea-15)
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -611,7 +611,7 @@ Languages needed for this idea: C/C++/SQL
 
 ## Details of idea 15
 
-**Graph C++ VRP Algorithms**
+**Graph C++ VRP Algorithms implementation**
 
 The VRP problems are the problems that deal with a fleet of vehicles with some constraints imposed (described below), and are NP-HARD problems, so a local optimized result is desired.
 
