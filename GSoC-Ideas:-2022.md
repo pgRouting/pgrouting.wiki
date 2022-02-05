@@ -81,7 +81,12 @@ The projects are of multiple sizes, classified as medium (~175 hours) or large (
 |7| Time Dependent shortest path algorithm |  | [Design & implement](#details-of-idea-7)
 |8| Create a Web API for pgRouting - pg_routeserv |  | [Develop the Web API on top of pg_featureserv](#details-of-idea-8)
 |9| Add Google OR Tools functionality in vrpRouting |  | [Set up Google OR Tools & use it on a function](#details-of-idea-9)
-|10| ... | ... | ...
+|10| Implement generic driving directions add-on to pgRouting |  | [Design & implement](#details-of-idea-10)
+|11| Improve osm2pgrouting import tool for OpenStreetMap data |  | [Rewrite Using libosmium](#details-of-idea-11)
+|12| Create a pgrouting2osm export tool so data can be moved to OSRM engine |  | [Design & implement](#details-of-idea-12)
+|13| Graph Asymmetric TRSP |  | [Design & implement](#details-of-idea-13)
+|14| Graph Contraction |  | [Design & implement](#details-of-idea-14)
+|15| Graph C++ VRP Algorithms |  | [Design & implement](#details-of-idea-15)
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -180,6 +185,12 @@ The section must contain the links to the 5 issues and to the pull request
 * [Details of idea 7](#details-of-idea-7)
 * [Details of idea 8](#details-of-idea-8)
 * [Details of idea 9](#details-of-idea-9)
+* [Details of idea 10](#details-of-idea-10)
+* [Details of idea 11](#details-of-idea-11)
+* [Details of idea 12](#details-of-idea-12)
+* [Details of idea 13](#details-of-idea-13)
+* [Details of idea 14](#details-of-idea-14)
+* [Details of idea 15](#details-of-idea-15)
 
 ## Details of idea 1
 
@@ -307,6 +318,7 @@ Talk with Vicky and Daniel as Georepublic has implemented such an algorithm for 
 Consider that at the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
 - User's Documentation
 - Comments on code when needed
 
@@ -337,6 +349,7 @@ From this [list](https://github.com/pgRouting/vrprouting/blob/develop/sql/sigs/v
 Consider that at the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
 - User's Documentation
 - Comments on code when needed
 
@@ -369,6 +382,7 @@ In your proposal:
 Consider that at the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
 - User's Documentation
 - Comments on code when needed
 
@@ -396,6 +410,7 @@ In your proposal:
 Consider that at the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
 - User's Documentation
 - Comments on code when needed
 
@@ -454,6 +469,175 @@ In your proposal:
 Consider that at the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 10
+
+**Implement generic driving directions add-on to pgRouting**
+
+There are two kinds of interfaces for an end user - using a map, or using driving directions: Go 500 mts, turn left on foo street, go 300 mts, turn right on bar street, destination is in 20 mts
+
+Based on OpenStreetMap data imported with osm2pgRouting, and the results of a Dijkstra query, create a generic driving directions function.
+
+In your proposal:
+
+-   Provide the design and plan of the implementation
+-   The details of the idea will be in the form of Proposed User’s Documentation.
+-   Be clear of the limits of the proposal.
+
+### Notes:
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 11
+
+**Improve osm2pgrouting import tool for OpenStreetMap data**
+
+osm2pgrouting is the import tool for OpenStreetMap data to pgRouting database. It needs to be modernized, by using  [libosmium](http://osmcode.org/libosmium)  which contains an abstraction for interacting with OpenStreetMap (OSM) files.
+
+Currently we only read .osm, with a limited size, by using libosmium we also expect to process other available formats.
+
+The way of working will be incremental, by making small snippets to do small basic task, and refining or adding more snippets until the desired functionality is archived.
+
+In your proposal:
+
+-   Provide the design and plan of the implementation
+-   The details of the idea will be in the form of Proposed User’s Documentation.
+-   Be clear of the limits of the proposal.
+
+### Notes:
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 12
+
+**Create a pgrouting2osm export tool so data can be moved to OSRM engine**
+
+There is no such tool!!!
+
+Sometimes, people capture locally the database information that could be exported to osm format. This might be because of the desire to contribute to OSM dataset or because of the privacy of their data but they want to use other routing tools that use OSM structure. So, a tool is needed that can export the pgRouting data to osm format.
+
+Testing is to be done by exporting to OSM format, and using the osm2pgrouting tool to import back again.
+
+The minimal requirement is to export ways & nodes that belong to a “Highway” tag.
+
+In your proposal:
+
+-   Provide the design and plan of the implementation
+-   The details of the idea will be in the form of Proposed User’s Documentation.
+-   Be clear of the limits of the proposal.
+
+### Notes:
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 13
+
+**Graph Asymmetric TRSP**
+
+Currently the function `pgr_TSP` only works with a symmetric cost matrix. In real life situations, “going to”, and “coming from” have sometimes large differences. This idea involves implementing an asymmetric TSP for a directed graph.
+
+This problem is NP-HARD problem so a local optimization is what we look for.
+
+In your proposal:
+
+-   Provide the design of the algorithm and a plan of the implementation
+-   Research about existing implementations, research papers, etc. and document it.
+-   The details of the idea will be in the form of Proposed User’s Documentation.
+-   Be clear of the limits of the proposal.
+
+### Notes:
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 14
+
+**Graph Contraction**
+
+There are many contraction techniques that are not implemented yet.
+
+Choose only **one** from the following:
+-   Edge contraction
+-   Contraction Hierarchies
+-   Area Contraction
+
+In your proposal:
+
+-   Provide the design of the contraction technique chosen and a plan of the implementation
+-   Research about existing implementations, research papers, etc. and document it.
+-   The details of the idea will be in the form of Proposed User’s Documentation.
+-   Be clear of the limits of the proposal.
+
+### Notes:
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
+- User's Documentation
+- Comments on code when needed
+
+Languages needed for this idea: C/C++/SQL
+
+## Details of idea 15
+
+**Graph C++ VRP Algorithms**
+
+The VRP problems are the problems that deal with a fleet of vehicles with some constraints imposed (described below), and are NP-HARD problems, so a local optimized result is desired.
+
+Design an implement the fleet behavior using data returned by the  [pgRouting Cost Matrix category](https://docs.pgrouting.org/latest/en/costMatrix-category.html).
+
+Choose only **one** from the following:
+-   **VRP with Multiple Trips**: Sometimes a vehicle has to load cargo, deliver all the cargo, go back to the base to load more cargo and go back again, with minimal cost, so an optimized route has to be found.
+-   **VRP Truck & Trailer routing problem**: Trailer because of width / height dimensions have implicit restrictions based on the angle of the routes. So for example for a U-turn they need to have sufficient space to perform it. In this problem the trailer only does one trip.
+-   **VRP Capacitated location routing problem**: Consists of opening one or more depots on a given set of a-priori defined depot locations, and designing, for each opened depot, a number of routes in order to supply the demands of a given set of customers.
+-   **VRP Support for multiple capacities**: Distribution of products with multiple categories, where measuring units for each product can be different. For example: Transporting feathers and fabrics, the feathers take a lot of volume and the fabric take a lot of weight, and the vehicle has volume and weight limitation Each vehicle is allowed to have more than one trip.
+-   **VRP Museum visitor routing problem**: Each visitor group has some exhibit rooms of interest. The visiting route of a certain visitor group requires going through all the exhibit rooms that the group wants to visit. Routes need to be scheduled based on certain criteria to avoid congestion and/or prolonged touring time.
+-   **Test driven code improvement on current VRP functions**: The focus will be to improve  `vrp_pgr_pickDeliver`  function, with a different name & parameters names & types using VROOM terminology. A first stage is to create the pgtap tests that will drive the SQL code functionality, and the fixes on the existing base code that will make the tests pass. Consider [date/time](https://www.postgresql.org/docs/13/datatype-datetime.html)  types as part of your design. To make your pgtap tests use a 5 pick & deliver set of orders from the  [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/)  benchmark tests.
+
+In your proposal:
+
+-   Provide the design of the algorithm chosen and a plan of the implementation
+-   Research about existing implementations, research papers, etc. and document it.
+-   The details of the idea will be in the form of Proposed User’s Documentation.
+-   Be clear of the limits of the proposal.
+
+### Notes:
+
+Consider that at the expected products at the end of GSoC are:
+
+- Self Documented Code (SQL, C, C++)
+- Simple pgTAP tests
 - User's Documentation
 - Comments on code when needed
 
