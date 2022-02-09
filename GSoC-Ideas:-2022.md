@@ -65,13 +65,14 @@ the [pgrouting application requirements](#pgrouting-application-requirements) mu
   * It is not forbidden that you guide each other
   * It is forbidden to copy/paste from each other's proposal.
   * It is forbidden to copy/paste from a past year's proposal.
+* We would advise you to choose a different idea that is not chosen by some other student. If the idea is same, the exact algorithm should differ (e.g. choosing two different Boost Graph algorithms). So, please mention in the [Gitter channel]((https://gitter.im/pgRouting/pgrouting)) any idea that you are working upon, to make sure that some other student is not simultaneously working on the same idea.
 
 
 # Summary of Ideas
 
 The projects are of multiple sizes, classified as medium (~175 hours) or large (~350 hours). Choose accordingly, based on your availability. Some projects can be classified in either of the categories, depending on the depth of implementation, so please mention in your proposal the timeline and the total hours.
 
-Apart from the ideas mentioned below, you can choose any interesting ideas from the current [issues](https://github.com/pgRouting/pgrouting/issues) (such as [Functionality Request](https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3A%22Functionality+Request%22) or [Discussion](https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3ADiscussion)), but please comment on the issue to know its current status and its relevance as a GSoC Idea. Not to mention, "small" bug fixes or feature addition don't comply as a complete GSoC project, but they can be worked upon anytime before the GSoC coding period to become more familiar with the pgRouting's codebase.
+Apart from the ideas mentioned below, you can choose any interesting ideas from the current [issues](https://github.com/pgRouting/pgrouting/issues) (such as [Functionality Request](https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3A%22Functionality+Request%22) or [Discussion](https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3ADiscussion)), but please comment on the issue to know its current status and its relevance as a GSoC Idea. Not to mention, "small" bug fixes or feature addition don't comply with a complete GSoC project, but they can be worked upon anytime before the GSoC coding period to become more familiar with the pgRouting's codebase.
 
 To give you an idea about possible pgRouting GSoC **ideas** that can be worked upon:
 
@@ -215,7 +216,7 @@ In your proposal:
 ### Notes:
 From this [list](https://github.com/pgRouting/pgrouting/blob/develop/sql/sigs/pgrouting--3.4.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of pgRouting.
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code
 - User's Documentation
@@ -287,7 +288,7 @@ SELECT * FROM pgr_dijkstra('SELECT * FROM foo', 1, 7);
 
 [Jupyter Notebooks](https://jupyter.org/) are a popular tool to do interactive computing across dozens of programming languages.
 
-The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text. This makes it an interesting candidate to learn pgRouting as an alternative to the existing workshop.
+The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations, and narrative text. This makes it an interesting candidate to learn pgRouting as an alternative to the existing workshop.
 
 In your proposal:
 * Give an overview of the workshop content, the data used, the software used, etc.
@@ -298,7 +299,7 @@ In your proposal:
 ### Notes:
 From this [list](https://github.com/pgRouting/vrprouting/blob/main/sql/sigs/vrprouting--0.0.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of pgRouting.
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - A Jupyter Notebook with an interactive workshop to learn pgRouting
 - Notebook ready to be published and shared
@@ -308,8 +309,8 @@ Consider that at the expected products at the end of GSoC are:
 
 **Tour recommendation algorithm**
 
-Think of a use case, where you want to know get a route/tour recommendation of a certain time/length/etc.., for example to do a sightseeing tour, a jogging/cycling course, a patrol route or something similar. 
-This can be a round tour with same start and end point, or the start point can be different from the end point of the tour. 
+Think of a use case, where you want to get a route/tour recommendation of a certain time/length/etc.., for example, to do a sightseeing tour, a jogging/cycling course, a patrol route, or something similar. 
+This can be a round tour with the same start and end point, or the start point can be different from the end point of the tour. 
 
 In your proposal:
 * Provide the design of the tour recommendation algorithm and a plan of the implementation
@@ -320,7 +321,7 @@ In your proposal:
 ### Notes:
 Talk with Vicky and Daniel as Georepublic has implemented such an algorithm for a customer use case, so we can discuss with you about your idea.
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -333,7 +334,7 @@ Languages needed for this idea: C/C++/SQL
 
 **Add VROOM Plan mode functionality in vrpRouting**
 
-[VROOM](https://github.com/VROOM-Project/vroom/) is a "well known" project for VRP problem. The use of the heuristics used by VROOM using data from the database is of great interest.
+[VROOM](https://github.com/VROOM-Project/vroom/) is a "well-known" project for the VRP problem. The use of the heuristics used by VROOM using data from the database is of great interest.
 
 VROOM has two [solving modes](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md#solving-mode) - Default VRP and the Plan mode. The functions for the Default VRP mode are already present in vrpRouting. Add a function for the Plan mode to vrpRouting.
 
@@ -343,7 +344,7 @@ Additionally, look at the VROOM [example_3.json](https://github.com/VROOM-Projec
 
 In your proposal:
 * Give an overview of VROOM and its terminology.
-* Use VROOM terminology for plan mode and port it into a function design in the [vrpRouting](https://github.com/pgRouting/vrprouting) extension
+* Use VROOM terminology for plan mode and port it into a functional design in the [vrpRouting](https://github.com/pgRouting/vrprouting) extension
 * The details of the idea will be in the form of Proposed User's Documentation.
 * Be clear of the limits of the proposal.
 * To make your pgtap tests use a 5 pick & deliver set of orders from the [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) benchmark tests. Get the smallest test lc101.txt port the [information](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/documentation/) to a suitable graph. You can use a graph tool of your preference to plot the nodes, their position and join with a line the pickup with the delivery. 
@@ -351,7 +352,7 @@ In your proposal:
 ### Notes:
 From this [list](https://github.com/pgRouting/vrprouting/blob/develop/sql/sigs/vrprouting--0.3.sig) of installed functions ignore the ones that start with `_` those are internal functions and are not API to the user of vrpRouting. The VROOM functions already present in vrpRouting start with the `vrp_vroom` prefix.
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -364,7 +365,7 @@ Languages needed for this idea: C/C++/SQL
 
 **Multi-modal path planning**
 
-Multi modal routing is the transportation under a single trip, but performed with at least two different means of transport.
+Multimodal routing is the transportation under a single trip but performed with at least two different means of transport.
 
 For example, to go to work: car, bus, pedestrian, subway, pedestrian (route taxi to bus stop, route bus from stop to stop, rout pedestrian from stop to subway, route subway from stop to stop, rout pedestrian from subway to destination)
 
@@ -373,7 +374,7 @@ Coding has two options:
 -   Develop using current pgRouting tools. (Using SQL)
 -   Develop using C++ to add to pgRouting functionality
 
-This functionality was implemented in GSoC 2011, but was not added to pgRouting. Things have changed since then, so it will be implemented from scratch, following the current pgRouting coding practices. You can refer to these wiki pages for hints: [[Multi modal Public Transit Routing|Multi-modal-Public-Transit-Routing]] and [[Transit Routing Tutorial|MMPTR-Tutorial]], but please don't directly copy/paste from these pages into your proposal.
+This functionality was implemented in GSoC 2011 but was not added to pgRouting. Things have changed since then, so it will be implemented from scratch, following the current pgRouting coding practices. You can refer to these wiki pages for hints: [[Multi modal Public Transit Routing|Multi-modal-Public-Transit-Routing]] and [[Transit Routing Tutorial|MMPTR-Tutorial]], but please don't directly copy/paste from these pages into your proposal.
 
 In your proposal:
 
@@ -384,7 +385,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -395,13 +396,13 @@ Languages needed for this idea: C/C++/SQL
 
 ## Details of idea 7
 
-**Time Dependent shortest path algorithm**
+**Time-Dependent shortest path algorithm**
 
-Time Dependent shortest path algorithm tries to find the shortest path between the nodes, considering the fact that costs may change during moving along the path. The current functions in pgRouting only take into account the costs at a certain time.
+The time-Dependent shortest path algorithm tries to find the shortest path between the nodes, considering the fact that costs may change during moving along the path. The current functions in pgRouting only take into account the costs at a certain time.
 
-Extend the pgRouting library to support time-dependent shortest path routing where the edge weights are function of time and other parameters. Unlike static scenario, where the edge weights do not change here, we assume that the weights change according to time. So, while traversing any edge, the algorithm must consider the cost of edge at that instant of time.
+Extend the pgRouting library to support time-dependent shortest path routing where the edge weights are a function of time and other parameters. Unlike static scenarios, where the edge weights do not change here, we assume that the weights change according to time. So, while traversing any edge, the algorithm must consider the cost of the edge at that instant of time.
 
-This functionality was implemented in GSoC 2011, but was not added to pgRouting. Things have changed since then, so it will be implemented from scratch, following the current pgRouting coding practices. You can refer to these wiki pages: [[Time dependent Dynamic Shortest Path|Time-dependent---Dynamic-Shortest-Path]], [[TDSP Details|TDSP-Details]] and [[TDSP Tutorial and Example|TDSP-Tutorial-and-Example]], but please don't directly copy/paste from these pages into your proposal.
+This functionality was implemented in GSoC 2011 but was not added to pgRouting. Things have changed since then, so it will be implemented from scratch, following the current pgRouting coding practices. You can refer to these wiki pages: [[Time dependent Dynamic Shortest Path|Time-dependent---Dynamic-Shortest-Path]], [[TDSP Details|TDSP-Details]] and [[TDSP Tutorial and Example|TDSP-Tutorial-and-Example]], but please don't directly copy/paste from these pages into your proposal.
 
 In your proposal:
 
@@ -412,7 +413,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -432,7 +433,7 @@ Languages needed for this idea: C/C++/SQL
 The main purpose of  `pg_routeserv`  would be:  
 
 -   Mechanism to load data into a suitable database schema (or specify how the data should be stored)
--   Allow to make requests from applications (API)
+-   Allow making requests from applications (API)
 -   Have a simple demo using the service
 
 In your proposal:
@@ -444,7 +445,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, Go, JS)
 - User's Documentation
@@ -464,14 +465,14 @@ Extend the vrpRouting library to add the Google OR Tools functionality in the fo
 
 In your proposal:
 
--   Use the Google OR-Tools terminology and port it into a function design in the vrpRouting extension
+-   Use the Google OR-Tools terminology and port it into a functional design in the vrpRouting extension
 -   Give an overview of Google OR-Tools, and demonstrate that you are familiar with using the Google OR-Tools library in C++.
 -   The details of the idea will be in the form of Proposed User’s Documentation.
 -   Be clear of the limits of the proposal.
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -484,7 +485,7 @@ Languages needed for this idea: C/C++/SQL
 
 **Implement generic driving directions add-on to pgRouting**
 
-There are two kinds of interfaces for an end user - using a map, or using driving directions: Go 500 mts, turn left on foo street, go 300 mts, turn right on bar street, destination is in 20 mts
+There are two kinds of interfaces for an end-user - using a map, or using driving directions: Go 500 metres, turn left on foo street, go 300 metres, turn right on bar street, the destination is in 20 metres
 
 Based on OpenStreetMap data imported with osm2pgRouting, and the results of a Dijkstra query, create a generic driving directions function.
 
@@ -496,7 +497,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -509,11 +510,11 @@ Languages needed for this idea: C/C++/SQL
 
 **Improve osm2pgrouting import tool for OpenStreetMap data**
 
-osm2pgrouting is the import tool for OpenStreetMap data to pgRouting database. It needs to be modernized, by using  [libosmium](http://osmcode.org/libosmium)  which contains an abstraction for interacting with OpenStreetMap (OSM) files.
+osm2pgrouting is the import tool for OpenStreetMap data to the pgRouting database. It needs to be modernized, by using  [libosmium](http://osmcode.org/libosmium)  which contains an abstraction for interacting with OpenStreetMap (OSM) files.
 
-Currently we only read .osm, with a limited size, by using libosmium we also expect to process other available formats.
+Currently, we only read .osm, with a limited size, by using libosmium we also expect to process other available formats.
 
-The way of working will be incremental, by making small snippets to do small basic task, and refining or adding more snippets until the desired functionality is archived.
+The way of working will be incremental, by making small snippets to do a small basic task, and refining or adding more snippets until the desired functionality is archived.
 
 In your proposal:
 
@@ -523,7 +524,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - User's Documentation
@@ -539,7 +540,7 @@ There is no such tool!!!
 
 Sometimes, people capture locally the database information that could be exported to osm format. This might be because of the desire to contribute to OSM dataset or because of the privacy of their data but they want to use other routing tools that use OSM structure. So, a tool is needed that can export the pgRouting data to osm format.
 
-Testing is to be done by exporting to OSM format, and using the osm2pgrouting tool to import back again.
+Testing is to be done by exporting to OSM format and using the osm2pgrouting tool to import back again.
 
 The minimal requirement is to export ways & nodes that belong to a “Highway” tag.
 
@@ -551,7 +552,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - User's Documentation
@@ -563,9 +564,9 @@ Languages needed for this idea: C/C++/SQL
 
 **Graph Asymmetric TRSP**
 
-Currently the function `pgr_TSP` only works with a symmetric cost matrix. In real life situations, “going to”, and “coming from” have sometimes large differences. This idea involves implementing an asymmetric TSP for a directed graph.
+Currently, the function `pgr_TSP` only works with a symmetric cost matrix. In real-life situations, “going to”, and “coming from” have sometimes large differences. This idea involves implementing an asymmetric TSP for a directed graph.
 
-This problem is NP-HARD problem so a local optimization is what we look for.
+This problem is an NP-HARD problem so local optimization is what we look for.
 
 In your proposal:
 
@@ -576,7 +577,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -605,7 +606,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
@@ -620,15 +621,15 @@ Languages needed for this idea: C/C++/SQL
 
 The VRP problems are the problems that deal with a fleet of vehicles with some constraints imposed (described below), and are NP-HARD problems, so a local optimized result is desired.
 
-Design an implement the fleet behavior using data returned by the  [pgRouting Cost Matrix category](https://docs.pgrouting.org/latest/en/costMatrix-category.html).
+Design and implement the fleet behavior using data returned by the  [pgRouting Cost Matrix category](https://docs.pgrouting.org/latest/en/costMatrix-category.html).
 
 Choose only **one** from the following:
--   **VRP with Multiple Trips**: Sometimes a vehicle has to load cargo, deliver all the cargo, go back to the base to load more cargo and go back again, with minimal cost, so an optimized route has to be found.
--   **VRP Truck & Trailer routing problem**: Trailer because of width / height dimensions have implicit restrictions based on the angle of the routes. So for example for a U-turn they need to have sufficient space to perform it. In this problem the trailer only does one trip.
--   **VRP Capacitated location routing problem**: Consists of opening one or more depots on a given set of a-priori defined depot locations, and designing, for each opened depot, a number of routes in order to supply the demands of a given set of customers.
--   **VRP Support for multiple capacities**: Distribution of products with multiple categories, where measuring units for each product can be different. For example: Transporting feathers and fabrics, the feathers take a lot of volume and the fabric take a lot of weight, and the vehicle has volume and weight limitation Each vehicle is allowed to have more than one trip.
+-   **VRP with Multiple Trips**: Sometimes a vehicle has to load cargo, deliver all the cargo, go back to the base to load more cargo, and go back again, with minimal cost, so an optimized route has to be found.
+-   **VRP Truck & Trailer routing problem**: Trailer because of width/height dimensions have implicit restrictions based on the angle of the routes. So for example for a U-turn, they need to have sufficient space to perform it. In this problem, the trailer only does one trip.
+-   **VRP Capacitated location routing problem**: Consists of opening one or more depots on a given set of a-priori defined depot locations and designing, for each opened depot, a number of routes in order to supply the demands of a given set of customers.
+-   **VRP Support for multiple capacities**: Distribution of products with multiple categories, where measuring units for each product can be different. For example: Transporting feathers and fabrics, the feathers take a lot of volume and the fabric takes a lot of weight, and the vehicle has volume and weight limitations. Each vehicle is allowed to have more than one trip.
 -   **VRP Museum visitor routing problem**: Each visitor group has some exhibit rooms of interest. The visiting route of a certain visitor group requires going through all the exhibit rooms that the group wants to visit. Routes need to be scheduled based on certain criteria to avoid congestion and/or prolonged touring time.
--   **Test driven code improvement on current VRP functions**: The focus will be to improve  `vrp_pgr_pickDeliver`  function, with a different name & parameters names & types using VROOM terminology. A first stage is to create the pgtap tests that will drive the SQL code functionality, and the fixes on the existing base code that will make the tests pass. Consider [date/time](https://www.postgresql.org/docs/13/datatype-datetime.html)  types as part of your design. To make your pgtap tests use a 5 pick & deliver set of orders from the  [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/)  benchmark tests.
+-   **Test-driven code improvement on current VRP functions**: The focus will be to improve  `vrp_pgr_pickDeliver`  function, with different name & parameters names & types using VROOM terminology. The first stage is to create the pgtap tests that will drive the SQL code functionality and the fixes on the existing base code that will make the tests pass. Consider [date/time](https://www.postgresql.org/docs/13/datatype-datetime.html)  types as part of your design. To make your pgtap tests use a 5 pick & deliver set of orders from the  [li & lim](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/)  benchmark tests.
 
 In your proposal:
 
@@ -639,7 +640,7 @@ In your proposal:
 
 ### Notes:
 
-Consider that at the expected products at the end of GSoC are:
+Consider that the expected products at the end of GSoC are:
 
 - Self Documented Code (SQL, C, C++)
 - Simple pgTAP tests
