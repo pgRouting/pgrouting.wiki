@@ -1,4 +1,5 @@
 
+
 ## pgRouting's GSoC Ideas for 2022
 
 This page is always a work in progress because we admit new ideas!
@@ -68,7 +69,11 @@ the [pgrouting application requirements](#pgrouting-application-requirements) mu
 
 # Summary of Ideas
 
-The projects are of multiple sizes, classified as medium (~175 hours) or large (~350 hours). Choose accordingly, based on your availability. To give you an idea about possible pgRouting GSoC **ideas** that can be worked upon:
+The projects are of multiple sizes, classified as medium (~175 hours) or large (~350 hours). Choose accordingly, based on your availability. Some projects can be classified in either of the categories, depending on the depth of implementation, so please mention in your proposal the timeline and the total hours.
+
+Apart from the ideas mentioned below, you can choose any interesting ideas from the current [issues](https://github.com/pgRouting/pgrouting/issues) (such as [Functionality Request](https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3A%22Functionality+Request%22) or [Discussion](https://github.com/pgRouting/pgrouting/issues?q=is%3Aissue+is%3Aopen+label%3ADiscussion)), but please comment on the issue to know its current status and its relevance as a GSoC Idea. Not to mention, "small" bug fixes or feature addition don't comply as a complete GSoC project, but they can be worked upon anytime before the GSoC coding period to become more familiar with the pgRouting's codebase.
+
+To give you an idea about possible pgRouting GSoC **ideas** that can be worked upon:
 
 | # | Title | Duration | Description
 |---|-----|---|-----|
