@@ -90,7 +90,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 |10| Implement generic driving directions add-on to pgRouting |  | [Design & implement](#details-of-idea-10)
 |11| Improve osm2pgrouting import tool for OpenStreetMap data |  | [Rewrite Using libosmium](#details-of-idea-11)
 |12| Create a pgrouting2osm export tool so data can be moved to OSRM engine |  | [Design & implement](#details-of-idea-12)
-|13| Graph Asymmetric TRSP |  | [Design & implement](#details-of-idea-13)
+|13| Graph Asymmetric TSP |  | [Design & implement](#details-of-idea-13)
 |14| Graph Contraction |  | [Design & implement](#details-of-idea-14)
 |15| Graph C++ VRP Algorithms implementation |  | [Design & implement](#details-of-idea-15)
 
