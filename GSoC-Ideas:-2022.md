@@ -562,7 +562,7 @@ Languages needed for this idea: C/C++/SQL
 
 ## Details of idea 13
 
-**Graph Asymmetric TRSP**
+**Graph Asymmetric TSP**
 
 Currently, the function `pgr_TSP` only works with a symmetric cost matrix. In real-life situations, “going to”, and “coming from” have sometimes large differences. This idea involves implementing an asymmetric TSP for a directed graph.
 
