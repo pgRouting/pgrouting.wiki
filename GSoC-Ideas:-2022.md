@@ -35,6 +35,7 @@ Our mentors can mentor any project (unless otherwise stated).
 [Ashraf Hossain](https://github.com/ashrafroni)|  | 2021 | GSoC-student 2009, 2011
 [Ashish Kumar](https://github.com/krashish8)| YES |  | GSoC-student 2020, 2021
 [Veenit Kumar](https://github.com/veenits123)| YES |  | GSoC-student 2021
+[Rajat Shinde](https://github.com/omshinde)| YES |  | Mentor for UN OSGeo 2021 Challenge <br />(Only available for mentoring Idea 3)
 
 # Introduction
 
