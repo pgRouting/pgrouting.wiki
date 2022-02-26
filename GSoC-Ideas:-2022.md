@@ -81,7 +81,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 |---|-----|---|-----|
 |1| Add functionality to pgRoutingLayer plugin | 175/350 hours |[Design & implement](#details-of-idea-1)
 |2| GRAPH C++ Boost graph algorithms | 175/350 hours |[Set up the algorithms to be used with pgRouting](#details-of-idea-2)
-|3| Workshop for Jupyter Notebook | | [Develop an interactive pgRouting workshop using Jupyter Notebook](#details-of-idea-3)
+|3| Workshop for Jupyter Notebook | 175/350 hours | [Develop an interactive pgRouting workshop using Jupyter Notebook](#details-of-idea-3)
 |4| Tour recommendation algorithm | | [Implement an algorithm that recommends routes/tours](#details-of-idea-4)
 |5| Add VROOM Plan mode functionality in vrpRouting | | [Set up the VROOM plan mode & use it on a function](#details-of-idea-5)
 |6| Multi-modal path planning |  | [Design & implement](#details-of-idea-6)
