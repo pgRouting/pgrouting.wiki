@@ -200,6 +200,7 @@ The section must contain the links to the 5 issues and to the pull request
 * [Details of idea 13](#details-of-idea-13)
 * [Details of idea 14](#details-of-idea-14)
 * [Details of idea 15](#details-of-idea-15)
+* [Details of idea 16](#details-of-idea-16)
 
 ## Details of idea 1
 
