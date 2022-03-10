@@ -94,6 +94,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 |13| Graph Asymmetric TSP |  | [Design & implement](#details-of-idea-13)
 |14| Graph Contraction |  | [Design & implement](#details-of-idea-14)
 |15| Graph C++ VRP Algorithms implementation |  | [Design & implement](#details-of-idea-15)
+|16| OGC compliant output from pgRouting |  | [Design & implement](#details-of-idea-16)
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -638,6 +639,31 @@ In your proposal:
 -   Research about existing implementations, research papers, etc. and document it.
 -   The details of the idea will be in the form of Proposed User’s Documentation.
 -   Be clear of the limits of the proposal.
+
+## Details of idea 16
+
+**OGC compliant output from pgRouting**
+
+The Open Geospacial Consortium [OGC](https://www.ogc.org/) is currently working on the [OGC Route Exchange Model](http://docs.ogc.org/DRAFTS/21-001.html) and the [OGC API - Routes - Part 1: Core](http://docs.ogc.org/DRAFTS/21-000.html)
+The aim of this idea is to generate OGC conformant output functionality from pgRouting.
+
+The idea should be implemented on a postgres extension "pgRouting2rem" (currently is a suggested name)
+Part of the work should cover:
+
+- Determine the requisites of the extension
+- Use the following data as an example: https://download.osgeo.org/pgrouting/workshops/mumbai.osm.bz2
+- Create a function that based on a json format will give the result in rem format 
+- First focus: Make the function work on `pgr_dijkstra` in the following variation: one to one.
+ - The result as complete as possible in terms of attributes.
+- Second focus: Make the function work on `pgr_dijkstra` in the rest of the variation: one to many, many to one, many to many, combinations
+
+In your proposal:
+
+- Research about existing implementations of input and output (VROOM, OSRM).
+- Deep explanation of your understanding of the current drafts from OGC.
+- Be clear of the limits of the proposal.
+
+**NOTE**: if you are interested in this project let (@cvvergara) know in order to create a suitable repository for the work on this idea.
 
 ### Notes:
 
