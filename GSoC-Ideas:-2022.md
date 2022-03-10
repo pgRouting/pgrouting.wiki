@@ -646,14 +646,14 @@ In your proposal:
 **OGC compliant output from pgRouting**
 
 The Open Geospacial Consortium [OGC](https://www.ogc.org/) is currently working on the [OGC Route Exchange Model](http://docs.ogc.org/DRAFTS/21-001.html) and the [OGC API - Routes - Part 1: Core](http://docs.ogc.org/DRAFTS/21-000.html)
-The aim of this idea is to generate OGC conformant output functionality from pgRouting.
+The aim of this idea is to generate OGC conformant output functionality from pgRouting. A route in the Route Exchange Model (REM) is represented as a [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) Feature Collection.
 
 The idea should be implemented on a postgres extension "pgRouting2rem" (currently is a suggested name)
 Part of the work should cover:
 
 - Determine the requisites of the extension
 - Use the following data as an example: https://download.osgeo.org/pgrouting/workshops/mumbai.osm.bz2
-- Create a function that based on a json format will give the result in rem format 
+- Create a function that based on a json format will give the result in REM format 
 - First focus: Make the function work on `pgr_dijkstra` in the following variation: one to one.
  - The result as complete as possible in terms of attributes.
 - Second focus: Make the function work on `pgr_dijkstra` in the rest of the variation: one to many, many to one, many to many, combinations
