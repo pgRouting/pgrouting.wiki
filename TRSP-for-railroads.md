@@ -1,8 +1,8 @@
 The following example assumes a railroad network with switches, which don't allow turns for the pointed angle. To take this into account **turn restrictions** are needed, which are supported by **TRSP** algorithm.
 
-* [Sample Network](sample-network)
-* [Example with version 3.4](example-with-version-34) Verbatim of original example but with pgRouting [v3.4](https://github.com/pgRouting/pgrouting/milestone/60)
-* [Example with versions < 3.4](example-with-versions--34) Original example
+* [Sample Network](#sample-network)
+* [Example with version 3.4](#example-with-version-34) Verbatim of original example but with pgRouting [v3.4](https://github.com/pgRouting/pgrouting/milestone/60)
+* [Example with versions < 3.4](#example-with-versions--34) Original example
 
 
 ## Sample Network
