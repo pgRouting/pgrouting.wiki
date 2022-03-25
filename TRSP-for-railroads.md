@@ -158,7 +158,7 @@ The resulting path now does not turn sharply, but instead takes the long way thr
 Note: No need of `coalesce`
 
 
-## Example with verions < 3.4
+## Example with versions < 3.4
 
 ### Create database with tables `network` and `restrictions`
 
