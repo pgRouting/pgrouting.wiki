@@ -1,0 +1,254 @@
+Table of Contents
+=================
+
+   * [Proposal](#proposal)
+      * [Brief Description](#brief-description)
+      * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+      * [Benefits to the Community](#benefits-to-the-community)
+      * [Deliverables](#deliverables)
+      * [Detailed Proposal](#detailed-proposal)
+   * [Participants](#participants)
+   * [Timeline](#timeline)
+      * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th)
+      * [First Coding Period (June 13th - July 25th)](#first-coding-period-june-13th---july-25th)
+         * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th)
+         * [Week 2 (June 20th - June 26th)](#week-2-june-20th---june-26th)
+         * [Week 3 (June 27th - July 03rd)](#week-3-june-27th---july-03rd)
+         * [Week 4 (July 04th - July 10th)](#week-4-july-04th---july-10th)
+         * [Week 5 (July 11th - July 17th)](#week-5-july-11th---july-17th)
+         * [Week 6 (July 18th - July 24th)](#week-6-july-18th---july-24th)
+      * [Second Coding Period (July 25th - September 04th)](#second-coding-period-july-25th---september-04th)
+         * [Week 7 (July 25th - August 01st)](#week-7-july-25th---august-01st)
+         * [Week 8 (August 02nd - August 08th)](#week-8-august-02nd---august-08th)
+         * [Week 9 (August 09th - August 15th)](#week-9-august-09th---august-15th)
+         * [Week 10 (August 16th - August 22nd)](#week-10-august-16th---august-22nd)
+         * [Week 11 (August 23rd - August 29th)](#week-11-august-23rd---august-29th)
+         * [Week 12 (August 30th - September 04th)](#week-12-august-30th---september-04th)
+   * [Log of Pull Requests](#log-of-pull-requests)
+   * [Slides](#slides)
+   * [Final Report](#final-report)
+   * [Weekly Reports](#weekly-reports)
+      * [Second Coding Period (July 25th - September 04th)](#second-coding-period-july-25th---september-04th)
+         * [Week 7 (July 25th - August 01st)](#week-7-july-25th---august-01st)
+         * [Week 8 (August 02nd - August 08th)](#week-8-august-02nd---august-08th)
+         * [Week 9 (August 09th - August 15th)](#week-9-august-09th---august-15th)
+         * [Week 10 (August 16th - August 22nd)](#week-10-august-16th---august-22nd)
+         * [Week 11 (August 23rd - August 29th)](#week-11-august-23rd---august-29th)
+         * [Week 12 (August 30th - September 04th)](#week-12-august-30th---september-04th)
+      * [First Coding Period (June 13th - July 25th)](#first-coding-period-june-13th---july-25th)
+         * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th)
+         * [Week 2 (June 20th - June 26th)](#week-2-june-20th---june-26th)
+         * [Week 3 (June 27th - July 03rd)](#week-3-june-27th---july-03rd)
+         * [Week 4 (July 04th - July 10th)](#week-4-july-04th---july-10th)
+         * [Week 5 (July 11th - July 17th)](#week-5-july-11th---july-17th)
+         * [Week 6 (July 18th - July 24th)](#week-6-july-18th---july-24th)
+      * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th)
+         * [Tasks](#tasks)
+      * [Meeting Discussions](#meeting-discussions)
+      * [Pre-Bonding Period (March 07th - April 19th)](#pre-bonding-period-march-07th---april-19th)
+   * [References](#references)
+
+# Proposal
+
+## Brief Description
+
+**Cuthill-Mckee Ordering** is an algorithm used to reduce the bandwidth of a graph by reordering the indices assigned to each vertex. The vertices are basically assigned a breadth-first search order, except that at each step, the adjacent vertices are placed in the queue in order of increasing degree.
+
+This algorithm is from the class of Sparse Matrix Ordering of Boost Graph Library.
+
+
+It is implemented in Boost Graph Library (BGL) as [**Boost::Cuthill-Mckee**](https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/cuthill_mckee_ordering.html). It is applicable for **undirected** graphs. It has a time complexity of O(m log(m)|V|) where m = max { degree(v) | v in V }.
+
+I propose to add the above algorithm into pgRouting during the GSoC period.
+
+
+## State of the Project Before GSoC
+
+As of now, Cuthill-Mckee is not implemented in pgRouting. Also, there is no single algorithm implemented in pgRouting from the Sparse Matrix Ordering section of Boost Graph Library. This algorithm will be the first one from this section.
+
+
+## Benefits to the Community
+
+- It is used to reduce the bandwidth of the graph which is a very useful process for solving the linear system of equations. It can be used to handle sparse matrices.
+
+
+- Adding this algorithm to pgRouting will result in more functionalities in pgRouting which will help the current and future users and developers to use and integrate it with other algorithms.
+
+
+- It is used to reduce the size needed to store the sparse matrix. Reordering a sparse matrix to reduce its bandwidth can speed up many sparse matrix computations
+
+
+
+To provide users of pgRouting more functionality I am going to implement this algorithm from Boost Graph Library (BGL).
+
+## Deliverables
+
+The deliverables for the proposal would be:
+
+- Implementation of pgr_CuthillMckeeOrdering( ) function.
+- SQL, C, C++ code related to the function with comments.
+- A wiki page for the project.
+- User documentation.
+- Example Query for the documentation.
+- Basic pgTap tests for the mentioned function.
+- Detailed report for each evaluation. 
+
+
+## Detailed Proposal 
+
+[Detailed Proposal in PDF format](https://docs.google.com/document/d/1kcF7x1-6nwMcjKroALXUlr7I4M-IfF6hvQqkaTFPe8U/edit?usp=sharing)
+
+## Participants
+
+| Title | GitHub Handle | Name |
+| ----- | ------------- | ---- |
+| 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
+| 2nd Mentor | [@Veenits123](https://github.com/veenits123) | Veenit Kumar |
+| Student Developer | [@shobhit162](https://github.com/shobhit162) | Shobhit Chaurasia |
+
+# Timeline
+
+## Community Bonding Period (May 20th - June 12th)
+
+- Introduce myself to the community, interact with my mentors, and learn more about pgRouting.
+- Setup the development environment.
+- Understand the coding style, generating documentation, and the interaction of pgRouting with other applications.
+- Set up a wiki page to keep track of weekly progress.
+- Learn more about PostGIS and PostgreSQL
+- Learn to create unit tests using pgTap.
+- Implement simple dummy functions to better understand pgRouting.
+
+## First Coding Period (June 13th - July 25th)
+
+### Week 1 (June 13th - June 19th)
+
+- Design `pgr_CuthillMckeeOrdering()` function.
+- Create a basic skeleton for documentation and tests.
+- Deeply study boost parameters and files.
+
+### Week 2 (June 20th - June 26th)
+
+- Create a basic skeleton for C, C++, SQL, and pgTap tests.
+- Go through the Boost related work in pgRouting for a better understanding and skills on the implementation.
+- Start creating the `pgr_CuthillMckeeOrdering()` function.
+
+### Week 3 (June 27th - July 03rd)
+
+- Read data from PostgreSQL.
+- Create C++ containers for passing SQL data to C++ containers for data processing.
+- Transfer data to C++ containers suitably for use with Cuthill-Mckee.
+
+### Week 4 (July 04th - July 10th)
+
+- Create the necessary class wrapper for the Boost function.
+- Process the data with the Boost Function.
+- Transform result to C containers suitable for executing with PostgreSQL queries.
+
+### Week 5 (July 11th - July 17th)
+
+- Create suitable queries using the [sample data](https://docs.pgrouting.org/latest/en/sampledata.html) provided on pgRouting documentation.
+- Work on the submissions required as part of the first evaluation.
+
+### Week 6 (July 18th - July 24th)
+
+- Prepare user documentation.
+- Prepare a report for the first evaluation.
+
+## Second Coding Period (July 25th - September 04th)
+
+### Week 7 (July 25th - August 01st)
+
+- Work on the feedback as provided from the First Evaluation.
+- Learn to create pgTap tests.
+- Prepare Second Coding Period synopsis.
+- Prepare a basic outline and framework for the pgTap tests.
+
+### Week 8 (August 02nd - August 08th)
+
+- Fix all the bugs/problems and documentation details.
+
+### Week 9 (August 09th - August 15th)
+
+- Write meaningful pgTap tests for the proposed function for all the edge cases and functionalities.
+
+### Week 10 (August 16th - August 22nd)
+
+- Fix bugs of unit test.
+- Create queries for documentation using the pgRouting sample data. 
+
+### Week 11 (August 23rd - August 29th)
+
+- Review, complete and finalize all the tests  and documentation.
+- Integration to the development branch of the pgRouting repository.
+
+### Week 12 (August 30th - September 04th)
+
+- Prepare final submission along with full documentation.
+- Create a detailed final report.
+
+# Log of Pull Requests
+
+
+
+# Slides
+
+https://docs.google.com/presentation/d/1MlRfA0WbTF_YgRtkGNfRJkC1XiqByn1CjAcbOh4tPiA/edit?usp=sharing
+
+https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd5yg/edit?usp=sharing
+
+# Final Report
+
+
+
+# Weekly Reports
+
+
+
+## Community Bonding Period (May 20th - June 12th)
+
+
+### Tasks
+
+- [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
+- [ ] Set up the development environment.
+- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Studied GSoC students guide and the OSGeo recommendations for students.
+- [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTAP.
+- [X] Created a public repository [`GSoC-pgRouting`](https://github.com/shobhit162/GSoC-pgRouting) where all my works are reflected in the GSoC period.
+- [ ] Learned how and where to create Pull Request, merge and how to commit, etc.
+- [ ] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+
+## Meeting Discussions
+
+
+
+
+## Pre-Bonding Period (March 07th - April 19th)
+
+- Proposal Mail - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-April/004849.html)
+
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/200)
+- [Task 2: Experience with GitHub & Git](https://github.com/shobhit162/GSoC-pgRouting/issues/1)
+  - [Link for the PR](https://github.com/pgRouting/GSoC-pgRouting/pull/201)
+- [Task 3: Build locally pgRouting](https://github.com/shobhit162/GSoC-pgRouting/issues/2)
+- [Task 4: Get familiar with C++](https://github.com/shobhit162/GSoC-pgRouting/issues/3)
+- [Task 5: Get familiar with pgRouting](https://github.com/shobhit162/GSoC-pgRouting/issues/4)
+
+# References
+
+
+1. https://github.com/pgRouting/pgrouting/tree/master
+2. https://github.com/pgRouting/pgrouting/tree/develop
+3. Graph Bandwidth https://en.wikipedia.org/wiki/Graph_bandwidth
+4. pgRouting queries on Stack Overflow https://stackoverflow.com/search?q=pgrouting
+5. pgRouting GSoC Ideas: 2022 https://github.com/pgRouting/pgrouting/wiki/GSoC-Ideas:-2022
+6. https://github.com/pgRouting/GSoC-pgRouting/wiki/Creating-a-GSoC-schedule
+7. pgRouting Workshop https://workshop.pgrouting.org/2.6/en/index.html
+8. https://docs.pgrouting.org/3.2/en/genindex.html pgRouting Documentation
+9. Google Summer of Code Recommendations for Students https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
+10. https://www.openstreetmap.org/ OpenStreetMap
