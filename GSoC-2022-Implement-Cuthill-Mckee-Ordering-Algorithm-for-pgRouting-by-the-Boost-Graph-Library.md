@@ -188,7 +188,7 @@ The deliverables for the proposal would be:
 
 # Log of Pull Requests
 
-
+- To be added in the Coding period
 
 
 # Slides
@@ -199,16 +199,15 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
 
 # Final Report
 
-
+- Will be added at the end of the second coding period
 
 
 # Weekly Reports
 
-
+- To be added in the coding period
 
 
 ## Community Bonding Period (May 20th - June 12th)
-
 
 
 
@@ -230,7 +229,7 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
 
 ## Meeting Discussions
 
-
+- To be added 
 
 
 ## Pre-Bonding Period (March 07th - April 19th)
