@@ -5,6 +5,9 @@
 
 ## GSoC Students and Projects
 
+### 2022 Projects
+* Shobhit Chaurasia ([[GSoC 2022 Implement Cuthill-Mckee Ordering Algorithm for pgRouting by the Boost Graph Library | GSoC-2022-Implement-Cuthill-Mckee-Ordering-Algorithm-for-pgRouting-by-the-Boost-Graph-Library]]) HCST Mathura
+
 ### 2021 Projects
 * Ashish Kumar ([[GSoC 2021 VRP functionality with VROOM on the database | GSoC-2021-VRP-functionality-with-VROOM-on-the-database]]) IIT (BHU) Varanasi
 * Veenit Kumar ([[GSoC 2021 Implement Edge Coloring Algorithm for pgRouting by the Boost Graph Library | GSoC-2021-Implement-Edge-Coloring-Algorithm-for-pgRouting-by-the-Boost-Graph-Library]]) NSEC Kolkata
