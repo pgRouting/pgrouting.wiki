@@ -190,6 +190,7 @@ The deliverables for the proposal would be:
 
 
 
+
 # Slides
 
 https://docs.google.com/presentation/d/1MlRfA0WbTF_YgRtkGNfRJkC1XiqByn1CjAcbOh4tPiA/edit?usp=sharing
@@ -200,11 +201,15 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
 
 
 
+
 # Weekly Reports
 
 
 
+
 ## Community Bonding Period (May 20th - June 12th)
+
+
 
 
 ### Tasks
