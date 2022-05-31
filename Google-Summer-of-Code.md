@@ -8,6 +8,7 @@
 ### 2022 Projects
 * Shobhit Chaurasia ([[GSoC 2022 Implement Cuthill-Mckee Ordering Algorithm for pgRouting by the Boost Graph Library | GSoC-2022-Implement-Cuthill-Mckee-Ordering-Algorithm-for-pgRouting-by-the-Boost-Graph-Library]]) HCST Mathura
 * Manas Sivakumar ([[Add Google OR Tools functionality in vrpRouting | Add Google OR Tools functionality in vrpRouting]]) IIITDM Kancheepuram
+* Nitish Chauhan ([[GSoC 2022 Implementing hawick_circuits algorithm from Boost Graph Library to pgRouting |GSoC-2022-Implementing-hawick_circuits-algorithm-from-Boost-Graph-Library-to-pgRouting]]) DTU Delhi
 
 ### 2021 Projects
 * Ashish Kumar ([[GSoC 2021 VRP functionality with VROOM on the database | GSoC-2021-VRP-functionality-with-VROOM-on-the-database]]) IIT (BHU) Varanasi
