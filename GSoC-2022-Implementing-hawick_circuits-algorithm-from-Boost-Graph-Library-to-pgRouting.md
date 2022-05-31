@@ -114,8 +114,8 @@ The deliverables for the proposal would be:
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
-| 2nd Mentor | [@Veenits123](https://github.com/veenits123) | Veenit Kumar |
+| 1st Mentor | [@Veenits123](https://github.com/veenits123) | Veenit Kumar |
+| 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
 | Student Developer | [@nitishchauhan0022](https://github.com/nitishchauhan0022) | Nitish Chauhan |
 
 # Timeline
@@ -173,7 +173,7 @@ The deliverables for the proposal would be:
 
 - Internal tests for pgr_hawick_circuits and pgr_hawick_unique_circuits
 - No server crash test
-- pgtAP Unit tests.
+- pgTap Unit tests.
 
 ### Week 9 (August 08th - August 14th)
 
@@ -196,15 +196,19 @@ The deliverables for the proposal would be:
 
 # Log of Pull Requests
 
-
+To be added.
 
 # Slides
 
+To be added.
+
 # Final Report
 
+To be added.
 
 # Weekly Reports
 
+To be added.
 
 ## Community Bonding Period (May 20th - June 12th)
 
@@ -227,6 +231,7 @@ The deliverables for the proposal would be:
 
 ## Meeting Discussions
 
+To be added.
 
 ## Pre-Bonding Period (March 07th - April 19th)
 
