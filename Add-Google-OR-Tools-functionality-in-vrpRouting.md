@@ -89,9 +89,9 @@ If time permits
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | [@Veenits123](https://github.com/veenits123) | Veenit Kumar |
-| 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
-| Student Developer | [@nitishchauhan0022](https://github.com/nitishchauhan0022) | Nitish Chauhan |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara)] | Celia Virginia Vergara Castillo |
+| 2nd Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar
+| Student Developer | [@Manas23601](https://github.com/Manas23601) | Manas Sivakumar |
 
 # Timeline
 
