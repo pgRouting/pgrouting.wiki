@@ -83,7 +83,7 @@ If time permits
 
 ## Detailed Proposal 
 
-[Detailed Proposal in PDF format](https://drive.google.com/file/d/19PyabU6I_hlK63DC40ozHBqu1_ntBpMN/view?usp=sharing)
+[Detailed Proposal in Google Doc](https://docs.google.com/document/d/1ixBrjCdr7PRby4xs1tdVVUVsCZ1teZ2aQAWihmhjrfU/edit?usp=sharing)
 
 ## Participants
 
