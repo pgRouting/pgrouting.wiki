@@ -52,53 +52,23 @@ Table of Contents
 
 ## Brief Description
 
-The project aims at implementing Boost Graph Library Algorithm Hawick_circuits in pgRouting.
-Hawick circuit is an algorithm used for searching circuits in a graph. It can be used to enumerate all the
-circuits in a directed multigraph. Specifically, it can also enumerate self-loops and redundant circuits
-caused by parallel edges which is not detected by other available algorithm for circuits.It enumerates
-the circuits in linear order of vertex.This algorithm is an extension of johnson’s algorithm for circuits
-and presents a memory efficient and high-performance implementation.
+Vrprouting is a subsection of pgrouting that deals with vehicle routing problems for now. In the long run Vrprouting aims to become the one-stop for all kinds of optimization functions. In this project google OR-tools needs to be integrated with vrprouting.
+
+Google OR is an open-source software suite that can solve optimization problems such as these. The aim of this project is to use Google OR functions and wrap it up with Vrprouting functions to solve the above-mentioned problem
 
 ## State of the Project Before GSoC
 
-Currently, there is no algorithm implemented in pgRouting for searching or enumerating circuits in
-pgRouting.
-Detecting and enumerating circuits in graphs is of fundamental importance for analyzing graphs.
+Currently, in Vrprouting, Vehicle routing optimization functions with various constraints have been implemented and are in the experimental stage. No functions related to scheduling, linear optimization and bin packing have been implemented.
 
 ## Benefits to the Community
 
-- Hawick_circuit function can help solve various real-world problems. Circuits occur as a natural
-data-mining pattern in several real-world applications. They appear naturally in food webs, where
-circuits highlight cyclic dependencies, often revealing the fragile parts of an ecosystem. In financial
-transaction data, a circuit could be an indication of a money-laundering scheme. In biological and
-complex networks, a circuit is an indication of a feedback mechanism. Despite the wide range of use
-cases, circuits, although not extensively studied, is thus a problem of considerable importance.
-
-- So, depending on different domains, suitable interesting properties can be extracted from the circuits.
-For Example: For a Road network domain the connectivity of nodes in the graph is an important feature
-that can be extracted using vertex contribution to the circuit. Similarly for a Delivery agency knowing all
-the circuits can help them manage their resources more efficiently. They can select a good warehouse
-location on knowing how much that location contributes to the overall network of circuits.
-
-- Different functionality using hawick_circuit and hawick_circuit_unique function such as counting the
-total no. of circuits, vertex popularity in circuits, or vertex contribution to the connectivity of the graph
-, length of the available longest circuit, distribution of circuits length,maximum mean weight cycle, etc can
-be implemented.
-
-- These properties are important for analyzing various networks. If you want to know more about how
-these properties are useful. Please refer to the publication [Node Importance Ranking and Scaling
-Properties of some Complex Road Networks](https://mro.massey.ac.nz/handle/10179/4490). This publication consists
-of the analysis of trunk road networks for Scotland and the North and South New Zealand islands.
-
-- There are various other applications such as social graphs, workflow tasks, Kauffman networks, trade
-networks etc where circuits represent important properties.
-
-- Also implementing Boost::hawick_circuits in pgRouting will add more functionality to pgRouting. It will
-help future users and developers to use it and integrate it with other pgRouting algorithms.
+Adding google-or tools functionalities have multiple benefits
+Bin packing algorithm can be used to find the optimum way to fill items into various trucks/vehicles
+Knapsack problem can be used to find optimum ways of organising your items
+Schedule employees in multiple shifts, subject to a complex set of constraints and staffing requirements. 
+In the future, one can extend existing implemented google or-tools functions to more functions and libraries and improve Vrprouting. 
 
 ## Deliverables
-
-The deliverables for the proposal would be:
 
 - Implementation of Boost::hawick_circuits , Boost::hawick_unique_circuits function
 - SQL Queries to run the implemented function with self-documentation
