@@ -62,11 +62,11 @@ Currently, in Vrprouting, Vehicle routing optimization functions with various co
 
 ## Benefits to the Community
 
-Adding google-or tools functionalities have multiple benefits
-Bin packing algorithm can be used to find the optimum way to fill items into various trucks/vehicles
-Knapsack problem can be used to find optimum ways of organising your items
-Schedule employees in multiple shifts, subject to a complex set of constraints and staffing requirements. 
-In the future, one can extend existing implemented google or-tools functions to more functions and libraries and improve Vrprouting. 
+Adding google-or tools functionalities have multiple benefits:
+- Bin packing algorithm can be used to find the optimum way to fill items into various trucks/vehicles
+- Knapsack problem can be used to find optimum ways of organising your items
+- Schedule employees in multiple shifts, subject to a complex set of constraints and staffing requirements. 
+- In the future, one can extend existing implemented google or-tools functions to more functions and libraries and improve Vrprouting. 
 
 ## Deliverables
 
@@ -75,6 +75,11 @@ In the future, one can extend existing implemented google or-tools functions to 
 - Users' Documentation of the function
 - pgTap test cases
 - Wiki page of the function
+
+If time permits
+- Extending the or-tools scheduling library to other algorithms like the “Job shop problem” function signature would be vrp_or_job_shop_scheduler.
+- Additional pgTAP tests and unit tests.
+
 
 ## Detailed Proposal 
 
