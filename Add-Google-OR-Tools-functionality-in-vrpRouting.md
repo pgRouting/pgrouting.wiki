@@ -89,7 +89,7 @@ If time permits
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | [@cvvergara](https://github.com/cvvergara)] | Celia Virginia Vergara Castillo |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara) | Celia Virginia Vergara Castillo |
 | 2nd Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar
 | Student Developer | [@Manas23601](https://github.com/Manas23601) | Manas Sivakumar |
 
@@ -97,73 +97,67 @@ If time permits
 
 ## Community Bonding Period (May 20th - June 12th)
 
-- Setting up the Development Environment
-- Implementing dummy functions for better understanding.
-- Introduce myself to the community and active involvement in healthy discussions
-- Learning pgTap, BGL, and understanding the standard process in developing pgRouting.
-- Wiki page for tracking the progress of the project.
+- Get to know my mentors and other members of Pgrouting. 
+- Understand the coding principles and application development process of the Pgrouting community.
+- Understand the existing code and available implementation to find suitable measures to improve them.
+- Explore the Google OR functionalities to a greater depth
+- Set up a local development environment for myself.
+- Learn more about PostGIS and Postgresql.
+- Learn how to write a PgTAP.
 
 ## First Coding Period (June 13th - July 24th)
 
 ### Week 1 (June 13th - June 19th)
 
-- Basic Skeleton for documentation and tests
-- Code skeleton Of SQL, C, and C++ code
+- Create a basic skeleton for vrp_or_employee_scheduler
+- Set up a blog for weekly reports 
 
 ### Week 2 (June 20th - June 26th)
 
-- Design `pgr_hawick_circuit( )` function
-- Design `pgr_hawick_circuit_unique( )` function
-- Necessary class wrappers for the Boost function
+- Create a basic skeleton for user’s documentation, pgtaps, SQL code. Understanding Google Or tools terminology
 
 ### Week 3 (June 27th - July 03rd)
 
-- Reading data from user
-- SQL query
+- Modularizing the or-tools optimization code into functions(constraints, variable).
+- Building and running the functions in Vrprouting
 
 ### Week 4 (July 04th - July 10th)
 
-- Pipeline to process data from SQL query to C function
-- C driver to use the c++ boost function
+- Create the necessary class wrappers for the functions.
 
 ### Week 5 (July 11th - July 17th)
 
-- Implementing `pgr_hawick_circuit()` & `pgr_hawick_unique_circuit()`
-- Helper Functions
+- Transforming the solution computed to suitable containers for PostgreSQL
 
 ### Week 6 (July 18th - July 24th)
 
-- Finalizing the proposed function to get the solution
-- Preparing the First coding report
+- Testing the function using sample pgtap’s. Preparation of first coding period report
 
 ## Second Coding Period (July 25th - September 04th)
 
 ### Week 7 (July 25th - July 31st)
 
-- Work on the feedback as provided from the First Evaluation
-- Bug fixing
-- Preparing second coding period Synopsis
+- Create a basic skeleton for vrp_or_knapsack_0_1
+- Create a basic skeleton for vrp_or_mulitple_knapsack_0_1
+- Create a basic skeleton for vrp_or_bin_packing
+- Create a basic skeleton for user’s documentation, pgtaps, SQL code.
 
 ### Week 8 (August 01st - August 07th)
 
-- Internal tests for pgr_hawick_circuits and pgr_hawick_unique_circuits
-- No server crash test
-- pgTap Unit tests.
+- Building and running the code in Vrprouting
 
 ### Week 9 (August 08th - August 14th)
 
-- Developer and User’s Documentation
-- Suitable Query using sample data on pgRouting documentation.
+- wrappers the implemented functions using SQL commands.
 
 ### Week 10 (August 15th - August 21st)
 
-- Fixing remaining bugs, tests and documentation details
-- Wiki page 
+- Transforming the solution computed to suitable containers for PostgreSQL
 
 ### Week 11 (August 22nd - August 28th)
 
-- Preparing for Final Delivery
-- Integrating to develop branch in the main repository
+- Testing the functions using sample pgtap’s.
+- Proof-checking the blog
 
 ### Week 12 (August 29th - September 04th)
 
@@ -210,22 +204,15 @@ To be added.
 
 ## Pre-Bonding Period (March 07th - April 19th)
 
-- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/203)
-- [Task 2: Experience with GitHub & Git](https://github.com/nitishchauhan0022/GSoC-pgRouting/issues/1)
-  - [Link of PR](https://github.com/pgRouting/GSoC-pgRouting/pull/205)
-- [Task 3: Build locally pgRouting](https://github.com/nitishchauhan0022/GSoC-pgRouting/issues/2)
-- [Task 4: Get familiar with C++](https://github.com/nitishchauhan0022/GSoC-pgRouting/issues/3)
-- [Task 5: Get familiar with pgRouting](https://github.com/nitishchauhan0022/GSoC-pgRouting/issues/4)
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1013667557)
+- [Task 2: Experience with GitHub & Git](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1013689219)
+- [Task 3: Build locally pgRouting](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1013843515)
+- [Task 4: Get familiar with C++](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1019266482)
+- [Task 5: Get familiar with pgRouting](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1019347225)
 
 # References
 
-1. https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/hawick_circuits.html
-2. https://www.boost.org/doc/libs/1_61_0/boost/graph/hawick_circuits.hpp
-3. https://www.researchgate.net/publication/221440635_Enumerating_Circuits_and_Loops_in_Graphs_with_Self-Arcs_and_Multiple-Arcs
-4. DOI:10.1137/0204007 Finding All the Elementary Circuits of a Directed Graph - Donald B. Johnson
-5. https://www.baeldung.com/cs/path-vs-cycle-vs-circuit
-6. [Enumeration of the Elementary Circuits of a Directed Graph (cornell.edu)](https://ecommons.cornell.edu/handle/1813/5941)
-7. [Node importance ranking and scaling properties of some complex road networks](https://mro.massey.ac.nz/handle/10179/4490)
-8. DOI:10.1145/362814.362819 An efficient search algorithm to find the elementary circuits of a graph
-9. https://docs.pgrouting.org/2.4/en/sampledata.html
-10. https://github.com/pgRouting/pgrouting
+- [Code tutorials with solutions in Jupiter notebook:](https://developers.google.com/optimization/examples)
+- [Google OR tools Documentation](https://developers.google.com/optimization).
+- [Vrprouting Official documentation](https://vrp.pgrouting.org/v0/en/index.html)
+- [Bin packing](https://en.wikipedia.org/wiki/Bin_packing_problem)
