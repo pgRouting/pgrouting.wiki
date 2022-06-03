@@ -89,8 +89,8 @@ If time permits
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | [@cvvergara](https://github.com/cvvergara) | Celia Virginia Vergara Castillo |
-| 2nd Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar
+| 1st Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar
+| 2nd Mentor | [@cvvergara](https://github.com/cvvergara) | Celia Virginia Vergara Castillo |
 | Student Developer | [@Manas23601](https://github.com/Manas23601) | Manas Sivakumar |
 
 # Timeline
