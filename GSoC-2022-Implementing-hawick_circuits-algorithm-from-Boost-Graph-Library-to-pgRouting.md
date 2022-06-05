@@ -8,7 +8,7 @@ Table of Contents
       * [Deliverables](#deliverables)
       * [Detailed Proposal](#detailed-proposal)
    * [Participants](#participants)
-   * [Timeline](#timeline)
+   * [Weekly Report & Plan](#weekly-report-&-plan)
       * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th)
       * [First Coding Period (June 13th - July 24th)](#first-coding-period-june-13th---july-24th)
          * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th)
@@ -25,27 +25,11 @@ Table of Contents
          * [Week 11 (August 22nd - August 28th)](#week-11-august-22nd---august-28th)
          * [Week 12 (August 29th - September 04th)](#week-12-august-29th---september-04th)
    * [Log of Pull Requests](#log-of-pull-requests)
-   * [Slides](#slides)
    * [Final Report](#final-report)
-   * [Weekly Reports](#weekly-reports)
-      * [Second Coding Period (July 25th - September 4th)](#second-coding-period-july-25th---september-4th-1)
-         * [Week 12 (August 29th - September 4th)](#week-12-august-29th---september-4th-1)
-         * [Week 11 (August 22nd - August 28th)](#week-11-august-22nd---august-28th-1)
-         * [Week 10 (August 15th - August 21st)](#week-10-august-15th---august-21st-1)
-         * [Week 9 (August 8th - August 14th)](#week-9-august-8th---august-14th-1)
-         * [Week 8 (August 1st - August 7th)](#week-8-august-1st---august-7th-1)
-         * [Week 7 (July 25th - July 31st)](#week-7-july-25th---july-31st-1)
-      * [First Coding Period (June 7th - July 11th)](#first-coding-period-june-7th---july-11th-1)
-         * [Week 6 (July 18th - July 24th)](#week-6-july-18th---july-24th-1)
-         * [Week 5 (July 11th - July 17th)](#week-5-july-11th---july-17th-1)
-         * [Week 4 (July 4th - July 10th)](#week-4-july-4th---july-10th-1)
-         * [Week 3 (June 27th - July 3rd)](#week-3-june-27th---july-3rd-1)
-         * [Week 2 (June 20th - June 26th)](#week-2-june-20th---june-26th-1)
-         * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th-1)
-      * [Community Bonding Period ((May 20th - June 12th)](#community-bonding-period-may-20th---june-12th-1)
-         * [Tasks](#tasks)
-         * [Meeting Discussions](#meeting-discussions)
-      * [Pre-Bonding Period (March 07th - April 19th)](#pre-bonding-period-march-07th---april-19th)
+   * [Community Bonding Period ((May 20th - June 12th)](#community-bonding-period-may-20th---june-12th-1)
+       * [Tasks](#tasks)
+       * [Meeting Discussions](#meeting-discussions)
+   * [Pre-Bonding Period (March 07th - April 19th)](#pre-bonding-period-march-07th---april-19th)
    * [References](#references)
 
 # Proposal
@@ -118,7 +102,7 @@ The deliverables for the proposal would be:
 | 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
 | Student Developer | [@nitishchauhan0022](https://github.com/nitishchauhan0022) | Nitish Chauhan |
 
-# Timeline
+# Weekly Report & Plan
 
 ## Community Bonding Period (May 20th - June 12th)
 
@@ -198,20 +182,11 @@ The deliverables for the proposal would be:
 
 To be added.
 
-# Slides
-
-To be added.
-
 # Final Report
 
 To be added.
 
-# Weekly Reports
-
-To be added.
-
 ## Community Bonding Period (May 20th - June 12th)
-
 
 ### Tasks
 
