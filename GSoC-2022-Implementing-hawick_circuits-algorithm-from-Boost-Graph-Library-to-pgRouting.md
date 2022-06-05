@@ -8,16 +8,16 @@ Table of Contents
       * [Deliverables](#deliverables)
       * [Detailed Proposal](#detailed-proposal)
    * [Participants](#participants)
-   * [Weekly Report & Plan](#weekly-report-&-plan)
+   * [Weekly Report and Plan](#weekly-report-and-plan)
       * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th)
       * [First Coding Period (June 13th - July 24th)](#first-coding-period-june-13th---july-24th)
          * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th)
          * [Week 2 (June 20th - June 26th)](#week-2-june-20th---june-26th)
-         * [Week 3 (June 27th - July 3rd)](#week-3-june-27th---july-3rd)
+         * [Week 3 (June 27th - July 03rd)](#week-3-june-27th---july-03rd)
          * [Week 4 (July 04th - July 10th)](#week-4-july-04th---july-10th)
          * [Week 5 (July 11th - July 17th)](#week-5-july-11th---july-17th)
          * [Week 6 (July 18th - July 24th)](#week-6-july-18th---july-24th)
-      * [Second Coding Period (July 25th - September 04th )](#second-coding-period-july-25th---september-04th)
+      * [Second Coding Period (July 25th - September 04th)](#second-coding-period-july-25th---september-04th)
          * [Week 7 (July 25th - July 31st)](#week-7-july-25th---july-31st)
          * [Week 8 (August 01st - August 07th)](#week-8-august-01st---august-07th)
          * [Week 9 (August 08th - August 14th)](#week-9-august-08th---august-14th)
@@ -26,7 +26,7 @@ Table of Contents
          * [Week 12 (August 29th - September 04th)](#week-12-august-29th---september-04th)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Final Report](#final-report)
-   * [Community Bonding Period ((May 20th - June 12th)](#community-bonding-period-may-20th---june-12th-1)
+   * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th-1)
        * [Tasks](#tasks)
        * [Meeting Discussions](#meeting-discussions)
    * [Pre-Bonding Period (March 07th - April 19th)](#pre-bonding-period-march-07th---april-19th)
@@ -102,7 +102,7 @@ The deliverables for the proposal would be:
 | 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
 | Student Developer | [@nitishchauhan0022](https://github.com/nitishchauhan0022) | Nitish Chauhan |
 
-# Weekly Report & Plan
+# Weekly Report and Plan
 
 ## Community Bonding Period (May 20th - June 12th)
 
