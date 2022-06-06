@@ -184,17 +184,17 @@ Above listed functions would be delivered with proper documentation for users an
 ### Tasks
 
 - [ ] Request writing access to the OSGeo wiki, for editing all info related to my project.
-- [ ] Set up the development environment.
-- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- [ ] Set up a wiki page to keep track of weekly progress.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
 - [ ] Add a wiki link to OSGeo's accepted student's wiki page.
-- [ ] Studied GSoC students guide and the OSGeo recommendations for students.
+- [x] Studied GSoC students guide and the OSGeo recommendations for students.
 - [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
 - [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTAP.
-- [ ] Created a public repository [`GSoC-pgRouting`](https://github.com/shobhit162/GSoC-pgRouting) where all my works are reflected in the GSoC period.
-- [ ] Learned how and where to create Pull Request, merge and how to commit, etc.
+- [x] Created a public repository [`GSoC-pgRouting`](https://github.com/sbdtu5498/GSoC-pgRouting) where all my works are reflected in the GSoC period.
+- [x] Learned how and where to create Pull Request, merge and how to commit, etc.
 - [ ] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
