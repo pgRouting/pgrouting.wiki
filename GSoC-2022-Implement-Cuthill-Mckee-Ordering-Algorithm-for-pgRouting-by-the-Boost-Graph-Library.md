@@ -195,27 +195,33 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
 
 ## Community Bonding Period (May 20th - June 12th)
 
+- **Introductory Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-May/004855.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-May/002248.html)
+
+- **Commmunity Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004860.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002252.html)
 
 
 ### Tasks
 
 - [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
-- [ ] Set up the development environment.
-- [ ] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
-- [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTAP.
 - [X] Created a public repository [`GSoC-pgRouting`](https://github.com/shobhit162/GSoC-pgRouting) where all my works are reflected in the GSoC period.
-- [ ] Learned how and where to create Pull Request, merge and how to commit, etc.
-- [ ] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Learned how and where to create Pull Request, merge and how to commit, etc.
+- [ ] Create a new branch named [`shobhit-2022`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
 
-- To be added 
+1. **June 3rd**
+     - Introduction meeting with the mentors.
+     - Basic Repository preparation of pgRouting.
+     - Understood the files and structures of functions.
+
 
 
 ## Pre-Bonding Period (March 07th - April 19th)
