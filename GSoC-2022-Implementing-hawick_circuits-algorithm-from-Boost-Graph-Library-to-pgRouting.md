@@ -188,17 +188,21 @@ To be added.
 
 ## Community Bonding Period (May 20th - June 12th)
 
+- **Introductory Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004862.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002251.html)
+
+- **Commmunity Bonding Period Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004864.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002254.html)
+
 ### Tasks
 
 - [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
-- [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTAP.
 - [X] Created a public repository [`GSoC-pgRouting`](https://github.com/nitishchauhan0022/GSoC-pgRouting) where all my works are reflected in the GSoC period.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
