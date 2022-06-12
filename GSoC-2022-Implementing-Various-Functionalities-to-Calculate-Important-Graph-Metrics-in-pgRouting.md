@@ -183,14 +183,14 @@ Above listed functions would be delivered with proper documentation for users an
 
 ### Tasks
 
-- [ ] Request writing access to the OSGeo wiki, for editing all info related to my project.
+- [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
 - [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
-- [ ] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
-- [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTAP.
 - [x] Created a public repository [`GSoC-pgRouting`](https://github.com/sbdtu5498/GSoC-pgRouting) where all my works are reflected in the GSoC period.
@@ -199,11 +199,14 @@ Above listed functions would be delivered with proper documentation for users an
 
 ## Meeting Discussions
 
-- To be added 
+1. **June 3rd**
+     - Introduction meeting with the mentors.
+     - Basic Repository preparation of pgRouting.
+     - Understood the files and structures of functions.
 
 ## Pre-Bonding Period (March 07th - April 19th)
 
-- Proposal Mail
+- [Proposal Mail](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002255.html)
 - [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/204)
 - [Task 2: Experience with GitHub & Git](https://github.com/sbdtu5498/GSoC-pgRouting/issues/1)
 - [Task 3: Build locally pgRouting](https://github.com/sbdtu5498/GSoC-pgRouting/issues/3)
