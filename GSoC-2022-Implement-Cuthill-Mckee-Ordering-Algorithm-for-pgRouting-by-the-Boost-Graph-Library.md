@@ -8,7 +8,7 @@ Table of Contents
       * [Deliverables](#deliverables)
       * [Detailed Proposal](#detailed-proposal)
    * [Participants](#participants)
-   * [Timeline](#timeline)
+   * [Weekly Report and Plan](#weekly-report-and-plan)
       * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th)
       * [First Coding Period (June 13th - July 25th)](#first-coding-period-june-13th---july-25th)
          * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th)
@@ -27,7 +27,6 @@ Table of Contents
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Slides](#slides)
    * [Final Report](#final-report)
-   * [Weekly Reports](#weekly-reports)
       * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th)
          * [Tasks](#tasks)
       * [Meeting Discussions](#meeting-discussions)
@@ -92,7 +91,7 @@ The deliverables for the proposal would be:
 | 2nd Mentor | [@Veenits123](https://github.com/veenits123) | Veenit Kumar |
 | Student Developer | [@shobhit162](https://github.com/shobhit162) | Shobhit Chaurasia |
 
-# Timeline
+# Weekly Report and Plan
 
 ## Community Bonding Period (May 20th - June 12th)
 
@@ -111,6 +110,25 @@ The deliverables for the proposal would be:
 - Design `pgr_CuthillMckeeOrdering()` function.
 - Create a basic skeleton for documentation and tests.
 - Deeply study boost parameters and files.
+
+### Week 1 Report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+    *  Created a branch in the GSoC-pgRouting repository.
+    *  Made a PR of adding my name to the contributor's list.
+
+- **What do I plan on doing next week?**
+
+    *  Catch up on my week 1 work.
+    *  Create a basic skeleton for documentation, C, C++, and SQL.
+    *  Start creating the `pgr_CuthillMckeeOrdering()` function.
+
+- **Am I blocked on anything?**
+
+ Yes, due to my end semesters examination I was not able to complete my proposed work for week 1 but I will catch up on all my work in week 2. I already communicated regarding this and got the agreements from mentors.
 
 ### Week 2 (June 20th - June 26th)
 
@@ -174,7 +192,10 @@ The deliverables for the proposal would be:
 
 # Log of Pull Requests
 
-- To be added in the Coding period
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#216](https://github.com/pgRouting/GSoC-pgRouting/pull/216) |  GSoC-2022: Shobhit Chaurasia Week 1 | June 18th, 2022 | Merged |
+| [#201](https://github.com/pgRouting/GSoC-pgRouting/pull/201) |  Task 2: Experience with GitHub & Git | February 11th, 2022 | GSoC Task Pull Request - Not to Merge |
 
 
 # Slides
@@ -187,10 +208,6 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
 
 - Will be added at the end of the second coding period
 
-
-# Weekly Reports
-
-- To be added in the coding period
 
 
 ## Community Bonding Period (May 20th - June 12th)
@@ -210,10 +227,10 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
 - [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [X] Created a public repository [`GSoC-pgRouting`](https://github.com/shobhit162/GSoC-pgRouting) where all my works are reflected in the GSoC period.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
-- [ ] Create a new branch named [`shobhit-2022`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Create a new branch named [`shobhit-2022`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
 
