@@ -113,7 +113,7 @@ The deliverables for the proposal would be:
 
 ### Week 1 Report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004873.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002257.html)
 
 - **What did I get done this week?**
 
