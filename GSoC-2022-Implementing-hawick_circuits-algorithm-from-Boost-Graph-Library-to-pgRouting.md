@@ -102,85 +102,95 @@ The deliverables for the proposal would be:
 | 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
 | Student Developer | [@nitishchauhan0022](https://github.com/nitishchauhan0022) | Nitish Chauhan |
 
-# Weekly Report and Plan
+# Weekly Report
 
 ## Community Bonding Period (May 20th - June 12th)
 
-- Setting up the Development Environment
-- Implementing dummy functions for better understanding.
-- Introduce myself to the community and active involvement in healthy discussions
-- Learning pgTap, BGL, and understanding the standard process in developing pgRouting.
-- Wiki page for tracking the progress of the project.
+- Introduced myself and my project to the community mailing lists.
+- Created a wiki page, where I will update my weekly work and report.
+- Updated the OSGeo Accepted Students wiki page.
+- Created a public repository, where I will be contributing this GSoC period.
+- Studied GSoC students guide and the OSGeo's specific recommendation for students
+- Participated in an introduction meeting with the mentors where I got to know how to create the branch in which I will be working on the 
+  coding period, the file structure and QGIS.
+- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- Set up the development environment.
 
 ## First Coding Period (June 13th - July 24th)
 
 ### Week 1 (June 13th - June 19th)
+#### Work done this week?
+Structuring of the following files :
+- src/circuits/CMakeLists.txt
+- src/circuits/hawickCircuits.c
+- src/circuits/hawickCircuits_driver.cpp
 
-- Basic Skeleton for documentation and tests
-- Code skeleton Of SQL, C, and C++ code
+- sql/circuits/CMakeLists.txt
+- sql/circuits/hawickCircuits.sql
+- sql/circuits/_hawickCircuits.sql
+
+#### Plan for next week?
+- structuring include files
+- linking src, sql, include files to run the function
+
+#### Blocked on anything?
+- Nothing, major.
+
+----
 
 ### Week 2 (June 20th - June 26th)
 
-- Design `pgr_hawick_circuit( )` function
-- Design `pgr_hawick_circuit_unique( )` function
-- Necessary class wrappers for the Boost function
+--
 
 ### Week 3 (June 27th - July 03rd)
 
-- Reading data from user
-- SQL query
+--
 
 ### Week 4 (July 04th - July 10th)
 
-- Pipeline to process data from SQL query to C function
-- C driver to use the c++ boost function
+--
 
 ### Week 5 (July 11th - July 17th)
 
-- Implementing `pgr_hawick_circuit()` & `pgr_hawick_unique_circuit()`
-- Helper Functions
+--
 
 ### Week 6 (July 18th - July 24th)
 
-- Finalizing the proposed function to get the solution
-- Preparing the First coding report
+--
 
 ## Second Coding Period (July 25th - September 04th)
 
 ### Week 7 (July 25th - July 31st)
 
-- Work on the feedback as provided from the First Evaluation
-- Bug fixing
-- Preparing second coding period Synopsis
+--
 
 ### Week 8 (August 01st - August 07th)
 
-- Internal tests for pgr_hawick_circuits and pgr_hawick_unique_circuits
-- No server crash test
-- pgTap Unit tests.
+--
 
 ### Week 9 (August 08th - August 14th)
 
-- Developer and User’s Documentation
-- Suitable Query using sample data on pgRouting documentation.
+--
 
 ### Week 10 (August 15th - August 21st)
 
-- Fixing remaining bugs, tests and documentation details
-- Wiki page 
+--
 
 ### Week 11 (August 22nd - August 28th)
 
-- Preparing for Final Delivery
-- Integrating to develop branch in the main repository
+--
 
 ### Week 12 (August 29th - September 04th)
 
-- Preparation of the final report
+--
 
 # Log of Pull Requests
 
-To be added.
+[Link to all the Pull Requests made in GSoC-pgRouting repository nitish-2022 branch](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+label%3Anitish-2022+author%3Anitishchauhan0022+)
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/211) |  GSoC-2022 Week1: pgr_hawickCircuits | June 19th, 2022 | Merged |
 
 # Final Report
 
@@ -204,9 +214,9 @@ To be added.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
 - [ ] Learn to create unit tests using pgTAP.
-- [X] Created a public repository [`GSoC-pgRouting`](https://github.com/nitishchauhan0022/GSoC-pgRouting) where all my works are reflected in the GSoC period.
+- [X] Created a public repository [`GSoC-pgRouting`](https://github.com/pgRouting/GSoC-pgRouting/tree/nitish-2022) where all my works are reflected in the GSoC period.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
-- [ ] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Created a new branch named [`nitish-2022`](https://github.com/nitishchauhan0022/GSoC-pgRouting) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
 
