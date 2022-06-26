@@ -102,7 +102,7 @@ The deliverables for the proposal would be:
 | 2nd Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
 | Student Developer | [@nitishchauhan0022](https://github.com/nitishchauhan0022) | Nitish Chauhan |
 
-# Weekly Report
+# Weekly Report And Plan
 
 ## Community Bonding Period (May 20th - June 12th)
 
@@ -119,6 +119,9 @@ The deliverables for the proposal would be:
 ## First Coding Period (June 13th - July 24th)
 
 ### Week 1 (June 13th - June 19th)
+- Basic Skeleton for documentation and tests
+- Code skeleton Of SQL, C, and C++ code
+
 #### Work done this week?
 Structuring of the following files :
 - src/circuits/CMakeLists.txt
@@ -129,60 +132,76 @@ Structuring of the following files :
 - sql/circuits/hawickCircuits.sql
 - sql/circuits/_hawickCircuits.sql
 
-#### Plan for next week?
-- structuring include files
-- linking src, sql, include files to run the function
-
 #### Blocked on anything?
 - Nothing, major.
 
-----
+---
 
 ### Week 2 (June 20th - June 26th)
 
---
+- Design `pgr_hawick_circuit( )` function
+- Design `pgr_hawick_circuit_unique( )` function
+- Necessary class wrappers for the Boost function
+
+#### Work done this week?
+- Added the CMakeLists.txt for doc directory
+- Created c_type circuits_rt for outputting the circuit result
+- Modified the hawickCircuit.c for outputting the circuit array
+- Did some requested changes
+
 
 ### Week 3 (June 27th - July 03rd)
 
---
+- Reading data from user
+- SQL query
 
 ### Week 4 (July 04th - July 10th)
 
---
+- Pipeline to process data from SQL query to C function
+- C driver to use the c++ boost function
 
 ### Week 5 (July 11th - July 17th)
 
---
+- Implementing `pgr_hawick_circuit()` & `pgr_hawick_unique_circuit()`
+- Helper Functions
 
 ### Week 6 (July 18th - July 24th)
 
---
+- Finalizing the proposed function to get the solution
+- Preparing the First coding report
 
 ## Second Coding Period (July 25th - September 04th)
 
 ### Week 7 (July 25th - July 31st)
 
---
+- Work on the feedback as provided from the First Evaluation
+- Bug fixing
+- Preparing second coding period Synopsis
 
 ### Week 8 (August 01st - August 07th)
 
---
+- Internal tests for pgr_hawick_circuits and pgr_hawick_unique_circuits
+- No server crash test
+- pgTap Unit tests.
 
 ### Week 9 (August 08th - August 14th)
 
---
+- Developer and User’s Documentation
+- Suitable Query using sample data on pgRouting documentation.
 
 ### Week 10 (August 15th - August 21st)
 
---
+- Fixing remaining bugs, tests and documentation details
+- Wiki page 
 
 ### Week 11 (August 22nd - August 28th)
 
---
+- Preparing for Final Delivery
+- Integrating to develop branch in the main repository
 
 ### Week 12 (August 29th - September 04th)
 
---
+- Preparation of the final report
 
 # Log of Pull Requests
 
