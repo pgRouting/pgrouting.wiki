@@ -136,6 +136,29 @@ The deliverables for the proposal would be:
 - Go through the Boost related work in pgRouting for a better understanding and skills on the implementation.
 - Start creating the `pgr_CuthillMckeeOrdering()` function.
 
+### Week 2 Report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+    *  Basic structuring of the `src`, `SQL` and `include` files.
+    *  Started working on the `pgr_CuthillMckeeOrdering()` function.
+    *  Learned about code checker and GitHub Action.
+    *  Made a PR with the basic structuring of the files ([#220](https://github.com/pgRouting/GSoC-pgRouting/pull/220)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Modify the include and src files for array output.
+    *  Create the necessary class wrappers for the Boost function.
+    *  Basic structuring of `doc` and `docqueries` directory.
+    *  Transfer data to C++ containers suitably for use with Cuthill-Mckee.
+
+- **Am I blocked on anything?**
+
+    *  No, I don't have any issues.
+
 ### Week 3 (June 27th - July 03rd)
 
 - Read data from PostgreSQL.
@@ -194,6 +217,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#220](https://github.com/pgRouting/GSoC-pgRouting/pull/220) |  GSoC-2022: Shobhit Chaurasia Week 2 | June 26th, 2022 | Merged |
 | [#216](https://github.com/pgRouting/GSoC-pgRouting/pull/216) |  GSoC-2022: Shobhit Chaurasia Week 1 | June 18th, 2022 | Merged |
 | [#201](https://github.com/pgRouting/GSoC-pgRouting/pull/201) |  Task 2: Experience with GitHub & Git | February 11th, 2022 | GSoC Task Pull Request - Not to Merge |
 
@@ -239,6 +263,10 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
      - Basic Repository preparation of pgRouting.
      - Understood the files and structures of functions.
 
+2. **June 22nd**
+     - Learned about code structures.
+     - Learned about the work of different directories.
+     - Learned about building commands and how to build new files.
 
 
 ## Pre-Bonding Period (March 07th - April 19th)
