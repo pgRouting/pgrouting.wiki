@@ -191,11 +191,11 @@ Above listed functions would be delivered with proper documentation for users an
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
 - [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTAP.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTAP.
 - [x] Created a public repository [`GSoC-pgRouting`](https://github.com/sbdtu5498/GSoC-pgRouting) where all my works are reflected in the GSoC period.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
-- [ ] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
 
