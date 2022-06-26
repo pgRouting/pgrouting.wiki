@@ -149,6 +149,10 @@ Structuring of the following files :
 - Modified the hawickCircuit.c for outputting the circuit array
 - Did some requested changes
 
+#### Blocked on anything?
+- For some time, on how to output the array but solved it myself by referencing other functions.
+
+--- 
 
 ### Week 3 (June 27th - July 03rd)
 
@@ -209,8 +213,8 @@ Structuring of the following files :
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/211) |  GSoC-2022 Week1: pgr_hawickCircuits | June 19th, 2022 | Merged |
-
+| [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/211) |  GSoC-2022 Week-1: pgr_hawickCircuits | June 19th, 2022 | Merged |
+| [#218](https://github.com/pgRouting/GSoC-pgRouting/pull/218) |  GSoC-2022 Week-2: pgr_hawickCircuits | June 26th, 2022 | Merged |
 # Final Report
 
 To be added.
