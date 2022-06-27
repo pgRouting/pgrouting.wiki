@@ -100,8 +100,9 @@ Above listed functions would be delivered with proper documentation for users an
 
 ### Week 1 (June 13th - June 19th)
 
-- Develop ``pgr_vertexBetweennessCentrality()`` functions.
-- Create a basic skeleton for the implementation of the above-given function in C, C++, and SQL.
+- Create a basic skeleton for the implementation of the src files of all the functions that would be implemented during the GSoC period.
+
+
 
 ### Week 2 (June 20th - June 26th)
 
