@@ -102,7 +102,7 @@ Above listed functions would be delivered with proper documentation for users an
 
 - Add the src files of all the functions that would be implemented during the GSoC period.
 
-##Work Done This Week
+## Work Done This Week
 
 - Added my name to the contributors' list in the pgRouting Introduction doc
 - Added src/metrics/edgeBetweennessCentrality.c
@@ -116,7 +116,7 @@ Above listed functions would be delivered with proper documentation for users an
 
 - Add SQL files of all the functions that would be implemented during the GSoC period.
 
-##Work Done This Week
+## Work Done This Week
 
 - added CMakeList.txt for the metrics directory in the SQL folder.
 - added _edgeBetweennessCentrality.sql
