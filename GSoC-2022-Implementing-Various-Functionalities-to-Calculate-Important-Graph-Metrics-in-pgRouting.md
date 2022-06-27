@@ -187,8 +187,8 @@ Above listed functions would be delivered with proper documentation for users an
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/217) | GSoC-2022 Week-1 | June 19th, 2022 | Merged |
-| [#218](https://github.com/pgRouting/GSoC-pgRouting/pull/221) | GSoC-2022 Week-2 | June 27th, 2022 | Merged |
+| [#217](https://github.com/pgRouting/GSoC-pgRouting/pull/217) | GSoC-2022 Week-1 | June 19th, 2022 | Merged |
+| [#221](https://github.com/pgRouting/GSoC-pgRouting/pull/221) | GSoC-2022 Week-2 | June 27th, 2022 | Merged |
 
 # Slides
 
