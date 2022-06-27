@@ -100,14 +100,31 @@ Above listed functions would be delivered with proper documentation for users an
 
 ### Week 1 (June 13th - June 19th)
 
-- Create a basic skeleton for the implementation of the src files of all the functions that would be implemented during the GSoC period.
+- Add the src files of all the functions that would be implemented during the GSoC period.
 
+##Work Done This Week
 
+- Added my name to the contributors' list in the pgRouting Introduction doc
+- Added src/metrics/edgeBetweennessCentrality.c
+- Added src/metrics/edgeBetweennessCentrality_driver.cpp
+- Added src/metrics/ithBandwidth.c
+- Added src/metrics/ithBandwidth_driver.cpp
+- Added src/metrics/vertexBetweennessCentrality.c
+- Added src/metrics/vertexBetweennessCentrality_driver.cpp
 
 ### Week 2 (June 20th - June 26th)
 
-- Read data from PostgreSQL.
-- Transform data into C++ containers suitable to be used with Boost Graph Library.
+- Add SQL files of all the functions that would be implemented during the GSoC period.
+
+##Work Done This Week
+
+- added CMakeList.txt for the metrics directory in the SQL folder.
+- added _edgeBetweennessCentrality.sql
+- added edgeBetweennessCentrality.sql
+- added _ithBandwidth.sql
+- added ithBandwidth.sql
+- added _vertexBetweennessCentrality.sql
+- added vertexBetweennessCentrality.sql
 
 ### Week 3 (June 27th - July 03rd)
 
@@ -168,7 +185,10 @@ Above listed functions would be delivered with proper documentation for users an
 
 # Log of Pull Requests
 
-- To be added during the Coding period
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/217) | GSoC-2022 Week-1 | June 19th, 2022 | Merged |
+| [#218](https://github.com/pgRouting/GSoC-pgRouting/pull/221) | GSoC-2022 Week-2 | June 27th, 2022 | Merged |
 
 # Slides
 
