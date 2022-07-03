@@ -159,6 +159,16 @@ Structuring of the following files :
 - Reading data from user
 - SQL query
 
+#### Work done this week?
+- created the function logic header file
+- fixed some linting errors
+- uncommenting the CMake lists and adding the circuit to the configuration file
+
+#### Blocked on anything?
+- Nothing Major
+
+--- 
+
 ### Week 4 (July 04th - July 10th)
 
 - Pipeline to process data from SQL query to C function
@@ -215,6 +225,7 @@ Structuring of the following files :
 | ------------ | ----------- | ---- | ------ |
 | [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/211) |  GSoC-2022 Week-1: pgr_hawickCircuits | June 19th, 2022 | Merged |
 | [#218](https://github.com/pgRouting/GSoC-pgRouting/pull/218) |  GSoC-2022 Week-2: pgr_hawickCircuits | June 26th, 2022 | Merged |
+| [#233](https://github.com/pgRouting/GSoC-pgRouting/pull/233) |  GSoC-2022 Week-3: pgr_hawickCircuits | July  3rd, 2022 | Merged |
 # Final Report
 
 To be added.
