@@ -165,6 +165,30 @@ The deliverables for the proposal would be:
 - Create C++ containers for passing SQL data to C++ containers for data processing.
 - Transfer data to C++ containers suitably for use with Cuthill-Mckee.
 
+### Week 3 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004884.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002264.html)
+
+- **What did I get done this week?**
+
+    *  Basic structuring of the `docqueries` files.
+    *  Fixing compilation errors.
+    *  Adding c_type for ordering.
+    *  Adding include file for header
+    *  Made a PR with the basic structuring of the files ([#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Improve the include and src files for Boost function.
+    *  Process the data with Boost function.
+    *  Solving any compilation errors and Github action errors.
+    *  Create the necessary class wrapper for the Boost function.
+
+- **Am I blocked on anything?**
+
+    *  No, I don't have any issues.
+
 ### Week 4 (July 04th - July 10th)
 
 - Create the necessary class wrapper for the Boost function.
@@ -217,6 +241,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222) |  GSoC-2022: Shobhit Chaurasia Week 3 | July 3rd, 2022 | Merged |
 | [#220](https://github.com/pgRouting/GSoC-pgRouting/pull/220) |  GSoC-2022: Shobhit Chaurasia Week 2 | June 26th, 2022 | Merged |
 | [#216](https://github.com/pgRouting/GSoC-pgRouting/pull/216) |  GSoC-2022: Shobhit Chaurasia Week 1 | June 18th, 2022 | Merged |
 | [#201](https://github.com/pgRouting/GSoC-pgRouting/pull/201) |  Task 2: Experience with GitHub & Git | February 11th, 2022 | GSoC Task Pull Request - Not to Merge |
@@ -267,6 +292,11 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
      - Learned about code structures.
      - Learned about the work of different directories.
      - Learned about building commands and how to build new files.
+
+3. **July 1st**
+     - Review of the PR.
+     - Learned how to fix compilation errors.
+     - Learned how to make docqueries.
 
 
 ## Pre-Bonding Period (March 07th - April 19th)
