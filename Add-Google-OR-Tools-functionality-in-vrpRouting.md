@@ -147,7 +147,12 @@ If time permits
 
 # Log of Pull Requests
 
-To be added.
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#225](https://github.com/pgRouting/GSoC-pgRouting/pull/225) |  GSoC-2022: Manas Sivakumar Week 3 | July 3rd, 2022 | Merged |
+| [#219](https://github.com/pgRouting/GSoC-pgRouting/pull/219) |  GSoC-2022: Manas Sivakumar Week 2 | June 26th, 2022 | Merged |
+| [#215](https://github.com/pgRouting/GSoC-pgRouting/pull/215) |  GSoC-2022: Manas Sivakumar Week 1 | June 18th, 2022 | Merged |
+| [#197](https://github.com/pgRouting/GSoC-pgRouting/pull/197) |  Task 2: Experience with GitHub & Git | February 11th, 2022 | GSoC Task Pull Request - Not to Merge |
 
 # Slides
 
