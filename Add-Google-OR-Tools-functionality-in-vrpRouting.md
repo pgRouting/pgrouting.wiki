@@ -87,21 +87,83 @@ If time permits
 - Learn more about PostGIS and Postgresql.
 - Learn how to write a PgTAP.
 
+Introduction Mail : [GSoC22 Introduction](https://lists.osgeo.org/pipermail/soc/2022-June/004857.html)
+Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pipermail/soc/2022-June/004863.html)
+
+
 ## First Coding Period (June 13th - July 24th)
 
 ### Week 1 (June 13th - June 19th)
 
 - Create a basic skeleton for vrp_or_employee_scheduler
-- Set up a blog for weekly reports 
+- Set up a blog for weekly reports
+
+### Week 1 report
+
+- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-June/004876.html
+
+- What did I get done this week?
+
+    *  Created a branch **manas-2022** in the GSoC-pgRouting repository.
+    *  Added My name as a contributor in vrpRouting-introduction.rst
+    *  [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/215)
+
+- What do I plan on doing next week?
+
+    *  Create a function skeleton for vrp_knapsack.
+    *  Create a basic skeleton for doc and docqueries.
+
+- Am I blocked on anything?
+
+I was sick for the majority of last week so I couldn't focus on my week1
+tasks. Now that I am fully recovered, I will finish my week1 tasks along
+with week 2.
 
 ### Week 2 (June 20th - June 26th)
 
 - Create a basic skeleton for user’s documentation, pgtaps, SQL code. Understanding Google Or tools terminology
 
+### Week 2 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-June/004883.html
+
+- What did I get done this week?
+
+   * Created a SQL function for knapsack(0-1)
+   * Created empty placeholders for doc, docqueries, and src files for knapsack
+   * Looked at Google OR-tools terminology
+   * Learned about pgTAPs
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/219)
+
+- What do I plan on doing next week?
+   * Figure out how to add the google-or tools library to vrprouting
+
+- Am I blocked on anything?
+   * Didn't have a clear understanding of vrprouting's file structure.
+   * Wasted a lot of time reading how postgresSQL works internally
+
 ### Week 3 (June 27th - July 03rd)
 
 - Modularizing the or-tools optimization code into functions(constraints, variable).
 - Building and running the functions in Vrprouting
+
+### Week 3 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+
+- What did I get done this week?
+
+   * Created  knapsack driver files
+   * Looked at how to add Google Or tools to CMakeLists.
+   * Addressed Issues previously raised
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/225)
+
+- What do I plan on doing next week?
+   * Complete driver functions for knapsack. Make necessary structs and SQL conversion functions.
+   * Compile OR-tools with vrprouting OR-tools
+
+- Am I blocked on anything?
+   * None
 
 ### Week 4 (July 04th - July 10th)
 
@@ -172,22 +234,34 @@ To be added.
 ### Tasks
 
 - [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
-- [ ] Set up the development environment.
+- [x] Set up the development environment.
 - [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
 - [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTAP.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTAP.
 - [X] Created a public repository [`GSoC-pgRouting`](https://github.com/Manas23601/GSoC-pgRouting) where all my works are reflected in the GSoC period.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
-- [ ] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
 
-To be added.
+1. **June 3rd**
+     - Introduction meeting with the mentors.
+     - Basic Repository preparation of vrpRouting.
+     - Understood the files and structures of functions.
+
+2. **June 22nd**
+     - Learned about code structures.
+     - Learned about the work of different directories like src, sql, doc, docqueries, drivers and pgtaps.
+
+3. **July 1st**
+     - Review of the PR.
+     - Learned how to add google OR-tools to CMakeLists.txt.
+     - Learned how to make docqueries.
 
 ## Pre-Bonding Period (March 07th - April 19th)
 
