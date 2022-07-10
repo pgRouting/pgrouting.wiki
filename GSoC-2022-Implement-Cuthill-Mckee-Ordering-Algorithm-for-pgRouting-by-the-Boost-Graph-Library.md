@@ -175,7 +175,7 @@ The deliverables for the proposal would be:
     *  Fixing compilation errors.
     *  Adding c_type for ordering.
     *  Adding include file for header
-    *  Made a PR with the basic structuring of the files ([#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222)).
+    *  Made a PR with these changes ([#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222)).
    
 
 - **What do I plan on doing next week?**
@@ -194,6 +194,30 @@ The deliverables for the proposal would be:
 - Create the necessary class wrapper for the Boost function.
 - Process the data with the Boost Function.
 - Transform result to C containers suitable for executing with PostgreSQL queries.
+
+### Week 4 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004894.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002268.html)
+
+- **What did I get done this week?**
+
+    *  Improved to the `src` and `include` files for boost function.
+    *  Getting results of Boost Example.
+    *  Solved the Graph data type error.
+    *  Added one more example query in `docqueries`.
+    *  Made a PR with these changes ([#226](https://github.com/pgRouting/GSoC-pgRouting/pull/226)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Making the code work for real data.
+    *  Solving the warning errors.
+    *  Processing with queries.
+    *  Enhancing the functionalities.
+
+- **Am I blocked on anything?**
+
+    *  No, I don't have any issues.
 
 ### Week 5 (July 11th - July 17th)
 
@@ -241,6 +265,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#226](https://github.com/pgRouting/GSoC-pgRouting/pull/226) |  GSoC-2022: Shobhit Chaurasia Week 4 | July 10th, 2022 | Merged |
 | [#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222) |  GSoC-2022: Shobhit Chaurasia Week 3 | July 3rd, 2022 | Merged |
 | [#220](https://github.com/pgRouting/GSoC-pgRouting/pull/220) |  GSoC-2022: Shobhit Chaurasia Week 2 | June 26th, 2022 | Merged |
 | [#216](https://github.com/pgRouting/GSoC-pgRouting/pull/216) |  GSoC-2022: Shobhit Chaurasia Week 1 | June 18th, 2022 | Merged |
@@ -297,6 +322,10 @@ https://docs.google.com/presentation/d/1QtAJ2sQFDNx5cmDoAoBXrHYmTwS7LiNozybHMHUd
      - Review of the PR.
      - Learned how to fix compilation errors.
      - Learned how to make docqueries.
+
+4. **July 6th**
+     - Learned how to add example code in pgRouting.
+     - Learned various developer techniques.
 
 
 ## Pre-Bonding Period (March 07th - April 19th)
