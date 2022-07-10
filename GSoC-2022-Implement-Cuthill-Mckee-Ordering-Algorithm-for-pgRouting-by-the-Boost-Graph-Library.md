@@ -197,7 +197,7 @@ The deliverables for the proposal would be:
 
 ### Week 4 Report
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004894.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002268.html)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004902.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002273.html)
 
 - **What did I get done this week?**
 
