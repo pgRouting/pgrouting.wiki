@@ -224,6 +224,30 @@ The deliverables for the proposal would be:
 - Create suitable queries using the [sample data](https://docs.pgrouting.org/latest/en/sampledata.html) provided on pgRouting documentation.
 - Work on the submissions required as part of the first evaluation.
 
+### Week 5 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004902.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002273.html)
+
+- **What did I get done this week?**
+
+    *  Added documentation.
+    *  Added boost example result.
+    *  Trying out code without Boost example
+    *  Performed necessary changes in some files
+    *  Made a PR with these changes ([#232](https://github.com/pgRouting/GSoC-pgRouting/pull/232)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Improving documentation and solving its errors.
+    *  Try to run code without boost example.
+    *  Improving functionalities according to the proposal.
+
+- **Am I blocked on anything?**
+
+    *  I was stuck at PostgreSQL error and unable to run doc queries commands. I solved that error but it still have some warnings. I will 
+       try to solve it completely next week.
+
 ### Week 6 (July 18th - July 24th)
 
 - Prepare user documentation.
@@ -265,6 +289,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#232](https://github.com/pgRouting/GSoC-pgRouting/pull/232) |  GSoC-2022: Shobhit Chaurasia Week 5 | July 17th, 2022 | Merged |
 | [#226](https://github.com/pgRouting/GSoC-pgRouting/pull/226) |  GSoC-2022: Shobhit Chaurasia Week 4 | July 10th, 2022 | Merged |
 | [#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222) |  GSoC-2022: Shobhit Chaurasia Week 3 | July 3rd, 2022 | Merged |
 | [#220](https://github.com/pgRouting/GSoC-pgRouting/pull/220) |  GSoC-2022: Shobhit Chaurasia Week 2 | June 26th, 2022 | Merged |
