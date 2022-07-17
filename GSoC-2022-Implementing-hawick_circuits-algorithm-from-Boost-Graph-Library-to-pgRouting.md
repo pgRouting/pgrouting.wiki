@@ -174,10 +174,29 @@ Structuring of the following files :
 - Pipeline to process data from SQL query to C function
 - C driver to use the c++ boost function
 
+#### Work done this week?
+- This week I have worked majorly on resolving errors in the function pipeline to get the results.
+
+#### Blocked on anything?
+- Nothing Major
+
+--- 
+
 ### Week 5 (July 11th - July 17th)
 
 - Implementing `pgr_hawick_circuit()` & `pgr_hawick_unique_circuit()`
 - Helper Functions
+
+#### Work done this week?
+- change of outputting circuit design from array to path with the help of dijakstraVia
+- Solving error to get query output
+- Creating the documentation
+
+#### Blocked on anything?
+- Got stucked for sometime in outputting the queries, solved in the twitch stream
+- Unable to locate linkcheck error in documentation
+
+---
 
 ### Week 6 (July 18th - July 24th)
 
@@ -225,7 +244,9 @@ Structuring of the following files :
 | ------------ | ----------- | ---- | ------ |
 | [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/211) |  GSoC-2022 Week-1: pgr_hawickCircuits | June 19th, 2022 | Merged |
 | [#218](https://github.com/pgRouting/GSoC-pgRouting/pull/218) |  GSoC-2022 Week-2: pgr_hawickCircuits | June 26th, 2022 | Merged |
-| [#233](https://github.com/pgRouting/GSoC-pgRouting/pull/233) |  GSoC-2022 Week-3: pgr_hawickCircuits | July  3rd, 2022 | Merged |
+| [#223](https://github.com/pgRouting/GSoC-pgRouting/pull/223) |  GSoC-2022 Week-3: pgr_hawickCircuits | July  3rd, 2022 | Merged |
+| [#228](https://github.com/pgRouting/GSoC-pgRouting/pull/228) |  GSoC-2022 Week-4: pgr_hawickCircuits | July 10th, 2022 | Merged |
+| [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/231) |  GSoC-2022 Week-5: pgr_hawickCircuits | July 17th, 2022 | Merged |
 # Final Report
 
 To be added.
