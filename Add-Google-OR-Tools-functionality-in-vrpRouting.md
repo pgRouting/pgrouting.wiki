@@ -171,7 +171,7 @@ with week 2.
 
 ### Week 4 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004905.html
 
 - What did I get done this week?
 
@@ -192,7 +192,7 @@ with week 2.
 
 ### Week 5 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004913.html
 
 - What did I get done this week?
 
