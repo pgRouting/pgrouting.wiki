@@ -169,9 +169,44 @@ with week 2.
 
 - Create the necessary class wrappers for the functions.
 
+### Week 4 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+
+- What did I get done this week?
+
+   * Created driver files for knapsack
+   * Compiled OR-tools with vrprouting OR-tools
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/227)
+
+- What do I plan on doing next week?
+
+   * Make knapsack function work without using ortools in knapsack driver
+
+- Am I blocked on anything?
+   * None
+
 ### Week 5 (July 11th - July 17th)
 
 - Transforming the solution computed to suitable containers for PostgreSQL
+
+### Week 5 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+
+- What did I get done this week?
+
+   * Changed Knapsack Function Signature
+   * Created necessary structs and SQL conversion functions
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/229)
+
+- What do I plan on doing next week?
+
+   * Compile OR-tools with vrprouting OR-tools
+   * Try to use ortools in knapsack driver
+
+- Am I blocked on anything?
+   * None
 
 ### Week 6 (July 18th - July 24th)
 
@@ -211,6 +246,9 @@ with week 2.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#236](https://github.com/pgRouting/GSoC-pgRouting/pull/236) |  GSoC-2022: Manas Sivakumar Week 6 | July 26th, 2022 | Merged |
+| [#229](https://github.com/pgRouting/GSoC-pgRouting/pull/229) |  GSoC-2022: Manas Sivakumar Week 5 | July 18th, 2022 | Merged |
+| [#227](https://github.com/pgRouting/GSoC-pgRouting/pull/227) |  GSoC-2022: Manas Sivakumar Week 4 | July 11th, 2022 | Merged |
 | [#225](https://github.com/pgRouting/GSoC-pgRouting/pull/225) |  GSoC-2022: Manas Sivakumar Week 3 | July 3rd, 2022 | Merged |
 | [#219](https://github.com/pgRouting/GSoC-pgRouting/pull/219) |  GSoC-2022: Manas Sivakumar Week 2 | June 26th, 2022 | Merged |
 | [#215](https://github.com/pgRouting/GSoC-pgRouting/pull/215) |  GSoC-2022: Manas Sivakumar Week 1 | June 18th, 2022 | Merged |
