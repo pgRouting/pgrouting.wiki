@@ -253,6 +253,30 @@ The deliverables for the proposal would be:
 - Prepare user documentation.
 - Prepare a report for the first evaluation.
 
+### Week 5 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004909.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002277.html)
+
+- **What did I get done this week?**
+
+    *  Added ordering-family.rst
+    *  Improved documentation and solved link error
+    *  Added basic pgtap files structures
+    *  Started working on calling the function without boost example
+    *  Made a PR with these changes ([#234](https://github.com/pgRouting/GSoC-pgRouting/pull/234)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  To complete the task given by the mentor.
+    *  To improve pgtap test.
+    *  To adjust cpp code that calls boost function.
+    *  Save the result in the container and output the result.
+
+- **Am I blocked on anything?**
+
+    *  No
+
 ## Second Coding Period (July 25th - September 04th)
 
 ### Week 7 (July 25th - August 01st)
@@ -289,6 +313,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#234](https://github.com/pgRouting/GSoC-pgRouting/pull/234) |  GSoC-2022: Shobhit Chaurasia Week 6 | July 24th, 2022 | Merged |
 | [#232](https://github.com/pgRouting/GSoC-pgRouting/pull/232) |  GSoC-2022: Shobhit Chaurasia Week 5 | July 17th, 2022 | Merged |
 | [#226](https://github.com/pgRouting/GSoC-pgRouting/pull/226) |  GSoC-2022: Shobhit Chaurasia Week 4 | July 10th, 2022 | Merged |
 | [#222](https://github.com/pgRouting/GSoC-pgRouting/pull/222) |  GSoC-2022: Shobhit Chaurasia Week 3 | July 3rd, 2022 | Merged |
