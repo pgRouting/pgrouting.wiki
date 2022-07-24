@@ -253,7 +253,7 @@ The deliverables for the proposal would be:
 - Prepare user documentation.
 - Prepare a report for the first evaluation.
 
-### Week 5 Report
+### Week 6 Report
 
 - **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004909.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002277.html)
 
