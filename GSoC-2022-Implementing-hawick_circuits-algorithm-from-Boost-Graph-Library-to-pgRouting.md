@@ -203,6 +203,15 @@ Structuring of the following files :
 - Finalizing the proposed function to get the solution
 - Preparing the First coding report
 
+#### Work done this week?
+- work on hawickCircuit.hpp
+- documentation changes to the pgRouitng standard
+- types_check pgtap test
+- change of output design to include end_vid
+
+#### Blocked on anything?
+- Nothing Major
+
 ## Second Coding Period (July 25th - September 04th)
 
 ### Week 7 (July 25th - July 31st)
@@ -210,6 +219,17 @@ Structuring of the following files :
 - Work on the feedback as provided from the First Evaluation
 - Bug fixing
 - Preparing second coding period Synopsis
+
+#### Work done this week?
+- Improving circuit driver implementation
+- changing the visitor and function logic from struct to class (pgRouitng standard)
+- making the visitor ready to output to the circuit container
+- improved the error handling in function logic
+- running the function with output up to the node, will be continuing next week with the remaining columns to be filled
+- pushed the example function for reference
+
+#### Blocked on anything?
+- Nothing
 
 ### Week 8 (August 01st - August 07th)
 
@@ -247,6 +267,8 @@ Structuring of the following files :
 | [#223](https://github.com/pgRouting/GSoC-pgRouting/pull/223) |  GSoC-2022 Week-3: pgr_hawickCircuits | July  3rd, 2022 | Merged |
 | [#228](https://github.com/pgRouting/GSoC-pgRouting/pull/228) |  GSoC-2022 Week-4: pgr_hawickCircuits | July 10th, 2022 | Merged |
 | [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/231) |  GSoC-2022 Week-5: pgr_hawickCircuits | July 17th, 2022 | Merged |
+| [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/235) |  GSoC-2022 Week-6: pgr_hawickCircuits | July 24th, 2022 | Merged |
+| [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-7: pgr_hawickCircuits | July 31st, 2022 | Merged |
 # Final Report
 
 To be added.
