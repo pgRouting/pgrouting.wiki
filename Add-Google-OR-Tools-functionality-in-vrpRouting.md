@@ -27,7 +27,6 @@ Table of Contents
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Slides](#slides)
    * [Final Report](#final-report)
-   * [Weekly Reports](#weekly-reports)
    * [References](#references)
 
 # Proposal
@@ -297,10 +296,6 @@ with week 2.
 To be added.
 
 # Final Report
-
-To be added.
-
-# Weekly Reports
 
 To be added.
 
