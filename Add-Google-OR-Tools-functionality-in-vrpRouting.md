@@ -283,6 +283,7 @@ with week 2.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#241](https://github.com/pgRouting/GSoC-pgRouting/pull/241) |  GSoC-2022: Manas Sivakumar Week 6 | July 31th, 2022 | Merged |
 | [#236](https://github.com/pgRouting/GSoC-pgRouting/pull/236) |  GSoC-2022: Manas Sivakumar Week 6 | July 26th, 2022 | Merged |
 | [#229](https://github.com/pgRouting/GSoC-pgRouting/pull/229) |  GSoC-2022: Manas Sivakumar Week 5 | July 18th, 2022 | Merged |
 | [#227](https://github.com/pgRouting/GSoC-pgRouting/pull/227) |  GSoC-2022: Manas Sivakumar Week 4 | July 11th, 2022 | Merged |
