@@ -231,6 +231,8 @@ Structuring of the following files :
 #### Blocked on anything?
 - Nothing
 
+---
+
 ### Week 8 (August 01st - August 07th)
 
 - Internal tests for pgr_hawick_circuits and pgr_hawick_unique_circuits
@@ -267,8 +269,8 @@ Structuring of the following files :
 | [#223](https://github.com/pgRouting/GSoC-pgRouting/pull/223) |  GSoC-2022 Week-3: pgr_hawickCircuits | July  3rd, 2022 | Merged |
 | [#228](https://github.com/pgRouting/GSoC-pgRouting/pull/228) |  GSoC-2022 Week-4: pgr_hawickCircuits | July 10th, 2022 | Merged |
 | [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/231) |  GSoC-2022 Week-5: pgr_hawickCircuits | July 17th, 2022 | Merged |
-| [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/235) |  GSoC-2022 Week-6: pgr_hawickCircuits | July 24th, 2022 | Merged |
-| [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-7: pgr_hawickCircuits | July 31st, 2022 | Merged |
+| [#235](https://github.com/pgRouting/GSoC-pgRouting/pull/235) |  GSoC-2022 Week-6: pgr_hawickCircuits | July 24th, 2022 | Merged |
+| [#242](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-7: pgr_hawickCircuits | July 31st, 2022 | Merged |
 # Final Report
 
 To be added.
@@ -290,7 +292,7 @@ To be added.
 - [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
 - [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
 - [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTAP.
+- [X] Learn to create unit tests using pgTAP.
 - [X] Created a public repository [`GSoC-pgRouting`](https://github.com/pgRouting/GSoC-pgRouting/tree/nitish-2022) where all my works are reflected in the GSoC period.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
 - [x] Created a new branch named [`nitish-2022`](https://github.com/nitishchauhan0022/GSoC-pgRouting) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
