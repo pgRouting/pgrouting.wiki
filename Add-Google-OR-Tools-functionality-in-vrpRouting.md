@@ -212,6 +212,25 @@ with week 2.
 
 - Testing the function using sample pgtap’s. Preparation of first coding period report
 
+### Week 6 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004919.html
+
+- What have I done this week?*
+
+   * Compiling OR-tools with Cmake has proved to be a deadend for me.
+   * Switching to python from C++ for knapsack implementation.
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236)
+
+- What do I plan to do next week?*
+
+   * Convert knapsack c++ to python
+   * figure out how to add python ortools to pgrouting requirements
+
+*Am I blocked on anything?*
+
+   * None
+
 ## Second Coding Period (July 25th - September 04th)
 
 ### Week 7 (July 25th - July 31st)
@@ -220,6 +239,24 @@ with week 2.
 - Create a basic skeleton for vrp_or_mulitple_knapsack_0_1
 - Create a basic skeleton for vrp_or_bin_packing
 - Create a basic skeleton for user’s documentation, pgtaps, SQL code.
+
+### Week 7 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+
+- What have I done this week?*
+   * Implemented multiple_knapsack in PL/Python
+   * Implemented bin_packing in PL/Python
+   * Converted knapsack from c++ to PL/Python
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/241)
+
+- What do I plan to do next week?*
+
+   * figure out how to add python ortools to pgrouting requirements
+
+*Am I blocked on anything?*
+
+   * None
 
 ### Week 8 (August 01st - August 07th)
 
