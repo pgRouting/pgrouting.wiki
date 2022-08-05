@@ -18,12 +18,12 @@ Table of Contents
          * [Week 5 (July 11th - July 17th)](#week-5-july-11th---july-17th)
          * [Week 6 (July 18th - July 24th)](#week-6-july-18th---july-24th)
       * [Second Coding Period (July 25th - September 04th)](#second-coding-period-july-25th---september-04th)
-         * [Week 7 (July 25th - August 01st)](#week-7-july-25th---august-01st)
-         * [Week 8 (August 02nd - August 08th)](#week-8-august-02nd---august-08th)
-         * [Week 9 (August 09th - August 15th)](#week-9-august-09th---august-15th)
-         * [Week 10 (August 16th - August 22nd)](#week-10-august-16th---august-22nd)
-         * [Week 11 (August 23rd - August 29th)](#week-11-august-23rd---august-29th)
-         * [Week 12 (August 30th - September 04th)](#week-12-august-30th---september-04th)
+         * [Week 7 (July 25th - July 31st)](#week-7-july-25th---july-31st)
+         * [Week 8 (August 01st - August 07th)](#week-8-august-01st---august-07th)
+         * [Week 9 (August 08th - August 14th)](#week-9-august-08th---august-14th)
+         * [Week 10 (August 15th - August 21st)](#week-10-august-15th---august-21st)
+         * [Week 11 (August 22nd - August 28th)](#week-11-august-22nd---august-28th)
+         * [Week 12 (August 29th - September 04th)](#week-12-august-29th---september-04th)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Slides](#slides)
    * [Final Report](#final-report)
@@ -279,7 +279,7 @@ The deliverables for the proposal would be:
 
 ## Second Coding Period (July 25th - September 04th)
 
-### Week 7 (July 25th - August 01st)
+### Week 7 (July 25th - July 31st)
 
 - Work on the feedback as provided from the First Evaluation.
 - Learn to create pgTap tests.
@@ -309,25 +309,25 @@ The deliverables for the proposal would be:
        pgRouting. I will continue to learn concepts and try to solve all errors in week 8
 
 
-### Week 8 (August 02nd - August 08th)
+### Week 8 (August 01st - August 07th)
 
 - Fix all the bugs/problems and documentation details.
 
-### Week 9 (August 09th - August 15th)
+### Week 9 (August 08th - August 14th)
 
 - Write meaningful pgTap tests for the proposed function for all the edge cases and functionalities.
 
-### Week 10 (August 16th - August 22nd)
+### Week 10 (August 15th - August 21st)
 
 - Fix bugs of unit test.
 - Create queries for documentation using the pgRouting sample data. 
 
-### Week 11 (August 23rd - August 29th)
+### Week 11 (August 22nd - August 28th)
 
 - Review, complete and finalize all the tests  and documentation.
 - Integration to the development branch of the pgRouting repository.
 
-### Week 12 (August 30th - September 04th)
+### Week 12 (August 29th - September 04th)
 
 - Prepare final submission along with full documentation.
 - Create a detailed final report.
