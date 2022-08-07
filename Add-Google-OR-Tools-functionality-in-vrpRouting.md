@@ -241,7 +241,7 @@ with week 2.
 
 ### Week 7 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004931.html
 
 - What have I done this week?*
    * Implemented multiple_knapsack in PL/Python
