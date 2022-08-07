@@ -315,7 +315,7 @@ The deliverables for the proposal would be:
 
 ### Week 8 Report
 
-- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004923.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002287.html)
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004932.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002293.html)
 
 - **What did I get done this week?**
 
