@@ -261,6 +261,26 @@ with week 2.
 
 - Building and running the code in Vrprouting
 
+### Week 7 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+
+- What have I done this week?*
+   * Error Handling in bin_packing, multiple_knapsack and knapsack
+   * Cleaned code
+   * added plpython3u to build worflow
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/247)
+
+- What do I plan to do next week?*
+
+   * pgtap tests
+   * Make necessary changes to tool scripts
+
+
+*Am I blocked on anything?*
+
+   * None
+
 ### Week 9 (August 08th - August 14th)
 
 - wrappers the implemented functions using SQL commands.
@@ -282,7 +302,8 @@ with week 2.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#241](https://github.com/pgRouting/GSoC-pgRouting/pull/241) |  GSoC-2022: Manas Sivakumar Week 6 | July 31st, 2022 | Merged |
+| [#247](https://github.com/pgRouting/GSoC-pgRouting/pull/247) |  GSoC-2022: Manas Sivakumar Week 8 | August 7th, 2022 | Merged |
+| [#241](https://github.com/pgRouting/GSoC-pgRouting/pull/241) |  GSoC-2022: Manas Sivakumar Week 7 | July 31st, 2022 | Merged |
 | [#236](https://github.com/pgRouting/GSoC-pgRouting/pull/236) |  GSoC-2022: Manas Sivakumar Week 6 | July 26th, 2022 | Merged |
 | [#229](https://github.com/pgRouting/GSoC-pgRouting/pull/229) |  GSoC-2022: Manas Sivakumar Week 5 | July 18th, 2022 | Merged |
 | [#227](https://github.com/pgRouting/GSoC-pgRouting/pull/227) |  GSoC-2022: Manas Sivakumar Week 4 | July 11th, 2022 | Merged |
