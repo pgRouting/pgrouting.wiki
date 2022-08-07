@@ -313,6 +313,27 @@ The deliverables for the proposal would be:
 
 - Fix all the bugs/problems and documentation details.
 
+### Week 8 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004923.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002287.html)
+
+- **What did I get done this week?**
+
+    *  Tried making the function work without creating a separate graph type but failed
+    *  Added `no_crash_test.pg`
+    *  Made a PR with these changes ([#249](https://github.com/pgRouting/GSoC-pgRouting/pull/249)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Final approach for `.hpp` and `driver` files for making it boost compatible.
+    *  Complete all pgTap testing.
+    *  Complete all the logical and time taking work next week.
+
+- **Am I blocked on anything?**
+
+    *  Nothing major, this week I was busy with some other stuff.
+
 ### Week 9 (August 08th - August 14th)
 
 - Write meaningful pgTap tests for the proposed function for all the edge cases and functionalities.
@@ -336,6 +357,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#249](https://github.com/pgRouting/GSoC-pgRouting/pull/249) |  GSoC-2022: Shobhit Chaurasia Week 8 | Aug 07th, 2022 | Merged |
 | [#244](https://github.com/pgRouting/GSoC-pgRouting/pull/244) |  GSoC-2022: Shobhit Chaurasia Week 7 | July 31st, 2022 | Merged |
 | [#234](https://github.com/pgRouting/GSoC-pgRouting/pull/234) |  GSoC-2022: Shobhit Chaurasia Week 6 | July 24th, 2022 | Merged |
 | [#232](https://github.com/pgRouting/GSoC-pgRouting/pull/232) |  GSoC-2022: Shobhit Chaurasia Week 5 | July 17th, 2022 | Merged |
