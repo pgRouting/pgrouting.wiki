@@ -239,6 +239,18 @@ Structuring of the following files :
 - No server crash test
 - pgTap Unit tests.
 
+#### Work done this week?
+- pgtap edge_case
+- characteristic of the documentation
+- vector to deque datatype
+- fixing errors and improving the structure
+
+#### Blocked on anything?
+- Having diffculties in converting the circuit output of vertex descriptors to path (edge descriptor) and using edge properties to fill up the remaining return columns.
+
+---
+
+
 ### Week 9 (August 08th - August 14th)
 
 - Developer and User’s Documentation
@@ -271,6 +283,7 @@ Structuring of the following files :
 | [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/231) |  GSoC-2022 Week-5: pgr_hawickCircuits | July 17th, 2022 | Merged |
 | [#235](https://github.com/pgRouting/GSoC-pgRouting/pull/235) |  GSoC-2022 Week-6: pgr_hawickCircuits | July 24th, 2022 | Merged |
 | [#242](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-7: pgr_hawickCircuits | July 31st, 2022 | Merged |
+| [#248](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-8: pgr_hawickCircuits | Aug  07th, 2022 | Merged |
 # Final Report
 
 To be added.
