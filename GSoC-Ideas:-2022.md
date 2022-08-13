@@ -33,8 +33,8 @@ Our mentors can mentor any project (unless otherwise stated).
 [Aasheesh Tiwari](https://github.com/aasheesht)|  | 2020 | GSoC-student 2018
 [Rahul Chauhan](https://github.com/rahulworld)|  | 2021 | GSoC-student 2017, 2018
 [Ashraf Hossain](https://github.com/ashrafroni)|  | 2021 | GSoC-student 2009, 2011
-[Ashish Kumar](https://github.com/krashish8)| YES |  | GSoC-student 2020, 2021
-[Veenit Kumar](https://github.com/veenits123)| YES |  | GSoC-student 2021
+[Ashish Kumar](https://github.com/krashish8)| YES | 2022 | GSoC-student 2020, 2021
+[Veenit Kumar](https://github.com/veenits123)| YES | 2022 | GSoC-student 2021
 [Rajat Shinde](https://github.com/omshinde)| YES |  | Mentor for UN OSGeo 2021 Challenge <br />(Only available for mentoring Idea 3)
 [Clemens Portele](https://github.com/cportele) | YES | | Editor of the candidate standards OGC API Routes and Route Exchange Model <br />(Only available for mentoring Idea 16)
 
