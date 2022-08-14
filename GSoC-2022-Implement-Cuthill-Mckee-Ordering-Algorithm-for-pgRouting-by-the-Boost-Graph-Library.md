@@ -338,6 +338,26 @@ The deliverables for the proposal would be:
 
 - Write meaningful pgTap tests for the proposed function for all the edge cases and functionalities.
 
+### Week 9 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004932.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002293.html)
+
+- **What did I get done this week?**
+
+    *  Finally made the function work with all required parameters and identified graph type error.
+    *  Made a PR with these changes ([#250](https://github.com/pgRouting/GSoC-pgRouting/pull/250)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Complete all pgTap testing and docqueries
+    *  Solve the error of not generating the correct output.
+
+- **Am I blocked on anything?**
+
+    *  I was stuck on how to make hpp and driver files compatible for boost function and I had to dig deeper to solve it. Hence, it consumed 
+       much more time than I expected. I will try to complete all the remaining work at a fast pace.
+
 ### Week 10 (August 15th - August 21st)
 
 - Fix bugs of unit test.
@@ -345,7 +365,7 @@ The deliverables for the proposal would be:
 
 ### Week 11 (August 22nd - August 28th)
 
-- Review, complete and finalize all the tests  and documentation.
+- Review, complete and finalize all the tests and documentation.
 - Integration to the development branch of the pgRouting repository.
 
 ### Week 12 (August 29th - September 04th)
@@ -357,6 +377,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#250](https://github.com/pgRouting/GSoC-pgRouting/pull/250) |  GSoC-2022: Shobhit Chaurasia Week 9 | Aug 14th, 2022 | Merged |
 | [#249](https://github.com/pgRouting/GSoC-pgRouting/pull/249) |  GSoC-2022: Shobhit Chaurasia Week 8 | Aug 07th, 2022 | Merged |
 | [#244](https://github.com/pgRouting/GSoC-pgRouting/pull/244) |  GSoC-2022: Shobhit Chaurasia Week 7 | July 31st, 2022 | Merged |
 | [#234](https://github.com/pgRouting/GSoC-pgRouting/pull/234) |  GSoC-2022: Shobhit Chaurasia Week 6 | July 24th, 2022 | Merged |
