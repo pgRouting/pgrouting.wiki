@@ -396,6 +396,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#254](https://github.com/pgRouting/GSoC-pgRouting/pull/254) |  GSoC-2022: Shobhit Chaurasia Week 10 | Aug 21th, 2022 | Merged |
 | [#250](https://github.com/pgRouting/GSoC-pgRouting/pull/250) |  GSoC-2022: Shobhit Chaurasia Week 9 | Aug 14th, 2022 | Merged |
 | [#249](https://github.com/pgRouting/GSoC-pgRouting/pull/249) |  GSoC-2022: Shobhit Chaurasia Week 8 | Aug 07th, 2022 | Merged |
 | [#244](https://github.com/pgRouting/GSoC-pgRouting/pull/244) |  GSoC-2022: Shobhit Chaurasia Week 7 | July 31st, 2022 | Merged |
