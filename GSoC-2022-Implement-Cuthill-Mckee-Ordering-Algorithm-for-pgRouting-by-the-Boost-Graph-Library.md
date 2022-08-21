@@ -380,7 +380,7 @@ The deliverables for the proposal would be:
 
 - **Am I blocked on anything?**
 
-    *  I was busy with my placement activities and rest I also tried to identify the cause of not giving the correct output but it looks like I have to give more time to understand how boost is generating and giving output. I know I have only 2 weeks left but I will try my level best to complete my function in the upcoming 2 weeks delicately.
+    *  I was busy with my placement activities and rest I also tried to identify the cause of not giving the correct output but it looks like I have to give more time to understand how boost is generating and giving output. I know I have only 2 weeks left but I will try my level best to complete my function in the upcoming 2 weeks dedicatedly.
 
 ### Week 11 (August 22nd - August 28th)
 
@@ -396,7 +396,7 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#254](https://github.com/pgRouting/GSoC-pgRouting/pull/254) |  GSoC-2022: Shobhit Chaurasia Week 10 | Aug 21th, 2022 | Merged |
+| [#254](https://github.com/pgRouting/GSoC-pgRouting/pull/254) |  GSoC-2022: Shobhit Chaurasia Week 10 | Aug 21st, 2022 | Merged |
 | [#250](https://github.com/pgRouting/GSoC-pgRouting/pull/250) |  GSoC-2022: Shobhit Chaurasia Week 9 | Aug 14th, 2022 | Merged |
 | [#249](https://github.com/pgRouting/GSoC-pgRouting/pull/249) |  GSoC-2022: Shobhit Chaurasia Week 8 | Aug 07th, 2022 | Merged |
 | [#244](https://github.com/pgRouting/GSoC-pgRouting/pull/244) |  GSoC-2022: Shobhit Chaurasia Week 7 | July 31st, 2022 | Merged |
