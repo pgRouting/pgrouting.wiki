@@ -363,6 +363,25 @@ The deliverables for the proposal would be:
 - Fix bugs of unit test.
 - Create queries for documentation using the pgRouting sample data. 
 
+### Week 10 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004939.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002301.html)
+
+- **What did I get done this week?**
+
+    *  Tried to generate correct results but failed.
+    *  Made a PR with these changes ([#254](https://github.com/pgRouting/GSoC-pgRouting/pull/250)).
+   
+
+- **What do I plan on doing next week?**
+
+    *  Complete all pgTap testing and docqueries.
+    *  Solve the error of not generating the correct output.
+
+- **Am I blocked on anything?**
+
+    *  I was busy with my placement activities and rest I also tried to identify the cause of not giving the correct output but it looks like I have to give more time to understand how boost is generating and giving output. I know I have only 2 weeks left but I will try my level best to complete my function in the upcoming 2 weeks delicately.
+
 ### Week 11 (August 22nd - August 28th)
 
 - Review, complete and finalize all the tests and documentation.
