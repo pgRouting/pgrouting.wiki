@@ -287,7 +287,7 @@ with week 2.
 
 ### Week 9 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004941.html
 
 - What have I done this week?*
    * partially implemented no_crash_test an inner_query pgtap
@@ -300,7 +300,7 @@ with week 2.
 
 *Am I blocked on anything?*
 
-   * I was occupied with an urgent personal work.
+   * I was occupied with an urgent family issue.
 
 ### Week 10 (August 15th - August 21st)
 
@@ -308,7 +308,7 @@ with week 2.
 
 ### Week 10 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004944.html
 
 - What have I done this week?*
    * no_crash_test, inner_query and types_check pgtaps for ortools
@@ -319,7 +319,7 @@ with week 2.
 
 - What do I plan to do next week?*
 
-   * Fix any/bugs fixes if any
+   * Enhancements/bugs if any
    * Complete Documentation
    * Create Final Pull Request
 
