@@ -370,6 +370,7 @@ The deliverables for the proposal would be:
 - **What did I get done this week?**
 
     *  Tried to generate correct results but failed.
+    *  Wrote the expected result in docqueries.
     *  Made a PR with these changes ([#254](https://github.com/pgRouting/GSoC-pgRouting/pull/250)).
    
 
