@@ -261,7 +261,7 @@ with week 2.
 
 - Building and running the code in Vrprouting
 
-### Week 7 Report:
+### Week 8 Report:
 
  Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
 
@@ -285,9 +285,47 @@ with week 2.
 
 - wrappers the implemented functions using SQL commands.
 
+### Week 9 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+
+- What have I done this week?*
+   * partially implemented no_crash_test an inner_query pgtap
+
+- What do I plan to do next week?*
+
+   * pgtap tests
+   * Make necessary changes to tool scripts
+
+
+*Am I blocked on anything?*
+
+   * I was occupied with an urgent personal work.
+
 ### Week 10 (August 15th - August 21st)
 
 - Transforming the solution computed to suitable containers for PostgreSQL
+
+### Week 10 Report:
+
+ Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+
+- What have I done this week?*
+   * no_crash_test, inner_query and types_check pgtaps for ortools
+   * Built Google OR-tools in Github Actions
+   * Created Docqueries for knapsack, bin_packing and multiple_knapsack.
+   * Partially completed Documentation
+   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/252)
+
+- What do I plan to do next week?*
+
+   * Fix any/bugs fixes if any
+   * Complete Documentation
+   * Create Final Pull Request
+
+*Am I blocked on anything?*
+
+   * None
 
 ### Week 11 (August 22nd - August 28th)
 
@@ -302,6 +340,7 @@ with week 2.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#252](https://github.com/pgRouting/GSoC-pgRouting/pull/252) |  GSoC-2022: Manas Sivakumar Week 10 | August 21st, 2022 | Merged |
 | [#247](https://github.com/pgRouting/GSoC-pgRouting/pull/247) |  GSoC-2022: Manas Sivakumar Week 8 | August 7th, 2022 | Merged |
 | [#241](https://github.com/pgRouting/GSoC-pgRouting/pull/241) |  GSoC-2022: Manas Sivakumar Week 7 | July 31st, 2022 | Merged |
 | [#236](https://github.com/pgRouting/GSoC-pgRouting/pull/236) |  GSoC-2022: Manas Sivakumar Week 6 | July 26th, 2022 | Merged |
