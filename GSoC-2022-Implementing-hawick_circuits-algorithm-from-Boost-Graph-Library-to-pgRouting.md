@@ -271,6 +271,16 @@ Structuring of the following files :
 - Fixing remaining bugs, tests and documentation details
 - Wiki page 
 
+#### Work done this week?
+- improving pgtap test edge_cases
+- improved the structure of circuit visitor
+- output result correction
+
+#### Blocked on anything?
+- nothing major, got some errors in edge_cases, will be resolving them next week
+
+---
+
 ### Week 11 (August 22nd - August 28th)
 
 - Preparing for Final Delivery
@@ -295,6 +305,7 @@ Structuring of the following files :
 | [#242](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-7: pgr_hawickCircuits | July 31st, 2022 | Merged |
 | [#248](https://github.com/pgRouting/GSoC-pgRouting/pull/248) |  GSoC-2022 Week-8: pgr_hawickCircuits | Aug  07th, 2022 | Merged |
 | [#251](https://github.com/pgRouting/GSoC-pgRouting/pull/251) |  GSoC-2022 Week-9: pgr_hawickCircuits | Aug  14th, 2022 | Merged |
+| [#251](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-9: pgr_hawickCircuits | Aug  14th, 2022 | Merged |
 # Final Report
 
 To be added.
