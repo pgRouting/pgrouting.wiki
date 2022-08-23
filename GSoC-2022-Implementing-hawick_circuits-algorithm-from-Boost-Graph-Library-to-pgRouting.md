@@ -64,7 +64,7 @@ that can be extracted using vertex contribution to the circuit. Similarly for a 
 the circuits can help them manage their resources more efficiently. They can select a good warehouse
 location on knowing how much that location contributes to the overall network of circuits.
 
-- Different functionality using hawick_circuit and hawick_circuit_unique function such as counting the
+- Different functionality using hawick_circuit function such as counting the
 total no. of circuits, vertex popularity in circuits, or vertex contribution to the connectivity of the graph
 , length of the available longest circuit, distribution of circuits length,maximum mean weight cycle, etc can
 be implemented.
@@ -84,7 +84,7 @@ help future users and developers to use it and integrate it with other pgRouting
 
 The deliverables for the proposal would be:
 
-- Implementation of Boost::hawick_circuits , Boost::hawick_unique_circuits function
+- Implementation of Boost::hawick_circuits
 - SQL Queries to run the implemented function with self-documentation
 - Users' Documentation of the function
 - pgTap test cases
@@ -140,7 +140,6 @@ Structuring of the following files :
 ### Week 2 (June 20th - June 26th)
 
 - Design `pgr_hawick_circuit( )` function
-- Design `pgr_hawick_circuit_unique( )` function
 - Necessary class wrappers for the Boost function
 
 #### Work done this week?
@@ -184,7 +183,7 @@ Structuring of the following files :
 
 ### Week 5 (July 11th - July 17th)
 
-- Implementing `pgr_hawick_circuit()` & `pgr_hawick_unique_circuit()`
+- Implementing `pgr_hawick_circuit()`
 - Helper Functions
 
 #### Work done this week?
@@ -235,7 +234,7 @@ Structuring of the following files :
 
 ### Week 8 (August 01st - August 07th)
 
-- Internal tests for pgr_hawick_circuits and pgr_hawick_unique_circuits
+- Internal tests for pgr_hawick_circuits
 - No server crash test
 - pgTap Unit tests.
 
