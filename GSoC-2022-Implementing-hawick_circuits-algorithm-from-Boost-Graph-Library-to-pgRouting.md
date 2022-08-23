@@ -255,6 +255,17 @@ Structuring of the following files :
 - Developer and User’s Documentation
 - Suitable Query using sample data on pgRouting documentation.
 
+#### Work done this week?
+- pgtap edge_case
+- characteristic of the documentation
+- vector to deque datatype
+- fixing errors and improving the structure
+
+#### Blocked on anything?
+- Nothing Major
+
+---
+
 ### Week 10 (August 15th - August 21st)
 
 - Fixing remaining bugs, tests and documentation details
@@ -282,7 +293,8 @@ Structuring of the following files :
 | [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/231) |  GSoC-2022 Week-5: pgr_hawickCircuits | July 17th, 2022 | Merged |
 | [#235](https://github.com/pgRouting/GSoC-pgRouting/pull/235) |  GSoC-2022 Week-6: pgr_hawickCircuits | July 24th, 2022 | Merged |
 | [#242](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-7: pgr_hawickCircuits | July 31st, 2022 | Merged |
-| [#248](https://github.com/pgRouting/GSoC-pgRouting/pull/242) |  GSoC-2022 Week-8: pgr_hawickCircuits | Aug  07th, 2022 | Merged |
+| [#248](https://github.com/pgRouting/GSoC-pgRouting/pull/248) |  GSoC-2022 Week-8: pgr_hawickCircuits | Aug  07th, 2022 | Merged |
+| [#251](https://github.com/pgRouting/GSoC-pgRouting/pull/251) |  GSoC-2022 Week-9: pgr_hawickCircuits | Aug  14th, 2022 | Merged |
 # Final Report
 
 To be added.
