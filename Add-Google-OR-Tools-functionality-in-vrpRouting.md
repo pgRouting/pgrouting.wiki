@@ -353,7 +353,7 @@ with week 2.
 
 # Slides
 
-To be added.
+https://docs.google.com/presentation/d/1HbLVxSCwjrUiJE2cy3sdFihpyWihugJ02mJtr643B0Y/edit?usp=sharing
 
 # Final Report
 
