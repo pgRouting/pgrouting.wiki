@@ -371,7 +371,7 @@ The deliverables for the proposal would be:
 
     *  Tried to generate correct results but failed.
     *  Wrote the expected result in docqueries.
-    *  Made a PR with these changes ([#254](https://github.com/pgRouting/GSoC-pgRouting/pull/250)).
+    *  Made a PR with these changes ([#254](https://github.com/pgRouting/GSoC-pgRouting/pull/254)).
    
 
 - **What do I plan on doing next week?**
@@ -396,7 +396,7 @@ The deliverables for the proposal would be:
 
     *  Made my function only for version 3 i.e. without giving the starting vertex.
     *  Added pgTap tests.
-    *  Made a PR with these changes ([#254](https://github.com/pgRouting/GSoC-pgRouting/pull/250)).
+    *  Made a PR with these changes ([#255](https://github.com/pgRouting/GSoC-pgRouting/pull/255)).
    
 
 - **What do I plan on doing next week?**
