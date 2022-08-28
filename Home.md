@@ -11,6 +11,8 @@
 | Bessie32 | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie32) |
 | Bessie | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie) |
 
+For the past releases, refer [[pgRouting Release History]]
+
 ## [[Gallery]]
 
 ## Learning pgRouting
