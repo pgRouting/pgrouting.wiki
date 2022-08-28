@@ -1,6 +1,15 @@
 # pgRouting - How to make a release
 
-This page lists the things that need to be done to make a release for pgRouting.
+For creating automatic releases using GitHub actions:
+- Verify all stuff (refer to the below section)
+- Create and push the tag: `git tag -a -m "Create v3.0.4 tag" v3.0.4`, `git push origin v3.0.4`
+- The Release GitHub actions will get triggered, which will create a draft release here: https://github.com/pgRouting/pgrouting/releases.
+- (Extra) Click on "Generate release notes" button in the top-right and cut it to the clipboard. This text can be published in the release discussion.
+- Verify the draft release body, edit it if required, and publish it. Check the "Create a discussion for this release" option before publishing.
+- (Extra) Go to the release discussion and paste the above cut text.
+- Close the milestone, and announce the release (refer to the below sections).
+
+The below steps list the things that need to be done to make a release for pgRouting "manually":
 
 ## Verify all stuff
 
