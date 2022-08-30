@@ -407,8 +407,8 @@ The deliverables for the proposal would be:
 
 - **Am I blocked on anything?**
 
-    *  Version 1 i.e. giving the starting vertex in function was giving the wrong results, so I discussed it with mentor and finally made 
-       my function for version 3 as it is more practical and better than version 1.
+    *  Version 1 i.e. giving the starting vertex in function was giving the wrong results, so I discussed it with my mentor and finally made 
+       my function for version 2 as it is more practical and better than version 1.
 
 ### Week 12 (August 29th - September 04th)
 
