@@ -417,6 +417,8 @@ The deliverables for the proposal would be:
 
 # Log of Pull Requests
 
+[Link to all the Pull Requests I made in GSoC-pgRouting repository for GSoC 2022](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Ashobhit162)
+
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
 | [#255](https://github.com/pgRouting/GSoC-pgRouting/pull/255) |  GSoC-2022: Shobhit Chaurasia Week 11 | Aug 28th, 2022 | Merged |
@@ -517,3 +519,11 @@ https://docs.google.com/presentation/d/1zaQNMn-A8hT8l-9tK0krTOzF8JADkCtzVN_oSNfo
 8. https://docs.pgrouting.org/3.2/en/genindex.html pgRouting Documentation
 9. Google Summer of Code Recommendations for Students https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
 10. https://www.openstreetmap.org/ OpenStreetMap
+11. https://docs.pgrouting.org/latest/en/sampledata.html
+12. https://docs.pgrouting.org/dev/en/genindex.html
+13. https://www.geeksforgeeks.org/reverse-cuthill-mckee-algorithm/
+14. https://www.researchgate.net/publication/238753649_Comparative_Analysis_of_the_Cuthill--McKee_and_the_Reverse_Cuthill--McKee_Ordering_Algorithms_for_Sparse_Matrices
+15. https://crd.lbl.gov/assets/Uploads/RCM-ipdps17.pdf
+16. https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/sparse_matrix_ordering.html
+17. http://heath.cs.illinois.edu/courses/cs598mh/george_liu.pdf
+18. https://www.boost.org/doc/libs/1_80_0/libs/graph/doc/cuthill_mckee_ordering.html
