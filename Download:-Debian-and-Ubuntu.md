@@ -39,7 +39,7 @@ This will also install all required packages such as PostgreSQL and PostGIS if n
 * To be up-to-date with changes and improvements
 
 ```
-sudo apt-get update & sudo apt-get upgrade
+sudo apt-get update && sudo apt-get upgrade
 ```
 
 [[Back to Downloads |Notes on Download, Installation and building pgRouting]]
