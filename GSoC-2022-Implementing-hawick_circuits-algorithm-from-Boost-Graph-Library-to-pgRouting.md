@@ -25,6 +25,7 @@ Table of Contents
          * [Week 11 (August 22nd - August 28th)](#week-11-august-22nd---august-28th)
          * [Week 12 (August 29th - September 04th)](#week-12-august-29th---september-04th)
    * [Log of Pull Requests](#log-of-pull-requests)
+   * [Slides](#slides)
    * [Final Report](#final-report)
    * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th-1)
        * [Tasks](#tasks)
@@ -92,7 +93,7 @@ The deliverables for the proposal would be:
 
 ## Detailed Proposal 
 
-[Detailed Proposal in PDF format](https://drive.google.com/file/d/19PyabU6I_hlK63DC40ozHBqu1_ntBpMN/view?usp=sharing)
+[Detailed Proposal in PDF format](https://docs.google.com/document/d/10O437slSP2ekT6RSAyAbOUwexwI-OhZ9Be2LQIGLf9k/edit?usp=sharing)
 
 ## Participants
 
@@ -308,6 +309,9 @@ Structuring of the following files :
 | [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-10: pgr_hawickCircuits | Aug  21st, 2022 | Merged |
 | [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-10: pgr_hawickCircuits | Aug  21st, 2022 | Merged |
 | [#256](https://github.com/pgRouting/GSoC-pgRouting/pull/256) |  GSoC-2022 Week-11: pgr_hawickCircuits | Aug  28th, 2022 | Merged |
+
+# Slides
+[Slides](https://docs.google.com/presentation/d/1SVAcM838jNEE1ym9-5CyArJB0d8PHJdpDF0noWUbOsY/edit?usp=sharing)
 
 
 # Final Report
