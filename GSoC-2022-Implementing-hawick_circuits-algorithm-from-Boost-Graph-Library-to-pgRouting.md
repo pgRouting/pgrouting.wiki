@@ -289,6 +289,8 @@ Structuring of the following files :
 
 ### Week 12 (August 29th - September 04th)
 
+- Developer Documentation
+- Improved User's Documentation
 - Preparation of the final report
 
 # Log of Pull Requests
@@ -309,6 +311,7 @@ Structuring of the following files :
 | [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-10: pgr_hawickCircuits | Aug  21st, 2022 | Merged |
 | [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-10: pgr_hawickCircuits | Aug  21st, 2022 | Merged |
 | [#256](https://github.com/pgRouting/GSoC-pgRouting/pull/256) |  GSoC-2022 Week-11: pgr_hawickCircuits | Aug  28th, 2022 | Merged |
+| [#259](https://github.com/pgRouting/GSoC-pgRouting/pull/259) |  GSoC-2022 Week-12: pgr_hawickCircuits | Sep  02nd, 2022 | Merged |
 
 # Slides
 [Slides](https://docs.google.com/presentation/d/1SVAcM838jNEE1ym9-5CyArJB0d8PHJdpDF0noWUbOsY/edit?usp=sharing)
