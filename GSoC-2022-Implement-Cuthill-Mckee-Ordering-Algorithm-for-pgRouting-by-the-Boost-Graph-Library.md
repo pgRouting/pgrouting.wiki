@@ -436,7 +436,7 @@ The deliverables for the proposal would be:
 
 - **Am I blocked on anything?**
 
-    *  Some builds are failing maybe because of the merge conflicts and link check error after I integrated all the files in ```shobhit- 
+    *  Some builds are failing maybe because of the merge conflicts and link check error after I integrated all the files in ```shobhit-
        prepare-pr``` branch. I think Vicky can help us after she gets free.
 
 # Log of Pull Requests
@@ -445,8 +445,8 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#262](https://github.com/pgRouting/GSoC-pgRouting/pull/262) |  GSoC-2022: All changes with stashing and git | Sep 04th, 2022 | Merged |
-| [#260](https://github.com/pgRouting/GSoC-pgRouting/pull/260) |  GSoC-2022: All changes without stashing | Sep 04th, 2022 | Merged |
+| [#262](https://github.com/pgRouting/GSoC-pgRouting/pull/262) |  GSoC-2022: All changes with stashing and git | Sep 04th, 2022 | Draft |
+| [#260](https://github.com/pgRouting/GSoC-pgRouting/pull/260) |  GSoC-2022: All changes without stashing | Sep 04th, 2022 | Closed |
 | [#258](https://github.com/pgRouting/GSoC-pgRouting/pull/258) |  GSoC-2022: Shobhit Chaurasia Week 12 | Sep 04th, 2022 | Merged |
 | [#255](https://github.com/pgRouting/GSoC-pgRouting/pull/255) |  GSoC-2022: Shobhit Chaurasia Week 11 | Aug 28th, 2022 | Merged |
 | [#254](https://github.com/pgRouting/GSoC-pgRouting/pull/254) |  GSoC-2022: Shobhit Chaurasia Week 10 | Aug 21st, 2022 | Merged |
