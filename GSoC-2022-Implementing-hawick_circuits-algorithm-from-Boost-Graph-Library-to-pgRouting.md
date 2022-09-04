@@ -321,7 +321,6 @@ Structuring of the following files :
 | [#248](https://github.com/pgRouting/GSoC-pgRouting/pull/248) |  GSoC-2022 Week-08: pgr_hawickCircuits | Aug  07th, 2022 | Merged |
 | [#251](https://github.com/pgRouting/GSoC-pgRouting/pull/251) |  GSoC-2022 Week-09: pgr_hawickCircuits | Aug  14th, 2022 | Merged |
 | [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-10: pgr_hawickCircuits | Aug  21st, 2022 | Merged |
-| [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253) |  GSoC-2022 Week-10: pgr_hawickCircuits | Aug  21st, 2022 | Merged |
 | [#256](https://github.com/pgRouting/GSoC-pgRouting/pull/256) |  GSoC-2022 Week-11: pgr_hawickCircuits | Aug  28th, 2022 | Merged |
 | [#259](https://github.com/pgRouting/GSoC-pgRouting/pull/259) |  GSoC-2022 Week-12: pgr_hawickCircuits | Sep  02nd, 2022 | Merged |
 
