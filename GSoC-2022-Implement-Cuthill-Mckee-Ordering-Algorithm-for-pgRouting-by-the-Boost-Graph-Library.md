@@ -415,12 +415,39 @@ The deliverables for the proposal would be:
 - Prepare final submission along with full documentation.
 - Create a detailed final report.
 
+### Week 11 Report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004954.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002313.html)
+
+- **What did I get done this week?**
+
+    *  Some improvements
+    *  Added one more pgTap test.
+    *  Made a PR with these changes ([#258](https://github.com/pgRouting/GSoC-pgRouting/pull/258)).
+    *  Made a PR with all the changes without stashing commits ([#260](https://github.com/pgRouting/GSoC-pgRouting/pull/260)).
+    *  Made a PR with all the changes with stashing commits ([#262](https://github.com/pgRouting/GSoC-pgRouting/pull/262)).
+   
+
+- **What do I plan on doing contributor evaluation period?**
+
+    *  Solve merge conflicts.
+    *  Submit final report on wiki and GSoC Dashboard
+    *  Integration to the ```develop``` branch (if necessary).
+
+- **Am I blocked on anything?**
+
+    *  Some builds are failing maybe because of the merge conflicts and link check error after I integrated all the files in ```shobhit- 
+       prepare-pr``` branch. I think Vicky can help us after she gets free.
+
 # Log of Pull Requests
 
 [Link to all the Pull Requests I made in GSoC-pgRouting repository for GSoC 2022](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Ashobhit162)
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#262](https://github.com/pgRouting/GSoC-pgRouting/pull/262) |  GSoC-2022: All changes with stashing and git | Sep 04th, 2022 | Merged |
+| [#260](https://github.com/pgRouting/GSoC-pgRouting/pull/260) |  GSoC-2022: All changes without stashing | Sep 04th, 2022 | Merged |
+| [#258](https://github.com/pgRouting/GSoC-pgRouting/pull/258) |  GSoC-2022: Shobhit Chaurasia Week 12 | Sep 04th, 2022 | Merged |
 | [#255](https://github.com/pgRouting/GSoC-pgRouting/pull/255) |  GSoC-2022: Shobhit Chaurasia Week 11 | Aug 28th, 2022 | Merged |
 | [#254](https://github.com/pgRouting/GSoC-pgRouting/pull/254) |  GSoC-2022: Shobhit Chaurasia Week 10 | Aug 21st, 2022 | Merged |
 | [#250](https://github.com/pgRouting/GSoC-pgRouting/pull/250) |  GSoC-2022: Shobhit Chaurasia Week 9 | Aug 14th, 2022 | Merged |
