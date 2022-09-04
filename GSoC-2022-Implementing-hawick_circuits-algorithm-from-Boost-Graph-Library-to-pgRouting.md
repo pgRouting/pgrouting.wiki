@@ -287,11 +287,23 @@ Structuring of the following files :
 - Preparing for Final Delivery
 - Integrating to develop branch in the main repository
 
+#### Work done this week?
+- FOSS4G presentation 
+- Changing pgtap edge cases to previous version sample data
+
+#### Blocked on anything?
+- Nothing
+
+---
 ### Week 12 (August 29th - September 04th)
 
+ - Preparation of the final report
+
+#### Work done this week?
 - Developer Documentation
 - Improved User's Documentation
 - Preparation of the final report
+
 
 # Log of Pull Requests
 
