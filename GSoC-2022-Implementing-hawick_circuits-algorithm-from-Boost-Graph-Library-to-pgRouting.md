@@ -341,8 +341,26 @@ To be added.
 - [x] Created a new branch named [`nitish-2022`](https://github.com/nitishchauhan0022/GSoC-pgRouting) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ## Meeting Discussions
+1. **June 3rd**
+     - First official introductory meeting with the mentors.
+     - Repository preparation of GSoc pgRouting.
+     - Understood the files and structures of functions.
 
-To be added.
+2. **June 22nd**
+     - Learned about code structures.
+     - Learned about the workflow of different directories
+
+3. **July 1st**
+     - Review of the PR.
+     - Learned about the docqueries.
+
+4. **July 6th**
+     - Learned various developer techniques.
+     - Learned about the output result datatype
+
+5. **July 20th**
+     - Review of the PR.
+     - Task assignment for further session
 
 ## Pre-Bonding Period (March 07th - April 19th)
 
