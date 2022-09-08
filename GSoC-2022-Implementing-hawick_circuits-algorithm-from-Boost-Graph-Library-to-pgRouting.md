@@ -25,7 +25,7 @@ Table of Contents
          * [Week 11 (August 22nd - August 28th)](#week-11-august-22nd---august-28th)
          * [Week 12 (August 29th - September 04th)](#week-12-august-29th---september-04th)
    * [Log of Pull Requests](#log-of-pull-requests)
-   * [Slides](#slides)
+   * [FOSS4G presentation Slides](#foss4g-presentation-slides)
    * [Final Report](#final-report)
    * [Community Bonding Period (May 20th - June 12th)](#community-bonding-period-may-20th---june-12th-1)
        * [Tasks](#tasks)
@@ -123,6 +123,9 @@ The deliverables for the proposal would be:
 - Basic Skeleton for documentation and tests
 - Code skeleton Of SQL, C, and C++ code
 
+### Week 1 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004875.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002259.html)
+
 #### Work done this week?
 Structuring of the following files :
 - src/circuits/CMakeLists.txt
@@ -132,6 +135,7 @@ Structuring of the following files :
 - sql/circuits/CMakeLists.txt
 - sql/circuits/hawickCircuits.sql
 - sql/circuits/_hawickCircuits.sql
+- Pr with this week work [#211](https://github.com/pgRouting/GSoC-pgRouting/pull/211)
 
 #### Blocked on anything?
 - Nothing, major.
@@ -143,11 +147,15 @@ Structuring of the following files :
 - Design `pgr_hawick_circuit( )` function
 - Necessary class wrappers for the Boost function
 
+### Week 2 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004881.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002262.html)
+
 #### Work done this week?
 - Added the CMakeLists.txt for doc directory
 - Created c_type circuits_rt for outputting the circuit result
 - Modified the hawickCircuit.c for outputting the circuit array
 - Did some requested changes
+- Pr with this week work [#218](https://github.com/pgRouting/GSoC-pgRouting/pull/218)
 
 #### Blocked on anything?
 - For some time, on how to output the array but solved it myself by referencing other functions.
@@ -159,10 +167,14 @@ Structuring of the following files :
 - Reading data from user
 - SQL query
 
+### Week 3 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004889.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002267.html)
+
 #### Work done this week?
 - created the function logic header file
 - fixed some linting errors
 - uncommenting the CMake lists and adding the circuit to the configuration file
+- Pr with this week work [#223](https://github.com/pgRouting/GSoC-pgRouting/pull/223)
 
 #### Blocked on anything?
 - Nothing Major
@@ -174,8 +186,12 @@ Structuring of the following files :
 - Pipeline to process data from SQL query to C function
 - C driver to use the c++ boost function
 
+### Week 4 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004901.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002272.html)
+
 #### Work done this week?
 - This week I have worked majorly on resolving errors in the function pipeline to get the results.
+- Pr with this week work [#228](https://github.com/pgRouting/GSoC-pgRouting/pull/228)
 
 #### Blocked on anything?
 - Nothing Major
@@ -187,10 +203,14 @@ Structuring of the following files :
 - Implementing `pgr_hawick_circuit()`
 - Helper Functions
 
+### Week 5 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004908.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002276.html)
+
 #### Work done this week?
 - change of outputting circuit design from array to path with the help of dijakstraVia
 - Solving error to get query output
 - Creating the documentation
+- Pr with this week work [#231](https://github.com/pgRouting/GSoC-pgRouting/pull/231)
 
 #### Blocked on anything?
 - Got stucked for sometime in outputting the queries, solved in the twitch stream
@@ -203,11 +223,15 @@ Structuring of the following files :
 - Finalizing the proposed function to get the solution
 - Preparing the First coding report
 
+### Week 6 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004916.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002281.html)
+
 #### Work done this week?
 - work on hawickCircuit.hpp
 - documentation changes to the pgRouitng standard
 - types_check pgtap test
 - change of output design to include end_vid
+- Pr with this week work [#235](https://github.com/pgRouting/GSoC-pgRouting/pull/235)
 
 #### Blocked on anything?
 - Nothing Major
@@ -220,6 +244,9 @@ Structuring of the following files :
 - Bug fixing
 - Preparing second coding period Synopsis
 
+### Week 7 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004922.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002286.html)
+
 #### Work done this week?
 - Improving circuit driver implementation
 - changing the visitor and function logic from struct to class (pgRouitng standard)
@@ -227,6 +254,7 @@ Structuring of the following files :
 - improved the error handling in function logic
 - running the function with output up to the node, will be continuing next week with the remaining columns to be filled
 - pushed the example function for reference
+- Pr with this week work [#242](https://github.com/pgRouting/GSoC-pgRouting/pull/242)
 
 #### Blocked on anything?
 - Nothing
@@ -239,11 +267,15 @@ Structuring of the following files :
 - No server crash test
 - pgTap Unit tests.
 
+### Week 8 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004930.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/soc/2022-August/004930.html)
+
 #### Work done this week?
 - pgtap edge_case
 - characteristic of the documentation
 - vector to deque datatype
 - fixing errors and improving the structure
+- Pr with this week work [#248](https://github.com/pgRouting/GSoC-pgRouting/pull/248)
 
 #### Blocked on anything?
 - Having diffculties in converting the circuit output of vertex descriptors to path (edge descriptor) and using edge properties to fill up the remaining return columns.
@@ -256,11 +288,15 @@ Structuring of the following files :
 - Developer and User’s Documentation
 - Suitable Query using sample data on pgRouting documentation.
 
+### Week 9 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004937.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002300.html)
+
 #### Work done this week?
 - pgtap edge_case
 - characteristic of the documentation
 - vector to deque datatype
 - fixing errors and improving the structure
+- Pr with this week work [#251](https://github.com/pgRouting/GSoC-pgRouting/pull/251)
 
 #### Blocked on anything?
 - Nothing Major
@@ -270,12 +306,16 @@ Structuring of the following files :
 ### Week 10 (August 15th - August 21st)
 
 - Fixing remaining bugs, tests and documentation details
-- Wiki page 
+- Wiki page
+
+### Week 10 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004946.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002304.html)
 
 #### Work done this week?
 - improving pgtap test edge_cases
 - improved the structure of circuit visitor
 - output result correction
+- Pr with this week work [#253](https://github.com/pgRouting/GSoC-pgRouting/pull/253)
 
 #### Blocked on anything?
 - nothing major, got some errors in edge_cases, will be resolving them next week
@@ -287,9 +327,13 @@ Structuring of the following files :
 - Preparing for Final Delivery
 - Integrating to develop branch in the main repository
 
+### Week 11 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004952.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002312.html)
+
 #### Work done this week?
 - FOSS4G presentation 
 - Changing pgtap edge cases to previous version sample data
+- Pr with this week work [#256](https://github.com/pgRouting/GSoC-pgRouting/pull/256)
 
 #### Blocked on anything?
 - Nothing
@@ -299,10 +343,14 @@ Structuring of the following files :
 
  - Preparation of the final report
 
+### Week 12 Report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-September/004958.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002318.html)
+
 #### Work done this week?
 - Developer Documentation
 - Improved User's Documentation
 - Preparation of the final report
+- Pr with this week work [#259](https://github.com/pgRouting/GSoC-pgRouting/pull/259)
 
 
 # Log of Pull Requests
@@ -324,7 +372,7 @@ Structuring of the following files :
 | [#256](https://github.com/pgRouting/GSoC-pgRouting/pull/256) |  GSoC-2022 Week-11: pgr_hawickCircuits | Aug  28th, 2022 | Merged |
 | [#259](https://github.com/pgRouting/GSoC-pgRouting/pull/259) |  GSoC-2022 Week-12: pgr_hawickCircuits | Sep  02nd, 2022 | Merged |
 
-# Slides
+# FOSS4G presentation Slides
 [Slides](https://docs.google.com/presentation/d/1SVAcM838jNEE1ym9-5CyArJB0d8PHJdpDF0noWUbOsY/edit?usp=sharing)
 
 
