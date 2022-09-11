@@ -378,7 +378,9 @@ Structuring of the following files :
 
 # Final Report
 
-(The below report was sent to the GSoC mailing list of OSGeo which can be found here) [SoC] (https://lists.osgeo.org/pipermail/soc/2022-September/004966.html) [pgRouting-Dev] (https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002323.html)
+(The below report was sent to the GSoC mailing list of OSGeo which can be found here) 
+[SoC] (https://lists.osgeo.org/pipermail/soc/2022-September/004966.html)
+[pgRouting-Dev] (https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002323.html)
 
 Hello everyone,
 
