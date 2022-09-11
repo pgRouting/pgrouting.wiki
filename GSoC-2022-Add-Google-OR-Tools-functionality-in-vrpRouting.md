@@ -442,7 +442,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 # Final Report
 
-To be added.
+(The below report was sent to the two mailing lists of OSGeo - [SoC](https://lists.osgeo.org/pipermail/soc/2022-September/004967.html) and [pgrouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002324.html))
 
 # Community Bonding Period (May 20th - June 12th)
 
