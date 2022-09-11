@@ -13,7 +13,7 @@ Table of Contents
       * [First Coding Period (June 13th - July 24th)](#first-coding-period-june-13th---july-24th)
          * [Week 1 (June 13th - June 19th)](#week-1-june-13th---june-19th)
          * [Week 2 (June 20th - June 26th)](#week-2-june-20th---june-26th)
-         * [Week 3 (June 27th - July 3rd)](#week-3-june-27th---july-3rd)
+         * [Week 3 (June 27th - July 3rd)](#week-3-june-27th---july-03rd)
          * [Week 4 (July 04th - July 10th)](#week-4-july-04th---july-10th)
          * [Week 5 (July 11th - July 17th)](#week-5-july-11th---july-17th)
          * [Week 6 (July 18th - July 24th)](#week-6-july-18th---july-24th)
@@ -51,7 +51,7 @@ Adding google-or tools functionalities have multiple benefits:
 
 ## Deliverables
 
-- Implementation of Boost::hawick_circuits , Boost::hawick_unique_circuits function
+- Implementation of OR-Tools Bin Packing functions: `vrp_knapsack`, `vrp_multiple_knapsack` and `vrp_bin_packing`
 - SQL Queries to run the implemented function with self-documentation
 - Users' Documentation of the function
 - pgTap test cases
@@ -86,7 +86,7 @@ If time permits
 - Learn more about PostGIS and Postgresql.
 - Learn how to write a PgTAP.
 
-Introduction Mail : [GSoC22 Introduction](https://lists.osgeo.org/pipermail/soc/2022-June/004857.html)
+Introduction Mail : [GSoC22 Introduction](https://lists.osgeo.org/pipermail/soc/2022-June/004857.html)  
 Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pipermail/soc/2022-June/004863.html)
 
 
@@ -105,7 +105,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
     *  Created a branch **manas-2022** in the GSoC-pgRouting repository.
     *  Added My name as a contributor in vrpRouting-introduction.rst
-    *  [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/215)
+    *  Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/215))
 
 - What do I plan on doing next week?
 
@@ -114,34 +114,37 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - Am I blocked on anything?
 
-I was sick for the majority of last week so I couldn't focus on my week1
-tasks. Now that I am fully recovered, I will finish my week1 tasks along
-with week 2.
+    * I was sick for the majority of last week so I couldn't focus on my week1 tasks. Now that I am fully recovered, I will finish my week1 tasks along with week 2.
 
 --- 
 ### Week 2 (June 20th - June 26th)
 
-- Create a basic skeleton for user’s documentation, pgtaps, SQL code. Understanding Google Or tools terminology
+- Create a basic skeleton for user’s documentation, pgtaps, SQL code
+- Understanding Google Or tools terminology
 
 ### Week 2 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-June/004883.html
+- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-June/004883.html
 
 - What did I get done this week?
-
-   * Created a SQL function for knapsack(0-1)
-   * Created empty placeholders for doc, docqueries, and src files for knapsack
+   
+   * Deviated from Proposal's Timeline by first implementing the Bin Packing Functions. Will implement Employee Scheduler type if time permits
+   * Discussion on function naming convention. Snake-style? Camel Style ?
+   * Created a `SQL` function for `knapsack_0_1`. 
+   * Configured CMake to process OR-Tools
+   * Created empty placeholders for `doc`, `docqueries`, and `src` files for knapsack
    * Looked at Google OR-tools terminology
    * Learned about pgTAPs
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/219)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/219))
 
 - What do I plan on doing next week?
-   * Figure out how to add the google-or tools library to vrprouting
+   * Figure out how to add the google OR-Tools library to vrpRouting
 
 - Am I blocked on anything?
    * Didn't have a clear understanding of vrprouting's file structure.
-   * Wasted a lot of time reading how postgresSQL works internally
+   * Wasted a lot of time reading how postgresSQL works internally.
 
+---
 ### Week 3 (June 27th - July 03rd)
 
 - Modularizing the or-tools optimization code into functions(constraints, variable).
@@ -149,22 +152,33 @@ with week 2.
 
 ### Week 3 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
 
 - What did I get done this week?
 
-   * Created  knapsack driver files
-   * Looked at how to add Google Or tools to CMakeLists.
+   * Created a driver file for `vrp_knapsack_0_1`.
+   * Updated `doc` for `vrp_knapsack_0_1`.
+   * Added OR-Tools C++ build Instructions for Ubuntu in Github Actions.
+   * Experimented with different ways on adding OR-Tools to vrpRouting CMake such as.
+     - [find_package()](https://cmake.org/cmake/help/latest/command/find_package.html) module.
+     - FetchContent
+     - ExternalProject
    * Addressed Issues previously raised
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/225)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/225))
 
 - What do I plan on doing next week?
-   * Complete driver functions for knapsack. Make necessary structs and SQL conversion functions.
-   * Compile OR-tools with vrprouting OR-tools
+   * Complete the driver functions for knapsack. Make necessary structs and SQL conversion functions.
+   * Experiment with other CMake Modules to Integrate OR-Tools.
+   * Use OR-tools library within vrpRouting.
 
 - Am I blocked on anything?
    * None
 
+- Resources:
+    * [Integrating OR-Tools into another Super Project](https://github.com/or-tools/cmake_or-tools)
+    * [Google OR-Tools CMake Documentation](https://github.com/google/or-tools/blob/stable/cmake/README.md)
+
+---
 ### Week 4 (July 04th - July 10th)
 
 - Create the necessary class wrappers for the functions.
