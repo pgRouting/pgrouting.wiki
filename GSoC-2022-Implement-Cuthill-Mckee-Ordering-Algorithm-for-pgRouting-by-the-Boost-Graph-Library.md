@@ -474,7 +474,7 @@ https://docs.google.com/presentation/d/1zaQNMn-A8hT8l-9tK0krTOzF8JADkCtzVN_oSNfo
 
 # Final Report
 
-**Report Mail** - [[SoC]](), [[pgrouting-dev]]() (sent to these two mailing lists of OSGeo).
+**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-September/004965.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002322.html) (sent to these two mailing lists of OSGeo).
 
 Hello everyone,
 
