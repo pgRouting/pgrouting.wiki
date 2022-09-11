@@ -298,9 +298,9 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - What do I plan to do next week?*
 
    * figure out how to compile ortools library in vrpRouting.
-   * update Ubuntu Github action to build PL/Python extension and ortools.
+   * update Ubuntu Github action to build PL/Python extension.
 
-*Am I blocked on anything?*
+- Am I blocked on anything?*
 
    * None
 
@@ -313,18 +313,17 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004931.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002291.html)
 - What have I done this week?*
-   * Error Handling in bin_packing, multiple_knapsack and knapsack
-   * Cleaned code
-   * added plpython3u to build worflow
+   * Error Handling in bin_packing, multiple_knapsack and knapsack.
+   * Cleaned code.
+   * Added plpython3u to build worflow
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/247))
 
 - What do I plan to do next week?*
 
-   * pgtap tests
+   * pgTAP tests
    * Make necessary changes to tool scripts
 
-
-*Am I blocked on anything?*
+- Am I blocked on anything?*
 
    * None
 ---
@@ -337,15 +336,15 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
  Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004941.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002302.html)
 
 - What have I done this week?*
-   * partially implemented no_crash_test and inner_query pgtap
+   * partially implemented no_crash_test and inner_query pgTAP.
 
 - What do I plan to do next week?*
 
-   * pgtap tests
+   * pgTAP tests
    * Make necessary changes to tool scripts
 
 
-*Am I blocked on anything?*
+- Am I blocked on anything?*
 
    * I was occupied with an urgent family issue.
 
