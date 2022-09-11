@@ -366,6 +366,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
    * Built Google OR-tools in Github Actions.
    * Completed `docqueries` for knapsack, bin_packing and multiple_knapsack.
    * Partially completed Documentation.
+   * Added a file in tool scripts to create and insert data into ortools tables.
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/252))
 
 - What do I plan to do next week?*
@@ -374,7 +375,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
    * Update Results and Inner Queries Tables in User's Documentation.
    * Create Final Pull Request
 
-*Am I blocked on anything?*
+- Am I blocked on anything?*
 
    * None
 
@@ -386,20 +387,22 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 11 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004951.html
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004951.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002311.html)
 
 - What have I done this week?*
    * Updated signature of all functions to print as SQL Table rows instead of terminal messages 
    * Completed Documentation for all OR-Tools functions. [Doc](https://manas23601.github.io/GSoC-pgRouting/dev/en/or_tools-category.html)
-   * Updated Docqueries, pgTAPs and SQL files 
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/257)
+   * Updated `docqueries`, `pgTAPs` and `SQL` files for all OR-tool functions.
+   * Created documentation page for OR-Tools Category.
+   * Created a Wiki page for using Pl/Python in vrpRouting. [PL/Python: What is it and how to use it](https://github.com/pgRouting/vrprouting/wiki/Pl-Python)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/257))
 
 - What do I plan to do next week?*
 
    * Final PR to vrpRouting repo
    * Final report
 
-*Am I blocked on anything?*
+- Am I blocked on anything?*
    * None
 
 ---
