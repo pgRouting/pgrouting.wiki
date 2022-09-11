@@ -410,6 +410,10 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - Preparation of the final report
 
+### Week 12 Report:
+
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-September/004960.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002319.html)
+
 # Log of Pull Requests
 
 | Pull Request | Description | Date | Status |
