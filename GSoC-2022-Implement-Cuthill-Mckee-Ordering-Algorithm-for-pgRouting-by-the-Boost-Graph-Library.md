@@ -445,7 +445,8 @@ The deliverables for the proposal would be:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#262](https://github.com/pgRouting/GSoC-pgRouting/pull/262) |  GSoC-2022: All changes with stashing and git | Sep 04th, 2022 | Draft |
+| [#2364](https://github.com/pgRouting/pgrouting/pull/2364) |  GSoC-2022: Experimental Function: cuthillMckeeOrdering | Sep 07th, 2022 | Opened |
+| [#262](https://github.com/pgRouting/GSoC-pgRouting/pull/262) |  GSoC-2022: All changes with stashing and git | Sep 04th, 2022 | Opened |
 | [#260](https://github.com/pgRouting/GSoC-pgRouting/pull/260) |  GSoC-2022: All changes without stashing | Sep 04th, 2022 | Closed |
 | [#258](https://github.com/pgRouting/GSoC-pgRouting/pull/258) |  GSoC-2022: Shobhit Chaurasia Week 12 | Sep 04th, 2022 | Merged |
 | [#255](https://github.com/pgRouting/GSoC-pgRouting/pull/255) |  GSoC-2022: Shobhit Chaurasia Week 11 | Aug 28th, 2022 | Merged |
