@@ -475,6 +475,10 @@ To be added.
      - Learned how to add google OR-tools to CMakeLists.txt.
      - Learned how to make docqueries.
 
+4. **July 6th**
+     - Learned how to add example code in pgRouting.
+     - Learned various developer techniques.
+
 ## Pre-Bonding Period (March 07th - April 19th)
 
 - [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1013667557)
