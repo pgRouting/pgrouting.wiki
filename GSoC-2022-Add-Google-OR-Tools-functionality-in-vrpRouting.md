@@ -284,7 +284,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 7 Report:
 
-- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004931.html ), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002288.html)
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004924.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002288.html)
 
 - What have I done this week?*
    * Added plpython3u extension to vrpRouting wherever necessary except in Github Actions.
@@ -298,25 +298,25 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - What do I plan to do next week?*
 
    * figure out how to compile ortools library in vrpRouting.
-   * update Github actions to build ortools in python.
+   * update Ubuntu Github action to build PL/Python extension and ortools.
 
 *Am I blocked on anything?*
 
    * None
 
+---
 ### Week 8 (August 01st - August 07th)
 
 - Building and running the code in Vrprouting
 
 ### Week 8 Report:
 
-- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
-
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004931.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002291.html)
 - What have I done this week?*
    * Error Handling in bin_packing, multiple_knapsack and knapsack
    * Cleaned code
    * added plpython3u to build worflow
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/247)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/247))
 
 - What do I plan to do next week?*
 
@@ -327,17 +327,17 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 *Am I blocked on anything?*
 
    * None
-
+---
 ### Week 9 (August 08th - August 14th)
 
 - wrappers the implemented functions using SQL commands.
 
 ### Week 9 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004941.html
+ Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004941.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002302.html)
 
 - What have I done this week?*
-   * partially implemented no_crash_test an inner_query pgtap
+   * partially implemented no_crash_test and inner_query pgtap
 
 - What do I plan to do next week?*
 
@@ -349,13 +349,14 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
    * I was occupied with an urgent family issue.
 
+---
 ### Week 10 (August 15th - August 21st)
 
 - Transforming the solution computed to suitable containers for PostgreSQL
 
 ### Week 10 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004944.html
+ Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004944.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002303.html)
 
 - What have I done this week?*
    * no_crash_test, inner_query and types_check pgtaps for ortools
@@ -374,6 +375,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
    * None
 
+---
 ### Week 11 (August 22nd - August 28th)
 
 - Testing the functions using sample pgtap’s.
@@ -397,6 +399,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 *Am I blocked on anything?*
    * None
 
+---
 ### Week 12 (August 29th - September 04th)
 
 - Preparation of the final report
