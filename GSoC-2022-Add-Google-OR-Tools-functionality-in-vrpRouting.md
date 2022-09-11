@@ -118,6 +118,7 @@ I was sick for the majority of last week so I couldn't focus on my week1
 tasks. Now that I am fully recovered, I will finish my week1 tasks along
 with week 2.
 
+--- 
 ### Week 2 (June 20th - June 26th)
 
 - Create a basic skeleton for user’s documentation, pgtaps, SQL code. Understanding Google Or tools terminology
