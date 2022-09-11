@@ -156,7 +156,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - What did I get done this week?
    
-   * Design Challenge: Function signature for knapsack and how Input parameters need to be passed. 
+   * [Design Challenge](https://github.com/pgRouting/GSoC-pgRouting/pull/225#issuecomment-1175063426): Function signature for knapsack and how Input parameters need to be passed. 
      - Both weights and values are arrays of integers.
      - A table has 2 columns [weight, value] and the data is fetched from an SQL query.
      - 2 separate tables for weight and value, run 2 separate SQL queries to fetch the data.
@@ -164,10 +164,10 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
    * Created a driver file for `vrp_knapsack_0_1`.
    * Updated `doc` for `vrp_knapsack_0_1`.
    * Added OR-Tools C++ build Instructions for Ubuntu in Github Actions.
-   * Experimented with different ways on adding OR-Tools to vrpRouting CMake such as.
-     - [find_package()](https://cmake.org/cmake/help/latest/command/find_package.html) module.
-     - FetchContent
-     - ExternalProject
+   * Experimented with different CMake Modules to add OR-Tools to vrpRouting such as.
+     - [find_package()](https://cmake.org/cmake/help/latest/command/find_package.html)
+     - [FetchContent()](https://cmake.org/cmake/help/latest/module/FetchContent.html)
+     - [ExternalProject()](https://cmake.org/cmake/help/latest/module/ExternalProject.html)
    * Addressed Issues previously raised
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/225))
 
@@ -194,12 +194,25 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - What did I get done this week?
 
-   * Created driver files for knapsack
-   * Compiled OR-tools with vrprouting OR-tools
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/227)
+   * Updated knapsack driver file with new signature.
+   * Working on Knapsack driver implementation with necessary structs.
+   * Compiled OR-tools with vrpRouting CMake.
+   * Experimented with [add_subdirectory()](https://cmake.org/cmake/help/latest/command/add_subdirectory.html) method in CMake.
+   * Fixed Lint Errors on my code due to trailing white spaces and indentation mistakes.
+   * Updated various developer tool scripts and adjusted them according to my local setup.
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/227))
 
+- Hindrance working with OR-Tools CMake:
+
+    * I was able to compile OR-Tools with `add_subdirectory` and `find_package` methods, the [Issue](https://github.com/pgRouting/GSoC-pgRouting/pull/227#issuecomment-1179690167) occurs when I try to use the OR-Tools Library as part of a vrpRouting function.
+    * `find_package`: the location of the root .config file is required. It seems like the ortools.config file is unable to identify all the sub-dependencies .configs inside OR-Tools package and hence fails to work.
+        - The target .configs were located in an another folder.
+        - Attempted to manually add all the .configs by looping over the project repo. Failed to do so as I couldn't find any discernible pattern to exploit.
+    * `add_subdirectory`: In this Method we compile the two projects separately and link them. This is similar to the approach followed in VROOM addition.
+        - Although they were linked, the driver files inside OR-Tools wasn't unlike VROOM.
+ 
 - What do I plan on doing next week?
-
+   * Considering I have put two weeks of effort into compiling OR-Tools in vrpRouting with no fruitful results, I have decided to keep it aside for now, finish other works and circle back to it later.
    * Make knapsack function work without using ortools in knapsack driver
 
 - Am I blocked on anything?
