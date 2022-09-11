@@ -99,7 +99,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 1 report
 
-- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-June/004876.html
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004876.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-June/002260.html)
 
 - What did I get done this week?
 
@@ -225,13 +225,13 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 5 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004913.html
+- Report Mail : [[Soc]](https://lists.osgeo.org/pipermail/soc/2022-July/004913.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002279.html)
 
 - What did I get done this week?
 
    * Changed Knapsack Function Signature
    * Created necessary structs and SQL conversion functions
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/229)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/229))
 
 - What do I plan on doing next week?
 
@@ -241,19 +241,20 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - Am I blocked on anything?
    * None
 
+---
 ### Week 6 (July 18th - July 24th)
 
 - Testing the function using sample pgtap’s. Preparation of first coding period report
 
 ### Week 6 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004919.html
+- Report Mail : [[Soc]](https://lists.osgeo.org/pipermail/soc/2022-July/004919.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002283.html)
 
 - What have I done this week?*
 
    * Compiling OR-tools with Cmake has proved to be a deadend for me.
    * Switching to python from C++ for knapsack implementation.
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236))
 
 - What do I plan to do next week?*
 
@@ -275,13 +276,13 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 7 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-August/004931.html
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004931.html ), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002288.html)
 
 - What have I done this week?*
    * Implemented multiple_knapsack in PL/Python
    * Implemented bin_packing in PL/Python
    * Converted knapsack from c++ to PL/Python
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/241)
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/241))
 
 - What do I plan to do next week?*
 
