@@ -254,17 +254,22 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - Report Mail : [[Soc]](https://lists.osgeo.org/pipermail/soc/2022-July/004919.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002283.html)
 
 - What have I done this week?*
+   
+   * After contacting the official community of OR-Tools in Discord. I realised the root cause of the error to be how the `abseil-cpp` dependency is compiled. apparently there seems to some C++ version discrepancy from my end when I compile.
+   * By default, I compile with C++14 where as `abseil-cpp` at least requires C++17 and above.
+   * Due to multiple C++ dialect requirements, `absl` and all it sub-dependencies failed for me.
 
-   * Compiling OR-tools with Cmake has proved to be a deadend for me.
-   * Switching to python from C++ for knapsack implementation.
-   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236))
+- Huge Roadblock
 
+  * Compiling OR-tools with CMake has proved to be a deadend for me. Considering I'm already half way done, I have decided to forsake all my efforts on compiling OR-Tools C++ and redirect my efforts to an alternate solution. [PL/Python](https://www.postgresql.org/docs/current/plpython.html)
+  * Switching to python from C++ for knapsack implementation.
+  * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236))
 - What do I plan to do next week?*
 
    * Convert knapsack c++ to python
    * figure out how to add python ortools to pgrouting requirements
 
-*Am I blocked on anything?*
+- Am I blocked on anything?*
 
    * None
 
