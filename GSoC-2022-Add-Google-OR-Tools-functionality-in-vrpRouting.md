@@ -124,7 +124,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 2 Report:
 
-- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-June/004883.html
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-June/004883.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002269.html)
 
 - What did I get done this week?
    
@@ -152,7 +152,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 3 Report:
 
-- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004897.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002271.html)
 
 - What did I get done this week?
    
@@ -190,7 +190,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 4 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004905.html
+- Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-July/004905.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002275.html)
 
 - What did I get done this week?
 
@@ -205,6 +205,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - Am I blocked on anything?
    * None
 
+---
 ### Week 5 (July 11th - July 17th)
 
 - Transforming the solution computed to suitable containers for PostgreSQL
