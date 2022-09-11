@@ -394,7 +394,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
    * Completed Documentation for all OR-Tools functions. [Doc](https://manas23601.github.io/GSoC-pgRouting/dev/en/or_tools-category.html)
    * Updated `docqueries`, `pgTAPs` and `SQL` files for all OR-tool functions.
    * Created documentation page for OR-Tools Category.
-   * Created a Wiki page for using Pl/Python in vrpRouting. [PL/Python: What is it and how to use it](https://github.com/pgRouting/vrprouting/wiki/Pl-Python)
+   * Created a Wiki page explaining the Pl/Python extension in vrpRouting. [PL/Python: What is it and how to use it](https://github.com/pgRouting/vrprouting/wiki/Pl-Python)
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/257))
 
 - What do I plan to do next week?*
