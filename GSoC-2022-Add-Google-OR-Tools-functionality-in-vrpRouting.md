@@ -155,7 +155,12 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004897.html
 
 - What did I get done this week?
-
+   
+   * Design Challenge: Function signature for knapsack and how Input parameters need to be passed. 
+     - Both weights and values are arrays of integers.
+     - A table has 2 columns [weight, value] and the data is fetched from an SQL query.
+     - 2 separate tables for weight and value, run 2 separate SQL queries to fetch the data.
+   * Going with Design 2 for now. Comparison with 1st approach is required in the future.
    * Created a driver file for `vrp_knapsack_0_1`.
    * Updated `doc` for `vrp_knapsack_0_1`.
    * Added OR-Tools C++ build Instructions for Ubuntu in Github Actions.
