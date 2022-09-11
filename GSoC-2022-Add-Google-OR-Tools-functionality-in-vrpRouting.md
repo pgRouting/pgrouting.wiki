@@ -316,7 +316,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - What have I done this week?*
    * Error Handling in bin_packing, multiple_knapsack and knapsack.
    * Cleaned code.
-   * Added plpython3u to build worflow
+   * Added plpython3u to build workflow
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/247))
 
 - What do I plan to do next week?*
@@ -363,7 +363,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
      - no_crash_test
      - types_check
      - inner_query
-   * Built Google OR-tools in Github Actions.
+   * Built Google OR-Tools in Github Actions.
    * Completed `docqueries` for knapsack, bin_packing and multiple_knapsack.
    * Partially completed Documentation.
    * Added a file in tool scripts to create and insert data into ortools tables.
@@ -390,9 +390,9 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004951.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002311.html)
 
 - What have I done this week?*
-   * Updated signature of all functions to print as SQL Table rows instead of terminal messages 
+   * Updated the signature of all functions to output SQL Table rows instead of terminal messages. 
    * Completed Documentation for all OR-Tools functions. [Doc](https://manas23601.github.io/GSoC-pgRouting/dev/en/or_tools-category.html)
-   * Updated `docqueries`, `pgTAPs` and `SQL` files for all OR-tool functions.
+   * Updated `docqueries`, `pgTAPs` and `SQL` files for all OR-Tools functions.
    * Created documentation page for OR-Tools Category.
    * Created a Wiki page explaining the Pl/Python extension in vrpRouting. [PL/Python: What is it and how to use it](https://github.com/pgRouting/vrprouting/wiki/Pl-Python)
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/257))
