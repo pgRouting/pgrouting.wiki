@@ -490,7 +490,7 @@ and also special functions (different signature but similar code) for different 
    - **OR-Tools Bin Packing** (2022-manas23601-ortools): https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2022-manas23601-ortools
 - **Pull Requests**:
    - **Final Pull Request**: Experimental OR-Tools Category Bin Packing functions: https://github.com/pgRouting/vrprouting/pull/40
-   - **Intermediate Pull Request**: https://github.com/pgRouting/GSoC-pgRouting/pull/264
+   - **Intermediate Pull Request**: https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Amanas23601+created%3A%3E2021-01-01+
 - **Project Documentation**:
    - **Wiki Page**: GSoC 2022 Add Google OR Tools functionality in vrpRouting: https://github.com/pgRouting/pgrouting/wiki/GSoC-2022-Add-Google-OR-Tools-functionality-in-vrpRouting
    - **User's Documentation**: OR-Tools Category: https://manas23601.github.io/GSoC-pgRouting/dev/en/or_tools-category.html
