@@ -261,9 +261,9 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - Huge Roadblock
 
-  * Compiling OR-tools with CMake has proved to be a deadend for me. Considering I'm already half way done, I have decided to forsake all my efforts on compiling OR-Tools C++ and redirect my efforts to an alternate solution. [PL/Python](https://www.postgresql.org/docs/current/plpython.html)
+  * Compiling OR-tools with CMake has proved to be a deadend for me. Considering I'm already half way done, I have decided to forsake all my efforts on compiling OR-Tools C++ and redirect my efforts to an alternate solution that is [PL/Python](https://www.postgresql.org/docs/current/plpython.html).
   * Switching to python from C++ for knapsack implementation.
-  * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236))
+  * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/236)).
 - What do I plan to do next week?*
 
    * Convert knapsack c++ to python
@@ -287,14 +287,18 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 - Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004931.html ), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-July/002288.html)
 
 - What have I done this week?*
-   * Implemented multiple_knapsack in PL/Python
+   * Added plpython3u extension to vrpRouting wherever necessary except in Github Actions.
+   * Learned how to use PL/Python. Made Sample functions demonstrating basic coding principles.
+   * Implemented multiple_knapsack in PL/Python.
    * Implemented bin_packing in PL/Python
-   * Converted knapsack from c++ to PL/Python
+   * Converted knapsack from c++ to PL/Python.
+   * Updated CMake. i.e no more `src` requirement for OR-Tools.
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/241))
 
 - What do I plan to do next week?*
 
-   * figure out how to add python ortools to pgrouting requirements
+   * figure out how to compile ortools library in vrpRouting.
+   * update Github actions to build ortools in python.
 
 *Am I blocked on anything?*
 
@@ -306,7 +310,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 ### Week 8 Report:
 
- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
+- Report Mail : https://lists.osgeo.org/pipermail/soc/2022-July/004924.html
 
 - What have I done this week?*
    * Error Handling in bin_packing, multiple_knapsack and knapsack
