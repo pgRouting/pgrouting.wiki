@@ -1,4 +1,4 @@
-Table of Contents
+[PL/Python — Python Procedural Language](https://www.postgresql.org/docs/current/plpython.html)Table of Contents
 =================
 
    * [Proposal](#proposal)
