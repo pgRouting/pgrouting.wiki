@@ -1,4 +1,4 @@
-[PL/Python — Python Procedural Language](https://www.postgresql.org/docs/current/plpython.html)Table of Contents
+Table of Contents
 =================
 
    * [Proposal](#proposal)
@@ -497,3 +497,4 @@ To be added.
 - [Vrprouting Official documentation](https://vrp.pgrouting.org/v0/en/index.html)
 - [Bin packing](https://en.wikipedia.org/wiki/Bin_packing_problem)
 - [PL/Python: What is it and how to use it](https://github.com/pgRouting/vrprouting/wiki/Pl-Python)
+- [PL/Python — Python Procedural Language](https://www.postgresql.org/docs/current/plpython.html)
