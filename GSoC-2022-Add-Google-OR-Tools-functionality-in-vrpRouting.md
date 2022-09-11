@@ -27,7 +27,10 @@ Table of Contents
    * [Log of Pull Requests](#log-of-pull-requests)
    * [FOSS4G 2022 Presentation Slides](#foss4g-2022-presentation-slides)
    * [Final Report](#final-report)
-   * [Community Bonding](#community-bonding-period-may-20th---june-12th)
+   * [Community Bonding](#community-bonding-period-may-20th---june-12th-1)
+      * [Tasks](#tasks)
+      * [Meeting Discussions](#meeting-discussions)
+   * [Pre-Bonding](#pre-bonding-period-march-07th---april-19th)
    * [References](#references)
 
 # Proposal
@@ -443,7 +446,7 @@ To be added.
 
 # Community Bonding Period (May 20th - June 12th)
 
-### Tasks
+## Tasks
 
 - [x] Request writing access to the OSGeo wiki, for editing all info related to my project.
 - [x] Set up the development environment.
@@ -459,7 +462,7 @@ To be added.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
 - [x] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
-# Meeting Discussions
+## Meeting Discussions
 
 1. **June 3rd**
      - Introduction meeting with the mentors.
