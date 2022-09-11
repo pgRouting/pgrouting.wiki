@@ -27,7 +27,7 @@ Table of Contents
    * [Log of Pull Requests](#log-of-pull-requests)
    * [FOSS4G 2022 Presentation Slides](#foss4g-2022-presentation-slides)
    * [Final Report](#final-report)
-   * [Community Bonding](#community-bonding-period-May-20th---June-12th)
+   * [Community Bonding](#community-bonding-period-may-20th---june-12th)
    * [References](#references)
 
 # Proposal
