@@ -493,3 +493,4 @@ To be added.
 - [Google OR tools Documentation](https://developers.google.com/optimization).
 - [Vrprouting Official documentation](https://vrp.pgrouting.org/v0/en/index.html)
 - [Bin packing](https://en.wikipedia.org/wiki/Bin_packing_problem)
+- [PL/Python: What is it and how to use it](https://github.com/pgRouting/vrprouting/wiki/Pl-Python)
