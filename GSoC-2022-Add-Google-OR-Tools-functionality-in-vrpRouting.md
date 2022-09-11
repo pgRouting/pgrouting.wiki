@@ -255,7 +255,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - What have I done this week?*
    
-   * After contacting the official community of OR-Tools in Discord. I realised the root cause of the error to be how the `abseil-cpp` dependency is compiled. apparently there seems to some C++ version discrepancy from my end when I compile.
+   * After contacting the official community of OR-Tools in [Discord](https://discord.com/invite/ENkQrdf). I realised the root cause of the error to be how the `abseil-cpp` dependency is compiled. apparently there seems to some C++ version discrepancy from my end when I compile.
    * By default, I compile with C++14 where as `abseil-cpp` at least requires C++17 and above.
    * Due to multiple C++ dialect requirements, `absl` and all it sub-dependencies failed for me.
 
@@ -312,6 +312,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 ### Week 8 Report:
 
 - Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004931.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002291.html)
+
 - What have I done this week?*
    * Error Handling in bin_packing, multiple_knapsack and knapsack.
    * Cleaned code.
@@ -320,7 +321,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - What do I plan to do next week?*
 
-   * pgTAP tests
+   * `pgTAPs`
    * Make necessary changes to tool scripts
 
 - Am I blocked on anything?*
@@ -336,11 +337,11 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
  Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004941.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002302.html)
 
 - What have I done this week?*
-   * partially implemented no_crash_test and inner_query pgTAP.
+   * partially implemented no_crash_test and inner_query `pgTAP`.
 
 - What do I plan to do next week?*
 
-   * pgTAP tests
+   * `pgTAPs`
    * Make necessary changes to tool scripts
 
 
@@ -358,16 +359,19 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
  Report Mail : [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-August/004944.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-August/002303.html)
 
 - What have I done this week?*
-   * no_crash_test, inner_query and types_check pgtaps for ortools
-   * Built Google OR-tools in Github Actions
-   * Created Docqueries for knapsack, bin_packing and multiple_knapsack.
-   * Partially completed Documentation
-   * [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/252)
+   * `pgTAP` for ortools
+     - no_crash_test
+     - types_check
+     - inner_query
+   * Built Google OR-tools in Github Actions.
+   * Completed `docqueries` for knapsack, bin_packing and multiple_knapsack.
+   * Partially completed Documentation.
+   * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/252))
 
 - What do I plan to do next week?*
 
    * Enhancements/bugs if any
-   * Complete Documentation
+   * Update Results and Inner Queries Tables in User's Documentation.
    * Create Final Pull Request
 
 *Am I blocked on anything?*
