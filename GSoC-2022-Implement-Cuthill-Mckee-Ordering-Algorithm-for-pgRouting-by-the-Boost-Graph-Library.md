@@ -496,7 +496,7 @@ It is used in a linear system of equations, can be used to reduce the size neede
 
 **Potential Future Work:**
 
-- The implementation of Cuthill-Mckee Ordering completes one algorithm out of five algorithms of the Boost Graph Library in pgRouting. In future, we can implement `King Ordering`, Sloan Ordering`, `Minimum Degree Ordering`, etc.
+- The implementation of Cuthill-Mckee Ordering completes one algorithm out of five algorithms of the Boost Graph Library in pgRouting. In future, we can implement `King Ordering`, `Sloan Ordering`, `Minimum Degree Ordering`, etc.
 
 Cuthill-Mckee Ordering has 3 versions defined in the Boost Graph Library. I have implemented the most practical version which is version 2. There are still left version 1 and version 3. If I will get time then I will definitely implement version 1 myself. It basically lets the user choose the starting vertex i.e. we have to give the starting vertex in the query of the Cuthill-Mckee ordering function. Whereas, version 2 finds the starting vertex itself.
 
