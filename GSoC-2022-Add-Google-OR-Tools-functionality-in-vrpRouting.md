@@ -229,8 +229,11 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 - What did I get done this week?
 
-   * Changed Knapsack Function Signature
-   * Created necessary structs and SQL conversion functions
+   * Minor Changes to Knapsack Function Signature in `sql` and `src`.
+   * Updated `docqueries`.
+   * Created necessary structs and SQL conversion functions in `c_common`, `c_types` and `include/driver`.
+   * Completed Knapsack `src/driver` implementation.
+   * Tested out knapsack function without ortools processing using `doc_queries_generator.pl` developer tool script.
    * Made a Pull Request with the following changes. ([Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/229))
 
 - What do I plan on doing next week?
