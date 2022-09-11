@@ -25,8 +25,9 @@ Table of Contents
          * [Week 11 (August 22nd - August 28th)](#week-11-august-22nd---august-28th)
          * [Week 12 (August 29th - September 04th)](#week-12-august-29th---september-04th)
    * [Log of Pull Requests](#log-of-pull-requests)
-   * [Slides](#slides)
+   * [FOSS4G 2022 Presentation Slides](#foss4g-2022-presentation-slides)
    * [Final Report](#final-report)
+   * [Community Bonding](#community-bonding-period-May-20th---June-12th)
    * [References](#references)
 
 # Proposal
@@ -433,16 +434,14 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 | [#215](https://github.com/pgRouting/GSoC-pgRouting/pull/215) |  GSoC-2022: Manas Sivakumar Week 1 | June 18th, 2022 | Merged |
 | [#197](https://github.com/pgRouting/GSoC-pgRouting/pull/197) |  Task 2: Experience with GitHub & Git | February 11th, 2022 | GSoC Task Pull Request - Not to Merge |
 
-# Slides
-
-https://docs.google.com/presentation/d/1HbLVxSCwjrUiJE2cy3sdFihpyWihugJ02mJtr643B0Y/edit?usp=sharing
+# FOSS4G 2022 Presentation Slides
+[GSoC_2022_ pgRouting_Presentation_Manas_Sivakumar](https://docs.google.com/presentation/d/1HbLVxSCwjrUiJE2cy3sdFihpyWihugJ02mJtr643B0Y/edit?usp=sharing)
 
 # Final Report
 
 To be added.
 
-## Community Bonding Period (May 20th - June 12th)
-
+# Community Bonding Period (May 20th - June 12th)
 
 ### Tasks
 
@@ -460,7 +459,7 @@ To be added.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
 - [x] Created a new branch named [`to be made`] in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
-## Meeting Discussions
+# Meeting Discussions
 
 1. **June 3rd**
      - Introduction meeting with the mentors.
@@ -480,7 +479,7 @@ To be added.
      - Learned how to add example code in pgRouting.
      - Learned various developer techniques.
 
-## Pre-Bonding Period (March 07th - April 19th)
+# Pre-Bonding Period (March 07th - April 19th)
 
 - [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1013667557)
 - [Task 2: Experience with GitHub & Git](https://github.com/pgRouting/GSoC-pgRouting/issues/194#issuecomment-1013689219)
