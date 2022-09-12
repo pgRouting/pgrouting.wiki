@@ -503,7 +503,7 @@ and also special functions (different signature but similar code) for different 
 
 I'm forever grateful for this opportunity. It has been a strange yet satisfying learning for me. I would be delighted if my code is useful to the community. Finally, thanks to my mentors Vicky and Ashish and all of you for your encouragement. Looking forward to contributing more and growing with the community.
 
-Thanks and regards,
+Thanks and regards,  
 Manas Sivakumar
 # Community Bonding Period (May 20th - June 12th)
 
