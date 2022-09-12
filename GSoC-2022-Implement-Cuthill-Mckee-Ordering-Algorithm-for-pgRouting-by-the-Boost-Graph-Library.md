@@ -522,6 +522,8 @@ Cuthill-Mckee Ordering has 3 versions defined in the Boost Graph Library. I have
 
 - **Slide Demonstration:** https://docs.google.com/presentation/d/1zaQNMn-A8hT8l-9tK0krTOzF8JADkCtzVN_oSNfoRFo/edit?usp=sharing
 
+**Blog:** https://medium.com/@000shobhitchaurasia/being-a-part-of-the-google-summer-of-code-program-2022-f94f028543a7
+
 I am so glad to be a part of the amazing GSoC and OSGeo communities. I have learned a lot during this period and I am sure that it will help me in my future development journey. I would be happy if my code proves beneficial to the community. Last but not the least, thank you everyone for the support!
 
 Thanks and Regards,
