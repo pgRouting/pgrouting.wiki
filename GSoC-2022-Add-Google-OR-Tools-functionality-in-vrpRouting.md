@@ -424,7 +424,7 @@ Community Bonding Report : [Community Bonding Report](https://lists.osgeo.org/pi
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#40](https://github.com/pgRouting/vrprouting/pull/40) |  [GSoC-2022] Experimental OR-Tools Category Bin Packing functions - vrp_knapsack, vrp_multiple_knapsack, vrp_bin_packing | September 5th, 2022 | Open |
+| [#40](https://github.com/pgRouting/vrprouting/pull/40) |  [GSoC-2022] Experimental OR-Tools Category Bin Packing functions - vrp_knapsack, vrp_multiple_knapsack, vrp_bin_packing | September 5th, 2022 | Merged |
 | [#257](https://github.com/pgRouting/GSoC-pgRouting/pull/257) |  GSoC-2022: Manas Sivakumar Week 11 | August 28th, 2022 | Merged |
 | [#252](https://github.com/pgRouting/GSoC-pgRouting/pull/252) |  GSoC-2022: Manas Sivakumar Week 10 | August 21st, 2022 | Merged |
 | [#247](https://github.com/pgRouting/GSoC-pgRouting/pull/247) |  GSoC-2022: Manas Sivakumar Week 8 | August 7th, 2022 | Merged |
