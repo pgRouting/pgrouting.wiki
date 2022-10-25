@@ -1,6 +1,8 @@
 Links related to the OSGeo incubation process
 
-* [Incubation Application](http://trac.osgeo.org/osgeo/ticket/2784)
+* Incubation Application:
+  * [trac](http://trac.osgeo.org/osgeo/ticket/2784)
+  * [mail](https://lists.osgeo.org/pipermail/incubator/2022-July/004504.html)
 * Motion to enter Incubation -- TBD
 * [Project Status](https://wiki.osgeo.org/wiki/PgRouting_Incubation_Status)
 * [[Project Graduation Checklist]]
