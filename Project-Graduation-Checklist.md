@@ -15,7 +15,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 - [ ] Open: projects are expected to function in an open and public manner and include:
   - [ ] Open source license(s),
     - [ ] code: [GNU General Public License v2.0](https://github.com/pgRouting/pgrouting/blob/main/LICENSE)
-    - [ ] docs: 
+    - [ ] docs: [Creative Commons Attribution-Share Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/)
 - [ ] Open communication channels,
   - Mailing lists:
     -  developers https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
