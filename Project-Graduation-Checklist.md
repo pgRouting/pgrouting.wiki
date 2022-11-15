@@ -14,7 +14,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [ ] Open: projects are expected to function in an open and public manner and include:
   - [ ] Open source license(s),
-    - [ ] code: 
+    - [ ] code: [GNU General Public License v2.0](https://github.com/pgRouting/pgrouting/blob/main/LICENSE)
     - [ ] docs: 
 - [ ] Open communication channels,
   - Mailing lists:
