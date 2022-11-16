@@ -2,22 +2,27 @@ Contact the following people when new pgRouting versions are released.
 
 ## Windows
 
-* Regina Obe: http://www.postgis.us/bio
+* Regina Obe: https://www.postgis.us/bio
+* Part of PostGIS Windows Bundle (accessible via EDB Application Stackbuilder
+   and PostGIS CI Builds https://postgis.net/windows_downloads/
 
 ## Mac OSX
 
-* KyngChaos: http://www.kyngchaos.com/software/postgres
+* HomeBrew: https://formulae.brew.sh/formula/pgrouting
+
 
 ## Linux
 
 ### Debian/Ubuntu
 
-* Daniel Kastl: https://launchpad.net/~georepublic
+* PGDG: https://apt.postgresql.org (Ubuntu and Debian)
+* Debian: https://packages.debian.org/search?keywords=pgrouting
+* Ubuntu GIS: https://launchpad.net/~ubuntugis
 
-### RHEL/CentOS/Fedora
+### RHEL/CentOS/Rocky/Fedora/Scientific Linux
 
 * Devrim GÜNDÜZ: http://wiki.pgrpms.org
-* https://apps.fedoraproject.org/packages/pgRouting/
+* PGDG: https://yum.postgresql.org/
 
 ## FreeBSD
 
