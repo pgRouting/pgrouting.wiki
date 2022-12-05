@@ -1,13 +1,26 @@
 ## Linux
+If you are running linux but not sure which version the below command will tell you.
 
-pgRouting on Ubuntu can be installed using packages in the main archive (Ubuntu 18.04).
+```
+cat /etc/os-release 
+```
+
+### Linux - Ubuntu/Debian, apt based
+
+pgRouting on Ubuntu can be installed using packages in the main archive (Ubuntu 20.04) or Debian 11.
 Using a terminal window:
 
 ```
-sudo apt install postgresql-10-pgrouting
+sudo apt install postgresql-12-pgrouting
 ```
 
-pgRouting on Ubuntu can also be installed using packages from a PostgreSQL repository, which gives access to newer versions. More information can be found in: https://wiki.postgresql.org/wiki/Apt
+If the above does not work, you can check which version of pgrouting and postgresql you have available with
+
+```
+sudo apt search pgrouting
+```
+
+pgRouting on Ubuntu and Debian can also be installed using packages from a PostgreSQL repository, which gives access to newer versions. More information can be found in: https://wiki.postgresql.org/wiki/Apt
 
 Using a terminal window:
 
@@ -30,10 +43,10 @@ wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-
 sudo apt update
 ```
 
-* Install pgrouting based on your postgres Installation: for this example is 9.3
+* Install pgrouting based on your postgres Installation: for this example is 15
 
 ```
-sudo apt install postgresql-9.3-pgrouting
+sudo apt install postgresql-15-pgrouting
 ```
 
 This will also install all required packages such as PostgreSQL and PostGIS if not installed yet.
@@ -41,28 +54,50 @@ This will also install all required packages such as PostgreSQL and PostGIS if n
 * To be up-to-date with changes and improvements
 
 ```
-sudo apt-get update && sudo apt-get upgrade
+sudo apt update && sudo apt upgrade
 ```
 
-## Winnie Bot Builds:
+### Linux - Centos/Redhat EL/Fedora - yum based
+The PostgreSQL Development Group maintains packages for yum based systems such as Centos/Redhat/Scientific Linux/ and Fedora at https://yum.postgresql.org.  These always have newer pgRouting than you can find in the main repositories.
 
-http://postgis.net/windows_downloads/
+The below is for a Redhat/CentOS7 based system and for PostgreSQL 15. You'll need to change the references to redhat and rhel-7 to your version.
 
-## Production Builds:
+```
+sudo yum install epel-release 
+# this will create a new repo file to pull updates from:
+
+sudo tee /etc/yum.repos.d/pgdg.repo<<EOF
+[pgdg-15]
+name=PostgreSQL for 15 RHEL/CentOS 7 - x86_64
+baseurl=https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-7-x86_64/
+enabled=1
+gpgcheck=0
+
+[pgdg-depends]
+name=PostgreSQL RHEL/CentOS 7 - x86_64 common
+baseurl=https://download.postgresql.org/pub/repos/yum/common/redhat/rhel-7-x86_64/
+enabled=1
+gpgcheck=0
+EOF
+
+sudo yum update && yum upgrade
+# change the 15 to your PostgreSQL version
+sudo yum install pgrouting_15
+
+#for future updates do
+sudo yum update && yum upgrade
+```
+
+## Windows Production Builds:
 
 * Production builds are part of the Spatial Extensions/PostGIS Bundle available via Application StackBuilder
-* Can also get PostGIS Bundle from http://download.osgeo.org/postgis/windows/
+* Can also get PostGIS Bundle from https://download.osgeo.org/postgis/windows/
 
 
 * Installing from binaries
 
-Experimental binaries are available via PostGIS windows build bot - http://postgis.net/windows_downloads
+Experimental binaries are available via PostGIS windows build bot (winnie) - https://postgis.net/windows_downloads
 Production builds are available via EDB Stackbuilder - PostGIS bundle and get installed when you install PostGIS.
-
-* Issues 
-
-For PostgreSQL 64-bit VC++ builds, there is an issue with trsp giving the wrong answer. This issue doesn't seem to exist with the 32-bit builds.  Refer to https://github.com/pgRouting/pgrouting/issues/339 for details
-
 
 
 * Building from source
