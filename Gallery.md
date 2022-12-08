@@ -11,6 +11,7 @@
 * [geoSDI routing demo](http://routing.geosdi.org)
 * [SBB fault monitor application, Switzerland](http://geops.de/blog/moco)
 * [Accessible paths in Pinhel](http://percursos.pinhel.proasolutions.pt)
+* Accessible streets municipality of Amsterdam based on limiting traffic signs, such as weight and vehicle type) <a href="https://bereikbaarheid.amsterdam.nl/?expertMode=true">Website </a> and <a href="https://github.com/Amsterdam/bereikbaarheid-backend/blob/main/src/app/api/roads.py">Github code</a>
 
 # Commercial usages: 
 
