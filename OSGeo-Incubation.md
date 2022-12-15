@@ -5,7 +5,7 @@ Links related to the OSGeo incubation process
   * [mail](https://lists.osgeo.org/pipermail/incubator/2022-July/004504.html)
 * [Incubator Motion to enter Incubation](https://lists.osgeo.org/pipermail/incubator/2022-October/004555.html)
   * [Board Motion to accept pgRouting to incubation](https://www.loomio.com/d/GBF93tJo/accept-pgrouting-to-osgeo-incubation/1)
-* [Project Status](https://wiki.osgeo.org/wiki/PgRouting_Incubation_Status)
+* [Project Status](https://wiki.osgeo.org/wiki/PgRouting_Incubation_Status) (in OSgeo wiki)
 * [[Project Graduation Checklist]]
 * [Issues tagged for OSGeo incubation](https://github.com/pgRouting/pgrouting/issues?q=is%3Aopen+is%3Aissue+label%3Aincubation) (label=OSGeo incubation)
 * Graduation: None at this stage
