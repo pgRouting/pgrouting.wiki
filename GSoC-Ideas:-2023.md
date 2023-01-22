@@ -27,7 +27,7 @@ Our mentors can mentor any project (unless otherwise stated).
 [Vicky Vergara](https://github.com/cvvergara)| YES  | 2015~2022 | PSC
 [Cayetano Benavent](https://github.com/cayetanobv)|  | 2018~2020 | PSC
 [Ashish Kumar](https://github.com/krashish8)|  | 2022 | GSoC-student 2020, 2021, PSC
-[Regina Obe](https://github.com/robe2)|  | 2021 | PSC
+[Regina Obe](https://github.com/robe2)| Yes | 2021 | PSC
 
 
 # Introduction
