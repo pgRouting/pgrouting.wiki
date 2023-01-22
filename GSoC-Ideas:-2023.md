@@ -21,7 +21,7 @@ Table of Contents
 
 Our mentors can mentor any project (unless otherwise stated).
 
-| Name | 2022 Availability | Mentor Years | Other
+| Name | 2023 Availability | Mentor Years | Other
 |-----|----|-----|-----| 
 [Daniel Kastl](https://github.com/dkastl) |  | 2009~2022 | PSC
 [Vicky Vergara](https://github.com/cvvergara)| YES  | 2015~2022 | PSC
