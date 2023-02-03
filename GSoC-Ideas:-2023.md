@@ -215,10 +215,10 @@ Difficulty: Medium
   * many to one
   * many to many
   * combinations
-* driving_side CHAR: Value in [r, l] indicating if the driving side is:
-  * 'r','R' for right driving side
-  * 'l','L' for left driving side
-  * Any other value (including NULL) will be considered as 'r'
+* driving_side CHAR: Value in `[r,R,L,l]` indicating if the driving side is:
+  * `r,R` for right driving side
+  * `l,L` for left driving side
+  * Any other value (including NULL) will be considered as `r`
 * Return columns on all overloads:
   `seq, path_id, path_seq, start_vid, end_vid, node, edge, cost, agg_cost`
 * pgTap test equivalence with `pgr_withPoints` when `K = 1` and the points are actual vertices on the graph
@@ -264,10 +264,10 @@ Difficulty: Medium
 * Have `pgr_withPointsDD` with all overloads:
   * single vertex
   * multiple vertices
-* driving_side CHAR: Value in [r, l] indicating if the driving side is:
-  * 'r','R' for right driving side
-  * 'l','L' for left driving side
-  * Any other value (including NULL) will be considered as 'r'
+* driving_side CHAR: Value in `[r,R,L,l]` indicating if the driving side is:
+  * `r,R` for right driving side
+  * `l,L` for left driving side
+  * Any other value (including NULL) will be considered as `r`
 * Return columns on all overloads:
   * `seq, depth, start_vid, node, edge, cost, agg_cost`
   * See [pgr_primDD](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
