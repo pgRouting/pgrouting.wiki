@@ -31,8 +31,19 @@ CREATE EXTENSION postgis;
 SELECT postgis_full_version();
 exit
 ```
+6. Build pgtap - this is needed for testing
 
-6. Download and try to build pgrouting
+```
+#back in shell
+mkdir C:/projects
+cd C:/projects
+git clone https://github.com/theory/pgtap.git
+cd pgtap
+cpan TAP::Parser::SourceHandler::pgTAP
+make
+make installcheck
+```
+7. Download and try to build pgrouting
 
 ```
 # back in shell
