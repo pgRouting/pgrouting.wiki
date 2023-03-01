@@ -45,6 +45,8 @@ cmake --version #returns cmake version 3.25.2
 mkdir build
 cd build
 cmake -G"Unix Makefiles" ..
-cmake --build .  #currently fails here with errors 
+cmake --build .  #currently fails here with errors
+make install
 ```
+
 
