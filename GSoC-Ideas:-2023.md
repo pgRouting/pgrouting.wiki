@@ -29,6 +29,8 @@ Our mentors can mentor any project (unless otherwise stated).
 [Ashish Kumar](https://github.com/krashish8)| YES | 2022 | GSoC-student 2020, 2021, PSC
 [Regina Obe](https://github.com/robe2)| YES | 2021 | PSC
 [Rajat Shinde](https://github.com/omshinde) | YES | - | PSC
+[Shobhit Chaurasia](https://github.com/shobhit162) | YES | - | GSoC-student 2022
+
 
 
 # Introduction
