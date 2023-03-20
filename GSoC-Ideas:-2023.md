@@ -272,7 +272,7 @@ Difficulty: Medium
   * Any other value (including NULL) will be considered as `r`
 * Return columns on all overloads:
   * `seq, depth, start_vid, node, edge, cost, agg_cost`
-  * See [pgr_primDD](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+  * See [pgr_primDD](https://docs.pgrouting.org/dev/en/pgr_primDD.html) & other DD functions including `pgr_drivingDistance`
 * pgTap test equivalence with suitable function 
 * Documentation
 * Documentation on how to migrate to the new function
