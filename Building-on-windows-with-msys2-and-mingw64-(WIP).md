@@ -39,6 +39,7 @@ mkdir C:/projects
 cd C:/projects
 git clone https://github.com/theory/pgtap.git
 cd pgtap
+cpan CPAN::DistnameInfo
 cpan TAP::Parser::SourceHandler::pgTAP
 make
 make installcheck
@@ -60,5 +61,10 @@ cmake -G"Unix Makefiles" ..
 cmake --build .
 make install
 ```
-
+# pgTap tests
+```
+psql -c "CREATE DATABASE ___pgr___test___;" -d postgres
+cd /c/projects/pgrouting
+bash ./tools/testers/pg_prove_tests.sh
+```
 
