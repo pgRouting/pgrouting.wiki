@@ -53,10 +53,11 @@ git clone https://github.com/pgRouting/pgRouting.git
 cd pgRouting
 cmake --version #returns cmake version 3.25.2
 
+rm -rf build
 mkdir build
 cd build
 cmake -G"Unix Makefiles" ..
-cmake --build .  #currently fails here with errors
+cmake --build .
 make install
 ```
 
