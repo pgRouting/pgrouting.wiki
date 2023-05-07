@@ -1,31 +1,31 @@
 # Table of Contents
-- [Proposal]()
-  - [Brief Description]()
-  - [State of the Project Before GSoC]()
-  - [Benefits to the Community]()
-  - [Deliverables]()
-  - [Detailed Proposal]()
-- [Participants]()
-- [Weekly Report and Plan]()
-  - [Community Bonding Period (May 4 - May 28)]()
-  - [First Coding Period (May 29 -  July 10)]()
-    - [ Week 1(May 29 - Jun 4)]()
-    - [ Week 2(Jun 5 - Jun 11)]()
-    - [ Week 3(Jun 12- Jun 18)]()
-    - [ Week 4(Jun 19 - Jun 25)]()
-    - [ Week 5(Jun 26 - Jul 2)]()
-    - [ Week 6(Jul 3 - Jul 9)]()
-  - [First Evaluation Period(July 10 - July 14)]()
-  - [Second Coding Period(July 14 - Aug 21)]()
-    - [ Week 7(Jul 14 -Jul 16)]()
-    - [ Week 8(Jul 17 - Jul 23)]()
-    - [ Week 9(Jul 24 -Jul 30)]()
-    - [ Week 10(Jul 31 -Aug 6)]()
-    - [ Week 11(Aug 7 - Aug 13)]()
-    - [ Week 12(Aug 14 - Aug 20)]()
-  - [Final Evaluation Period(Aug 21 - 28)]()
-- [Log of Pull Requests]()
-- [Final Report]()
+- [Proposal](#Proposal)
+  - [Brief Description](#Brief-Description)
+  - [State of the Project Before GSoC](#State-of-the-Project-Before-GSoC)
+  - [Benefits to the Community](#Benefits-to-the-Community)
+  - [Deliverables](#Deliverables)
+  - [Detailed Proposal](#Detailed-Proposal)
+- [Participants](#Participants)
+- [Weekly Report and Plan](#Weekly-Report-and-Plan)
+  - [Community Bonding Period (May 4 - May 28)](#Community-Bonding-Period-May-4---May-28)
+  - [First Coding Period (May 29 - July 10)](#First-Coding-Period-May-29---July-10)
+    - [Week 1 (May 29 - Jun 4)](#Week-1-May-29---Jun-4)
+    - [Week 2 (Jun 5 - Jun 11)](#Week-2-Jun-5---Jun-11)
+    - [Week 3 (Jun 12 - Jun 18)](#Week-3-Jun-12---Jun-18)
+    - [Week 4 (Jun 19 - Jun 25)](#Week-4-Jun-19---Jun-25)
+    - [Week 5 (Jun 26 - Jul 2)](#Week-5-Jun-26---Jul-2)
+    - [Week 6 (Jul 3 - Jul 9)](#Week-6-Jul-3---Jul-9)
+  - [First Evaluation Period(July 10 - July 14)](#First-Evaluation-PeriodJuly-10---July-14)
+  - [Second Coding Period(July 14 - Aug 21)](#Second-Coding-PeriodJuly-14---Aug-21)
+    - [Week 7 (Jul 14 - Jul 16)](#Week-7-Jul-14---Jul-16)
+    - [Week 8 (Jul 17 - Jul 23)](#Week-8-Jul-17---Jul-23)
+    - [Week 9 (Jul 24 - Jul 30)](#Week-9-Jul-24---Jul-30)
+    - [Week 10 (Jul 31 - Aug 6)](#Week-10-Jul-31---Aug-6)
+    - [Week 11 (Aug 7 - Aug 13)](#Week-11-Aug-7---Aug-13)
+    - [Week 12 (Aug 14 - Aug 20)](#Week-12-Aug-14---Aug-20)
+  - [Final Evaluation Period(Aug 21 - 28)](#Final-Evaluation-PeriodAug-21---28)
+- [Log of Pull Requests](#Log-of-Pull-Requests)
+- [Final Report](#Final-Report)
 # proposal
 ## Brief Description
 This project aims to enhance the functionality of the pgr_withPointsDD function in pgRouting  by improving the 'driver_side' optional parameter, adding a result column and normalizing the output. And all overloads will be implemented(Single vertex & Multiple vertices).
@@ -78,28 +78,71 @@ Any other value (including NULL) will be considered as r<br>
 ## Participants
 |Title|GitHub Handle|Name|
 |----|----|----|
-|1st Mentor|[@]()|Vicky Vergara|
-|2nd Mentor|[@]()|Regina Obe|
-|Student Developer|[@]()|Yige Huang|
+|1st Mentor|[@cvvergara](https://github.com/cvvergara)|Vicky Vergara|
+|2nd Mentor|[@robe2](https://github.com/robe2)|Regina Obe|
+|Student Developer|[@squarege](https://github.com/squarege)|Yige Huang|
 
 # Weekly Report And Plan
 ## Community Bonding Period (May 4 - May 28)
-## First Coding Period (May 29 -  July 10)
-### Week 1(May 29 - Jun 4)
-### Week 2(Jun 5 - Jun 11)
-### Week 3(Jun 12- Jun 18)
-### Week 4(Jun 19 - Jun 25)
-### Week 5(Jun 26 - Jul 2)
-### Week 6(Jul 3 - Jul 9)
+- Introduce myself to the community, interact with mentors,  and actively get involved in the discussion.
+- Setting up the Development Environment
+- Develop a better understanding of PostgreSQL, PostGIS and how they interact with pgRouting.
+- Set up the wiki page to keep track of weekly progress.
+
+## First Coding Period (May 29 - July 10)
+### Week 1 (May 29 - Jun 4)
+- Basic skeleton for documentation
+and tests
+- Code skeleton of SQL , C and C++
+code
+
+### Week 2 (Jun 5 - Jun 11)
+- Design and modify the acceptable values of the 'driving_side' parameter.
+
+### Week 3 (Jun 12 - Jun 18)
+- Design and implement the addition of a 'depth' column to the result columns.
+
+### Week 4 (Jun 19 - Jun 25)
+- Implementing pgr_withPointsDD() function with all overloads (Single Vertex & Multiple Vertices).
+
+### Week 5 (Jun 26 - Jul 2)
+- Prepare the test data and design SQL query.
+
+### Week 6 (Jul 3 - Jul 9)
+- Basic testing of the function.
+- Prepare First coding report.
+
 ## First Evaluation Period(July 10 - July 14)
+- Submit working pgr_withPointsDD() function along with its documentation (without pgTap test).
+
 ## Second Coding Period(July 14 - Aug 21)
-### Week 7(Jul 14 -Jul 16)
-### Week 8(Jul 17 - Jul 23)
-### Week 9(Jul 24 -Jul 30)
-### Week 10(Jul 31 -Aug 6)
-### Week 11(Aug 7 - Aug 13)
-### Week 12(Aug 14 - Aug 20)
+### Week 7 (Jul 14 - Jul 16)
+- Work on the feedback as provided from the First Evaluation.
+- Bug fixing.
+- Prepare second coding period Synopsis.
+
+### Week 8 (Jul 17 - Jul 23)
+- pgTap unit tests.
+
+### Week 9 (Jul 24 - Jul 30)
+- Migration documentation
+- Query test using sample data on pgRouting documentation.
+
+### Week 10 (Jul 31 - Aug 6)
+- Fixing bugs, test more.
+- Working on the details of the document.
+
+### Week 11 (Aug 7 - Aug 13)
+- Preparing for Final Delivery.
+- Integrating to develop branch in the main repository.
+
+### Week 12 (Aug 14 - Aug 20)
+- Review, complete and finalize all documentation and tests.
+- Create a detailed final report.
+
 ## Final Evaluation Period(Aug 21 - 28)
+- Submit complete project with all required functions, documentation and unit pgTap test cases.
+- Submit final report and evaluation of mentors.
 
 # Log of Pull Requests
 
