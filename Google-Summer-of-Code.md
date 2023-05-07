@@ -6,6 +6,7 @@
 ## GSoC Students and Projects
 
 ### 2023 Projects
+* Aniket Agarwal ([[GSoC 2023 Implementation of the pgr_yen with all the overloads and deprecation of the pgr_ksp | GSoC-2023-Implementation-of-the-pgr_yen-with-all-the-overloads-and-deprecation-of-the-pgr_ksp]]) Dr. A.P.J Abdul Kalam Technical University
 * Yige Huang ([[GSoC 2023 Improving Parameters and Standardizing Results in pgr_withPointsDD Function for pgRouting | GSoC-2023-Improving-Parameters-and-Standardizing-Results-in-pgr_withPointsDD-Function-for-pgRouting]]) Wuhan University
 
 ### 2022 Projects
