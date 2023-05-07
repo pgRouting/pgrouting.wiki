@@ -36,7 +36,7 @@ This also includes the deprecation of pgr_ksp by making migration documentation 
 ## State of the Project Before GSoC
 Signature of current pgr_KSP function:
 ```
-pgr_KSP([Edges SQL](https://docs.pgrouting.org/latest/en/pgr_KSP.html#edges-sql), start vid, end vid, K, [options])
+pgr_KSP(Edges SQL, start vid, end vid, K, [options])
 options: [directed, heap_paths]
 RETURNS SET OF (seq, path_id, path_seq, node, edge, cost, agg_cost)
 OR EMPTY SET
