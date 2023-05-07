@@ -5,6 +5,9 @@
 
 ## GSoC Students and Projects
 
+### 2023 Projects
+* Yige Huang ([[GSoC 2023 Improving Parameters and Standardizing Results in pgr_withPointsDD Function for pgRouting | GSoC-2023-Improving-Parameters-and-Standardizing-Results-in-pgr_withPointsDD-Function-for-pgRouting]]) Wuhan University
+
 ### 2022 Projects
 * Shobhit Chaurasia ([[GSoC 2022 Implement Cuthill-Mckee Ordering Algorithm for pgRouting by the Boost Graph Library | GSoC-2022-Implement-Cuthill-Mckee-Ordering-Algorithm-for-pgRouting-by-the-Boost-Graph-Library]]) HCST Mathura
 * Manas Sivakumar ([[GSoC 2022 Add Google OR Tools functionality in vrpRouting | GSoC 2022 Add Google OR Tools functionality in vrpRouting]]) IIITDM Kancheepuram
