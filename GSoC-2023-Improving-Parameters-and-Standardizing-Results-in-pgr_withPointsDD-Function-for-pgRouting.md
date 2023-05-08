@@ -74,7 +74,8 @@ Any other value (including NULL) will be considered as r<br>
 - pgTap test cases.
 
 ## Detailed Proposal
-[Detailed Proposal in PDF format](https://docs.google.com/document/d/1VWK160wBRkO52bMT_hvN-_Ur_-BXl-AKA_ddBjK9dCo/edit?usp=sharing)
+[Detailed Proposal in PDF format](https://drive.google.com/file/d/1YNvnUG54de0QmCJZY_i_Ou_0mV5IC4J2/view?usp=share_link)
+
 
 ## Participants
 |Title|GitHub Handle|Name|
