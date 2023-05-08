@@ -78,8 +78,8 @@ Any other value (including NULL) will be considered as r<br>
 ## Participants
 |Title|GitHub Handle|Name|
 |----|----|----|
-|1st Mentor|[@cvvergara](https://github.com/cvvergara)|Vicky Vergara|
-|2nd Mentor|[@robe2](https://github.com/robe2)|Regina Obe|
+|1st Mentor|[@robe2](https://github.com/robe2)|Regina Obe|
+|2nd Mentor|[@cvvergara](https://github.com/cvvergara)|Vicky Vergara|
 |Student Developer|[@squarege](https://github.com/squarege)|Yige Huang|
 
 # Weekly Report And Plan
