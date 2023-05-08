@@ -25,6 +25,7 @@
     - [Week 12 (Aug 14 - Aug 20)](#Week-12-Aug-14---Aug-20)
   - [Final Evaluation Period(Aug 21 - 28)](#Final-Evaluation-PeriodAug-21---28)
 - [Log of Pull Requests](#Log-of-Pull-Requests)
+- [Slides](#Slides)
 - [Final Report](#Final-Report)
 # proposal
 ## Brief Description
@@ -145,5 +146,5 @@ code
 - Submit final report and evaluation of mentors.
 
 # Log of Pull Requests
-
+# Slides
 # Final Report
