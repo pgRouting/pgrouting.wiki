@@ -1,0 +1,153 @@
+# Table of Contents
+- [Proposal](#Proposal)
+  - [Brief Description](#Brief-Description)
+  - [State of the Project Before GSoC](#State-of-the-Project-Before-GSoC)
+  - [Benefits to the Community](#Benefits-to-the-Community)
+  - [Deliverables](#Deliverables)
+  - [Detailed Proposal](#Detailed-Proposal)
+- [Participants](#Participants)
+- [Weekly Report and Plan](#Weekly-Report-and-Plan)
+  - [Community Bonding Period (May 4 - May 28)](#Community-Bonding-Period-May-4---May-28)
+  - [First Coding Period (May 29 - July 10)](#First-Coding-Period-May-29---July-10)
+    - [Week 1 (May 29 - Jun 4)](#Week-1-May-29---Jun-4)
+    - [Week 2 (Jun 5 - Jun 11)](#Week-2-Jun-5---Jun-11)
+    - [Week 3 (Jun 12 - Jun 18)](#Week-3-Jun-12---Jun-18)
+    - [Week 4 (Jun 19 - Jun 25)](#Week-4-Jun-19---Jun-25)
+    - [Week 5 (Jun 26 - Jul 2)](#Week-5-Jun-26---Jul-2)
+    - [Week 6 (Jul 3 - Jul 9)](#Week-6-Jul-3---Jul-9)
+  - [First Evaluation Period(July 10 - July 14)](#First-Evaluation-PeriodJuly-10---July-14)
+  - [Second Coding Period(July 14 - Aug 27)](#Second-Coding-PeriodJuly-14---Aug-21)
+    - [Week 7 (Jul 14 - Jul 22)](#Week-7-Jul-14---Jul-22)
+    - [Week 8 (Jul 23 - Jul 30)](#Week-8-Jul-23---Jul-30)
+    - [Week 9 (Jul 31 - Aug 6)](#Week-9-Jul-31---Aug-6)
+    - [Week 10 (Jul 7 - Aug 13)](#Week-10-Aug-7---Aug-13)
+    - [Week 11 (Aug 14 - Aug 20)](#Week-11-Aug-14---Aug-20)
+    - [Week 12 (Aug 21 - Aug 27)](#Week-12-Aug-21---Aug-27)
+  - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
+- [Log of Pull Requests](#Log-of-Pull-Requests)
+- [Final Report](#Final-Report)
+# proposal
+## Brief Description
+The project aims to implement a new function called "pgr_dijkstraDD" that replaces the existing "pgr_drivingDistance" function. The new function will have all overloads,including single and multiple vertices as before. The function will return columns such as sequence, depth, start vertex ID, node, edge, cost, and aggregate cost for all overloads. The project will also include testing of the new function with pgTap Tests.Documentation for the new function and migration guides for users to switch to the new function will also be created.The Dijkstra’s Driving Distance algorithm is employed to extract all nodes that can be reached from the root node with cost of reaching not exceeding the given distance D. This algorithm is primarily based on Dijkstra's Algorithm.
+
+
+## State of the Project Before GSoC
+Signature of current pgr_drivingDistance function:
+```
+pgr_drivingDistance(Edges SQL, Root vid, distance, [directed])
+pgr_drivingDistance(Edges SQL, Root vids, distance, [options])
+options: [directed, equicost]
+RETURNS SET OF (seq, [from_v,] node, edge, cost, agg_cost)
+```
+Currently the function does not have a depth column which tells the distance of a particular node from the root node.Signatures, Column names, and its contents are not consistent.Other than the above two stated points, the function “pgr_drivingDistance” is accurate, stable and gives correct results.
+
+## Benefits to the Community
+
+- It is one of the widely used functions from all the pgRouting functions.Because it operates on dijkstra function which is of utmost importance in the pgRouting library.
+- Added extra Depth Column
+- Postgres does not allow two functions with the same set of input parameters but with different output columns.
+- While making changes to the function we don’t want to break other user’s code while it is in testing and is stable .So we make a renamed function side
+by side ,so that it doesn’t affect the stable function.
+- pgr_dijkstraDD is better because it uses the algorithm inventor’s name.
+- Completing the project would make the name and structure of the function similar to other functions 
+[https://docs.pgrouting.org/dev/en/pgr_primDD.html](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+[https://docs.pgrouting.org/dev/en/pgr_kruskalDD.html](https://docs.pgrouting.org/dev/en/pgr_kruskalDD.html)
+- Open source: “pgr_dijkstraDD” function is part of the open-source pgRouting extension, which means that it is free to use and can be customised by users to meet their specific needs.
+- Adding this algorithm to pgRouting will result in more functionalities in pgRouting which will help the current and future users and developers to use and integrate it with other algorithms. 
+
+## Deliverables
+The deliverables at the end of the GSoC period are:- 
+- Make and implement “pgr_dijkstraDD” function with all overloads:
+➔ Single Vertex
+➔ Multiple Vertices
+- C, C++, SQL code related to that function
+- Return columns on both the overloads:
+Seq, depth, start_vid, node, edge, cost, agg_cost
+- Return columns on all the overloads will be 
+   seq,  path_id,  path_seq,  start_vid,  end_vid,  node,  edge,  cost,  agg_cost
+- Basic pgTap Tests
+- Full weekly report of evaluations
+- Documentation of the new function
+
+
+## Detailed Proposal
+[Detailed Proposal in PDF format](https://drive.google.com/file/d/1H41zaM02c4SK9nj5W7--B2S3M_7Fd-eb/view?usp=sharing)
+
+## Participants
+|Title|GitHub Handle|Name|
+|----|----|----|
+|1st Mentor|[@shobhit162](https://github.com/shobhit162)|Shobhit Chaurasia|
+|2nd Mentor|[@robe2](https://github.com/robe2)|Regina Obe|
+|Student Software Developer|[@aryan1010](https://github.com/aryan1010)|Aryan Gupta|
+
+# Weekly Report And Plan
+## Community Bonding Period (May 4 - May 28)
+- I will engage with my mentors, participate more actively in discussions, and learn more about pgRouting.
+- Learn the pgRouting coding style from Google C++ Style Guide
+- Adopt the pgRouting-established standards for development, documentation, and testing.
+- Set up the wiki page to keep track of weekly progress.
+
+## First Coding Period (May 29 - July 9)
+### Week 1 (May 29 - Jun 4)
+- Design “pgr_dijkstraDD” function
+- Create the new single vertex renamed function
+- ➔ Reuse and Duplicate Code when possible
+- Understanding and getting deep into previous code (“pgr_drivingdistance”)
+
+### Week 2 (Jun 5 - Jun 11)
+-  Design the detailed signature for the “pgr_dijkstraDD” function
+- Make Basic Code skeleton of SQL,C and C++ files
+
+### Week 3 (Jun 12 - Jun 18)
+-  Create C++ containers for passing SQL data to C++ containers for data processing
+-  Refine the code
+
+### Week 4 (Jun 19 - Jun 25)
+- Creation of helper class, wrappers. 
+- I➔ Implementing Single vertex and Multiple Vertices
+- Test against OSM data
+- Make sure the eros are properly handled
+
+### Week 5 (Jun 26 - Jul 2)
+- Write appropriate queries using the pgRouting documentation's sample data.
+- Work on the submissions required as part of the first evaluation.
+
+### Week 6 (Jul 3 - Jul 9)
+- Prepare user documentation.
+- Prepare a report for the first evaluation
+
+## First Evaluation Period(July 10 - July 14)
+-  Submit a working pgr_dijsktraDD( ) function with its documentation (without pgTap tests)
+
+## Second Coding Period(July 14 - Aug 27)
+### Week 7 (Jul 14 - Jul 22)
+- Work on the feedback provided from the first evaluation.
+- Bug fixing.
+- Preparing second coding period Synopsis
+ 
+
+### Week 8 (Jul 23 - Jul 30)
+- Internal tests for “pgr_dijkstraDD”
+- No server crash test
+- pgTap Unit tests
+
+### Week 9 (Jul 31 - Aug 6)
+- Create queries and results for documentation using the pgRouting sample data.
+
+### Week 10 (Aug 7 - Aug 13)
+- Creating Documentation on Migrating thenew function
+
+### Week 11 (Aug 14 - Aug 20)
+- Fix all the bugs/problems and documentation details.
+- Wiki Page
+
+### Week 12 (Aug 21 - Aug 27)
+- Verify documentation and migration documentation works Prepare final submission along with full documentation.
+
+## Final Evaluation Period(Aug 28 - Sep 4)
+-  Submit the complete project with all the required functions, documentation and unit tests.
+
+
+# Log of Pull Requests
+
+# Final Report
