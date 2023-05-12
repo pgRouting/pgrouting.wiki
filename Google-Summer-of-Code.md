@@ -7,7 +7,7 @@
 
 ### 2023 Projects
 * Abhinav Jain ([[GSoC 2023 Rename pgr_withPointsKSP and Add Overloads | GSoC-2023-Rename-pgr_withPointsKSP-and-Add-Overloads]]) Indian Institute of Technology, Bombay
-* Aryan Gupta ([[GSoC 2023 GSoC 2023 Implementing Dijkstra’s Driving distance Function and its migration |GSoC 2023 Implementing Dijkstra’s Driving distance Function and its migration]]) Indian Institute of Information Technology
+* Aryan Gupta ([[GSoC 2023 GSoC 2023 Implementing Dijkstra’s Driving distance Function and its migration |GSoC 2023 Implementing Dijkstra’s Driving distance Function and its migration]]) Indian Institute of Information Technology, Sonepat
 * Aniket Agarwal ([[GSoC 2023 Implementation of the pgr_yen with all the overloads and deprecation of the pgr_ksp | GSoC-2023-Implementation-of-the-pgr_yen-with-all-the-overloads-and-deprecation-of-the-pgr_ksp]]) Dr. A.P.J Abdul Kalam Technical University
 * Yige Huang ([[GSoC 2023 Improving Parameters and Standardizing Results in pgr_withPointsDD Function for pgRouting | GSoC-2023-Improving-Parameters-and-Standardizing-Results-in-pgr_withPointsDD-Function-for-pgRouting]]) Wuhan University
 
