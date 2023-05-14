@@ -7,6 +7,7 @@
   - [Detailed Proposal](#Detailed-Proposal)
 - [Participants](#Participants)
 - [Weekly Report and Plan](#Weekly-Report-and-Plan)
+  - [Pre-bonding period](#Pre-bonding-period)
   - [Community Bonding Period (May 4 - May 28)](#Community-Bonding-Period-May-4---May-28)
   - [First Coding Period (May 29 - July 10)](#First-Coding-Period-May-29---July-10)
     - [Week 1 (May 29 - Jun 4)](#Week-1-May-29---Jun-4)
@@ -26,6 +27,8 @@
   - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
 - [Log of Pull Requests](#Log-of-Pull-Requests)
 - [Final Report](#Final-Report)
+- [References](#References)
+
 # proposal
 ## Brief Description
 The implementation of a pgr_yen() function that can calculate K shortest paths for various scenarios is essential for many applications. This project aims to implement a pgr_yen function that can handle five different scenarios that are one-to-one, one-to-many, many-to-one, many-to-many, and combinations of (source, target). By implementing such a function, we can efficiently and accurately find multiple 
@@ -79,6 +82,14 @@ The deliverables at the end of the GSoC period are:-
 |Student Software Developer|[@Aniket-debug](https://github.com/Aniket-debug)|Aniket Agarwal|
 
 # Weekly Report And Plan
+## Pre-bonding-period
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/269)
+- [Task 2: Experience with GitHub & Git](https://github.com/Aniket-debug/GSoC-pgRouting/issues/1)
+  - [Link for the PR](https://github.com/pgRouting/GSoC-pgRouting/pull/281)
+- [Task 3: Build locally pgRouting](https://github.com/Aniket-debug/GSoC-pgRouting/issues/2)
+- [Task 4: Get familiar with C++](https://github.com/Aniket-debug/GSoC-pgRouting/issues/4)
+- [Task 5: Get familiar with pgRouting](https://github.com/Aniket-debug/GSoC-pgRouting/issues/5)
+
 ## Community Bonding Period (May 4 - May 28)
 - Introduce myself to the community, interact with mentors,  and actively get involved in the discussion.
 - Setting up the Development Environment
@@ -149,6 +160,8 @@ The deliverables at the end of the GSoC period are:-
 # Log of Pull Requests
 
 # Final Report
+
+# References
 
 
 
