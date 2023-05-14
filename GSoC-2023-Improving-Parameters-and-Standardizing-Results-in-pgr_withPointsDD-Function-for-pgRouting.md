@@ -27,6 +27,8 @@
 - [Log of Pull Requests](#Log-of-Pull-Requests)
 - [Slides](#Slides)
 - [Final Report](#Final-Report)
+- [Pre-Bonding Period](#Pre-Bonding-Period-Mar-22---Apr-4)
+- [References](#References)
 # proposal
 ## Brief Description
 This project aims to enhance the functionality of the pgr_withPointsDD function in pgRouting  by improving the 'driver_side' optional parameter, adding a result column and normalizing the output. And all overloads will be implemented(Single vertex & Multiple vertices).
@@ -90,6 +92,32 @@ Any other value (including NULL) will be considered as r<br>
 - Setting up the Development Environment
 - Develop a better understanding of PostgreSQL, PostGIS and how they interact with pgRouting.
 - Set up the wiki page to keep track of weekly progress.
+### Report//todo
+- **Introductory Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Commmunity Bonding Period Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+### Tasks
+- [x] Create the OSGeo User ID，request writing access to the OSGeo wiki, for editing all info related to my project.
+- [x] Set up the development environment.
+- [x] Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
+- [x] Set up a wiki page to keep track of weekly progress.
+- [x] Add a wiki link to OSGeo's accepted student's wiki page.
+- [x] Studied GSoC students guide and the OSGeo recommendations for students.
+- [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
+- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [ ] Learn to create unit tests using pgTAP.
+- [x] Learned how and where to create Pull Request, merge and how to commit, etc.
+- [ ] Created a public repository [`GSoC-pgRouting`](https://github.com/pgRouting/GSoC-pgRouting/tree/squarege-2023) where all my works are reflected in the GSoC period.
+- [ ] Created a new branch named [`squarege-2023`](https://github.com/squarege/GSoC-pgRouting) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+
+### Meetings
+1. **May 8th**
+     - Clarify the content structure of osgeo wiki page and pgrouting GSoC wiki page
+     - Reviewed pgRouting GSoC wiki page
+     - Deal with an issue [New OSGeo users are unable to edit the wiki pages](https://trac.osgeo.org/osgeo/ticket/2927)
+2. **May 15th**
+     - Discussion of function names changes/no changes
 
 ## First Coding Period (May 29 - July 10)
 ### Week 1 (May 29 - Jun 4)
@@ -149,3 +177,14 @@ code
 # Log of Pull Requests
 # Slides
 # Final Report
+# Pre-Bonding Period (Mar 22 - Apr 4)
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/277#issuecomment-1479074842)
+- [Task 2: Experience with GitHub & Git](https://github.com/squarege/GSoC-pgRouting/issues/1)
+  - [PR-Link](https://github.com/pgRouting/GSoC-pgRouting/pull/278#)
+- [Task 3: Build locally pgRouting](https://github.com/squarege/GSoC-pgRouting/issues/2)
+- [Task 4: Get familiar with C++](https://github.com/squarege/GSoC-pgRouting/issues/3)
+- [Task 5: Get familiar with pgRouting](https://github.com/squarege/GSoC-pgRouting/issues/4)
+# References
+- [pgr_primDD — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+- [pgr_drivingDistance — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_drivingDistance.html)
+- [pgr_withPointsDD - Proposed — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_withPointsDD.html#edges-sql)
