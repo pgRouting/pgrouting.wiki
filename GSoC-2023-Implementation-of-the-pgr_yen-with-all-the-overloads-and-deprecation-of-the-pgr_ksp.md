@@ -162,6 +162,16 @@ The deliverables at the end of the GSoC period are:-
 # Final Report
 
 # References
+- [pgRouting GSoC Ideas](https://github.com/pgRouting/pgrouting/wiki/GSoC-Ideas%3A-2023)
+- [pgRouting Documentation](https://docs.pgrouting.org/latest/en/index.html)
+- [Algorithms Index for pgRouting](https://docs.pgrouting.org/dev/en/genindex.html)
+- [pgRouting Sample Graph Data for pgTap testing](https://docs.pgrouting.org/latest/en/sampledata.html)
+- [[pgr_ksp() Documentation](https://docs.pgrouting.org/latest/en/pgr_KSP.html)
+- [Wikipedia](https://en.wikipedia.org/wiki/Yen%27s_algorithm) Yen’s Algorithm
+- [Boost](https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/table_of_contents.html)  Library
+- [pgr_dijkstra()](https://docs.pgrouting.org/latest/en/pgr_dijkstra.html#pgr-dijkstra) Documentation
+- [OSGeo GSoC](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students) recommendation
+- [GSoC](https://summerofcode.withgoogle.com/rules) Program rules
 
 
 
