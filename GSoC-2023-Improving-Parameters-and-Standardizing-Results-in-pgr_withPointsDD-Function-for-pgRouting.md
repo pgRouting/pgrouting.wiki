@@ -117,7 +117,7 @@ Any other value (including NULL) will be considered as r<br>
      - Reviewed pgRouting GSoC wiki page
      - Deal with an issue [New OSGeo users are unable to edit the wiki pages](https://trac.osgeo.org/osgeo/ticket/2927)
 2. **May 15th**
-     - Discussion of function names changes/no changes
+     - Discussion of function names changes/[no changes](https://github.com/pgRouting/GSoC-pgRouting/issues/287)
 
 ## First Coding Period (May 29 - July 10)
 ### Week 1 (May 29 - Jun 4)
