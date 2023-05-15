@@ -7,6 +7,7 @@
   - [Detailed Proposal](#Detailed-Proposal)
 - [Participants](#Participants)
 - [Weekly Report and Plan](#Weekly-Report-and-Plan)
+  - [Pre-bonding period](#Pre-bonding-period)
   - [Community Bonding Period (May 4 - May 28)](#Community-Bonding-Period-May-4---May-28)
   - [First Coding Period (May 29 - July 10)](#First-Coding-Period-May-29---July-10)
     - [Week 1 (May 29 - Jun 4)](#Week-1-May-29---Jun-4)
@@ -81,6 +82,14 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 |Student Software Developer|[@aryan1010](https://github.com/aryan1010)|Aryan Gupta|
 
 # Weekly Report And Plan
+## Pre-bonding-period
+- [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/268)
+- [Task 2: Experience with GitHub & Git](https://github.com/aryan1010/GSoC-pgRouting/issues/2)
+  - [Link for the PR](https://github.com/pgRouting/GSoC-pgRouting/pull/267)
+- [Task 3: Build locally pgRouting](https://github.com/aryan1010/GSoC-pgRouting/issues/3)
+- [Task 4: Get familiar with C++](https://github.com/aryan1010/GSoC-pgRouting/issues/4)
+- [Task 5: Get familiar with pgRouting](https://github.com/aryan1010/GSoC-pgRouting/issues/5)
+
 ## Community Bonding Period (May 4 - May 28)
 - I will engage with my mentors, participate more actively in discussions, and learn more about pgRouting.
 - Learn the pgRouting coding style from Google C++ Style Guide
@@ -151,6 +160,8 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 # Log of Pull Requests
 
 # Final Report
+
+# References
 
 
 
