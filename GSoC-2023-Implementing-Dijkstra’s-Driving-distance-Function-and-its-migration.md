@@ -100,11 +100,11 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 ### Week 1 (May 29 - Jun 4)
 - Design “pgr_dijkstraDD” function
 - Create the new single vertex renamed function
-- ➔ Reuse and Duplicate Code when possible
+- Reuse and Duplicate Code when possible
 - Understanding and getting deep into previous code (“pgr_drivingdistance”)
 
 ### Week 2 (Jun 5 - Jun 11)
--  Design the detailed signature for the “pgr_dijkstraDD” function
+- Design the detailed signature for the “pgr_dijkstraDD” function
 - Make Basic Code skeleton of SQL,C and C++ files
 
 ### Week 3 (Jun 12 - Jun 18)
@@ -113,7 +113,7 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 
 ### Week 4 (Jun 19 - Jun 25)
 - Creation of helper class, wrappers. 
-- I➔ Implementing Single vertex and Multiple Vertices
+- Implementing Single vertex and Multiple Vertices
 - Test against OSM data
 - Make sure the eros are properly handled
 
@@ -162,6 +162,26 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 # Final Report
 
 # References
+- Graph Maker used : https://csacademy.com/app/graph_editor/
+- https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
+- Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to algorithms. The MIT Press.
+- Sharma, P.K., & Planiya, A. (2016). Shortest Path Finding of Wireless Optical Network using Dijkstra Algorithm and Analysis of Delay and Blocking Probability:
+- https://www.rsisinternational.org/IJRSI/Issue26/77-84.pdf
+- Journal UGC-CARE IJCRT( ISSN: 2320-2882 ):
+-  https://www.ijcrt.org/viewfull.php?&p_id=IJCRT2012240
+-  Behún, M., Knežo, D., Cehlár, M., Knapčíková, L., & Behúnová, A. (2022). Recent application of Dijkstra’s algorithm in the process of production lanning. Applied Sciences, 12(14), 7088. https://doi.org/10.3390/app12147088 :
+- https://www.mdpi.com/2076-3417/12/14/7088/pdf#:~:text=Dijkstras%20algorithm%20solves%20many%20of,vertices%20from%20the%20target%20vertex.34
+- https://www.baeldung.com/cs/dijkstra
+- https://www.scaler.com/topics/data-structures/dijkstra-algorithm/
+- https://www.studytonight.com/data-structures/dijkstras-algorithm
+- https://docs.pgrouting.org/dev/en/pgr_drivingDistance.html
+- https://docs.pgrouting.org/dev/en/pgr_primDD.html
+- https://www.postgresql.org/docs/current/xfunc-c.html
+- https://www.postgresql.org/docs/current/sql-createfunction.html
+- https://docs.pgrouting.org/latest/en/sampledata.html
+- https://github.com/pgRouting/pgrouting
+- https://www.boost.org/doc/libs/1_81_0/libs/graph/example/dijkstra-example.cpp
+- https://www.boost.org/doc/libs/1_81_0/libs/graph/doc/dijkstra_shortest_paths.html
 
 
 
