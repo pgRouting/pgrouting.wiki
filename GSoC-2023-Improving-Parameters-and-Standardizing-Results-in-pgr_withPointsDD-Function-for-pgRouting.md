@@ -93,7 +93,7 @@ Any other value (including NULL) will be considered as r<br>
 - Develop a better understanding of PostgreSQL, PostGIS and how they interact with pgRouting.
 - Set up the wiki page to keep track of weekly progress.
 ### Report//todo
-- **Introductory Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Introductory Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-May/005005.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-May/002433.html)
 - **Commmunity Bonding Period Report Mail** - [[SoC]](), [[pgrouting-dev]]()
 
 ### Tasks
@@ -103,13 +103,13 @@ Any other value (including NULL) will be considered as r<br>
 - [x] Set up a wiki page to keep track of weekly progress.
 - [x] Add a wiki link to OSGeo's accepted student's wiki page.
 - [x] Studied GSoC students guide and the OSGeo recommendations for students.
-- [ ] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
-- [ ] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- [ ] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
-- [ ] Learn to create unit tests using pgTAP.
+- [x] Introduce myself and my project on OSGeo's SOC and pgrouting-dev mailing list.
+- [x] Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
+- [x] Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.
+- [x] Learn to create unit tests using pgTAP.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
-- [ ] Created a public repository [`GSoC-pgRouting`](https://github.com/pgRouting/GSoC-pgRouting/tree/squarege-2023) where all my works are reflected in the GSoC period.
-- [ ] Created a new branch named [`squarege-2023`](https://github.com/squarege/GSoC-pgRouting) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Created a public repository [`GSoC-pgRouting`](https://github.com/squarege/GSoC-pgRouting) where all my works are reflected in the GSoC period.
+- [ ] Created a new branch named [`squarege-2023`](https://github.com/pgRouting/GSoC-pgRouting/tree/squarege-2023) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ### Meetings
 1. **May 8th**
