@@ -28,7 +28,7 @@
 - [Final Report](#Final-Report)
 # Proposal
 ## Brief Description
-The project aims to rename the pgr_withPointsKSP to pgr_yen_withPoints and implement all its overloads.<br>
+The project aims implement pgr_withPointsKSP and all its overloads.<br>
 Yen's algorithm computes single-source K-shortest loopless paths for a graph with non-negative edge cost. It employs any shortest path algorithm to find the best path, then proceeds to find K − 1 deviations of the best path.<br>
 Sometimes the applications work “on the fly” starting from a location that is not a vertex in the graph. Those locations, in pgRouting, are called points of interest.So this function will modify the graph to include these points of interest and, using Yen’s Algorithm finds K shortest paths.
 
