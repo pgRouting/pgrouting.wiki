@@ -113,11 +113,16 @@ Any other value (including NULL) will be considered as r<br>
 
 ### Meetings
 1. **May 8th**
-     - Clarify the content structure of osgeo wiki page and pgrouting GSoC wiki page
+     - Clarified the content structure of osgeo wiki page and pgrouting GSoC wiki page
      - Reviewed pgRouting GSoC wiki page
-     - Deal with an issue [New OSGeo users are unable to edit the wiki pages](https://trac.osgeo.org/osgeo/ticket/2927)
+     - Dealt with an issue [New OSGeo users are unable to edit the wiki pages](https://trac.osgeo.org/osgeo/ticket/2927)
 2. **May 15th**
-     - Discussion of function names changes/[no changes](https://github.com/pgRouting/GSoC-pgRouting/issues/287)
+     - Discussed whether should change or [keep the function names](https://github.com/pgRouting/GSoC-pgRouting/issues/287).
+3. **May 29th**
+     - Prepared branch on GSoC repository
+     - Made first PR to the prepared branch
+     - Got clarity on where to begin work.
+
 
 ## First Coding Period (May 29 - July 10)
 ### Week 1 (May 29 - Jun 4)
