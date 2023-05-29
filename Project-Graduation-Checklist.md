@@ -86,13 +86,14 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 ## Release Procedure
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
 
-- [ ] The project follows a defined release process:
- - [ ] Which includes execution of the testing process before releasing a stable release
+- [x] The project follows a defined release process:
+ - Link: https://github.com/pgRouting/admin/blob/master/RFC/RFC2.md
+ - [x] Which includes execution of the testing process before releasing a stable release
    * Using [GitHub Actions](https://github.com/pgRouting/pgrouting/actions) for CI testing on commits and pull requests to ensure proper testing and functionality*
-- [ ] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code. 
+- [x] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code. 
   - Yes, automated testing through GitHub Actions
   - Unit tests exist at https://github.com/pgRouting/pgrouting/tree/main/pgtap
-- [ ] Release and testing processes provide sufficient detail for an experienced programmer to follow
+- [x] Release and testing processes provide sufficient detail for an experienced programmer to follow
 
 
 # OSGeo Committees and Community
@@ -102,8 +103,11 @@ The OSGeo Foundation is made up of a number of committees, projects and local ch
 The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Board requests:
 
 - [ ] A project provide a Project Officer as primary contact 
- - [ ] select a project officer: Angelos Tzotsos (TODO PSC Vote for selection)
- - [ ] The Project Officer should be listed at Officers and Board of Directors and Contacts
+ - [x] select a project officer: Angelos Tzotsos 
+   - Motion: 
+ - [x] The Project Officer should be listed at Officers and Board of Directors and Contacts
+   - Motion: https://lists.osgeo.org/pipermail/pgrouting-dev/2023-April/002408.html
+   - Passed: https://lists.osgeo.org/pipermail/pgrouting-dev/2023-April/002422.html
  - [ ] This person is established when the incubation committee recommends the project for graduation
  - [ ] Your community can change the project officer as needed
  - [ ] Add an agenda item to the next board meeting so they can recognize the change of officer.
