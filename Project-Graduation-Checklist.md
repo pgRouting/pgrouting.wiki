@@ -55,24 +55,33 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 ## Processes
 
-- [ ] The project has code under configuration management (Eg, subversion, git.)
+- [x] The project has code under configuration management (Eg, subversion, git.)
  - Git: https://github.com/pgRouting/pgrouting
-- [ ] The project uses an issue tracker and keeps the status of the issue tracker up to date
+- [x] The project uses an issue tracker and keeps the status of the issue tracker up to date
  - GitHub issues: https://github.com/pgRouting/pgrouting/issues
-- [ ] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
+- [x] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
  - Developer's guide at https://docs.pgrouting.org/doxygen/
- - Release packaging guide at **[TBD]**
-- [ ] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organizations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
- - [ ] The project uses public communication channels for decision making to maintain transparency.  
+   - [ ] Plan to move to wiki for more accessible update, and link from the website.
+ - [ ] Release packaging guide at **[TBD]**
+- [x] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organizations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
+   - Policies: https://github.com/pgRouting/admin/blob/master/RFC/RFC1.md
+ - [x] The project uses public communication channels for decision making to maintain transparency.  
+   - Decisions are made openly via mailing list: https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
 
 ## Documentation
 
-- [ ] The project has user documentation:
-  - [ ] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
-- [ ] The project has developer documentation:
-  - [ ] Including checkout and build instructions. 
-  - [ ] Including commented code, ideally published for developer use. Examples: jSphinx documentation for Python. 
-  - [ ] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.  
+- [x] The project has user documentation:
+  - Link: https://docs.pgrouting.org/latest/en/index.html
+  - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
+    - Have the workshop: https://workshop.pgrouting.org/
+    - Have the OSM data converter: https://github.com/pgRouting/osm2pgrouting
+- [x] The project has developer documentation:
+  - https://docs.pgrouting.org/doxygen/
+  - [x] Including checkout and build instructions. 
+    - https://docs.pgrouting.org/latest/en/pgRouting-installation.html
+  - [x] Including commented code, ideally published for developer use. Examples: jSphinx documentation for Python. 
+    - with doxygen
+  - [x] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.  
 
 ## Release Procedure
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
