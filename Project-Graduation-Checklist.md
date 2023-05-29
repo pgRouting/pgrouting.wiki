@@ -12,36 +12,36 @@ This checklist is based on the pgRouting master branch at https://github.com/pgR
 
 The project has demonstrated that it has an open, active and healthy user and developer community:
 
-- [ ] Open: projects are expected to function in an open and public manner and include:
-  - [ ] Open source license(s),
-    - [ ] code: [GNU General Public License v2.0](https://github.com/pgRouting/pgrouting/blob/main/LICENSE)
-    - [ ] docs: [Creative Commons Attribution-Share Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/)
-- [ ] Open communication channels,
+- [x] Open: projects are expected to function in an open and public manner and include:
+  - [x] Open source license(s),
+    - [x] code: [GNU General Public License v2.0](https://github.com/pgRouting/pgrouting/blob/main/LICENSE)
+    - [x] docs: [Creative Commons Attribution-Share Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/)
+- [x] Open communication channels,
   - Mailing lists:
     -  developers https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
     -  users: https://lists.osgeo.org/mailman/listinfo/pgRouting-user
   - Twitter: https://twitter.com/pgrouting
   - Gitter: https://gitter.im/pgRouting/pgrouting
   - GitHub Discussions: https://github.com/pgRouting/pgrouting/discussions
-- [ ] Open decision making process.
+- [x] Open decision making process.
   - A [Project Steering Committee](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-October/002337.html) exists which was elected by the community on [limesurvey](https://limesurvey.osgeo.org/index.php?r=surveyAdministration/view&iSurveyID=256453)
-- [ ] Active and healthy community:
-  - [ ] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
-    - Release processes and guidelines are open and documented at **[TBD]**
-    - Bugs and features on GitHub at https://github.com/pgRouting/pgrouting/issues
-    - Discussion in [mailing list](https://lists.osgeo.org/mailman/listinfo/pgRouting-dev), [Gitter](https://gitter.im/pgRouting/pgrouting) and [GitHub discussions](https://github.com/pgRouting/pgrouting/discussions)
-  - [ ] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Ex. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
-    - description of the developers **[TBD]** 
-    - https://github.com/pgRouting/pgrouting/graphs/contributors
-    - Various statistics (including number of contributors) for the project can be found at 
+- [x] Active and healthy community:
+  - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
+    - [ ] Release processes and guidelines are open and documented at **[TBD]**
+    - [x] Bugs and features on GitHub at https://github.com/pgRouting/pgrouting/issues
+    - [x] Discussion in [mailing list](https://lists.osgeo.org/mailman/listinfo/pgRouting-dev), [Gitter](https://gitter.im/pgRouting/pgrouting) and [GitHub discussions](https://github.com/pgRouting/pgrouting/discussions)
+  - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Ex. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
+    - [ ] description of the developers **[TBD]** 
+      - [x] List of contributors: https://github.com/pgRouting/pgrouting/graphs/contributors
+    - [x] Various statistics (including number of contributors) for the project can be found at 
       - https://www.openhub.net/p/pgrouting
       - https://github.com/pgRouting/pgrouting/graphs/community
       - https://github.com/pgRouting/pgrouting/graphs/traffic
-    - Professional support options are **[TBD]**
-    - Decisions are made openly via mailing lists/Gitter
-    - PSC meetings are documented on Gitter
-    - In support of an inclusive and welcoming community, the pgRouting code of conduct can always be found at https://github.com/pgRouting/pgrouting/blob/main/CODE_OF_CONDUCT.md
-    - The project receives many contributions/fixes through GitHub.
+    - [ ] Professional support options are **[TBD]**
+    - [x] Decisions are made openly via mailing list: https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
+    - [x] PSC meetings are documented on NextCloud https://nextcloud.osgeo.org/apps/files/?dir=/pgRouting&fileid=6579998
+    - [x] In support of an inclusive and welcoming community: the pgRouting code of conduct can always be found at https://github.com/pgRouting/pgrouting/blob/main/CODE_OF_CONDUCT.md
+    - [x] The project receives many contributions/fixes through: GitHub. https://github.com/pgRouting/pgrouting/issues
 
 ## Copyright and License
 
