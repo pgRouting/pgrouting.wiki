@@ -128,8 +128,27 @@ Any other value (including NULL) will be considered as r<br>
 ### Week 1 (May 29 - Jun 4)
 - Basic skeleton for documentation
 and tests
-- Code skeleton of SQL , C and C++
-code
+- Code skeleton of SQL , C and C++ code
+### Week 1 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+  * Created a branch in the GSoC-pgRouting repository.
+  * Watched video at: [pr-2521-simplify-dijkstra-code](https://video.osgeo.org/w/qC7HNRU783f6aqpysigF87), together with the PR: [pgRouting/pgrouting#2521]().
+  * Studied how to standardize the output columns of a function, adjust documentation queries results, and other related tasks by following PR: [pgRouting/pgrouting#2516]().
+  * Made a PR of adding my name to the contributor's list.
+
+- **What do I plan on doing next week?**
+
+  * Catch up on my week 1 work.
+  * Start standardizing the output columns of `pgr_withPointsDD`.
+
+- **Am I blocked on anything?**
+
+Due to my final exams, I wasn't able to devote so much time to the project that there was no real progress in code. But I will catch up on my work in the coming week.
+I have already communicated about this and received approval from mentor.
 
 ### Week 2 (Jun 5 - Jun 11)
 - Design and modify the acceptable values of the 'driving_side' parameter.
