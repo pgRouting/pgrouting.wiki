@@ -96,12 +96,41 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - Adopt the pgRouting-established standards for development, documentation, and testing.
 - Set up the wiki page to keep track of weekly progress.
 
+### Community Bonding report
+- Introduced myself and my project in the soc mailing list [1] and requested feedback or suggestions on the project.
+- Added the links to the wiki page and the public repository in the OSGeo Accepted Students' wiki page [2].
+- Created my GSoC project wiki page in the pgrouting repository, where I will be regularly updating the weekly reports [3].
+- Studied Google's GSoC students guide and the OSGeo's specific instructions.
+- Met with the mentors and the core developer of pgRouting, to discuss the final name of the function in this project [4], some possible additional works.
+
 ## First Coding Period (May 29 - July 9)
 ### Week 1 (May 29 - Jun 4)
 - Design “pgr_dijkstraDD” function
 - Create the new single vertex renamed function
 - Reuse and Duplicate Code when possible
 - Understanding and getting deep into previous code (“pgr_drivingdistance”)
+
+### Week 1 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005032.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002445.html)
+
+- **What did I get done this week?**
+
+  * Created a branch "aryan-2023" on GSoC-pgRouting repository.
+  * Revised the functioning of algorithm and went through the related code again
+  * Made a [PR](https://github.com/pgRouting/GSoC-pgRouting/pull/293) of adding my name to contributor list.
+  * Studied the video: https://video.osgeo.org/w/qC7HNRU783f6aqpysigF87
+  * With PR: https://github.com/pgRouting/pgrouting/pull/2521
+  * Built pgRouting locally, tested it using the sample queries, and set up the development environment in preparation for coding.
+
+- **What do I plan on doing next week?**
+
+  * Catch up my week 1 work in week 2.
+  * Create a basic structure for documentation, C, C++ and SQL.
+  * Start developing the *pgr_drivingdistance() *function.
+
+- **Am I blocked on anything?**
+
+  * Nothing MAJOR
 
 ### Week 2 (Jun 5 - Jun 11)
 - Design the detailed signature for the “pgr_dijkstraDD” function
