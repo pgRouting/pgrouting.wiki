@@ -131,14 +131,14 @@ and tests
 - Code skeleton of SQL , C and C++ code
 ### Week 1 report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005028.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002442.html)
 
 - **What did I get done this week?**
 
   * Created a branch in the GSoC-pgRouting repository.
-  * Watched video at: [pr-2521-simplify-dijkstra-code](https://video.osgeo.org/w/qC7HNRU783f6aqpysigF87), together with the PR: [pgRouting/pgrouting#2521]().
-  * Studied how to standardize the output columns of a function, adjust documentation queries results, and other related tasks by following PR: [pgRouting/pgrouting#2516]().
-  * Made a PR of adding my name to the contributor's list.
+  * Follow mentor's [guide](https://github.com/pgRouting/GSoC-pgRouting/issues/289): Watched video at: [pr-2521-simplify-dijkstra-code](https://video.osgeo.org/w/qC7HNRU783f6aqpysigF87), together with the PR: [pgRouting/pgrouting#2521](https://github.com/pgRouting/pgrouting/pull/2521).
+  * Studied how to standardize the output columns of a function, adjust documentation queries results, and other related tasks by following PR: [pgRouting/pgrouting#2516](https://github.com/pgRouting/pgrouting/pull/2516).
+  * Made a [PR](https://github.com/pgRouting/GSoC-pgRouting/pull/291) of adding my name to the contributor's list.
 
 - **What do I plan on doing next week?**
 
