@@ -96,15 +96,29 @@ The deliverables at the end of the GSoC period are:-
 - Develop a better understanding of PostgreSQL, PostGIS and how they interact with pgRouting.
 - Set up the wiki page to keep track of weekly progress.
 
-## First Coding Period (May 29 - July 9)
+## First Coding Period (May 29 - July 10)
+
 ### Week 1 (May 29 - Jun 4)
 - Create the new one-to-one renamed function
 - Reuse code of pgr_ksp wherever possible
 - Deeply study pgr_ksp code and all files
 
+### Week 1 Report
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005027.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002441.html)
+   - **The work I did in this week:**
+       * Created the base branch Aniket-2023
+       * Understand the working of the function and its calls
+       * Added some comments in the main pgr_ksp.hpp file where the yen algorithm works
+       * Study the video: [Link](https://video.osgeo.org/w/qC7HNRU783f6aqpysigF87)
+       * With PR: [Link](https://github.com/pgRouting/pgrouting/pull/2521)
+   - **My Plans for next week:**
+      * Discuss the Doubts with meteors.
+      * Understand the significance of Heap_Paths.
+      * Will do Some changes in the Code to create a structure for one-to-many if time allows.
+
 ### Week 2 (Jun 5 - Jun 11)
 - Create a basic skeleton for C, C++, SQL, and pgTap tests. 
-- Go through dijkstra-related work implemented with overloads on pgRouting.
+- Go through Dijkstra-related work implemented with overloads on pgRouting.
 - Start creating the pgr_yen() function.
 
 ### Week 3 (Jun 12 - Jun 18)
