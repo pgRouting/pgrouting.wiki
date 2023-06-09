@@ -64,9 +64,9 @@ Value in `[r, l, b]` indicating if the driving side is:<br>
 `b` for both.<br>
   - After:
 Value in `[r, R, L, l]` indicating if the driving side is:<br>
-`r,R` for right driving side<br>
-`l,L` for left driving side<br>
-Any other value (including NULL) will be considered as r<br>
+`r,R` for right driving side.br>
+`l,L` for left driving side.<br>
+Any other value (including NULL) will be considered as `r`.<br>
 - Return columns on all overloads:
   - Before: `seq, [start_vid], node, edge, cost, agg_cost`
   - After: `seq, depth, start_vid, node, edge, cost, agg_cost`
@@ -109,7 +109,7 @@ Any other value (including NULL) will be considered as r<br>
 - [x] Learn to create unit tests using pgTAP.
 - [x] Learned how and where to create Pull Request, merge and how to commit, etc.
 - [x] Created a public repository [`GSoC-pgRouting`](https://github.com/squarege/GSoC-pgRouting) where all my works are reflected in the GSoC period.
-- [ ] Created a new branch named [`squarege-2023`](https://github.com/pgRouting/GSoC-pgRouting/tree/squarege-2023) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
+- [x] Created a new branch named [`yige-2023`](https://github.com/pgRouting/GSoC-pgRouting/tree/yige-2023) in the GSoC-pgRouting repository, where I will be merging all the Pull Requests.
 
 ### Meetings
 1. **May 8th**
@@ -152,6 +152,34 @@ I have already communicated about this and received approval from mentor.
 
 ### Week 2 (Jun 5 - Jun 11)
 - Design and modify the acceptable values of the 'driving_side' parameter.
+
+### Week 2 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]() // todo
+
+- **What did I get done this week?**
+
+  * Standardized the output columns of `pgr_withPointsDD` by adding a column `start_vid` in single vertex overload.
+  * Changed acceptable values of the optional parameter `driving_side`:
+       * from:
+        Value in `[r, l, b]` indicating if the driving side is:<br>
+        `r` for right driving side.<br>
+        `l` for left driving side.<br>
+        `b` for both.<br>
+       * to:
+        Value in `[r, R, L, l]` indicating if the driving side is:<br>
+        `r,R` for right driving side.<br>
+        `l,L` for left driving side.<br>
+        Any other value (including NULL) will be considered as `r`.<br>
+  * Updated pgTap.
+
+- **What do I plan on doing next week?**
+
+  * Work on adding a new column `depth` to pgr_withPointsDD.
+  * Reference pgr_primDD/pgr_kruskalDD to carry out the work.
+
+- **Am I blocked on anything?**
+  * No.
 
 ### Week 3 (Jun 12 - Jun 18)
 - Design and implement the addition of a 'depth' column to the result columns.
@@ -210,5 +238,7 @@ I have already communicated about this and received approval from mentor.
 - [Task 5: Get familiar with pgRouting](https://github.com/squarege/GSoC-pgRouting/issues/4)
 # References
 - [pgr_primDD — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+- [pgr_kruskalDD — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_kruskalDD.html)
 - [pgr_drivingDistance — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_drivingDistance.html)
 - [pgr_withPointsDD - Proposed — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_withPointsDD.html#edges-sql)
+- [Sample Data — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/sampledata.html#sample-data)
