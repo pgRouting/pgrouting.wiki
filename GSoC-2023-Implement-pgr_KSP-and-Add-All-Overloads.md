@@ -185,7 +185,8 @@ The deliverables at the end of the GSoC period are:-
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#290](https://github.com/pgRouting/GSoC-pgRouting/pull/290) |  GSoC-2023: Aniket Agarwal Week 1 | June 6th, 2023 | opened |
+| [#295](https://github.com/pgRouting/GSoC-pgRouting/pull/295) |  GSoC-2023: Aniket Agarwal Week 2 | June 10th, 2023 | merged |
+| [#290](https://github.com/pgRouting/GSoC-pgRouting/pull/290) |  GSoC-2023: Aniket Agarwal Week 1 | June 6th, 2023 | merged |
 
 # Final Report
 
