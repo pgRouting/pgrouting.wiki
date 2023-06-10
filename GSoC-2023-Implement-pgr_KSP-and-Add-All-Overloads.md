@@ -121,6 +121,16 @@ The deliverables at the end of the GSoC period are:-
 - Go through Dijkstra-related work implemented with overloads on pgRouting.
 - Start creating the pgr_yen() function.
 
+### Week 2 Report
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005027.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002441.html)
+   - **The work I did in this week:**
+       * Watch Twitch about the simplification of bdAstar
+       * Added all the overloads in pgr_ksp and passed doc-queries
+       * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/295)
+   - **My Plans for next week:**
+      * Catch up on my week 2 work.
+      * fix pgtap cases.
+
 ### Week 3 (Jun 12 - Jun 18)
 - Read data from PostgreSQL. 
 - Create C++ containers for passing SQL data to C++ containers for data processing. 
