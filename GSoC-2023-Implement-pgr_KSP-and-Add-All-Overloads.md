@@ -122,7 +122,7 @@ The deliverables at the end of the GSoC period are:-
 - Start creating the pgr_yen() function.
 
 ### Week 2 Report
-   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005027.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002441.html)
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005035.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002446.html)
    - **The work I did in this week:**
        * Watch Twitch about the simplification of bdAstar
        * Added all the overloads in pgr_ksp and passed doc-queries
