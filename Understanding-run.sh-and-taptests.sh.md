@@ -1,6 +1,7 @@
-# Understanding run.sh and taptests.sh
-In this directory:https://github.com/pgRouting/pgrouting/tree/main/tools/developer
-there are 2 files:run.sh and taptest.sh
+In this [directory](https://github.com/pgRouting/pgrouting/tree/main/tools/developer)
+there are two files:
+- [run.sh](https://github.com/pgRouting/pgrouting/blob/main/tools/developer/run.sh) 
+- [taptest.sh](https://github.com/pgRouting/pgrouting/blob/main/tools/developer/taptest.sh)
 ## Run.sh
 ### Copying the file to the root
 Copy the files to the root of your repository on [run.sh](http://run.sh/) (lines 39 to 43)
@@ -72,8 +73,8 @@ Therefore have something like:
 ```
 
 
-that will exit the function and not do the rest of the function code
-I normally move around the build_doc above and bellow the exit 0, if I touch the documentation I move it up, if I am not changing documentation I move it down
+that will exit the function and not do the rest of the function code.<br>
+  I normally move around the build_doc above and bellow the exit 0, if I touch the documentation I move it up, if I am not changing documentation I move it down
 From the lines on action_tests function (lines 76 of run.sh)
 I run manually on the terminal
 tools/release-scripts/notes2news.pl
@@ -121,7 +122,7 @@ Copy to your root repo and modify to accommodate your needs like Operation syste
 Do not add the customized run.sh file to the repo
 
 
-About the taptests taptest.sh
+## Taptest.sh
 
 
 https://github.com/pgRouting/pgrouting/blob/develop/tools/developer/taptest.sh
