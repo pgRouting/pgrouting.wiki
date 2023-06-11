@@ -16,11 +16,11 @@ TAP_DIRS=""
 ```
 
 
-Those 2 variables QUERIES_DIRS and TAP_DIRS hold the directory names that will be tested
+Those 2 variables `QUERIES_DIRS` and `TAP_DIRS` hold the directory names that will be tested
 Lines 1 & 2 from above is choosing all directories to be tested, but that is not normally needed. Lines 4 & 5 from above are overriding the above with docqueries tests to be done on dijkstra and no tap done at all
 
 ### For specific function
-If I am working on bdAstar I change to:
+If I am working on `bdAstar` I change to:
 
 ```
 `QUERIES_DIRS="bdAstar"
@@ -58,9 +58,7 @@ action_tests
 ```
 
 ### Disabling tap_test and actions_test
-Is not something you want to do all the time
-tap_test will test everything in one go, and yes it takes a long time
-action tests will test things that are tested on the CI, so you can let the CI test that
+Is not something you want to do all the time tap_test will test everything in one go, and yes it takes a long timeaction tests will test things that are tested on the CI, so you can let the CI test that
 Therefore have something like:
 
 ```
@@ -74,36 +72,41 @@ Therefore have something like:
 
 
 that will exit the function and not do the rest of the function code.<br>
-  I normally move around the build_doc above and bellow the exit 0, if I touch the documentation I move it up, if I am not changing documentation I move it down
-From the lines on action_tests function (lines 76 of run.sh)
-I run manually on the terminal
-tools/release-scripts/notes2news.pl
 
+### Building Documentation
+I normally move around the `build_doc` above and below the `exit 0`, if I touch the documentation I move it up, if I am not changing documentation I move it down.On `build_doc` function depending on what level of rebuild of the documentation I want, I uncomment lines 103 or 105, or I just do that removal rm -rf build/doc manually
 
-when doc/src/release_notes.rst gets modified
-on build_doc function depending on what level of rebuild of the documentation I want, I uncomment lines 103 or 105, or I just do that removal rm -rf build/doc manually
+### Updating Release Notes
+From the lines on `action_tests` function (lines 76 of run.sh) I run manually on the terminal
 ```
-from action_tests function:
+tools/release-scripts/notes2news.pl
+```
+when `oc/src/release_notes.rst` gets modified.<br>
+
+### Updating the signature
+```
 tools/release-scripts/get_signatures.sh -p ${PGPORT}
 ```
-
-that will update this file:[ https://github.com/pgRouting/pgrouting/blob/develop/sql/sigs/pgrouting--3.6.sig](https://github.com/pgRouting/pgrouting/blob/develop/sql/sigs/pgrouting--3.6.sig)
+from action_tests function above code will update this file:<br>
+[https://github.com/pgRouting/pgrouting/blob/develop/sql/sigs/pgrouting--3.6.sig](https://github.com/pgRouting/pgrouting/blob/develop/sql/sigs/pgrouting--3.6.sig)
+<br><br>
 Note that: whatever you do, you can not remove a function signature
-This is tested here:[ https://github.com/pgRouting/pgrouting/blob/develop/.github/workflows/check-files.yml#L19](https://github.com/pgRouting/pgrouting/blob/develop/.github/workflows/check-files.yml#L19)
-https://github.com/pgRouting/pgrouting/blob/develop/tools/scripts/test_signatures.sh
+This is tested here:<br>
+[ https://github.com/pgRouting/pgrouting/blob/develop/.github/workflows/check-files.yml#L19](https://github.com/pgRouting/pgrouting/blob/develop/.github/workflows/check-files.yml#L19)
+[test_signatures.sh]( https://github.com/pgRouting/pgrouting/blob/develop/tools/scripts/test_signatures.sh)
 
 Within a minor ... say 3.0.0 3.0.1 ... 3.0.infinity the signatures can not change, that is why there is only one file per minor
 Within a major 3.0.x 3.1.x ... 3.6.0
 3.1 inludes all the lines in 3.0, but can have more functions
 
-
+```
 diff pgrouting--3.0.sig pgrouting--3.1.sig
 84a85
 > pgr_dijkstracost(text,text,boolean)
 92a94,95
 > pgr_dijkstra(text,text,boolean)
 > _pgr_dijkstra(text,text,boolean,boolean,boolean)
-
+```
 
 The difference bewtween 3.1 and 3.0 are 3 more functions
 This PR change... (sec looking for it)
@@ -135,24 +138,28 @@ done
 ```
 
 
-remember you also copy that file to the root of your repo, and also customization is needed
+Remember you also copy that file to the root of your repo, and also customization is needed
 Line 37 is overriding line 36, normally its quiet, (aka one line saying how many tests passed/failed) but sometimes I have to pinpoiont which test if failing so I comment out line 36 and becomes verbose
 line 40 for GSoC purposes at this time of the program make it:
+```
 PGRVERSION="3.6.0"
+```
 
 
 Later on when testing the update, we will also test on 3.2.0 (aka an old version)
-For individual tests you can certainly remove any line here:[ https://github.com/pgRouting/pgrouting/blob/develop/tools/developer/taptest.sh#L59](https://github.com/pgRouting/pgrouting/blob/develop/tools/developer/taptest.sh#L59)
+For individual tests you can certainly remove any line here:[ https://github.com/pgRouting/pgrouting/blob/main/tools/developer/taptest.sh#L59](https://github.com/pgRouting/pgrouting/blob/main/tools/developer/taptest.sh#L59)
 in your customized copy of course
-But not what is needed for the tests -f sampledata_pgtap.sql <--- no sample data nothing will work
-The data for this ones is big, needed for the vrp functions,which you are not testing so, yes remove in your customized version -f vrppdtw_data.sql -f solomon_100_[rc101.data](http://rc101.data/).sql
+But not what is needed for the tests -f sampledata_pgtap.sql <--- no sample data nothing will work.<br><br>
+The data for this ones is big, needed for the vrp functions,which you are not testing so, yes remove in your customized version -f vrppdtw_data.sql -f solomon_100_[rc101.data](http://rc101.data/).sql<br><br>
 I recommend that:
-make the [run.sh](http://run.sh/) work without testing pgtap
-then run a test (on your function that you are modifying)
-remove a line on [taptest.sh](http://taptest.sh/)
-execute tests again
-if the test fail, put the line back, and remove another
-if test pass remove another line
+- make the [run.sh](http://run.sh/) work without testing pgtap
+- then run a test (on your function that you are modifying)
+- remove a line on [taptest.sh](http://taptest.sh/)
+- execute tests again
+- if the test fail, put the line back, and remove another
+- if test pass remove another line
+<br>
 So as you can see that is done locally on your computer, because you are not testing anything else. the CI actions will take care of testing everything else
-The CI actions use this file:[ https://github.com/pgRouting/pgrouting/blob/develop/tools/testers/setup_db.sh](https://github.com/pgRouting/pgrouting/blob/develop/tools/testers/setup_db.sh) so please do not modify that file
-if you modify and delete a line there, the something will fail on the actions
+The CI actions use this file:
+[setup_db](https://github.com/pgRouting/pgrouting/blob/main/tools/testers/setup_db.sh)
+ so please do not modify that file if you modify and delete a line there, the something will fail on the actions
