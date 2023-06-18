@@ -136,6 +136,25 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - Design the detailed signature for the “pgr_dijkstraDD” function
 - Make Basic Code skeleton of SQL,C and C++ files
 
+### Week 2 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005042.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002450.html)
+
+- **What did I get done this week?**
+
+  * Made a WIKI page regarding run.sh and taptest.sh as suggested by Vicky ma’am.
+  * https://github.com/pgRouting/pgrouting/wiki/Understanding-run.sh-and-taptests.sh
+  * Added the extra column start_vid  to both single vertex and renamed the from_vid for multiple vertices to start_vid
+  * Fixed corresponding docqueries and pgtap testcases.
+
+- **What do I plan on doing next week?**
+
+  * Catch up my week 1 work in week 2.
+  * plan on adding the depth column with reference to  pgr_primDD/pgr_kruskalDD
+
+- **Am I blocked on anything?**
+
+  * Nothing MAJOR
+
 ### Week 3 (Jun 12 - Jun 18)
 -  Create C++ containers for passing SQL data to C++ containers for data processing
 -  Refine the code
