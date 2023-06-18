@@ -99,28 +99,69 @@ OR EMTPY SET
 
 # Weekly Report And Plan
 ## Community Bonding Period (May 4 - May 28)
-- Set up the development environment.
-- Interact with mentors, introduce myself to the community, and actively participate in discussions.
-- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.
-- Set up a wiki page to keep track of weekly progress.
-- Make a branch in GSoC_pgRouting where I will push my weekly code.
+-Introduce myself to the community, interact with mentors, and actively get involved in the discussion.
+-Setting up the Development Environment
+-Develop a better understanding of PostgreSQL, PostGIS and how they interact with pgRouting.
+-Set up the wiki page to keep track of weekly progress.
 
+###Report
+- Introductory mail [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-May/005007.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-May/002434.html)
+- Community Bonding Period Report [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-May/005024.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-May/002440.html)
 
 ## First Coding Period (May 29 - July 9)
 ### Week 1 (May 29 - Jun 4)
 - Create new one-to-one renamed function
 - Reuse and duplicate Code wherever possible
 - Deeply study pgr_withPointsKSP
+### Week 1 Report
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005031.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002443.html)
 
+**What did I get done this week?**
+- Created a branch where i will be working.
+- Tasks in the issue [#289](https://github.com/pgRouting/GSoC-pgRouting/issues/289)
+- Understand the working of the function and its calls.
+- Added my name in contributor's list and Made a PR.
+
+**Plans for the next week:-**
+- Will try to replicate what vicky did in [this](https://video.osgeo.org/w/qC7HNRU783f6aqpysigF87) for pgr_kspWithPoints.
+- Start standardizing columns of the function
+
+**Am I blocked on anything?**
+- No, Currently I am not blocked to anything.
 
 ### Week 2 (Jun 5 - Jun 11)
 - Create a basic skeleton for C, C++, SQL, and pgTap Tests
-- Start creating the pgr_yen_withPoints() function
 
+### Week 2 Report
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005038.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002448.html)
+
+**What did I get done this week?**
+- Watch Twitch about the simplification of bdAstar.
+- Tried to simplify the withPoints_ksp function similar to dijkstra but getting errors in github actions.
+
+**Plans for the next week:-**
+- Will resolve the issues facing during week 2.
+- Standardise the output columns.
+
+**Am I blocked on anything?**
+- No, Currently I am not blocked to anything.
 
 ### Week 3 (Jun 12 - Jun 18)
 -  Create C++ containers for passing SQL data to C++ containers for data processing
 -  Refine the code
+
+### Week 3 Report
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005049.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002454.html)
+
+**What did I get done this week?**
+- Had a meeting with mentors and identified a new function signature, which can be found [#300](https://github.com/pgRouting/GSoC-pgRouting/issues/300)
+- Standardised the output columns of withPointsKSP
+
+**Plans for the next week:-**
+- I will start testing my implemented function and backward compatibility
+
+**Am I blocked on anything?**
+- As my sister's wedding draws near, my focus and dedication will be centered around this occasion. However, rest assured that I am committed to reclaiming and fulfilling my work obligations in the forthcoming weeks.
 
 ### Week 4 (Jun 19 - Jun 25)
 - Creation of helper classes and wrappers
