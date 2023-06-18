@@ -184,6 +184,35 @@ I have already communicated about this and received approval from mentor.
 ### Week 3 (Jun 12 - Jun 18)
 - Design and implement the addition of a 'depth' column to the result columns.
 
+### Week 3 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+  * Had a meeting with mentors and identified a new function signature, which can be found [here](https://github.com/pgRouting/GSoC-pgRouting/issues/300).
+  * Reverted last week's changes
+  * Created new `pgr_withPointsDD`: 
+```
+pgr_withPointsDD([Edges SQL, Points SQL, root vid, distance, driving side, [options A])
+pgr_withPointsDD([Edges SQL, Points SQL, root vid, distance, driving side, [options B])
+options A: [directed,  details]
+options B: [directed,  details, equicost]
+
+RETURNS SET OF (seq, start_vid, node, edge, cost, agg_cost)
+OR EMPTY SET
+
+where: In driving side, "Both" is only valid on undirected graphs
+```
+
+- **What do I plan on doing next week?**
+
+  * adding `depth` output column to new pgr_withPointsDD.
+
+- **Am I blocked on anything?**
+
+NO.
+
 ### Week 4 (Jun 19 - Jun 25)
 - Implementing pgr_withPointsDD() function with all overloads (Single Vertex & Multiple Vertices).
 
