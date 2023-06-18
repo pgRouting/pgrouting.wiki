@@ -159,6 +159,25 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 -  Create C++ containers for passing SQL data to C++ containers for data processing
 -  Refine the code
 
+### Week 3 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005048.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002453.html)
+
+- **What did I get done this week?**
+
+  * Fixed Dijkstra issue 729 from week 2
+  * Reverted back the pgtap tests and the docqueries
+  * Created new docqueries
+  * Brought back the all previous functions due to the issue of backward compatibility.
+
+- **What do I plan on doing next week?**
+
+  * Catching up on week 3 pull request.
+  * plan on adding the depth column with reference to  pgr_primDD/pgr_kruskalDD
+
+- **Am I blocked on anything?**
+
+  * Nothing MAJOR
+
 ### Week 4 (Jun 19 - Jun 25)
 - Creation of helper class, wrappers. 
 - Implementing Single vertex and Multiple Vertices
