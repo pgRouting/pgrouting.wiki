@@ -136,6 +136,18 @@ The deliverables at the end of the GSoC period are:-
 - Create C++ containers for passing SQL data to C++ containers for data processing. 
 - Transfer data to C++ containers suitably for use with Yen.
 
+### Week 3 Report
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005043.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002451.html)
+   - **The work I did in this week:**
+       * Created new files: v6ksp.c, v6ksp_driver.cpp, and v6ksp_driver.h.
+       * Removed all the changes made last week from ksp.c, ksp_driver.cpp, and ksp_driver.h.
+       * Added docqueries for one-to-many, many-to-one, many-to-many, and combinations.
+       * Made additional changes in several files to support the functionality of the newly added files.
+       * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/302)
+   - **My Plans for next week:**
+      * Catch up on my week 3 work.
+      * Fix pgtap cases and some checks (the failing ones).
+
 ### Week 4 (Jun 19 - Jun 25)
 - Creation of helper class, wrappers. 
 - Implementing one-to-many, many-to-one, many-to-many and combinations code. 
@@ -185,6 +197,7 @@ The deliverables at the end of the GSoC period are:-
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#302](https://github.com/pgRouting/GSoC-pgRouting/pull/302) |  GSoC-2023: Aniket Agarwal Week 3 | June 18th, 2023 | merged |
 | [#295](https://github.com/pgRouting/GSoC-pgRouting/pull/295) |  GSoC-2023: Aniket Agarwal Week 2 | June 10th, 2023 | merged |
 | [#290](https://github.com/pgRouting/GSoC-pgRouting/pull/290) |  GSoC-2023: Aniket Agarwal Week 1 | June 6th, 2023 | merged |
 
