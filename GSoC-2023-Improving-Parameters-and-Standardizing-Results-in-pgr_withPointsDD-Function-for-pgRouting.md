@@ -216,6 +216,23 @@ NO.
 ### Week 4 (Jun 19 - Jun 25)
 - Implementing pgr_withPointsDD() function with all overloads (Single Vertex & Multiple Vertices).
 
+### Week 4 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+  * Work on the feedback last week.
+  * Create basic skeleton for calculating `depth`, more details can be found [here](https://github.com/pgRouting/GSoC-pgRouting/pull/309).
+
+- **What do I plan on doing next week?**
+
+  * Continue the work of adding `depth` output column.
+
+- **Am I blocked on anything?**
+
+Due to the lack of understanding of pgRouting's graph, edge, node and other related data structures and vistor, my coding work is somewhat difficult. But I will learn about them by reading the source code and constantly debugging experiments. Hope to finish the work of adding the new column next week without a hitch.
+
 ### Week 5 (Jun 26 - Jul 2)
 - Prepare the test data and design SQL query.
 
