@@ -218,7 +218,7 @@ NO.
 
 ### Week 4 report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005056.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002459.html)
 
 - **What did I get done this week?**
 
