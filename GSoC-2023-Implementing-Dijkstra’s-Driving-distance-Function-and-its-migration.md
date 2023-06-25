@@ -184,6 +184,25 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - Test against OSM data
 - Make sure the eros are properly handled
 
+### Week 4 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005058.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002460.html)
+
+- **What did I get done this week?**
+
+  * Read the whole code of prim_dd and kruskal_dd and tried to understand the working
+  * Added a new structure path_rtdd
+  * made some new v4 files
+  * adjusted function names according to the new files
+
+- **What do I plan on doing next week?**
+
+  * Catching up on week 3 pull request.
+  * plan on adding the depth column with reference to  pgr_primDD/pgr_kruskalDD
+
+- **Am I blocked on anything?**
+
+  *  think i need more info on the path structures i.e. basepath_ssec.cpp and basepath_ssec.hpp .It would be very helpful to everyone as all functions need it.
+
 ### Week 5 (Jun 26 - Jul 2)
 - Write appropriate queries using the pgRouting documentation's sample data.
 - Work on the submissions required as part of the first evaluation.
