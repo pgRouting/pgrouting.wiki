@@ -231,10 +231,26 @@ NO.
 
 - **Am I blocked on anything?**
 
-Due to the lack of understanding of pgRouting's graph, edge, node and other related data structures and vistor, my coding work is somewhat difficult. But I will learn about them by reading the source code and constantly debugging experiments. Hope to finish the work of adding the new column next week without a hitch.
+  * Due to the lack of understanding of pgRouting's graph, edge, node and other related data structures and vistor, my coding work is somewhat difficult. But I will learn about them by reading the source code and constantly debugging experiments. Hope to finish the work of adding the new column next week without a hitch.
 
 ### Week 5 (Jun 26 - Jul 2)
 - Prepare the test data and design SQL query.
+### Week 5 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+  * Finished the work of adding new output column `depth`.
+  * Tested locally and got correct results.
+
+- **What do I plan on doing next week?**
+
+  * Catch up previous plans.
+  * Design more SQL query test.
+
+- **Am I blocked on anything?**
+  * NO.
 
 ### Week 6 (Jul 3 - Jul 9)
 - Basic testing of the function.
