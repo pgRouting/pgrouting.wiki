@@ -237,12 +237,12 @@ NO.
 - Prepare the test data and design SQL query.
 ### Week 5 report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005061.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002461.html)
 
 - **What did I get done this week?**
 
   * Finished the work of adding new output column `depth`.
-  * Tested locally and got correct results.
+  * Tested locally and got expected results.
 
 - **What do I plan on doing next week?**
 
