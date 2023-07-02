@@ -207,6 +207,25 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - Write appropriate queries using the pgRouting documentation's sample data.
 - Work on the submissions required as part of the first evaluation.
 
+### Week 5 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005065.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002463.html)
+
+- **What did I get done this week?**
+
+  * Read  and understood depth_first_search function from pgr_mst.hpp and prim_dd trying to understand the flow of programs. 
+  * Fixed the docqueries (according to the new one i made)
+  * adjusted function names according to the new files
+
+- **What do I plan on doing next week?**
+
+  * Catching up on week 5 pull request issues.
+  * Updating the v4drivingDist.hpp and v4drivedist_driver.cpp with the help of  pgr_mst.hpp and pgr_prim.hpplDD
+  * Add Depth Column 
+
+- **Am I blocked on anything?**
+
+  * Nothing major
+
 ### Week 6 (Jul 3 - Jul 9)
 - Prepare user documentation.
 - Prepare a report for the first evaluation
