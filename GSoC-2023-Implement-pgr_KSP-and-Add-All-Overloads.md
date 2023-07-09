@@ -181,6 +181,16 @@ The deliverables at the end of the GSoC period are:-
 - Prepare user documentation. 
 - Prepare a report for the first evaluation.
 
+### Week 6 Report
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-July/005069.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002465.html)
+   - **The work I did in this week:**
+       * updated ksp doc
+       * Added more docqueries
+       * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/316)
+   - **My Plans for next week:**
+      * Catch up on my week 6 work.
+      * Will review my work with mentors and do the work accordingly.
+
 ## First Evaluation Period(July 10 - July 14)
 -  Submit a working pgr_yen( ) function with its documentation (without pgTap tests).
 
@@ -217,6 +227,7 @@ The deliverables at the end of the GSoC period are:-
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#316](https://github.com/pgRouting/GSoC-pgRouting/pull/316) |  GSoC-2023: Aniket Agarwal Week 6 | July 9th, 2023 | merged |
 | [#312](https://github.com/pgRouting/GSoC-pgRouting/pull/312) |  GSoC-2023: Aniket Agarwal Week 5 | July 2nd, 2023 | merged |
 | [#307](https://github.com/pgRouting/GSoC-pgRouting/pull/307) |  GSoC-2023: Aniket Agarwal Week 4 | June 25th, 2023 | merged |
 | [#302](https://github.com/pgRouting/GSoC-pgRouting/pull/302) |  GSoC-2023: Aniket Agarwal Week 3 | June 18th, 2023 | merged |
