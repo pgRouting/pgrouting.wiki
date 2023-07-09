@@ -230,6 +230,28 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - Prepare user documentation.
 - Prepare a report for the first evaluation
 
+### Week 6 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005072.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002467.html)
+
+- **What did I get done this week?**
+
+  * Added the depth column to the pgr_drivingdistance function
+  * Used the path type = Mst_rt (it has depth in it ) for passing the tuples
+  * Used boost:depth_first_search function for the returning depth
+  * The function is working and returning all the columns
+
+- **What do I plan on doing next week?**
+
+  * Catching up on week 6 pull request issues.
+  * Do the changes suggested by @vicky ,that includes
+  * Fixing all the pgtap testcases till now (except one )
+  * Fixing all the docqueries till now
+  * Removing the extraneous v4 files and combining them with the old files
+
+- **Am I blocked on anything?**
+
+  * Nothing major
+
 ## First Evaluation Period(July 10 - July 14)
 -  Submit a working pgr_dijsktraDD( ) function with its documentation (without pgTap tests)
 
