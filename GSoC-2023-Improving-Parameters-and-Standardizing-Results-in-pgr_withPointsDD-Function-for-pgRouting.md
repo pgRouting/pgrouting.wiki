@@ -256,8 +256,27 @@ NO.
 - Basic testing of the function.
 - Prepare First coding report.
 
+### Week 5 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+  * Checked `driving side` parameter at SQL level instead of C/C++ level.
+  * Updated docqueries for the old withPointsDD function.
+  * Fixed bug.
+
+- **What do I plan on doing next week?**
+
+  * Prepare for First Evaluation.
+  * Discuss progress and something difficulties with mentor.
+  * Work on feedback.
+
+- **Am I blocked on anything?**
+  * Lack of knowledge about pgtap, it takes time to learn. I will ask mentor for guidance when necessary.
+
 ## First Evaluation Period(July 10 - July 14)
-- Submit working pgr_withPointsDD() function along with its documentation (without pgTap test).
+- Submit working pgr_withPointsDD() function along (without pgTap test and documentation).
 
 ## Second Coding Period(July 14 - Aug 21)
 ### Week 7 (Jul 14 - Jul 16)
