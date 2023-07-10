@@ -164,19 +164,52 @@ OR EMTPY SET
 - As my sister's wedding draws near, my focus and dedication will be centered around this occasion. However, rest assured that I am committed to reclaiming and fulfilling my work obligations in the forthcoming weeks.
 
 ### Week 4 (Jun 19 - Jun 25)
-- Creation of helper classes and wrappers
-- Implementing different overloads
-- Convert result from C++ containers to SQL data types for executing queries
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-June/005054.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002457.html)
+
+**What did I get done this week?**
+- Removed unused code
+- Worked on Backward compatibility
+
+**Plans for the next week:-**
+- Catch up on my week 4 work.
+- Fix pgtap cases.
+
+**Am I blocked on anything?**
+- Sister's Wedding
 
 
 ### Week 5 (Jun 26 - Jul 2)
-- Constructing example SQL queries using pgRouting Sample data
-- Work on the submission as part of Mid Term Evaluation
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005066.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002464.html)
+
+**What did I get done this week?**
+- Bug fixes in output columns
+- Some testing with doc queries
+
+**Plans for the next week:-**
+- Catch up on my week 5 work.
+- Will start working on documentation.
+- pgtap test cases 
+
+
+**Am I blocked on anything?**
+I currently do not have any blocking issues and can proceed with my tasks smoothly.
 
 
 ### Week 6 (Jul 3 - Jul 9)
-- Prepare User documentation
-- Prepare a report for Mid Term Evaluation
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005070.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002466.html)
+
+**What did I get done this week?**
+- added more docqueries
+- worked on feedback provided by vicky
+
+**Plans for the next week:-**
+- Catch up on my week 6 work.
+- Have to more work on feed provided by vicky
+
+
+**Am I blocked on anything?**
+I currently do not have any blocking issues and can proceed with my tasks smoothly.
+
 
 
 
