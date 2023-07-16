@@ -256,9 +256,9 @@ NO.
 - Basic testing of the function.
 - Prepare First coding report.
 
-### Week 5 report
+### Week 6 report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005075.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002470.html)
 
 - **What did I get done this week?**
 
@@ -283,6 +283,25 @@ NO.
 - Work on the feedback as provided from the First Evaluation.
 - Bug fixing.
 - Prepare second coding period Synopsis.
+
+### Week 7 report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005076.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002471.html)
+
+- **What did I get done this week?**
+
+  * [Discussed](https://github.com/pgRouting/GSoC-pgRouting/issues/300#issuecomment-1637064592) the meaning of `driving side` with mentors and other GSoC students.
+  * Updated documentation.
+  * Fixed pgtap tests. The pgtap tests of pgr_withPointsDD now pass in both new & old versions.
+  * Fixed a bug like [issues979](https://github.com/pgRouting/pgrouting/issues/979) for the new pgr_withPointsDD function.
+
+- **What do I plan on doing next week?**
+
+  * Validate 'driving side' parameter.
+  * Work on feedback.
+
+- **Am I blocked on anything?**
+  * No this week.
 
 ### Week 8 (Jul 17 - Jul 23)
 - pgTap unit tests.
