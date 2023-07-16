@@ -260,7 +260,26 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - Work on the feedback provided from the first evaluation.
 - Bug fixing.
 - Preparing second coding period Synopsis
- 
+
+### Week 7 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005078.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002472.html)
+
+- **What did I get done this week?**
+
+  * Did the changes suggested by @vicky ,that includes
+  * Fixed all the pgtap testcases till now (except one )
+  * Fixed all the docqueries till now
+  * Removed the extraneous v4 files and combining them with the old files
+
+- **What do I plan on doing next week?**
+
+  * Catching up on week 7 pull request issues.
+  * Fix the issue_519 [pgtap] and optimise the hpp file
+  * Fix the documentation of pgr_drivingdistance 
+
+- **Am I blocked on anything?**
+
+  * Nothing major
 
 ### Week 8 (Jul 23 - Jul 30)
 - Internal tests for “pgr_dijkstraDD”
