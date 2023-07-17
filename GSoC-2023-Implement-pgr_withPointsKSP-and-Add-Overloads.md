@@ -17,7 +17,7 @@
     - [Week 6 (Jul 3 - Jul 9)](#Week-6-Jul-3---Jul-9)
   - [First Evaluation Period(July 10 - July 14)](#First-Evaluation-PeriodJuly-10---July-14)
   - [Second Coding Period(July 14 - Aug 27)](#Second-Coding-PeriodJuly-14---Aug-27)
-    - [Week 7 (Jul 14 - Jul 22)](#Week-7-Jul-14---Jul-22)
+    - [Week 7 (Jul 14 - Jul 16)](#Week-7-Jul-14---Jul-16)
     - [Week 8 (Jul 23 - Jul 30)](#Week-8-Jul-23---Jul-30)
     - [Week 9 (Jul 31 - Aug 6)](#Week-9-Jul-31---Aug-6)
     - [Week 10 (Jul 7 - Aug 13)](#Week-10-Aug-7---Aug-13)
@@ -217,11 +217,18 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 - Submit a working pgr_yen_withPoints function with its documentation without pgTap tests
 
 ## Second Coding Period(July 14 - Aug 27)
-### Week 7 (Jul 14 - Jul 22)
-- Learn to create pgTap tests
-- Bug fixing
-- Prepare second coding period synopsis
-- Work on the feedback provided from first evaluation
+### Week 7 (Jul 14 - Jul 16)
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005080.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002473.html)
+
+**What did I get done this week?**
+- Discussed the meaning of `driving side` with mentors and other GSoC students.
+- Updated old Code for backward compatibility
+- Updated Docqueries for newer function
+- Changed SQL functions to v4
+
+**Plans for the next week:-**
+- Work on feedback.
+- Fixing pgTap cases and docqueries
 
 ### Week 8 (Jul 23 - Jul 30)
 - Testing against OpenStreetMap data
