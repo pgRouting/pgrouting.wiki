@@ -327,6 +327,21 @@ NO.
 - Submit final report and evaluation of mentors.
 
 # Log of Pull Requests
+
+[Link to all the Pull Requests I made in GSoC-pgRouting repository for GSoC 2023](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asquarege)
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#325](https://github.com/pgRouting/GSoC-pgRouting/pull/325) |  GSoC-2023: Yige Huang Week 7 | July 18st, 2023 | Open |
+| [#324](https://github.com/pgRouting/GSoC-pgRouting/pull/324) |  GSoC-2023: Yige Huang Week 7 | July 16st, 2023 | Merged |
+| [#318](https://github.com/pgRouting/GSoC-pgRouting/pull/318) |  GSoC-2023: Yige Huang Week 6 | July 8th, 2023 | Merged |
+| [#313](https://github.com/pgRouting/GSoC-pgRouting/pull/313) |  GSoC-2023: Yige Huang Week 5 | July 1st, 2023 | Merged |
+| [#309](https://github.com/pgRouting/GSoC-pgRouting/pull/309) |  GSoC-2023: Yige Huang Week 4 | July 24th, 2023 | Merged |
+| [#303](https://github.com/pgRouting/GSoC-pgRouting/pull/303) |  GSoC-2023: Yige Huang Week 3 | July 15th, 2023 | Merged |
+| [#299](https://github.com/pgRouting/GSoC-pgRouting/pull/299) |  GSoC-2023: Yige Huang Week 2 | June 9th, 2023 | Merged |
+| [#291](https://github.com/pgRouting/GSoC-pgRouting/pull/291) |  GSoC-2023: Yige Huang Week 1 | June 4th, 2023 | Merged |
+| [#278](https://github.com/pgRouting/GSoC-pgRouting/pull/278) |  Task 2: Experience with GitHub & Git | March 23th, 2022 | GSoC Task Pull Request - Not to Merge |
+
 # Slides
 # Final Report
 # Pre-Bonding Period (Mar 22 - Apr 4)
