@@ -304,7 +304,20 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 
 
 # Log of Pull Requests
-
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#293](https://github.com/pgRouting/GSoC-pgRouting/pull/293) |  GSoC-2023 Week-01: pgr_drivingdistance | June 5th, 2023 | Merged |
+| [#296](https://github.com/pgRouting/GSoC-pgRouting/pull/296) |  GSoC-2023 Week-02: pgr_drivingdistance | June 11th, 2023 | Merged |
+| [#305](https://github.com/pgRouting/GSoC-pgRouting/pull/305) |  GSoC-2023 Week-03: pgr_drivingdistance | June 18th, 2023 | Merged |
+| [#310](https://github.com/pgRouting/GSoC-pgRouting/pull/310) |  GSoC-2023 Week-04: pgr_drivingdistance | June 25th, 2023 | Merged |
+| [#311](https://github.com/pgRouting/GSoC-pgRouting/pull/311) |  GSoC-2023 Week-05: pgr_drivingdistance | July  1st, 2023 | Merged |
+| [#315](https://github.com/pgRouting/GSoC-pgRouting/pull/315) |  GSoC-2023 Week-06: pgr_drivingdistance | July  8th, 2023 | Merged |
+| [#321](https://github.com/pgRouting/GSoC-pgRouting/pull/321) |  GSoC-2023 Week-07: pgr_drivingdistance | July 15th, 2023 | Merged |
+|                                                              |  GSoC-2023 Week-08: pgr_drivingdistance |                 | Merged |
+|                                                              |  GSoC-2023 Week-08: pgr_drivingdistance |                 | Merged |
+|                                                              |  GSoC-2023 Week-08: pgr_drivingdistance |                 | Merged |
+|                                                              |  GSoC-2023 Week-08: pgr_drivingdistance |                 | Merged |
+|                                                              |  GSoC-2023 Week-08: pgr_drivingdistance |                 | Merged |
 # Final Report
 
 # References
