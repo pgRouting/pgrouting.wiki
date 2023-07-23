@@ -8,7 +8,7 @@
 - [Participants](#Participants)
 - [Weekly Report and Plan](#Weekly-Report-and-Plan)
   - [Community Bonding Period (May 4 - May 28)](#Community-Bonding-Period-May-4---May-28)
-  - [First Coding Period (May 29 - July 9)](#First-Coding-Period-May-29---July-9)
+  - [First Coding Period (May 29 - July 9)](#first-coding-period-may-29---july-9)
     - [Week 1 (May 29 - Jun 4)](#Week-1-May-29---Jun-4)
     - [Week 2 (Jun 5 - Jun 11)](#Week-2-Jun-5---Jun-11)
     - [Week 3 (Jun 12 - Jun 18)](#Week-3-Jun-12---Jun-18)
