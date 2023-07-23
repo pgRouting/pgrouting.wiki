@@ -1,33 +1,33 @@
 # Table of Contents
-- [Proposal](#Proposal)
-  - [Brief Description](#Brief-Description)
-  - [State of the Project Before GSoC](#State-of-the-Project-Before-GSoC)
-  - [Benefits to the Community](#Benefits-to-the-Community)
-  - [Deliverables](#Deliverables)
-  - [Detailed Proposal](#Detailed-Proposal)
-- [Participants](#Participants)
-- [Weekly Report and Plan](#Weekly-Report-and-Plan)
-  - [Pre-bonding period](#Pre-bonding-period)
-  - [Community Bonding Period (May 4 - May 28)](#Community-Bonding-Period-May-4---May-28)
-  - [First Coding Period (May 29 - July 10)](#First-Coding-Period-May-29---July-10)
-    - [Week 1 (May 29 - Jun 4)](#Week-1-May-29---Jun-4)
-    - [Week 2 (Jun 5 - Jun 11)](#Week-2-Jun-5---Jun-11)
-    - [Week 3 (Jun 12 - Jun 18)](#Week-3-Jun-12---Jun-18)
-    - [Week 4 (Jun 19 - Jun 25)](#Week-4-Jun-19---Jun-25)
-    - [Week 5 (Jun 26 - Jul 2)](#Week-5-Jun-26---Jul-2)
-    - [Week 6 (Jul 3 - Jul 9)](#Week-6-Jul-3---Jul-9)
-  - [First Evaluation Period(July 10 - July 14)](#First-Evaluation-PeriodJuly-10---July-14)
-  - [Second Coding Period(July 14 - Aug 27)](#Second-Coding-PeriodJuly-14---Aug-21)
-    - [Week 7 (Jul 14 - Jul 22)](#Week-7-Jul-14---Jul-22)
-    - [Week 8 (Jul 23 - Jul 30)](#Week-8-Jul-23---Jul-30)
-    - [Week 9 (Jul 31 - Aug 6)](#Week-9-Jul-31---Aug-6)
-    - [Week 10 (Jul 7 - Aug 13)](#Week-10-Jul-7---Aug-13)
-    - [Week 11 (Aug 14 - Aug 20)](#Week-11-Aug-14---Aug-20)
-    - [Week 12 (Aug 21 - Aug 27)](#Week-12-Aug-21---Aug-27)
-  - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
-- [Log of Pull Requests](#Log-of-Pull-Requests)
-- [Final Report](#Final-Report)
-- [References](#References)
+- [Proposal](#proposal)
+  - [Brief Description](#brief-description)
+  - [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+  - [Benefits to the Community](#benefits-to-the-community)
+  - [Deliverables](#deliverables)
+  - [Detailed Proposal](#detailed-proposal)
+- [Participants](#participants)
+- [Weekly Report and Plan](#weekly-report-and-plan)
+  - [Pre-bonding period](#pre-bonding-period)
+  - [Community Bonding Period (May 4 - May 28)](#community-bonding-period-may-4---may-28)
+  - [First Coding Period (May 29 - July 10)](#first-coding-period-may-29---july-10)
+    - [Week 1 Report](#week-1-report)
+    - [Week 2 Report](#week-2-report)
+    - [Week 3 Report](#week-3-report)
+    - [Week 4 Report](#week-4-report)
+    - [Week 5 Report](#week-5-report)
+    - [Week 6 Report](#week-6-report)
+  - [First Evaluation Period(July 10 - July 14)](#first-evaluation-periodjuly-10---july-14)
+  - [Second Coding Period(July 14 - Aug 27)](#second-coding-periodjuly-14---aug-21)
+    - [Week 7 Report](#week-7-report)
+    - [Week 8 Report](#week-8-report)
+    - [Week 9 Report](#week-9-report)
+    - [Week 10 Report](#week-10-report)
+    - [Week 11 Report](#week-11-report)
+    - [Week 12 Report](#week-12-report)
+  - [Final Evaluation Period(Aug 28 - Sep 4)](#final-evaluation-periodAug-28---sep-4)
+- [Log of Pull Requests](#log-of-pull-requests)
+- [Final Report](#final-report)
+- [References](#references)
 
 # proposal
 ## Brief Description
@@ -98,11 +98,6 @@ The deliverables at the end of the GSoC period are:-
 
 ## First Coding Period (May 29 - July 10)
 
-### Week 1 (May 29 - Jun 4)
-- Create the new one-to-one renamed function
-- Reuse code of pgr_ksp wherever possible
-- Deeply study pgr_ksp code and all files
-
 ### Week 1 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005027.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002441.html)
    - **The work I did in this week:**
@@ -116,11 +111,6 @@ The deliverables at the end of the GSoC period are:-
       * Understand the significance of Heap_Paths.
       * Will do Some changes in the Code to create a structure for one-to-many if time allows.
 
-### Week 2 (Jun 5 - Jun 11)
-- Create a basic skeleton for C, C++, SQL, and pgTap tests. 
-- Go through Dijkstra-related work implemented with overloads on pgRouting.
-- Start creating the pgr_yen() function.
-
 ### Week 2 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005035.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002446.html)
    - **The work I did in this week:**
@@ -130,11 +120,6 @@ The deliverables at the end of the GSoC period are:-
    - **My Plans for next week:**
       * Catch up on my week 2 work.
       * fix pgtap cases.
-
-### Week 3 (Jun 12 - Jun 18)
-- Read data from PostgreSQL. 
-- Create C++ containers for passing SQL data to C++ containers for data processing. 
-- Transfer data to C++ containers suitably for use with Yen.
 
 ### Week 3 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005043.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002451.html)
@@ -148,11 +133,6 @@ The deliverables at the end of the GSoC period are:-
       * Catch up on my week 3 work.
       * Fix pgtap cases and some checks (the failing ones).
 
-### Week 4 (Jun 19 - Jun 25)
-- Creation of helper class, wrappers. 
-- Implementing one-to-many, many-to-one, many-to-many and combinations code. 
-- Transform result to C container for executing SQL queries. 
-
 ### Week 4 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-June/005052.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-June/002456.html)
    - **The work I did in this week:**
@@ -163,10 +143,6 @@ The deliverables at the end of the GSoC period are:-
       * Catch up on my week 4 work.
       * Fix pgtap cases.
 
-### Week 5 (Jun 26 - Jul 2)
-- Creation of example queries using prRouting sample data.
-- Work on the submissions required as a part of the first evaluation.
-
 ### Week 5 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-July/005063.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002462.html)
    - **The work I did in this week:**
@@ -176,10 +152,6 @@ The deliverables at the end of the GSoC period are:-
    - **My Plans for next week:**
       * Catch up on my week 5 work.
       * Will start working on documentation.
-
-### Week 6 (Jul 3 - Jul 9)
-- Prepare user documentation. 
-- Prepare a report for the first evaluation.
 
 ### Week 6 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-July/005069.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002465.html)
@@ -192,12 +164,9 @@ The deliverables at the end of the GSoC period are:-
       * Will review my work with mentors and do the work accordingly.
 
 ## First Evaluation Period(July 10 - July 14)
--  Submit a working pgr_yen( ) function with its documentation (without pgTap tests).
+-  Submit a working pgr_ksp( ) function with its documentation (without pgTap tests).
 
 ## Second Coding Period(July 14 - Aug 27)
-### Week 7 (Jul 14 - Jul 22)
-- Work on the feedback provided from the first evaluation. 
-- Learn to create pgTap tests. 
 
 ### Week 7 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-July/005081.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002474.html)
@@ -209,8 +178,15 @@ The deliverables at the end of the GSoC period are:-
    - **My Plans for next week:**
       * Catch up on my week 7 work.
 
-### Week 8 (Jul 23 - Jul 30)
-- Fix all the bugs/problems and documentation details.
+### Week 8 Report
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-July/005083.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002475.html)
+   - **The work I did in this week:**
+       * updated following pagtap tests files:
+       * no_crash_test.
+       * inner_query.
+       * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/326)
+   - **My Plans for next week:**
+      * Catch up on my week 8 work.
 
 ### Week 9 (Jul 31 - Aug 6)
 - Write meaningful pgTap tests for the function, equivalence with Dijkstra when k=1 and for all the edge cases and functionalities.
@@ -237,6 +213,7 @@ The deliverables at the end of the GSoC period are:-
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#326](https://github.com/pgRouting/GSoC-pgRouting/pull/326) |  GSoC-2023: Aniket Agarwal Week 8 | July 23rd, 2023 | merged |
 | [#322](https://github.com/pgRouting/GSoC-pgRouting/pull/322) |  GSoC-2023: Aniket Agarwal Week 7 | July 16th, 2023 | merged |
 | [#316](https://github.com/pgRouting/GSoC-pgRouting/pull/316) |  GSoC-2023: Aniket Agarwal Week 6 | July 9th, 2023 | merged |
 | [#312](https://github.com/pgRouting/GSoC-pgRouting/pull/312) |  GSoC-2023: Aniket Agarwal Week 5 | July 2nd, 2023 | merged |
