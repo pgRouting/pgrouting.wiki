@@ -306,6 +306,26 @@ NO.
 ### Week 8 (Jul 17 - Jul 23)
 - pgTap unit tests.
 
+### Week 8 report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005084.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002476.html)
+
+- **What did I get done this week?**
+
+  * Removed the extraneous files and combined them with the old files.
+  * Validated `driving side` as mentioned in [here](https://github.com/pgRouting/GSoC-pgRouting/issues/300#issuecomment-1638419933):
+    * if directed graph then valid values `r` & `l`.
+    * if undirected graph then valid values `b`.
+  * Adjusted pgtap tests and docqueries.
+  * Made my code pass all the tests.
+
+- **What do I plan on doing next week?**
+
+  * Update documentation..
+
+- **Am I blocked on anything?**
+  * No.
+
 ### Week 9 (Jul 24 - Jul 30)
 - Migration documentation
 - Query test using sample data on pgRouting documentation.
