@@ -1,7 +1,7 @@
 # Table of Contents
-- [Proposal](#Proposal)
-  - [Brief Description](#Brief-Description)
-  - [State of the Project Before GSoC](#State-of-the-Project-Before-GSoC)
+- [Proposal](#proposal)
+  - [Brief Description](#brief-description)
+  - [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
   - [Benefits to the Community](#Benefits-to-the-Community)
   - [Deliverables](#Deliverables)
   - [Detailed Proposal](#Detailed-Proposal)
