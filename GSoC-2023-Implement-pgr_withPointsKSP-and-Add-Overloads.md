@@ -236,7 +236,7 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 **What did I get done this week?**
 - Inner_query and types_check are passing for v3.6
 - resolved linting and signature errors
-- Involved in the discussion for driving side
+- Involved in the discussion for `driving_side`
 
 **Plans for the next week:-**
 - Will work on pgtap tests to pass on every version of pgrouting.
