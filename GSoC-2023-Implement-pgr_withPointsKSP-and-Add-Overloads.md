@@ -230,11 +230,17 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 - Work on feedback.
 - Fixing pgTap cases and docqueries
 
-### Week 8 (Jul 23 - Jul 30)
-- Testing against OpenStreetMap data
-- Internal tests for “pgr_yen_withPoints”
-- No server crash test
-- pgTap Unit tests
+### Week 8 (Jul 17 - Jul 23)
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005086.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002477.html)
+
+**What did I get done this week?**
+- Inner_query and types_check are passing for v3.6
+- resolved linting and signature errors
+- Involved in the discussion for driving side
+
+**Plans for the next week:-**
+- Will work on pgtap tests to pass on every version of pgrouting.
+- Validating parameters according to discussion.
 
 ### Week 9 (Jul 31 - Aug 6)
 - Write meaningful pgTap tests for the function, equivalence with Dijkstra when k = 1 and for all edge cases and functionalities
