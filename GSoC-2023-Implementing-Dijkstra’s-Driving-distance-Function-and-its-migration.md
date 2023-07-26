@@ -286,6 +286,24 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 - No server crash test
 - pgTap Unit tests
 
+### Week 8 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005089.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002478.html)
+
+- **What did I get done this week?**
+
+  * Fixed the pgtap test cases
+  * Code Linting done 
+  * Signature fixed (was not in alphabetical order)
+
+- **What do I plan on doing next week?**
+
+  * Update the function documentation and migration documentation.
+  * Fix the pgtap testcases 
+
+- **Am I blocked on anything?**
+
+  * Nothing major
+
 ### Week 9 (Jul 31 - Aug 6)
 - Create queries and results for documentation using the pgRouting sample data.
 
