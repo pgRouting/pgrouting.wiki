@@ -17,14 +17,14 @@
     - [Week 5 Report](#week-5-report)
     - [Week 6 Report](#week-6-report)
   - [First Evaluation Period(July 10 - July 14)](#first-evaluation-periodjuly-10---july-14)
-  - [Second Coding Period(July 14 - Aug 27)](#second-coding-periodjuly-14---aug-21)
+  - [Second Coding Period(July 14 - Aug 27)](#second-coding-periodjuly-14---aug-27)
     - [Week 7 Report](#week-7-report)
     - [Week 8 Report](#week-8-report)
     - [Week 9 Report](#week-9-report)
     - [Week 10 Report](#week-10-report)
     - [Week 11 Report](#week-11-report)
     - [Week 12 Report](#week-12-report)
-  - [Final Evaluation Period(Aug 28 - Sep 4)](#final-evaluation-periodAug-28---sep-4)
+  - [Final Evaluation Period(Aug 28 - Sep 4)](#final-evaluation-periodaug-28---sep-4)
 - [Log of Pull Requests](#log-of-pull-requests)
 - [Final Report](#final-report)
 - [References](#references)
@@ -192,16 +192,16 @@ The deliverables at the end of the GSoC period are:-
 - Update tests before Week 9 starts: [Link](https://github.com/pgRouting/GSoC-pgRouting/actions/runs/5647407598)
 - Update tests at the end of Week 9: 
 
-### Week 10 (Aug 7 - Aug 13)
+### Week 10 Report
 - Fix bugs in the unit test. 
 - Create queries for documentation using the pgRouting sample data.
 
-### Week 11 (Aug 14 - Aug 20)
+### Week 11 Report
 - Review, Verify documentation 
 - Migration documentation work.
 
-### Week 12 (Aug 21 - Aug 27)
-- Prepare PR to the main repository.
+### Week 12 Report
+- Prepare PR for the main repository.
 - Prepare the final report.
 - Submit the complete project with all the required files and final report.
 - Submit the mentor evaluation.
