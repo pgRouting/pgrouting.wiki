@@ -188,8 +188,9 @@ The deliverables at the end of the GSoC period are:-
    - **My Plans for next week:**
       * Catch up on my week 8 work.
 
-### Week 9 (Jul 31 - Aug 6)
-- Write meaningful pgTap tests for the function, equivalence with Dijkstra when k=1 and for all the edge cases and functionalities.
+### Week 9 Report
+- Update tests before Week 9 starts: [Link](https://github.com/pgRouting/GSoC-pgRouting/actions/runs/5647407598)
+- Update tests at the end of Week 9: 
 
 ### Week 10 (Aug 7 - Aug 13)
 - Fix bugs in the unit test. 
