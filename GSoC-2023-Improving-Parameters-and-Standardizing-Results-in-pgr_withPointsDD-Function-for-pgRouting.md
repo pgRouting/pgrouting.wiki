@@ -330,6 +330,26 @@ NO.
 - Migration documentation
 - Query test using sample data on pgRouting documentation.
 
+### Week 9 report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005092.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002480.html)
+
+- **What did I get done this week?**
+
+  * Mentor's guidance [issue](https://github.com/pgRouting/GSoC-pgRouting/issues/328)
+  * Documentation of pgr_withPointsDD.
+  * Migration guide.
+
+  * [Link](https://github.com/pgRouting/GSoC-pgRouting/actions/runs/5647378653) of update test CI (before handling the update tests). 
+
+- **What do I plan on doing next week?**
+
+  * Meeting with mentors.
+  * Working on update tests.
+
+- **Am I blocked on anything?**
+  * No.
+
 ### Week 10 (Jul 31 - Aug 6)
 - Fixing bugs, test more.
 - Working on the details of the document.
