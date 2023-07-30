@@ -307,6 +307,24 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 ### Week 9 (Jul 31 - Aug 6)
 - Create queries and results for documentation using the pgRouting sample data.
 
+### Week 9 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005094.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002481.html)
+
+- **What did I get done this week?**
+
+  * Fixed the pgtap test cases (not the update test)[pgtap tests after the update failing]
+  * Made the migration Documentation for the pgr_drivingdistance
+  * Updated the documentation of the function pgr_drivingdistance
+
+- **What do I plan on doing next week?**
+
+  * Fix the update test
+  * Follow up on the week ninth's pull request
+
+- **Am I blocked on anything?**
+
+  * Nothing major
+
 ### Week 10 (Aug 7 - Aug 13)
 - Creating Documentation on Migrating thenew function
 
