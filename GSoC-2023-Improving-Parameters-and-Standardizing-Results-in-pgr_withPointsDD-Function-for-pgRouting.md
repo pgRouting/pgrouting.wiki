@@ -321,7 +321,7 @@ NO.
 
 - **What do I plan on doing next week?**
 
-  * Update documentation..
+  * Update documentation.
 
 - **Am I blocked on anything?**
   * No.
@@ -351,8 +351,30 @@ NO.
   * No.
 
 ### Week 10 (Jul 31 - Aug 6)
-- Fixing bugs, test more.
+- Fixing bugs, testing more.
 - Working on the details of the document.
+
+### Week 10 report
+
+- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+
+- **What did I get done this week?**
+
+  * Practiced:
+    * Do cherry-pick to get the latest commit on the develop branch.
+    * Try to create a new [tag](https://github.com/squarege/GSoC-pgRouting/releases/tag/pgr_withPointsDD-Aug-1).
+    * Do rebase, resolve all conflicting codes and save the result as a [tag](https://github.com/squarege/GSoC-pgRouting/releases/tag/yige-practice-rebase).
+  * Improved documentation of pgr_withPointsDD.
+  * Watched Twitch by Vicky to learn how to prepare for a PR.
+  * Removed code that should have been removed before.
+
+- **What do I plan on doing next week?**
+
+  * Meeting with mentors.
+  * Start preparing for PR to the main repo.
+
+- **Am I blocked on anything?**
+  * No.
 
 ### Week 11 (Aug 7 - Aug 13)
 - Preparing for Final Delivery.
