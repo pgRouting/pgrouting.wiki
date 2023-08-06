@@ -19,9 +19,9 @@
   - [Second Coding Period(July 14 - Aug 27)](#second-coding-periodjuly-14---aug-27)
     - [Week 7 (Jul 14 - Jul 16)](#week-7-jul-14---jul-16)
     - [Week 8 (Jul 17 - Jul 23)](#week-8-jul-17---jul-23)
-    - [Week 9 (Jul 31 - Aug 6)](#Week-9-Jul-31---Aug-6)
-    - [Week 10 (Jul 7 - Aug 13)](#Week-10-Aug-7---Aug-13)
-    - [Week 11 (Aug 14 - Aug 20)](#Week-11-Aug-14---Aug-20)
+    - [Week 9 (Jul 24 - Jul 30)](#week-9-jul-24---jul-30)
+    - [Week 10 (Jul 31 - Aug 6)](#week-10-jul-31---aug-6)
+    - [Week 11 (Aug 14 - Aug 20)](#week-11-aug-14---aug-20)
     - [Week 12 (Aug 21 - Aug 27)](#Week-12-Aug-21---Aug-27)
   - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
 - [Log of Pull Requests](#Log-of-Pull-Requests)
@@ -242,12 +242,29 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 - Will work on pgtap tests to pass on every version of pgrouting.
 - Validating parameters according to discussion.
 
-### Week 9 (Jul 31 - Aug 6)
-- Write meaningful pgTap tests for the function, equivalence with Dijkstra when k = 1 and for all edge cases and functionalities
+### Week 9 (Jul 24 - Jul 30)
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-July/005096.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-July/002482.html)
 
-### Week 10 (Aug 7 - Aug 13)
-- Fix bugs in the unit test
-- Create queries for documentation using pgRouting sample data
+**What did I get done this week?**
+- Validating parameters according to discussion[1].
+- Work according to the issue[2]
+- Updated User and migration documentation
+
+**What do I plan on doing next week?**
+- Meeting with mentors.
+- Working on update tests
+
+
+### Week 10 (Jul 31 - Aug 6)
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005101.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002486.html)
+
+**What did I get done this week?**
+- Now tests pgTap passes for v3.1.3.
+- Created a tag on my forked repo[1].
+- Update test passes. Latest can be  [2] and previous on [3].
+
+**What do I plan on doing next week?**
+- Start preparing PR to main repository.
 
 
 ### Week 11 (Aug 14 - Aug 20)
