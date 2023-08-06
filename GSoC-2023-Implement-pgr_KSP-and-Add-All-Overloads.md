@@ -197,8 +197,16 @@ The deliverables at the end of the GSoC period are:-
       * Catch up on my week 9 work.
 
 ### Week 10 Report
-- Fix bugs in the unit test. 
-- Create queries for documentation using the pgRouting sample data.
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-August/005099.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002484.html)
+   - **The work I did in this week:**
+       * updated inner_query.pg
+       * updated no_crash.pg
+       * updated types_check.pg
+       * dropped pgr_ksp in build-extension-update-file
+       * Create a tag [link](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2023-Aniket-debug-pgr_ksp)
+       * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/336)
+   - **My Plans for next week:**
+      * Catch up on my week 10 work.
 
 ### Week 11 Report
 - Review, Verify documentation 
@@ -218,6 +226,7 @@ The deliverables at the end of the GSoC period are:-
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#336](https://github.com/pgRouting/GSoC-pgRouting/pull/336) |  GSoC-2023: Aniket Agarwal Week 10 | August 6th, 2023 | merged |
 | [#330](https://github.com/pgRouting/GSoC-pgRouting/pull/330) |  GSoC-2023: Aniket Agarwal Week 9 | July 30th, 2023 | merged |
 | [#326](https://github.com/pgRouting/GSoC-pgRouting/pull/326) |  GSoC-2023: Aniket Agarwal Week 8 | July 23rd, 2023 | merged |
 | [#322](https://github.com/pgRouting/GSoC-pgRouting/pull/322) |  GSoC-2023: Aniket Agarwal Week 7 | July 16th, 2023 | merged |
