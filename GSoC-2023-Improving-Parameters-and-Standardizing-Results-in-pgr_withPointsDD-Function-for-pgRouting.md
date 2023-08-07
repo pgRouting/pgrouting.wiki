@@ -356,7 +356,7 @@ NO.
 
 ### Week 10 report
 
-- **Report Mail** - [[SoC]](), [[pgrouting-dev]]()
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005098.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/thread.html)
 
 - **What did I get done this week?**
 
