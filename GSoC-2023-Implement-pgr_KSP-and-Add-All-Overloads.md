@@ -204,6 +204,8 @@ The deliverables at the end of the GSoC period are:-
        * updated types_check.pg
        * dropped pgr_ksp in build-extension-update-file
        * Create a tag [link](https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2023-Aniket-debug-pgr_ksp)
+       * Update tests before week 10 starts: [link](https://github.com/pgRouting/GSoC-pgRouting/actions/runs/5647407598)
+       * Update tests at the end of week 10: [link](https://github.com/pgRouting/GSoC-pgRouting/actions/runs/5780950837) 
        * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/336)
    - **My Plans for next week:**
       * Catch up on my week 10 work.
