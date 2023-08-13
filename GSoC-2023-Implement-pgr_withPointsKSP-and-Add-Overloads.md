@@ -21,7 +21,7 @@
     - [Week 8 (Jul 17 - Jul 23)](#week-8-jul-17---jul-23)
     - [Week 9 (Jul 24 - Jul 30)](#week-9-jul-24---jul-30)
     - [Week 10 (Jul 31 - Aug 6)](#week-10-jul-31---aug-6)
-    - [Week 11 (Aug 14 - Aug 20)](#week-11-aug-14---aug-20)
+    - [Week 11 (Aug 7 - Aug 13)](#week-11-aug-7---aug-13)
     - [Week 12 (Aug 21 - Aug 27)](#Week-12-Aug-21---Aug-27)
   - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
 - [Log of Pull Requests](#Log-of-Pull-Requests)
@@ -267,9 +267,18 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 - Start preparing PR to main repository.
 
 
-### Week 11 (Aug 14 - Aug 20)
-- Verify Documentation
-- Migration Documentation work
+### Week 11 (Aug 7 - Aug 13)
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005109.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002496.html)
+
+**What did I get done this week?**
+- Changes Suggested by vicky
+- Removed old driver file
+- Minor Changes in Migration queries
+- Practiced Rebase[1].
+
+**What do I plan on doing next week?**
+- Meeting with mentors
+- Rebase to main repository
 
 ### Week 12 (Aug 21 - Aug 27)
 - Verify documentation and migration documentation works Prepare final submission along with full documentation.
