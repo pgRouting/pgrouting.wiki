@@ -380,6 +380,27 @@ NO.
 - Preparing for Final Delivery.
 - Integrating to develop branch in the main repository.
 
+### Week 11 report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005106.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002494.html)
+
+- **What did I get done this week?**
+
+  * Handled old and new code with just one function (aka simplify the code) in:
+    * include/drivers/driving_distance/withPoints_dd_driver.h
+    * src/driving_distance/many_to_dist_withPointsDD.c
+    * src/driving_distance/withPoints_dd_driver.cpp
+  * Removed duplicate code.
+
+- **What do I plan on doing next week?**
+
+  * Meeting with mentors.
+  * Verify documentation and migration documentation works.
+  * Prepare final submission.
+
+- **Am I blocked on anything?**
+  * No.
+
 ### Week 12 (Aug 14 - Aug 20)
 - Review, complete and finalize all documentation and tests.
 - Create a detailed final report.
@@ -394,7 +415,11 @@ NO.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#325](https://github.com/pgRouting/GSoC-pgRouting/pull/325) |  GSoC-2023: Yige Huang Week 8 | July 23th, 2023 | Merged |
+
+| [#341](https://github.com/pgRouting/GSoC-pgRouting/pull/341) |  GSoC-2023: Yige Huang Week 11 | Aug 13td, 2023 | Merged |
+| [#335](https://github.com/pgRouting/GSoC-pgRouting/pull/335) |  GSoC-2023: Yige Huang Week 10 | Aug 7th, 2023 | Merged |
+| [#332](https://github.com/pgRouting/GSoC-pgRouting/pull/332) |  GSoC-2023: Yige Huang Week 9 | July 31st, 2023 | Merged |
+| [#325](https://github.com/pgRouting/GSoC-pgRouting/pull/325) |  GSoC-2023: Yige Huang Week 8 | July 23rd, 2023 | Merged |
 | [#324](https://github.com/pgRouting/GSoC-pgRouting/pull/324) |  GSoC-2023: Yige Huang Week 7 | July 16st, 2023 | Merged |
 | [#318](https://github.com/pgRouting/GSoC-pgRouting/pull/318) |  GSoC-2023: Yige Huang Week 6 | July 8th, 2023 | Merged |
 | [#313](https://github.com/pgRouting/GSoC-pgRouting/pull/313) |  GSoC-2023: Yige Huang Week 5 | July 1st, 2023 | Merged |
