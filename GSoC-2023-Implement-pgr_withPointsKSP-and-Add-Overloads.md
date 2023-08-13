@@ -104,7 +104,7 @@ OR EMTPY SET
 -Develop a better understanding of PostgreSQL, PostGIS and how they interact with pgRouting.
 -Set up the wiki page to keep track of weekly progress.
 
-###Report
+### Report
 - Introductory mail [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-May/005007.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-May/002434.html)
 - Community Bonding Period Report [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-May/005024.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-May/002440.html)
 
