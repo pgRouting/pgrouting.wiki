@@ -253,7 +253,7 @@ The deliverables at the end of the GSoC period are:-
 - [pgRouting Documentation](https://docs.pgrouting.org/latest/en/index.html)
 - [Algorithms Index for pgRouting](https://docs.pgrouting.org/dev/en/genindex.html)
 - [pgRouting Sample Graph Data for pgTap testing](https://docs.pgrouting.org/latest/en/sampledata.html)
-- [[pgr_ksp() Documentation](https://docs.pgrouting.org/latest/en/pgr_KSP.html)
+- [pgr_ksp() Documentation](https://docs.pgrouting.org/latest/en/pgr_KSP.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Yen%27s_algorithm) Yen’s Algorithm
 - [Boost](https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/table_of_contents.html)  Library
 - [pgr_dijkstra()](https://docs.pgrouting.org/latest/en/pgr_dijkstra.html#pgr-dijkstra) Documentation
