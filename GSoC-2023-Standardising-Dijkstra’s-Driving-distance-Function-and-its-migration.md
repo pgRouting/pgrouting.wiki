@@ -17,13 +17,13 @@
     - [Week 5 (Jun 26 - Jul 2)](#Week-5-Jun-26---Jul-2)
     - [Week 6 (Jul 3 - Jul 9)](#Week-6-Jul-3---Jul-9)
   - [First Evaluation Period(July 10 - July 14)](#First-Evaluation-PeriodJuly-10---July-14)
-  - [Second Coding Period(July 14 - Aug 27)](#Second-Coding-PeriodJuly-14---Aug-21)
-    - [Week 7 (Jul 14 - Jul 22)](#Week-7-Jul-14---Jul-22)
-    - [Week 8 (Jul 23 - Jul 30)](#Week-8-Jul-23---Jul-30)
-    - [Week 9 (Jul 31 - Aug 6)](#Week-9-Jul-31---Aug-6)
-    - [Week 10 (Jul 7 - Aug 13)](#Week-10-Aug-7---Aug-13)
-    - [Week 11 (Aug 14 - Aug 20)](#Week-11-Aug-14---Aug-20)
-    - [Week 12 (Aug 21 - Aug 27)](#Week-12-Aug-21---Aug-27)
+  - [Second Coding Period(July 10 - Aug 21)](#Second-Coding-PeriodJuly-10---Aug-21)
+    - [Week 7 (Jul 10 - Jul 16)](#Week-7-Jul-10---Jul-16)
+    - [Week 8 (Jul 17 - Jul 23)](#Week-8-Jul-17---Jul-23)
+    - [Week 9 (Jul 24 - Aug 30)](#Week-9-Jul-24---Aug-30)
+    - [Week 10 (Jul 31 - Aug 6)](#Week-10-Jul-31---Aug-6)
+    - [Week 11 (Aug 7 - Aug 13)](#Week-11-Aug-7---Aug-13)
+    - [Week 12 (Aug 14 - Aug 20)](#Week-12-Aug-14---Aug-20)
   - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
 - [Log of Pull Requests](#Log-of-Pull-Requests)
 - [Final Report](#Final-Report)
@@ -255,8 +255,8 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 ## First Evaluation Period(July 10 - July 14)
 -  Submit a working pgr_dijsktraDD( ) function with its documentation (without pgTap tests)
 
-## Second Coding Period(July 14 - Aug 27)
-### Week 7 (Jul 14 - Jul 22)
+## Second Coding Period(July 10 - Aug 20)
+### Week 7 (Jul 10 - Jul 16)
 - Work on the feedback provided from the first evaluation.
 - Bug fixing.
 - Preparing second coding period Synopsis
@@ -281,7 +281,7 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 
   * Nothing major
 
-### Week 8 (Jul 23 - Jul 30)
+### Week 8 (Jul 17 - Jul 23)
 - Internal tests for “pgr_dijkstraDD”
 - No server crash test
 - pgTap Unit tests
@@ -304,7 +304,7 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 
   * Nothing major
 
-### Week 9 (Jul 31 - Aug 6)
+### Week 9 (Jul 24 - Aug 30)
 - Create queries and results for documentation using the pgRouting sample data.
 
 ### Week 9 report
@@ -325,14 +325,14 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 
   * Nothing major
 
-### Week 10 (Aug 7 - Aug 13)
+### Week 10 (Jul 31 - Aug 6)
 - Creating Documentation on Migrating thenew function
 
-### Week 11 (Aug 14 - Aug 20)
+### Week 11 (Aug 7 - Aug 13)
 - Fix all the bugs/problems and documentation details.
 - Wiki Page
 
-### Week 12 (Aug 21 - Aug 27)
+### Week 12 (Aug 14 - Aug 20)
 - Verify documentation and migration documentation works Prepare final submission along with full documentation.
 
 ## Final Evaluation Period(Aug 28 - Sep 4)
