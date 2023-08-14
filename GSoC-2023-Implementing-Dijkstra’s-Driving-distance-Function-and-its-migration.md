@@ -328,9 +328,53 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 ### Week 10 (Jul 31 - Aug 6)
 - Creating Documentation on Migrating thenew function
 
+### Week 10 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005100.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002485.html)
+
+- **What did I get done this week?**
+
+   * Learnt and Implemented:
+      * cherry-pick
+      * created a tag [1]
+      * rebase and resolve conflicting code [2]
+   * Watched twitch video by Vicky to learn how to prepare for a PR.
+   * Fixed the build update extension file
+
+- **What do I plan on doing next week?**
+
+   * Meeting with mentors.
+   * Start preparing for PR to the main repo.
+
+- **Am I blocked on anything?**
+
+  * Nothing major
+
 ### Week 11 (Aug 7 - Aug 13)
 - Fix all the bugs/problems and documentation details.
 - Wiki Page
+
+### Week 11 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005107.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002495.html)
+
+- **What did I get done this week?**
+
+  * Attended meet with vicky on pgr_drivingdistance function
+  * Attended meet with vicky on pgr_withpointsksp function
+  * Attended meet with vicky on pgr_ksp function
+  * Attended meet with vicky on pgr_withpointsdd function
+  * removed redundant v4 files
+  * fixed issue_1152 pgtap
+  * worked on adding depth column on hpp file
+
+- **What do I plan on doing next week?**
+
+  * Meeting with mentors.
+  * Start preparing for PR to the main repo.
+  * finishing adding the depth column and hence getting pgtap update test working
+
+- **Am I blocked on anything?**
+
+  * Nothing major
 
 ### Week 12 (Aug 14 - Aug 20)
 - Verify documentation and migration documentation works Prepare final submission along with full documentation.
