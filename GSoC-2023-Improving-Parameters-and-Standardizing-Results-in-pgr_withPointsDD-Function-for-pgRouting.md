@@ -415,7 +415,7 @@ NO.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-
+| [#350](https://github.com/pgRouting/GSoC-pgRouting/pull/350) |  GSoC-2023: Yige Huang Week 12 | Aug 20th, 2023 | Merged |
 | [#341](https://github.com/pgRouting/GSoC-pgRouting/pull/341) |  GSoC-2023: Yige Huang Week 11 | Aug 13td, 2023 | Merged |
 | [#335](https://github.com/pgRouting/GSoC-pgRouting/pull/335) |  GSoC-2023: Yige Huang Week 10 | Aug 7th, 2023 | Merged |
 | [#332](https://github.com/pgRouting/GSoC-pgRouting/pull/332) |  GSoC-2023: Yige Huang Week 9 | July 31st, 2023 | Merged |
