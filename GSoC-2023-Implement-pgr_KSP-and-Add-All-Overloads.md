@@ -234,6 +234,8 @@ The deliverables at the end of the GSoC period are:-
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#2547](https://github.com/pgRouting/pgRouting/pull/2537) |  GSoC-2023: Modifying KSP | August 23rd, 2023 | merged |
+| [#345](https://github.com/pgRouting/GSoC-pgRouting/pull/345) |  GSoC-2023: Aniket Agarwal Week 12 | August 17th, 2023 | merged |
 | [#343](https://github.com/pgRouting/GSoC-pgRouting/pull/343) |  GSoC-2023: Aniket Agarwal Week 11 | August 13th, 2023 | merged |
 | [#336](https://github.com/pgRouting/GSoC-pgRouting/pull/336) |  GSoC-2023: Aniket Agarwal Week 10 | August 6th, 2023 | merged |
 | [#330](https://github.com/pgRouting/GSoC-pgRouting/pull/330) |  GSoC-2023: Aniket Agarwal Week 9 | July 30th, 2023 | merged |
