@@ -213,7 +213,7 @@ The deliverables at the end of the GSoC period are:-
 ### Week 11 Report
    - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-August/005105.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002493.html)
    - **The work I did in this week:**
-       * get reviewed my work by @cvvergara.
+       * Get reviewed my work by @cvvergara.
        * [doc] changes suggested by @cvvergara.
        * [ksp] changes suggested by @cvvergara.
        * PR Link: [Link](https://github.com/pgRouting/GSoC-pgRouting/pull/343)
@@ -221,10 +221,13 @@ The deliverables at the end of the GSoC period are:-
       * Work on rebasing.
 
 ### Week 12 Report
-- Prepare PR for the main repository.
-- Prepare the final report.
-- Submit the complete project with all the required files and final report.
-- Submit the mentor evaluation.
+   - **Report Mail** - [SoC](https://lists.osgeo.org/pipermail/soc/2023-August/005117.html), [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002499.html)
+   - **The work I did in this week:**
+      * Practice rebasing
+      * Created the tag
+      * Practice Final [Pull Request](https://github.com/pgRouting/GSoC-pgRouting/pull/354) to develop-try1 branch
+      * Created final Pull Request
+      * PR Link: [Link](https://github.com/pgRouting/pgrouting/pull/2547)
 
 ## Final Evaluation Period(Aug 28 - Sep 4)
 -  Mentors will evaluate my work.
@@ -235,7 +238,7 @@ The deliverables at the end of the GSoC period are:-
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
 | [#2547](https://github.com/pgRouting/pgRouting/pull/2537) |  GSoC-2023: Modifying KSP | August 23rd, 2023 | merged |
-| [#345](https://github.com/pgRouting/GSoC-pgRouting/pull/345) |  GSoC-2023: Aniket Agarwal Week 12 | August 17th, 2023 | merged |
+| [#354](https://github.com/pgRouting/GSoC-pgRouting/pull/354) |  GSoC-2023: Aniket Agarwal Week 12 | August 17th, 2023 | Closed |
 | [#343](https://github.com/pgRouting/GSoC-pgRouting/pull/343) |  GSoC-2023: Aniket Agarwal Week 11 | August 13th, 2023 | merged |
 | [#336](https://github.com/pgRouting/GSoC-pgRouting/pull/336) |  GSoC-2023: Aniket Agarwal Week 10 | August 6th, 2023 | merged |
 | [#330](https://github.com/pgRouting/GSoC-pgRouting/pull/330) |  GSoC-2023: Aniket Agarwal Week 9 | July 30th, 2023 | merged |
@@ -250,7 +253,7 @@ The deliverables at the end of the GSoC period are:-
 
 # Final Report
 
-**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-September/), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-September/) (sent to these two mailing lists of OSGeo).
+**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005117.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002499.html) (sent to these two mailing lists of OSGeo).
 
 Hello everyone,
 
@@ -271,8 +274,8 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
       - *multiple sources and multiple targets*
       - *combinations of sources and targets*
 
-**The State of the project Before GSoC:** 
-  - pgr_KSP function was already there in pgRouting but it didn’t have the following overloads One-to-Many, Many-to-One, Many-to-Many, and Combinations.
+**The State of the Project Before GSoC:** 
+  - The pgr_KSP function was already there in pgRouting but it didn’t have the following overloads One-to-Many, Many-to-One, Many-to-Many, and Combinations.
 
 **The addition that my project brought to pgRouting:** 
   - The pgr_ksp function has expanded its functionality and usability by incorporating various overload options. These options include:
@@ -307,10 +310,6 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
 **Images:** 
 
 - **pgr_KSP:** 
-
-**Media:** 
-
-- **Slide Demonstration:** 
 
 I am absolutely thrilled to have had the incredible opportunity to be a part of both the GSoC and OSGeo communities. The knowledge and skills I've gained throughout this enriching period are invaluable assets that will undoubtedly shape my path in future development endeavours. Knowing that my code could potentially bring value to the community fills me with great satisfaction. I want to express my heartfelt gratitude to everyone who has offered their unwavering support and guidance. Here's to the power of collaboration and shared learning! Thank you all immensely!
 
