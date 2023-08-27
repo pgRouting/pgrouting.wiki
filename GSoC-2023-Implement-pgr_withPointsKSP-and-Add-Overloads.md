@@ -22,10 +22,10 @@
     - [Week 9 (Jul 24 - Jul 30)](#week-9-jul-24---jul-30)
     - [Week 10 (Jul 31 - Aug 6)](#week-10-jul-31---aug-6)
     - [Week 11 (Aug 7 - Aug 13)](#week-11-aug-7---aug-13)
-    - [Week 12 (Aug 21 - Aug 27)](#Week-12-Aug-21---Aug-27)
-  - [Final Evaluation Period(Aug 28 - Sep 4)](#Final-Evaluation-PeriodAug-28---Sep-4)
-- [Log of Pull Requests](#Log-of-Pull-Requests)
-- [Final Report](#Final-Report)
+    - [Week 12 (Aug 14 - Aug 20)](#week-12-aug-14---aug-20)
+  - [Final Evaluation Period(Aug 21 - Aug 28)](#final-evaluation-periodaug-21---aug-28)
+- [Log of Pull Requests](#log-of-pull-requests)
+- [Final Report](#final-report)
 # Proposal
 ## Brief Description
 The project aims implement pgr_withPointsKSP and all its overloads.<br>
@@ -280,13 +280,38 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 - Meeting with mentors
 - Rebase to main repository
 
-### Week 12 (Aug 21 - Aug 27)
-- Verify documentation and migration documentation works Prepare final submission along with full documentation.
+### Week 12 (Aug 14 - Aug 20)
+**Report Mail -** [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005109.html), [[pgRouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002496.html)
+
+**What did I get done this week?**
+- Modifying code with vicky's suggestion.
+- Updating v3.6 release note and NEWS.
+- Rebase my code.
 
 ## Final Evaluation Period(Aug 28 - Sep 4)
 - Prepare PR to main repository
 - Prepare final report
 
 # Log of Pull Requests
+
+[Link to all the Pull Requests I made in GSoC-pgRouting repository for GSoC 2023](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asquarege)
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+| [#2545](https://github.com/pgRouting/pgrouting/pull/2545) |  GSoC-2023: Modifying - withpointsdd - supplement | Aug 22th, 2023 | Merged |
+| [#2544](https://github.com/pgRouting/pgrouting/pull/2544) |  GSoC-2023: Modifying - withpointsdd | Aug 21th, 2023 | Merged |
+| [#350](https://github.com/pgRouting/GSoC-pgRouting/pull/350) |  GSoC-2023: Yige Huang Week 12 | Aug 20th, 2023 | Merged |
+| [#341](https://github.com/pgRouting/GSoC-pgRouting/pull/341) |  GSoC-2023: Yige Huang Week 11 | Aug 13td, 2023 | Merged |
+| [#335](https://github.com/pgRouting/GSoC-pgRouting/pull/335) |  GSoC-2023: Yige Huang Week 10 | Aug 7th, 2023 | Merged |
+| [#332](https://github.com/pgRouting/GSoC-pgRouting/pull/332) |  GSoC-2023: Yige Huang Week 9 | July 31st, 2023 | Merged |
+| [#325](https://github.com/pgRouting/GSoC-pgRouting/pull/325) |  GSoC-2023: Yige Huang Week 8 | July 23rd, 2023 | Merged |
+| [#324](https://github.com/pgRouting/GSoC-pgRouting/pull/324) |  GSoC-2023: Yige Huang Week 7 | July 16st, 2023 | Merged |
+| [#318](https://github.com/pgRouting/GSoC-pgRouting/pull/318) |  GSoC-2023: Yige Huang Week 6 | July 8th, 2023 | Merged |
+| [#313](https://github.com/pgRouting/GSoC-pgRouting/pull/313) |  GSoC-2023: Yige Huang Week 5 | July 1st, 2023 | Merged |
+| [#309](https://github.com/pgRouting/GSoC-pgRouting/pull/309) |  GSoC-2023: Yige Huang Week 4 | July 24th, 2023 | Merged |
+| [#303](https://github.com/pgRouting/GSoC-pgRouting/pull/303) |  GSoC-2023: Yige Huang Week 3 | July 15th, 2023 | Merged |
+| [#299](https://github.com/pgRouting/GSoC-pgRouting/pull/299) |  GSoC-2023: Yige Huang Week 2 | June 9th, 2023 | Merged |
+| [#291](https://github.com/pgRouting/GSoC-pgRouting/pull/291) |  GSoC-2023: Yige Huang Week 1 | June 4th, 2023 | Merged |
+| [#278](https://github.com/pgRouting/GSoC-pgRouting/pull/278) |  Task 2: Experience with GitHub & Git | March 23th, 2022 | GSoC Task Pull Request - Not to Merge |
 
 # Final Report
