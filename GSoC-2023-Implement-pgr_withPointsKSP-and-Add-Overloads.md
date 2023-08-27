@@ -26,6 +26,7 @@
   - [Final Evaluation Period(Aug 21 - Aug 28)](#final-evaluation-periodaug-21---aug-28)
 - [Log of Pull Requests](#log-of-pull-requests)
 - [Final Report](#final-report)
+- [References](#references)
 # Proposal
 ## Brief Description
 The project aims implement pgr_withPointsKSP and all its overloads.<br>
