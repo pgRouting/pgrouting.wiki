@@ -288,7 +288,7 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 - Updating v3.6 release note and NEWS.
 - Rebase my code.
 
-## Final Evaluation Period(Aug 28 - Sep 4)
+## Final Evaluation Period(Aug 21 - Aug 28)
 - Prepare PR to main repository
 - Prepare final report
 
@@ -315,3 +315,9 @@ I currently do not have any blocking issues and can proceed with my tasks smooth
 | [#278](https://github.com/pgRouting/GSoC-pgRouting/pull/278) |  Task 2: Experience with GitHub & Git | March 23th, 2022 | GSoC Task Pull Request - Not to Merge |
 
 # Final Report
+# References
+- [pgr_primDD — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+- [pgr_kruskalDD — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_kruskalDD.html)
+- [pgr_drivingDistance — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_drivingDistance.html)
+- [pgr_withPointsDD - Proposed — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/pgr_withPointsDD.html#edges-sql)
+- [Sample Data — pgRouting Manual (3.6-dev)](https://docs.pgrouting.org/dev/en/sampledata.html#sample-data)
