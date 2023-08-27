@@ -260,12 +260,15 @@ Hello everyone,
 With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing experience and great learning, working with the pgRouting community and mentors. This report follows the guidelines set by [Google](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2023-August/005114.html).
 
 **Title:** 
+
   - Implement pgr_KSP and Add All Overloads
 
 **Organisation:** 
+
   - pgRouting under OSGeo
 
-**Abstract:** 
+**Abstract:**
+
   - This GSoC project deals with the implementation of the Overloads of the existing function pgr_KSP in pgRouting.
   - **pgr_KSP** This function is used to Calculate the K Shortest Paths between the source and target node of a graph.
   - The addition of Overloads will help to calculate the K Shortest Paths for the following scenarios.
@@ -275,9 +278,11 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
       - *combinations of sources and targets*
 
 **The State of the Project Before GSoC:** 
+
   - The pgr_KSP function was already there in pgRouting but it didn’t have the following overloads One-to-Many, Many-to-One, Many-to-Many, and Combinations.
 
 **The addition that my project brought to pgRouting:** 
+
   - The pgr_ksp function has expanded its functionality and usability by incorporating various overload options. These options include:
 
   - One-to-Many Paths: Users can now find the k shortest paths from a single source to multiple target nodes. This is useful in scenarios where you have one starting location (source) and multiple potential destinations (targets).
@@ -291,11 +296,11 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
   - By adding these overloads, the pgr_ksp function is more versatile and capable of addressing various routing needs. This expansion of functionality enhances the usefulness of pgRouting for real-world applications, making it more accessible and valuable to developers, researchers, and users who require advanced routing solutions.
 
 **Potential Future Work:**
+
   - *Performance Optimization:* As the complexity of routing scenarios increases, the computation time for finding k shortest paths can also grow. There's potential to further optimize the algorithm, perhaps by exploring parallel processing, heuristics, or indexing techniques to speed up the computation of paths.
   - *Documentation and Examples:* Comprehensive documentation and usage examples are crucial for users to understand and utilize the function effectively. Improving documentation and providing practical examples would aid in the adoption of your enhancements.
 
 **Links:**
-
 
 - **Tags:**
     - pgr_KSP (2023-aniket-KSP-overloads): https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2023-aniket-KSP-overloads
@@ -307,9 +312,9 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
 
 - **Project Documentation (Wiki Page):** https://github.com/pgRouting/pgrouting/wiki/GSoC-2023-Implement-pgr_KSP-and-Add-All-Overloads
 
-**Images:** 
+**Images:**
 
-- **pgr_KSP:** 
+   - Example Image: [Link](https://drive.google.com/file/d/1BHN0w7t3_HCM6t_x0c_3IKVpj1GH_BBG/view?usp=sharing)
 
 I am absolutely thrilled to have had the incredible opportunity to be a part of both the GSoC and OSGeo communities. The knowledge and skills I've gained throughout this enriching period are invaluable assets that will undoubtedly shape my path in future development endeavours. Knowing that my code could potentially bring value to the community fills me with great satisfaction. I want to express my heartfelt gratitude to everyone who has offered their unwavering support and guidance. Here's to the power of collaboration and shared learning! Thank you all immensely!
 
