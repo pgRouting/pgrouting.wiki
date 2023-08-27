@@ -379,9 +379,22 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 ### Week 12 (Aug 14 - Aug 20)
 - Verify documentation and migration documentation works Prepare final submission along with full documentation.
 
+### Week 12 report
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005121.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002501.html)
+
+- **What did I get done this week?**
+
+  * Updated the migration queries and result
+  * Updated the release notes and NEWS
+  * Rebase my code with nice commit log and merged into develop-try1 for practicing
+  * Created final Pull Request to the pgrouting develop branch
+
+- **Am I blocked on anything?**
+
+  * Nothing major
+
 ## Final Evaluation Period(Aug 28 - Sep 4)
 -  Submit the complete project with all the required functions, documentation and unit tests.
-
 
 # Log of Pull Requests
 | Pull Request | Description | Date | Status |
@@ -397,7 +410,8 @@ Seq, depth, start_vid, node, edge, cost, agg_cost
 | [#331](https://github.com/pgRouting/GSoC-pgRouting/pull/331) |  GSoC-2023 Week-09: pgr_drivingdistance | July 29th, 2023 | Merged |
 | [#334](https://github.com/pgRouting/GSoC-pgRouting/pull/334) |  GSoC-2023 Week-10: pgr_drivingdistance | August 6th,2023 | Merged |
 | [#338](https://github.com/pgRouting/GSoC-pgRouting/pull/338) |  GSoC-2023 Week-11: pgr_drivingdistance | August 13th,2023| Merged |
-|                                                              |  GSoC-2023 Week-12: pgr_drivingdistance |                 |        |
+| [#344](https://github.com/pgRouting/GSoC-pgRouting/pull/344) |  GSoC-2023 Week-12: pgr_drivingdistance | August 20th,2023| Merged |
+| [#2548](https://github.com/pgRouting/pgrouting/pull/2548)    |  Final Pull Request to Develop branch   | August 25th,2023| Merged |
 # Final Report
 
 # References
