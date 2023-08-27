@@ -405,6 +405,24 @@ NO.
 - Review, complete and finalize all documentation and tests.
 - Create a detailed final report.
 
+### Week 12 report
+
+- **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005118.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002500.html)
+
+- **What did I get done this week?**
+
+  * Modifying code with vicky's suggestion.
+  * Fixing update test.
+  * Updating v3.6 release note and NEWS.
+  * Rebase my code with nice commit log and merged into [develop-try1](https://github.com/pgRouting/GSoC-pgRouting/pull/346) branch
+
+- **What do I plan on doing contributor evaluation period?**
+
+  * Submit final report on wiki and GSoC Dashboard
+
+- **Am I blocked on anything?**
+  * No.
+
 ## Final Evaluation Period(Aug 21 - 28)
 - Submit complete project with all required functions, documentation and unit pgTap test cases.
 - Submit final report and evaluation of mentors.
@@ -415,6 +433,8 @@ NO.
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
+| [#2545](https://github.com/pgRouting/pgrouting/pull/2545) |  GSoC-2023: Modifying - withpointsdd - supplement | Aug 22th, 2023 | Merged |
+| [#2544](https://github.com/pgRouting/pgrouting/pull/2544) |  GSoC-2023: Modifying - withpointsdd | Aug 21th, 2023 | Merged |
 | [#350](https://github.com/pgRouting/GSoC-pgRouting/pull/350) |  GSoC-2023: Yige Huang Week 12 | Aug 20th, 2023 | Merged |
 | [#341](https://github.com/pgRouting/GSoC-pgRouting/pull/341) |  GSoC-2023: Yige Huang Week 11 | Aug 13td, 2023 | Merged |
 | [#335](https://github.com/pgRouting/GSoC-pgRouting/pull/335) |  GSoC-2023: Yige Huang Week 10 | Aug 7th, 2023 | Merged |
@@ -430,7 +450,138 @@ NO.
 | [#278](https://github.com/pgRouting/GSoC-pgRouting/pull/278) |  Task 2: Experience with GitHub & Git | March 23th, 2022 | GSoC Task Pull Request - Not to Merge |
 
 # Slides
+https://drive.google.com/file/d/1rQUkA5XaKqpIv5iG0OfYPsLTb7MHsh4_/view?usp=sharing
+
 # Final Report
+**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005119.html)
+
+Hello everyone,
+
+As GSoC comes to a close, I am pleased to present my final report
+summarizing the work I have accomplished over the past twelve weeks. This
+period has been an incredible experience, providing me with valuable
+learning opportunities while collaborating with the pgRouting community and
+mentors. The report adheres to the guidelines outlined by [Google](https://developers.google.com/open-source/gsoc/help/work-product) and
+[OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2023-August/005114.html).
+
+1. (a) **Title**: Improving Parameters and Standardizing Results in
+pgr_withPointsDD Function for pgRouting <br>
+   (b) **Organization**: pgRouting under OSGeo
+
+2. **Abstract**:
+This project aims to enhance the functionality of the pgr_withPointsDD
+function in pgRouting by improving the 'driver_side' optional parameter,
+adding a result column and normalizing the output. And all overloads will
+be implemented (Single vertex & Multiple vertices).
+
+The pgr_withPointsDD function modifies the graph to include points and
+using Dijkstra algorithm, extracts all the nodes and points that have costs
+less than or equal to the value from the starting point. The edges
+extracted will conform to the corresponding spanning tree.
+
+During the project, after discussions, the expectations for this function
+were somewhat different from the original proposal. The final outcome is as
+follows:
+
+   - The function signatures have changed, incorporating new columns in the
+   new signatures.
+   - The function primarily caters to driving cases, hence the
+   'driver_side' parameter has transitioned from optional to mandatory.
+   Moreover, the valid values for this parameter differ for directed and
+   undirected graphs.
+
+
+3. **The state of the art before GSoC:**
+
+Signature of current pgr_withPointsDD function:
+
+   - The `driving_side` parameter is optional.
+   - Default value of `driving_side` is `b`.
+
+Results of current pgr_withPointsDD function:
+
+   - Depending on the overload used, the columns `start_vid` might be
+   missing.
+   - Overload pgr_withPointsDD (Single vertex) does not have `start_vid`.
+
+While the pgr_withPointsDD function has been successfully implemented,
+further improvements are necessary. Specifically, the result columns need
+to include depth of node, and the 'driver_side' optional parameter requires
+refinement to enhance routing control and accuracy. Additionally,
+normalizing the output of all overloads will make the function more
+user-friendly. The pgr_withPointDD function will likely officially be part
+of the next major release, so it is very important to overload and improve
+it.
+
+4. **The addition (added value) that your project brought to the software:**
+
+The deliverables include code, documentation, documentation tests, and the
+pgTAP tests of pgr_withPointsDD function:
+
+In all the overloads, the function signatures have been modified:
+
+   - The `driving_side` parameter now is compulsory.
+   - Valid values differ for directed and undirected graphs.
+      - Does not have a default value.
+      - In directed graph, valid values are [r, R, l, L]
+      - In undirected graph, valid values are [b, B]
+
+Standardize the output by adding a column to make the returns including the
+depth of node, so that it has a unified output with other DD functions and
+expand the usability of the function. Return columns on all overloads:
+
+   - Before: seq, [start_vid], node, edge, cost, agg_cost
+   - After: seq, depth, start_vid, node, edge, cost, agg_cost
+
+Improve documentation on how to migrate to new features, making it easy for
+users and other developers to adapt to the new overloaded function.
+
+5. **Potential Future Work:**
+
+The work on the pgr_withPointsDD function has already been completed.
+However, in line with the goal of standardizing similar functions, the
+signatures of other relevant functions can also be improved.
+
+Specifically, it would be beneficial to add an optional parameter
+'equicost' to the pgr_kruskalDD and pgr_primDD functions, similar to other
+DD functions. This addition would enhance the functionality and consistency
+across these functions.
+
+6. **Links**:
+
+   - **Tag:**
+      - pgr_withPointsDD (2023-squarege-withPointsDD-overloads):
+      https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2023-squarege-withPointsDD-overloads
+
+   - **Pull Request**
+      - Final Pull Request: Modifying withpointsdd:
+      https://github.com/pgRouting/pgrouting/pull/2544
+      - Subsequent Pull Request: Modifying withpointsdd supplement:
+      https://github.com/pgRouting/pgrouting/pull/2545
+      - Intermediate weekly Pull Requests created in GSoC-pgRouting
+      repository:
+      https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asquarege+created%3A%3C2023-08-28+
+
+   - **Wiki Page:**
+      - https://github.com/pgRouting/pgrouting/wiki/GSoC-2023-Improving-Parameters-and-Standardizing-Results-in-pgr_withPointsDD-Function-for-pgRouting
+
+
+7. **Image**:
+
+   - Example image:
+   https://drive.google.com/file/d/1rQUkA5XaKqpIv5iG0OfYPsLTb7MHsh4_/view?usp=sharing
+
+I am thrilled to be a part of the incredible GSoC and OSGeo communities.
+This experience has been tremendously valuable. It would bring me immense
+joy to see my code benefit the community. Lastly, thank you everyone for
+the supports!
+
+Thanks and Regards,
+
+Yige Huang
+
+
+
 # Pre-Bonding Period (Mar 22 - Apr 4)
 - [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/277#issuecomment-1479074842)
 - [Task 2: Experience with GitHub & Git](https://github.com/squarege/GSoC-pgRouting/issues/1)
