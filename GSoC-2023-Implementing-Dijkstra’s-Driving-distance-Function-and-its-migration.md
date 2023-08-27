@@ -423,7 +423,7 @@ I'm happy to give my final report, which includes a summary of the work I did th
    (b) **Organization**: pgRouting under OSGeo
 
 2. **Abstract**:
-This project aims to enhance the functionality of the `pgr_drivingdistance`
+This project aims to enhance the functionality of the pgr_drivingdistance
 function in pgRouting adding a result column and normalizing the output. And all overloads will
 be implemented (Single vertex & Multiple vertices).
 
@@ -454,7 +454,7 @@ RETURNS SET OF (seq, [from_v,] node, edge, cost, agg_cost)
 4. **The addition (added value) that your project brought to the software:**
 
 The deliverables include code, documentation, documentation tests, and the
-pgTAP tests of `pgr_drivingdistance` function:
+pgTAP tests of pgr_drivingdistance function:
 
 Current Signature:
 ```pgr_drivingDistance(Edges SQL, Root vid, distance, [directed])
@@ -465,6 +465,9 @@ RETURNS SET OF (seq, depth, start_vid, node, edge, cost, agg_cost)
 Standardize the output by adding a column to make the returns including the
 depth of node, so that it has a unified output with other DD functions and
 expand the usability of the function. Return columns on all overloads:
+
+   - Before: seq, [start_vid], node, edge, cost, agg_cost
+   - After: seq, depth, start_vid, node, edge, cost, agg_cost
 
 Improve documentation on how to migrate to new features, making it easy for
 users and other developers to adapt to the new overloaded function.
