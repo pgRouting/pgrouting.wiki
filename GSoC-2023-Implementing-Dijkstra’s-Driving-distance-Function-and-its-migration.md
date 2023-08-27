@@ -433,15 +433,14 @@ distance D. This algorithm is primarily based on Dijkstra's Algorithm.
 
 The final outcome is as follows:
 
-   - The function signatures have changed, incorporating new columns in the
-   new signatures.
+ - The function signatures have changed, incorporating new columns in the new signatures.
+ - HERE IMPORTANT TO NOTE THAT -All the changes according to proposal are done and all the tests are passing except the Update test for the drivingdistance
 
 
 3. **The state of the art before GSoC:**
 
-The function did not have a depth column which tells the distance of a
-particular node from the root node.
-Signatures, Column names, and its contents are not consistent.
+ - The function did not have a depth column which tells the distance of a particular node from the root node.
+ - Signatures, Column names, and its contents were not consistent.
 
 Previous Signature:
 ```
