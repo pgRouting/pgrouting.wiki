@@ -253,7 +253,7 @@ The deliverables at the end of the GSoC period are:-
 
 # Final Report
 
-**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005117.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002499.html) (sent to these two mailing lists of OSGeo).
+**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2023-August/005123.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2023-August/002503.html) (sent to these two mailing lists of OSGeo).
 
 Hello everyone,
 
