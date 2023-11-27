@@ -134,7 +134,7 @@ FROM pgr_trsp_withPoints(
   $$SELECT id, source, target, cost, reverse_cost FROM network$$,
   $$SELECT * FROM restrictions$$,
   $$SELECT * FROM (VALUES (1, 2, 0.75),(2, 8, 0.5)) AS t(pid, edge_id, fraction)$$,
-  4, 1
+  -1, -2
 );
 ```
 
