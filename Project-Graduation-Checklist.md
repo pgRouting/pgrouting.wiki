@@ -27,7 +27,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   - A [Project Steering Committee](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-October/002337.html) exists which was elected by the community on [limesurvey](https://limesurvey.osgeo.org/index.php?r=surveyAdministration/view&iSurveyID=256453)
 - [x] Active and healthy community:
   - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
-    - [ ] Release processes and guidelines are open and documented at **[TBD]**
+    - [ ] Release processes and guidelines are open and documented [pgRouting---How-to-make-a-release](https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release)
     - [x] Bugs and features on GitHub at https://github.com/pgRouting/pgrouting/issues
     - [x] Discussion in [mailing list](https://lists.osgeo.org/mailman/listinfo/pgRouting-dev), [Gitter](https://gitter.im/pgRouting/pgrouting) and [GitHub discussions](https://github.com/pgRouting/pgrouting/discussions)
   - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Ex. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
