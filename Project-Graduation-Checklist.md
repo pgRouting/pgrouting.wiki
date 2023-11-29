@@ -27,7 +27,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   - A [Project Steering Committee](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-October/002337.html) exists which was elected by the community on [limesurvey](https://limesurvey.osgeo.org/index.php?r=surveyAdministration/view&iSurveyID=256453)
 - [x] Active and healthy community:
   - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
-    - [ ] Release processes and guidelines are open and documented [pgRouting---How-to-make-a-release](https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release)
+    - [x] Release processes and guidelines are open and documented [pgRouting How to make a release](https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release)
     - [x] Bugs and features on GitHub at https://github.com/pgRouting/pgrouting/issues
     - [x] Discussion in [mailing list](https://lists.osgeo.org/mailman/listinfo/pgRouting-dev), [Gitter](https://gitter.im/pgRouting/pgrouting) and [GitHub discussions](https://github.com/pgRouting/pgrouting/discussions)
   - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Ex. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
@@ -87,7 +87,8 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
 
 - [x] The project follows a defined release process:
- - Link: https://github.com/pgRouting/admin/blob/master/RFC/RFC2.md
+ - Links:
+   - [pgRouting How to make a release](https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release)
  - [x] Which includes execution of the testing process before releasing a stable release
    * Using [GitHub Actions](https://github.com/pgRouting/pgrouting/actions) for CI testing on commits and pull requests to ensure proper testing and functionality*
 - [x] The project follows a documented testing process. Ideally, this includes both automated and manual testing. Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code. 
@@ -102,27 +103,32 @@ The OSGeo Foundation is made up of a number of committees, projects and local ch
 ## Board
 The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Board requests:
 
-- [ ] A project provide a Project Officer as primary contact 
- - [x] select a project officer: Angelos Tzotsos 
-   - Motion: 
- - [x] The Project Officer should be listed at Officers and Board of Directors and Contacts
+- [x] A project provide a Project Officer as primary contact 
+ - Select a project officer: Vicky Vergara
    - Motion: https://lists.osgeo.org/pipermail/pgrouting-dev/2023-April/002408.html
    - Passed: https://lists.osgeo.org/pipermail/pgrouting-dev/2023-April/002422.html
- - [ ] This person is established when the incubation committee recommends the project for graduation
- - [ ] Your community can change the project officer as needed
- - [ ] Add an agenda item to the next board meeting so they can recognize the change of officer.
+ - The Project Officer should be listed at Officers and Board of Directors and Contacts
+ - This person is established when the incubation committee recommends the project for graduation
+ - Your community can change the project officer as needed: YES
+ - Add an agenda item to the next board meeting so they can recognize the change of officer.
 
 ## Marketing
 Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one of the key benefits of joining the OSGeo foundation. The Marketing Committee requests:
 
 - [ ] Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts. This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
-  - [ ] Application 
-  - [ ] Application Quick Start
-  - [ ] Logo
-  - [ ] Graphical Image
+  - https://github.com/OSGeo/osgeo/tree/master/marketing/collateral/one-page-info/pgRouting
+  - Application 
+  - Application Quick Start
+  - Logo
+  - Graphical Image
 
 - [ ] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeoLive, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
-
+  - OSGeoLive
+    - https://live.osgeo.org/es/overview/pgrouting_overview.html
+    - https://live.osgeo.org/en/quickstart/pgrouting_quickstart.html
+  - DebianGIS https://salsa.debian.org/debian-gis-team/pgrouting
+  - Fedora https://src.fedoraproject.org/rpms/pgRouting
+  - Ubuntu https://packages.ubuntu.com/search?suite=all&searchon=names&keywords=pgrouting 
 
 ## Projects
 
@@ -134,10 +140,10 @@ Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one o
 The System Administration Committee is available to help with infrastructure and facilities. Information for this committee is collected as part of the Project Graduation Checklist.
 
 - The following should be set up:
- - [ ] A http://projectname.osgeo.org domain name: **the osgeo.org website should link to <https://pgrouting.org/>**
+ - [x] A https://pgrouting.osgeo.org domain name: **the osgeo.org website should link to <https://pgrouting.org/>**
 
 - A project may optionally request SAC help to make use 
-  - [ ] OSGeo issue tracker: **Not requested: issues are managed on [GitHub](https://github.com/geopython/pygeoapi/issues)**
-  - [ ] OSGeo mailing list: [exists already](https://lists.osgeo.org/mailman/listinfo/pgrouting-dev)
-  - [ ] OSGeo svn: **Not requested: pgrouting source code is managed on [GitHub](https://github.com/pgRouting/pgrouting)**
-  - [ ] https://downloads.osgeo.org: **Not requested: pgRouting releases are made available on [GitHub](https://github.com/pgRouting/pgrouting/releases)**
+  - [x] OSGeo issue tracker: **Not requested: issues are managed on [GitHub](https://github.com/geopython/pygeoapi/issues)**
+  - [x] OSGeo mailing list: [exists already](https://lists.osgeo.org/mailman/listinfo/pgrouting-dev)
+  - [x] OSGeo svn: **Not requested: pgrouting source code is managed on [GitHub](https://github.com/pgRouting/pgrouting)**
+  - [x] https://downloads.osgeo.org: **Not requested: pgRouting releases are made available on [GitHub](https://github.com/pgRouting/pgrouting/releases)**
