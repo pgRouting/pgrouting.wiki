@@ -37,7 +37,8 @@ The project has demonstrated that it has an open, active and healthy user and de
       - https://www.openhub.net/p/pgrouting
       - https://github.com/pgRouting/pgrouting/graphs/community
       - https://github.com/pgRouting/pgrouting/graphs/traffic
-    - [ ] Professional support options are **[TBD]**
+    - [x] Professional support options are mentioned in:
+      - https://docs.pgrouting.org/latest/en/support.html#commercial-support 
     - [x] Decisions are made openly via mailing list: https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
     - [x] PSC meetings are documented on NextCloud https://nextcloud.osgeo.org/apps/files/?dir=/pgRouting&fileid=6579998
     - [x] In support of an inclusive and welcoming community: the pgRouting code of conduct can always be found at https://github.com/pgRouting/pgrouting/blob/main/CODE_OF_CONDUCT.md
@@ -47,11 +48,16 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 We need to ensure that the project owns or otherwise has obtained the ability to release the project code by completing the following steps:
 
-- [ ] All project source code is available under an Open Source license
-- [ ] Project documentation is available under an open license (e.g. Creative Commons)
-- [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice
-- [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document 
-- [ ]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived 
+- [x] All project source code is available under an Open Source license
+  - Link to license: https://github.com/pgRouting/pgrouting/blob/main/LICENSE
+- [x] Project documentation is available under an open license (e.g. Creative Commons)
+  - All documentation files are under [Creative Commons License](https://raw.githubusercontent.com/pgRouting/pgrouting/main/doc/dijkstra/dijkstra-family.rst) and mentioned on the [Contribution Agreement](https://github.com/pgRouting/pgrouting/blob/main/CONTRIBUTING.md#contribution-agreement)
+- [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice
+- [x] The project maintains a list of all copyright holders identified in the Provenance Review Document
+  - [Provenance review](https://wiki.osgeo.org/wiki/Provenance_Review_pgRouting)
+- [x]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived
+  - Contributors & Contribution agreement: https://github.com/pgRouting/pgrouting/issues/2527
+  - All time contributors https://docs.pgrouting.org/3.6/en/pgRouting-introduction.html#individuals-in-alphabetical-order
 
 ## Processes
 
@@ -61,7 +67,6 @@ We need to ensure that the project owns or otherwise has obtained the ability to
  - GitHub issues: https://github.com/pgRouting/pgrouting/issues
 - [x] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
  - Developer's guide at https://docs.pgrouting.org/doxygen/
-   - [ ] Plan to move to wiki for more accessible update, and link from the website.
  - [ ] Release packaging guide at **[TBD]**
 - [x] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organizations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
    - Policies: https://github.com/pgRouting/admin/blob/master/RFC/RFC1.md
@@ -115,14 +120,14 @@ The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Boar
 ## Marketing
 Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one of the key benefits of joining the OSGeo foundation. The Marketing Committee requests:
 
-- [ ] Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts. This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
+- [x] Marketing artefacts have been created about the project in line with the incubation criteria listed in the OSGeo Marketing Committee's Marketing Artefacts. This lists the documentation requirements for OSGeo-Live. Marketing Artefacts include:
   - https://github.com/OSGeo/osgeo/tree/master/marketing/collateral/one-page-info/pgRouting
   - Application 
   - Application Quick Start
   - Logo
   - Graphical Image
 
-- [ ] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeoLive, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
+- [x] Ideally, stable version(s) of executable applications are bundled with appropriate distributions.  In most cases, this will at least include OSGeoLive, but may also include DebianGIS, UbuntuGIS, and/or osgeo4w, ms4w, etc.)
   - OSGeoLive
     - https://live.osgeo.org/es/overview/pgrouting_overview.html
     - https://live.osgeo.org/en/quickstart/pgrouting_quickstart.html
