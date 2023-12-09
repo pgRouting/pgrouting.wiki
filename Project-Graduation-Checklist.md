@@ -31,7 +31,7 @@ The project has demonstrated that it has an open, active and healthy user and de
     - [x] Bugs and features on GitHub at https://github.com/pgRouting/pgrouting/issues
     - [x] Discussion in [mailing list](https://lists.osgeo.org/mailman/listinfo/pgRouting-dev), [Gitter](https://gitter.im/pgRouting/pgrouting) and [GitHub discussions](https://github.com/pgRouting/pgrouting/discussions)
   - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Ex. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
-    - [ ] description of the developers **[TBD]** 
+    - [x] description of the developers 
       - [x] List of contributors: https://github.com/pgRouting/pgrouting/graphs/contributors
     - [x] Various statistics (including number of contributors) for the project can be found at 
       - https://www.openhub.net/p/pgrouting
@@ -67,7 +67,9 @@ We need to ensure that the project owns or otherwise has obtained the ability to
  - GitHub issues: https://github.com/pgRouting/pgrouting/issues
 - [x] The project has documented its management processes.  This is typically done within a Developers Guide or Project Management Plan.
  - Developer's guide at https://docs.pgrouting.org/doxygen/
- - [ ] Release packaging guide at **[TBD]**
+ - [x] Release packaging guide at 
+   * https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release
+   * https://github.com/pgRouting/pgrouting/wiki/pgRouting-Release-Process-Checklist
 - [x] The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organizations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
    - Policies: https://github.com/pgRouting/admin/blob/master/RFC/RFC1.md
  - [x] The project uses public communication channels for decision making to maintain transparency.  
@@ -137,8 +139,9 @@ Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one o
 
 ## Projects
 
-- [ ] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues.
-  - **[TBD]**
+- [x] Projects do not exist in isolation; and are expected to communicate and collaborate on key issues.
+  - We communicate with QGIS, PostGIS, PostgreSQL, MobilityDB and many others
+  - pgRouting has a plugin with QGIS
 
 ## SAC
 
