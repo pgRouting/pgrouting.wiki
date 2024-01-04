@@ -73,7 +73,7 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 | # | Title | Duration | Description
 |---|-----|---|-----|
 |1|  GRAPH C++ Boost graph algorithms |175 hours |[Implement 1 boost graph function](#details-of-idea-1-and-2)
-|2| GRAPH C++ Boost graph algorithms | 350 hours |[Implement 2 boost graph functions](https://github.com/pgRouting/pgrouting/wiki/GSoC-Ideas%3A-2023#details-of-idea-1-and-2)
+|2| GRAPH C++ Boost graph algorithms | 350 hours |[Implement 2 boost graph functions](#details-of-idea-1-and-2)
 
 **Note** 175/350 hours are based on previous programs. This will be updated once we know the official hours for the program.
 
