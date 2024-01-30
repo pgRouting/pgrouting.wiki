@@ -24,7 +24,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   - Gitter: https://gitter.im/pgRouting/pgrouting
   - GitHub Discussions: https://github.com/pgRouting/pgrouting/discussions
 - [x] Open decision making process.
-  - A [Project Steering Committee](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-October/002337.html) exists which was elected by the community on [limesurvey](https://limesurvey.osgeo.org/index.php?r=surveyAdministration/view&iSurveyID=256453)
+  - A [Project Steering Committee](https://pgrouting.org/development.html) exists which was elected by the community on [limesurvey](https://limesurvey.osgeo.org/index.php?r=surveyAdministration/view&iSurveyID=256453). The official announcement is available [here](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-October/002337.html) 
 - [x] Active and healthy community:
   - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
     - [x] Release processes and guidelines are open and documented [pgRouting How to make a release](https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release)
