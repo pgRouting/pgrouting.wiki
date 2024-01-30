@@ -88,9 +88,12 @@ We need to ensure that the project owns or otherwise has obtained the ability to
   - https://docs.pgrouting.org/doxygen/
   - [x] Including checkout and build instructions. 
     - https://docs.pgrouting.org/latest/en/pgRouting-installation.html
-  - [x] Including commented code, ideally published for developer use. Examples: jSphinx documentation for Python. 
+  - [x] Including commented code, ideally published for developer use. Examples: Sphinx documentation for Python. 
     - with doxygen
   - [x] Providing sufficient detail for an experienced programmer to contribute patches or a new module in accordance with the project's programming conventions.  
+    - Training videos. https://video.osgeo.org/c/pgrouting_gsoc/videos
+    - pgRouting Workshops. https://workshop.pgrouting.org/
+    - pgRouting Documentation. https://docs.pgrouting.org/latest/en/index.html
 
 ## Release Procedure
 In order to maintain a consistent level of quality, the project should follow defined release and testing processes.
