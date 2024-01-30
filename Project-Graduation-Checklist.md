@@ -107,6 +107,8 @@ In order to maintain a consistent level of quality, the project should follow de
   - Yes, automated testing through GitHub Actions
   - Unit tests exist at https://github.com/pgRouting/pgrouting/tree/main/pgtap
 - [x] Release and testing processes provide sufficient detail for an experienced programmer to follow
+  - pgRouting How to make a release. https://github.com/pgRouting/pgrouting/wiki/pgRouting---How-to-make-a-release
+  - pgRouting Release Process Checklist. https://github.com/pgRouting/pgrouting/wiki/pgRouting-Release-Process-Checklist
 
 
 # OSGeo Committees and Community
