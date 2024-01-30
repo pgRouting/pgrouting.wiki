@@ -42,7 +42,9 @@ The project has demonstrated that it has an open, active and healthy user and de
     - [x] Decisions are made openly via mailing list: https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
     - [x] PSC meetings are documented on NextCloud https://nextcloud.osgeo.org/apps/files/?dir=/pgRouting&fileid=6579998
     - [x] In support of an inclusive and welcoming community: the pgRouting code of conduct can always be found at https://github.com/pgRouting/pgrouting/blob/main/CODE_OF_CONDUCT.md
-    - [x] The project receives many contributions/fixes through: GitHub. https://github.com/pgRouting/pgrouting/issues
+    - [x] The project receives many contributions/fixes through: 
+      - GitHub. https://github.com/pgRouting/pgrouting/issues
+      - Google Summer of Code for new developers. https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code
 
 ## Copyright and License
 
