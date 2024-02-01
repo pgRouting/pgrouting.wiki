@@ -143,7 +143,11 @@ Access to OSGeo's Marketing_Committee and associated Marketing Pipeline is one o
     - https://live.osgeo.org/en/quickstart/pgrouting_quickstart.html
   - DebianGIS https://salsa.debian.org/debian-gis-team/pgrouting
   - Fedora https://src.fedoraproject.org/rpms/pgRouting
-  - Ubuntu https://packages.ubuntu.com/search?suite=all&searchon=names&keywords=pgrouting 
+  - Ubuntu https://packages.ubuntu.com/search?suite=all&searchon=names&keywords=pgrouting
+  - Cloud services: 
+    - amazon: https://aws.amazon.com/blogs/database/vehicle-routing-optimization-with-amazon-aurora-postgresql-compatible-edition/
+    - google: https://cloud.google.com/sql/docs/postgres/extensions#postgresql-extensions-supported-by-cloud-sql
+    - microsoft: https://techcommunity.microsoft.com/t5/azure-database-for-postgresql/introducing-support-for-pgrouting-and-plv8-extensions-in/ba-p/3552072
 
 ## Projects
 
