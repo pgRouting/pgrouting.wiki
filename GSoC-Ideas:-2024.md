@@ -38,7 +38,7 @@ So you are interested in becoming a Google Summer of Code student? This is great
 **Remember to be proactive**
 
 * Pick a bug or ask for one and work on fixing it so you learn the product and development environment
-* Discuss your ideas on the [pgrouting-dev list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev)
+* Discuss your ideas on the [pgrouting-dev list](https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17)
 * The best GSoC idea is **YOUR idea**! something that you are really interested in developing.
 
 We like contributions on the pgRouting's products:
