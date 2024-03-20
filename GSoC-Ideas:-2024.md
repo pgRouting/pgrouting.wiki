@@ -25,6 +25,7 @@ Our mentors can mentor any project (unless otherwise stated).
 [Regina Obe](https://github.com/robe2)| YES | 2021~2023 | PSC
 [Ashish Kumar](https://github.com/krashish8)| YES | 2022~2023 | GSoC-student 2020, 2021, PSC
 [Rahul Chauhan](https://github.com/rahulworld)| YES | 2020~2023 | GSoC-student 2017, 2018, PSC
+[Jose Rios](https://github.com/JoseKRV)| YES |  | PgRouting Contributor 
 
 
 # Introduction
