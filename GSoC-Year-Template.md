@@ -79,9 +79,9 @@ Each implemented function will be delivered with the relevant documentation and 
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | [@dkastl](https://github.com/dkastl) | Daniel Kastl |
-| 2nd Mentor | [@cayetanobv](https://github.com/cayetanobv) | Cayetano Benavent |
-| Student Developer | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
+| 1st Mentor | TBD| TBD |
+| 2nd Mentor | TBD | TBD |
+| Student Developer | TBD | TBD |
 
 # Timeline
 
