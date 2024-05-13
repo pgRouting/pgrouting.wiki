@@ -4,6 +4,7 @@
 * [[GsoC FAQ]]
 
 ## GSoC Students and Projects
+([[ Template | GSoC-Year-Template]])
 
 ### 2024 Projects
 
