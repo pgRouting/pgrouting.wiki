@@ -5,6 +5,8 @@
 
 ## GSoC Students and Projects
 
+### 2024 Projects
+
 ### 2023 Projects
 * Abhinav Jain ([[GSoC 2023 Implement pgr_withPointsKSP and Add Overloads | GSoC-2023-Implement-pgr_withPointsKSP-and-Add-Overloads]]) Indian Institute of Technology, Bombay
 * Aryan Gupta ([[GSoC 2023 GSoC 2023 Implementing Dijkstra’s Driving distance Function and its migration |GSoC 2023 Implementing Dijkstra’s Driving distance Function and its migration]]) Indian Institute of Information Technology, Sonepat
