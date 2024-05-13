@@ -1,1 +1,1 @@
-footer
+Contact: https://discourse.osgeo.org/c/pgrouting/pgrouting-dev
