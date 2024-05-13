@@ -57,29 +57,11 @@ Table of Contents
 
 ## Brief Description
 
-The project aims to add the following two algorithms in pgRouting during the GSoC ‘20 period:
-
-   - **Depth First Search**
-      - It is the implementation of a standard graph traversal algorithm for both directed graphs and undirected graphs.
-      - It has been implemented in Boost Graph Library as two different algorithms - **Boost::Depth First Search** for directed graphs and **Boost::Undirected DFS** for undirected graphs.
-      - One of its applications is to find any path in the graph from a source vertex to all other vertices.
-      - It has a linear time complexity of **O(|V| + |E|)**.
-
-   - **Sequential Vertex Coloring**
-      - It is an algorithm to compute the vertex coloring of a graph. This involves assigning colors to the vertices of a graph sequentially in such a way that no two adjacent vertices have the same color.
-      - It has been implemented in the Boost Graph Library as **Boost::Sequential Vertex Coloring** for undirected graphs.
-      - One of its applications is to check if a graph is [bipartite](https://en.wikipedia.org/wiki/Bipartite_graph).
-      - It has a time complexity of **O(|V| * (|d| + |k|))**, where |d| and |k| are the maximum degree and the number of colors used in the graph, respectively.
-
-The project also analyzes the behavior of several algorithms after ordering the input rows in a particular order.
+TBD
 
 ## State of the Project Before GSoC
 
-pgRouting currently does not have these algorithms implemented.
-
-   - **Depth First Search** is a standard graph searching algorithm and is used in various other already implemented algorithms such as Prim’s and Kruskal’s algorithm for finding MST. However, not a single standard function exists in pgRouting, either for directed graphs or for undirected graphs, i.e., pgRouting does not have it in the PostgreSQL functionality.
-
-   - **Sequential Vertex Coloring** is not implemented before in pgRouting, and a single standard function does not exist.
+TBD
 
 ## Deliverables
 
