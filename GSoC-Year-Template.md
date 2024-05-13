@@ -15,7 +15,7 @@ Table of Contents
          * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th)
          * [Week 2 (June 8th - June 14th)](#week-2-june-8th---june-14th)
          * [Week 3 (June 15th - June 21st)](#week-3-june-15th---june-21st)
-         * [Week 4 (June 22nd - June 28th)](#week-4-june-22nd---june-28th)
+         * [Week 4 (Plan X hours)](#week-4-june-22nd---june-28th)
       * [Second Coding Period (June 29th - July 26th)](#second-coding-period-june-29th---july-26th)
          * [Week 5 (June 29th - July 5th)](#week-5-june-29th---july-5th)
          * [Week 6 (July 6th - July 12th)](#week-6-july-6th---july-12th)
