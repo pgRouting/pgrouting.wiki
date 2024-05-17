@@ -252,7 +252,7 @@ TBD
 
 TBD
 
-## Pre-Bonding Period (February 25th - March 31st)
+## Pre-Bonding Period
 
 TBD
 
