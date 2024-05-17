@@ -8,49 +8,49 @@ Table of Contents
       * [Detailed Proposal](#detailed-proposal)
    * [Participants](#participants)
    * [Timeline](#timeline)
-      * [Community Bonding Period (May 4th - May 31st)](#community-bonding-period-may-4th---may-31st)
-         * [Week -1 (May 18th - May 24th)](#week--1-may-18th---may-24th)
-         * [Week 0 (May 25th - May 31st)](#week-0-may-25th---may-31st)
-      * [First Coding Period (June 1st - June 28th)](#first-coding-period-june-1st---june-28th)
-         * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th)
-         * [Week 2 (June 8th - June 14th)](#week-2-june-8th---june-14th)
-         * [Week 3 (June 15th - June 21st)](#week-3-june-15th---june-21st)
-         * [Week 4 (Plan X hours)](#week-4-june-22nd---june-28th)
-      * [Second Coding Period (June 29th - July 26th)](#second-coding-period-june-29th---july-26th)
-         * [Week 5 (June 29th - July 5th)](#week-5-june-29th---july-5th)
-         * [Week 6 (July 6th - July 12th)](#week-6-july-6th---july-12th)
-         * [Week 7 (July 13th - July 19th)](#week-7-july-13th---july-19th)
-         * [Week 8 (July 20th - July 26th)](#week-8-july-20th---july-26th)
-      * [Third Coding Period (July 27th - August 23rd)](#third-coding-period-july-27th---august-23rd)
-         * [Week 9 (July 27th - August 2nd)](#week-9-july-27th---august-2nd)
-         * [Week 10 (August 3rd - August 9th)](#week-10-august-3rd---august-9th)
-         * [Week 11 (August 10th - August 16th)](#week-11-august-10th---august-16th)
-         * [Week 12 (August 17th - August 23rd)](#week-12-august-17th---august-23rd)
+      * [Community Bonding Period](#community-bonding-period)
+         * [Week -1](#week--1)
+         * [Week 0](#week-0)
+      * [First Coding Period](#first-coding-period)
+         * [Week 1](#week-1)
+         * [Week 2](#week-2)
+         * [Week 3](#week-3)
+         * [Week 4 (Plan X hours)](#week-4)
+      * [Second Coding Period](#second-coding-period)
+         * [Week 5](#week-5)
+         * [Week 6](#week-6)
+         * [Week 7](#week-7)
+         * [Week 8](#week-8)
+      * [Third Coding Period](#third-coding-period)
+         * [Week 9](#week-9)
+         * [Week 10](#week-10)
+         * [Week 11](#week-11)
+         * [Week 12](#week-12)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Slides](#slides)
    * [Final Report](#final-report)
    * [Weekly Reports](#weekly-reports)
-      * [Third Evaluation Period (July 27th - August 23rd)](#third-evaluation-period-july-27th---august-23rd)
-         * [Week 12 (August 17th - August 23rd)](#week-12-august-17th---august-23rd-1)
-         * [Week 11 (August 10th - August 16th)](#week-11-august-10th---august-16th-1)
-         * [Week 10 (August 3rd - August 9th)](#week-10-august-3rd---august-9th-1)
-         * [Week 9 (July 27th - August 2nd)](#week-9-july-27th---august-2nd-1)
-      * [Second Evaluation Period (June 29th - July 26th)](#second-evaluation-period-june-29th---july-26th)
-         * [Week 8 (July 20th - July 26th)](#week-8-july-20th---july-26th-1)
-         * [Week 7 (July 13th - July 19th)](#week-7-july-13th---july-19th-1)
-         * [Week 6 (July 6th - July 12th)](#week-6-july-6th---july-12th-1)
-         * [Week 5 (June 29th - July 5th)](#week-5-june-29th---july-5th-1)
-      * [First Evaluation Period (June 1st - June 28th)](#first-evaluation-period-june-1st---june-28th)
-         * [Week 4 (June 22nd - June 28th)](#week-4-june-22nd---june-28th-1)
-         * [Week 3 (June 15th - June 21st)](#week-3-june-15th---june-21st-1)
-         * [Week 2 (June 8th - June 14th)](#week-2-june-8th---june-14th-1)
-         * [Week 1 (June 1st - June 7th)](#week-1-june-1st---june-7th-1)
-      * [Community Bonding Period (May 4th - May 31st)](#community-bonding-period-may-4th---may-31st-1)
-         * [Week 0 (May 25th - May 31st)](#week-0-may-25th---may-31st-1)
-         * [Week -1 (May 18th - May 24th)](#week--1-may-18th---may-24th-1)
+      * [Third Evaluation Period](#third-evaluation-period)
+         * [Week 12](#week-12)
+         * [Week 11](#week-11)
+         * [Week 10](#week-10)
+         * [Week 9](#week-9)
+      * [Second Evaluation Period](#second-evaluation-period)
+         * [Week 8](#week-8)
+         * [Week 7](#week-7)
+         * [Week 6](#week-6)
+         * [Week 5](#week-5)
+      * [First Evaluation Period](#first-evaluation-period)
+         * [Week 4](#week-4)
+         * [Week 3](#week-3)
+         * [Week 2](#week-2)
+         * [Week 1](#week-1)
+      * [Community Bonding Period](#community-bonding-period)
+         * [Week 0](#week-0)
+         * [Week -1](#week--1)
          * [Meeting Discussions](#meeting-discussions)
          * [Tasks](#tasks)
-      * [Pre-Bonding Period (February 25th - March 31st)](#pre-bonding-period-february-25th---march-31st)
+      * [Pre-Bonding Period](#pre-bonding-period)
    * [References](#references)
 
 # Proposal
@@ -65,15 +65,11 @@ TBD
 
 ## Deliverables
 
-1. **Implementation of Depth First Search algorithm:** The function `pgr_depthFirstSearch()` must be constructed which will be applicable for both directed and undirected graphs, and it will return a possible ordering of the vertices of the graph during depth-first search traversal.
-
-2. **Implementation of the Sequential Vertex Coloring algorithm:** The function ​ `pgr_sequentialVertexColoring()` must be constructed, and it will return the colors to be assigned to the vertices of the graph, in sequential order.
-
-Each implemented function will be delivered with the relevant documentation and the tests included.
+TBD
 
 ## Detailed Proposal 
 
-[Detailed Proposal in PDF format](https://drive.google.com/open?id=16PHHqPQkPakPDHe2pDihwqusOZ1cKvM6)
+TBD
 
 ## Participants
 
@@ -85,15 +81,9 @@ Each implemented function will be delivered with the relevant documentation and 
 
 # Timeline
 
-## Community Bonding Period (May 4th - May 31st)
+## Community Bonding Period
 
-- Set up the development environment.  
-- Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.  
-- Set up a wiki page to keep track of weekly progress.  
-- Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.  
-- Learn to create unit tests using pgTap.  
-- Implement simple dummy functions to better understand pgRouting.  
+TBD
 
 #### Note:
 
@@ -101,67 +91,65 @@ Due to the Coronavirus pandemic, the University Exams have been shifted. As per 
 
 So, in order to ensure that the project is completed before the deadline, I plan to work during the latter part of the Community Bonding Period and **complete the tasks of Week 1 and Week 2 during the Week -1 and Week 0** of the Community Bonding Period.
 
-### Week -1 (May 18th - May 24th)
+### Week -1
 
-- Developing `pgr_depthFirstSearch()` starts.
-- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+TBD
 
-### Week 0 (May 25th - May 31st)
+### Week 0
 
-- Read data from PostgreSQL.
-- Transform data to C++ containers suitable for using with Boost.
+TBD
 
-## First Coding Period (June 1st - June 28th)
+## First Coding Period
 
-### Week 1 (June 1st - June 7th)
+### Week 1
 
 - Work on the feedback from the previous weeks, and complete any pending work.
 - Prepare for the forthcoming weeks.
 
-### Week 2 (June 8th - June 14th)
+### Week 2
 
 - Work on the feedback from the previous weeks, and complete any pending work.
 - Prepare for the forthcoming weeks.
 
-### Week 3 (June 15th - June 21st)
+### Week 3
 
 - Create the necessary class wrappers for the Boost function.
 - Process the data with the Boost function.
 - Transform results to C containers suitable for passing to PostgreSQL.
 
-### Week 4 (June 22nd - June 28th)
+### Week 4
 
 - Prepare user documentation.
 - Create suitable queries using the sample data of the pgRouting documentation.
 - Create the first term report.
 
-## Second Coding Period (June 29th - July 26th)
+## Second Coding Period
 
-### Week 5 (June 29th - July 5th)
+### Week 5 
 
 - Developing `pgr_sequentialVertexColoring()` starts.
 - Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
 
-### Week 6 (July 6th - July 12th)
+### Week 6 
 
 - Read data from PostgreSQL.
 - Transform data to C++ containers suitable for using with Boost.
 
-### Week 7 (July 13th - July 19th)
+### Week 7 
 
 - Create the necessary class wrappers for the Boost function.
 - Process the data with the Boost function.
 - Transform results to C containers suitable for passing to PostgreSQL.
 
-### Week 8 (July 20th - July 26th)
+### Week 8 
 
 - Prepare user documentation.
 - Create suitable queries using the sample data of the pgRouting documentation.
 - Create the second term report.
 
-## Third Coding Period (July 27th - August 23rd)
+## Third Coding Period
 
-### Week 9 (July 27th - August 2nd)
+### Week 9
 
 - Tests for function `pgr_depthFirstSearch()`.
     - create pgTap tests to check no server crash.
@@ -174,7 +162,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - Basic implementation of the function.
 - Basic testing.
 
-### Week 10 (August 3rd - August 9th) 
+### Week 10  
 
 - Tests for function `pgr_sequentialVertexColoring()`.
     - create pgTap tests to check no server crash.
@@ -187,11 +175,11 @@ So, in order to ensure that the project is completed before the deadline, I plan
 - Basic implementation of the function.
 - Basic testing.
 
-### Week 11 (August 10th - August 16th) 
+### Week 11  
 
 - Integration to the [develop branch](https://github.com/pgRouting/pgrouting/tree/develop) in the main repository.
 
-### Week 12 (August 17th - August 23rd)
+### Week 12 
 
 - Preparation of final report.
 
@@ -308,9 +296,9 @@ Ashish Kumar.
 
 # Weekly Reports
 
-## Third Evaluation Period (July 27th - August 23rd)
+## Third Evaluation Period
 
-### Week 12 (August 17th - August 23rd)
+### Week 12
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-August/004616.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002122.html)
 
@@ -323,7 +311,7 @@ Ashish Kumar.
 
     - I will wrap up my projects and submit the final evaluation of my mentors.
 
-### Week 11 (August 10th - August 16th)
+### Week 11 
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-August/004602.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002119.html)
 
@@ -344,7 +332,7 @@ Ashish Kumar.
 
     - No blocking issues, just my college has opened, so I have to devote some time to the classes and other works related to that.
 
-### Week 10 (August 3rd - August 9th)
+### Week 10 
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-August/004590.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002116.html)
 
@@ -366,7 +354,7 @@ Ashish Kumar.
 
     - No blocking issues.
 
-### Week 9 (July 27th - August 2nd)
+### Week 9 
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-August/004580.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-August/002112.html)
 
@@ -391,9 +379,9 @@ Ashish Kumar.
 
     - No blocking issues.
 
-## Second Evaluation Period (June 29th - July 26th)
+## Second Evaluation Period 
 
-### Week 8 (July 20th - July 26th)
+### Week 8
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004569.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002110.html)
 
@@ -415,7 +403,7 @@ Ashish Kumar.
 
     - No blocking issues.
 
-### Week 7 (July 13th - July 19th)
+### Week 7
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004558.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002107.html)
 
@@ -443,7 +431,7 @@ Ashish Kumar.
 
     - **June 14th**: Rebased the `pgr_depthFirstSearch` and `pgr_sequentialVertexColoring` branch to the develop branch of pgRouting repository and the `fixing-ordering-issues-in-v3` branch to the master branch of pgRouting repository.
 
-### Week 6 (July 6th - July 12th)
+### Week 6
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004545.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002100.html)
 
@@ -468,7 +456,7 @@ Ashish Kumar.
 
     - No blocking issues.
 
-### Week 5 (June 29th - July 5th)
+### Week 5
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-July/004535.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-July/002094.html)
 
@@ -507,9 +495,9 @@ Ashish Kumar.
       - **June 30th**: Discussed and presented all the work I had done so far, for the GSoC '20 program, with the mentor, who reviewed the work and suggested some modifications.
       - **July 2nd**: Attended and reviewed the workshop of MobilityDB team with pgRouting and PostGIS.
 
-## First Evaluation Period (June 1st - June 28th)
+## First Evaluation Period
 
-### Week 4 (June 22nd - June 28th)
+### Week 4
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004522.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002086.html)
 
@@ -534,7 +522,7 @@ Ashish Kumar.
 
     - This isn't a blocking issue, but I could not figure out how to create a graph with isolated vertices in pgRouting using the `insert_edges` function present. Creating a graph with isolated vertices may be needed in future.
 
-### Week 3 (June 15th - June 21st)
+### Week 3 
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004509.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002083.html)
 
@@ -564,7 +552,7 @@ Ashish Kumar.
 
     - This isn't actually a "blocking" issue, but it would be great if it is fixed. The GitHub build is always failing, probably because the postgresql on port 5433 is down. The builds on Travis and Appveyor are successfully passing.
 
-### Week 2 (June 8th - June 14th)
+### Week 2 
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004499.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002080.html)
 
@@ -591,7 +579,7 @@ Ashish Kumar.
 
     - No blocking issues.
 
-### Week 1 (June 1st - June 7th) 
+### Week 1  
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-June/004488.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002078.html)
 
@@ -656,7 +644,7 @@ Ashish Kumar.
     - **May 26th**: More discussions regarding the functionality request of the `pgr_dijkstra` with the combinations SQL.
     - **May 28th**: Discussion regarding Contraction Techniques in pgRouting.
 
-### Week -1 (May 18th - May 24th)
+### Week -1 
 
 * **Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2020-May/004465.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-May/002057.html)
 
