@@ -65,15 +65,10 @@ TBD
 
 ## Deliverables
 
-1. **Implementation of Depth First Search algorithm:** The function `pgr_depthFirstSearch()` must be constructed which will be applicable for both directed and undirected graphs, and it will return a possible ordering of the vertices of the graph during depth-first search traversal.
-
-2. **Implementation of the Sequential Vertex Coloring algorithm:** The function ​ `pgr_sequentialVertexColoring()` must be constructed, and it will return the colors to be assigned to the vertices of the graph, in sequential order.
-
-Each implemented function will be delivered with the relevant documentation and the tests included.
+TBD
 
 ## Detailed Proposal 
-
-[Detailed Proposal in PDF format](https://drive.google.com/open?id=16PHHqPQkPakPDHe2pDihwqusOZ1cKvM6)
+TBD
 
 ## Participants
 
@@ -85,115 +80,66 @@ Each implemented function will be delivered with the relevant documentation and 
 
 # Timeline
 
-## Community Bonding Period (May 4th - May 31st)
-
-- Set up the development environment.  
-- Interact with mentors, introduce myself to the community, and actively get involved in the discussion.
-- Get familiar with pgRouting’s development style. Understand expected coding, documentation, and testing standards set by pgRouting.  
-- Set up a wiki page to keep track of weekly progress.  
-- Develop a better understanding of PostgreSQL, PostGIS, Pl/pgSQL, and how they interact with pgRouting.  
-- Learn to create unit tests using pgTap.  
-- Implement simple dummy functions to better understand pgRouting.  
-
-#### Note:
-
-Due to the Coronavirus pandemic, the University Exams have been shifted. As per the current schedule, the exams are **likely to occur between June 1st - June 17th (Week 1 and Week 2)** in my college. Therefore, I need to have a buffer time of those 2 weeks to utilize for the exams, and the amount of work accomplished in those weeks will be dependent on how much free time I get. 
-
-So, in order to ensure that the project is completed before the deadline, I plan to work during the latter part of the Community Bonding Period and **complete the tasks of Week 1 and Week 2 during the Week -1 and Week 0** of the Community Bonding Period.
+## Community Bonding Period ( TBD hrs)
+TBD
 
 ### Week -1 (May 18th - May 24th)
 
-- Developing `pgr_depthFirstSearch()` starts.
-- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+TBD
 
 ### Week 0 (May 25th - May 31st)
 
-- Read data from PostgreSQL.
-- Transform data to C++ containers suitable for using with Boost.
+TBD
 
 ## First Coding Period (June 1st - June 28th)
 
 ### Week 1 (June 1st - June 7th)
 
-- Work on the feedback from the previous weeks, and complete any pending work.
-- Prepare for the forthcoming weeks.
+TBD
 
 ### Week 2 (June 8th - June 14th)
-
-- Work on the feedback from the previous weeks, and complete any pending work.
-- Prepare for the forthcoming weeks.
+TBD
 
 ### Week 3 (June 15th - June 21st)
 
-- Create the necessary class wrappers for the Boost function.
-- Process the data with the Boost function.
-- Transform results to C containers suitable for passing to PostgreSQL.
+TBD
 
 ### Week 4 (June 22nd - June 28th)
-
-- Prepare user documentation.
-- Create suitable queries using the sample data of the pgRouting documentation.
-- Create the first term report.
+TBD
 
 ## Second Coding Period (June 29th - July 26th)
 
 ### Week 5 (June 29th - July 5th)
-
-- Developing `pgr_sequentialVertexColoring()` starts.
-- Create a basic skeleton for C, C++, SQL code, and for documentation and tests.
+TBD
 
 ### Week 6 (July 6th - July 12th)
 
-- Read data from PostgreSQL.
-- Transform data to C++ containers suitable for using with Boost.
+TBD
 
 ### Week 7 (July 13th - July 19th)
 
-- Create the necessary class wrappers for the Boost function.
-- Process the data with the Boost function.
-- Transform results to C containers suitable for passing to PostgreSQL.
+TBD
 
 ### Week 8 (July 20th - July 26th)
 
-- Prepare user documentation.
-- Create suitable queries using the sample data of the pgRouting documentation.
-- Create the second term report.
+TBD
 
 ## Third Coding Period (July 27th - August 23rd)
 
 ### Week 9 (July 27th - August 2nd)
 
-- Tests for function `pgr_depthFirstSearch()`.
-    - create pgTap tests to check no server crash.
-    - create pgTap unit tests for expected results for different small graphs:
-        - one vertex graph
-        - one edge graph
-        - two edge graph
-        - cycle graph with 3 edges
-- Work on the feedback provided from the second evaluation.
-- Basic implementation of the function.
-- Basic testing.
+TBD
 
 ### Week 10 (August 3rd - August 9th) 
 
-- Tests for function `pgr_sequentialVertexColoring()`.
-    - create pgTap tests to check no server crash.
-    - create pgTap unit tests for expected results for different small graphs:
-        - one vertex graph
-        - one edge graph
-        - two edge graph
-        - cycle graph with 3 edges
-- Work on the feedback provided from the second evaluation.
-- Basic implementation of the function.
-- Basic testing.
+TBD
 
 ### Week 11 (August 10th - August 16th) 
-
-- Integration to the [develop branch](https://github.com/pgRouting/pgrouting/tree/develop) in the main repository.
+TBD
 
 ### Week 12 (August 17th - August 23rd)
 
-- Preparation of final report.
+TBD
 
 # Log of Pull Requests
 
@@ -201,7 +147,7 @@ So, in order to ensure that the project is completed before the deadline, I plan
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#1604](https://github.com/pgRouting/pgrouting/pull/1604) | [GSoC-2020] Fixed coloring family and pgr_sequentialVertexColoring documentation | August 14th, 2020 | Merged |
+| [# 1604](https://github.com/pgRouting/pgrouting/pull/) | TBD |TBD| TBD |
 | [#1602](https://github.com/pgRouting/pgrouting/pull/1602) | [GSoC-2020] Removed the generated links from linkcheck_ignore | August 10th, 2020 | Merged |
 | [#1599](https://github.com/pgRouting/pgrouting/pull/1599) | [GSoC-2020] Experimental Functions - pgr_depthFirstSearch, pgr_sequentialVertexColoring | August 6th, 2020 | Merged |
 | [#121](https://github.com/pgRouting/GSoC-pgRouting/pull/121) | Code review GSoC-2020 Week 10 | August 6th, 2020 | Merged |
