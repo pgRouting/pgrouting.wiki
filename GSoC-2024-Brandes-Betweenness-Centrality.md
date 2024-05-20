@@ -244,7 +244,25 @@ TBD
 
 ### Week -1 
 
-TBD
+* Report Email (WIP)
+
+* What I got done this week?
+  * Finished up cleaning up the Wiki template and started filling in the relevant fields.
+  * Finished filling up the OSGeos wiki for OSGeo-GSoC 2024.
+
+* What I Plan on doing next week?
+  * Finish up and streamline the wiki and weekly reports.
+  * Go through and study BGL documentation for brandes betweenness centrality and run samples.
+  * Go through pgRouting docs and the entire study material videos provided during the applications period. ([Link to Training Videos](https://video.osgeo.org/c/pgrouting_gsoc/videos?s=1))  
+  * Start planning how to implement pgr_brandesBetweennessCentrality() and the work for the coding period starting from next week
+  * Create my own branch (from develop/upstream)
+  * Plan out how to structure my weeks and daily routine to meet the Mid-Term Evaluation deliverables
+
+* Am I Blocked on anything? 
+  * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. I will keep the mentors posted on any updates I have which may affect my work with feasible alternatives for both the mentors and I. The work will not be compromised upon and all the deliverables will be completed on time.
+
+* Meetings attended this week:
+  * **May 13th 2024**: Introductory meeting and briefing upon basic tasks to do after missing the first meeting on **May 6th** (missed by me)
 
 ### Meeting Discussions
 
