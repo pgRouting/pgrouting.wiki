@@ -57,19 +57,36 @@ Table of Contents
 
 ## Brief Description
 
-TBD
+The project aims to add the following algorithm to in pgRouting during GSoC 2024:
+
+* **Brandes Betweenness Centrality**
+
+  * Betweenness centrality is a measure of node importance based on the number of shortest paths between other node pairs that pass through that node.
+  * Brandes's algorithm exploits the sparse nature of typical real-world graphs, and computes the betweenness centrality score for all vertices in the graph
+  * It is implemented in the Boost Graph Library as **Boost::brandes_betweenness_centrality**
+  * It works **O(VE)** for unweighted graphs and **O(VE + V(V+E) log V)** for weighted graphs. The space complexity is **O(VE)**. 
+[V = number of vertices of the graph; E = number of edges of the graph]
+
+
 
 ## State of the Project Before GSoC
 
-TBD
+Currently there are no algorithms in pgRouting which compute Graph Metrics like  betweenness centrality, bandwidth etc.
 
 ## Deliverables
 
-TBD
+* Implementation of pgr_brandesBetweennessCentrality()
+* Code with detailed and essential comments following the style guide and best practices
+* User’s documentation of the function
+* Basic pgTap test cases
+* A wiki page detailing weekly progress
+* Detailed report for the first and final evaluations
+
+
 
 ## Detailed Proposal 
 
-TBD
+[Detailed Proposal Link (Google Doc)](https://docs.google.com/document/d/1RAfzWgrFpuutzdVKyVAwk3D_xIdlG5MhGh0vdNkWTiQ/edit?pli=1#heading=h.7seqzqurgvux)
 
 ## Participants
 
@@ -149,26 +166,11 @@ TBD
 
 # Log of Pull Requests
 
-[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Akrashish8)
+Link to all the Pull Requests made in GSoC-pgRouting repository
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#1604](https://github.com/pgRouting/pgrouting/pull/1604) | [GSoC-2020] Fixed coloring family and pgr_sequentialVertexColoring documentation | August 14th, 2020 | Merged |
-| [#1602](https://github.com/pgRouting/pgrouting/pull/1602) | [GSoC-2020] Removed the generated links from linkcheck_ignore | August 10th, 2020 | Merged |
-| [#1599](https://github.com/pgRouting/pgrouting/pull/1599) | [GSoC-2020] Experimental Functions - pgr_depthFirstSearch, pgr_sequentialVertexColoring | August 6th, 2020 | Merged |
-| [#121](https://github.com/pgRouting/GSoC-pgRouting/pull/121) | Code review GSoC-2020 Week 10 | August 6th, 2020 | Merged |
-| [#114](https://github.com/pgRouting/GSoC-pgRouting/pull/114) | pgr_depthFirstSearch and code review GSoC-2020 Week 9 | August 2nd, 2020 | Merged |
-| [#108](https://github.com/pgRouting/GSoC-pgRouting/pull/108) | Ashish GSoC-2020 Week 8 | July 24th, 2020 | Merged |
-| [List of PRs](https://github.com/pgRouting/GSoC-pgRouting/issues?q=label%3Aordering) | PRs and Issues labeled ordering | July 24th, 2020 | Merged |
-| [#65](https://github.com/pgRouting/GSoC-pgRouting/pull/65) | Fixing ordering issues in v3 GSoC-2020 Week 7 | July 18th, 2020 | Merged |
-| [#59](https://github.com/pgRouting/GSoC-pgRouting/pull/59) | pgr_sequentialVertexColoring GSoC-2020 Week 6 | July 11th, 2020 | Merged |
-| [#54](https://github.com/pgRouting/GSoC-pgRouting/pull/54) | pgr_sequentialVertexColoring GSoC-2020 Week 5 | July 4th, 2020 | Merged |
-| [#50](https://github.com/pgRouting/GSoC-pgRouting/pull/50) | pgr_sequentialVertexColoring GSoC-2020 Week 4 | June 26th, 2020 | Merged |
-| [#46](https://github.com/pgRouting/GSoC-pgRouting/pull/46) | pgr_sequentialVertexColoring GSoC-2020 Week 3 | June 19th, 2020 | Merged |
-| [#43](https://github.com/pgRouting/GSoC-pgRouting/pull/43) | pgr_depthFirstSearch GSoC-2020 Week 2 | June 13th, 2020 | Merged |
-| [#39](https://github.com/pgRouting/GSoC-pgRouting/pull/39) | pgr_depthFirstSearch GSoC-2020 Week 1 | June 6th, 2020 | Merged |
-| [#38](https://github.com/pgRouting/GSoC-pgRouting/pull/38) | pgr_depthFirstSearch GSoC-2020 Week 0 | May 29th, 2020 | Merged |
-| [#34](https://github.com/pgRouting/GSoC-pgRouting/pull/34) | pgr_depthFirstSearch GSoC-2020 Week -1 | May 25th, 2020 | Merged |
+|     TBD      |     TBD     | TBD  |  TBD   |
 
 # Slides
 
