@@ -100,69 +100,92 @@ Currently there are no algorithms in pgRouting which compute Graph Metrics like 
 
 ## Community Bonding Period
 
-TBD
+*Introduce myself to the pgRouting mentor(s) and other community members
+*Set up my development environment 
+*Familiarize myself with the pgRouting codebase and development practices
+*Learn pgTap and Boost Graph Library to help with the project 
+*Setup wiki page for tracking weekly progress of the project
+*Participate in community discussions, meetings, or forums to engage with the project
+*Engage with PostgreSQL and PostGIS to gain more insight and comfort for working on the project
+
 
 ### Week -1
 
-TBD
+*Introduce myself to the pgRouting mentor(s) and other community members
+*Set up my development environment 
+*Setup wiki page for tracking weekly progress of the project'
 
 ### Week 0
 
-TBD
+*Familiarize myself with the pgRouting codebase, documentation and development practices
+*Study the Boost Graph Library and Brandes algorithm implementation to help with the project 
+*Go through training videos provided during the application period
+
 
 ## First Coding Period
 
 ### Week 1
 
-TBD
+*Start designing pgr_brandesBetweennessCentrality()
+*Prepare basic framework for C,C++,sql code
 
 ### Week 2
 
-TBD
+*Create basic framework for tests and documentation
+*Start implementing pgr_brandesBetweennessCentrality()
 
 ### Week 3
 
-TBD
+*Read data from user (postgresql)
+*Start creating pipeline to process SQL data to C function
 
 ### Week 4
 
-TBD
-
-## Second Coding Period
+*Finish data pipeline from SQL to C function 
+*Write helper class and wrappers
+*C driver to use Boost C++ function 
 
 ### Week 5 
 
-TBD
+*Create  sql query examples
+*Work on tasks for midterm evaluation submission
 
 ### Week 6 
 
-TBD
+*Finalize the function and documentation
+*Prepare report for first evaluation
 
-### Week 7 
 
-TBD
+## Second Coding Period
 
-### Week 8 
+### Week 7
 
-TBD
 
-## Third Coding Period
+
+### Week 8
+
+*Fix all bugs and documentation problems
+*Create example queries for documentation using pgRouting Sample Data
 
 ### Week 9
 
-TBD
+Fix all bugs and documentation problems
+Create example queries for documentation using pgRouting Sample Data
 
-### Week 10  
 
-TBD
+### Week 10
 
-### Week 11  
+*Fix any remaining bugs and documentation problems
 
-TBD
+### Week 11
 
-### Week 12 
+*Prepare PR to the develop branch to the main repository
+*Prepare for finalizing the project and review the work
 
-TBD
+### Week 12
+
+*Prepare final evaluation report and finish any remaining tasks
+*Submit Final evaluation report
 
 # Log of Pull Requests
 
