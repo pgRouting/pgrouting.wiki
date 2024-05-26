@@ -262,7 +262,7 @@ TBD
 TBD
 
 ### Week 0
-*Report Email [SoC] [pgRouting-dev]
+* Report Email [SoC] [pgRouting-dev]
 
 * What I got done this week?
   * Finished Wiki setup
