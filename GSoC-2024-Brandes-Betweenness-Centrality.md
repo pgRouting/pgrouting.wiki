@@ -263,11 +263,26 @@ TBD
 
 ### Week 0
 
-TBD
+* What I got done this week?
+  * Finished Wiki setup
+  * Went through brandes_betweenness_centrality documentation and ran code samples
+  * Went through OSGeo pgRouting training videos
+  * Setup the development environment
+
+* What I Plan on doing next week?
+  * Discuss implementation details in the next meeting
+  * Prepare basic framework for the C, C++, SQL code
+  * start designing pgr_betweennessCentrality() (name to be finalized soon)
+* Am I Blocked on anything? 
+  * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. I will keep the mentors posted on any updates I have which may affect my work with feasible alternatives for both the mentors and I. The work will not be compromised upon and all the deliverables will be completed on time.
+
+* Meetings attended this week:
+  * **May 19th 2024**: File structure and basic output testing and pgtap tests were discussed
 
 ### Week -1 
 
-* Report Email (WIP)
+* Report Email [[SoC]](https://discourse.osgeo.org/t/gsoc-2024-week-1-report-pgrouting-implementing-brandes-betweenness-centrality/28276) 
+ [[pgRouting-dev]](https://discourse.osgeo.org/t/gsoc-2024-week-1-report/28277)
 
 * What I got done this week?
   * Finished up cleaning up the Wiki template and started filling in the relevant fields.
