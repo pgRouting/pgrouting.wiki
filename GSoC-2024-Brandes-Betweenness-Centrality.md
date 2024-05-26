@@ -16,12 +16,11 @@ Table of Contents
          * [Week 2](#week-2)
          * [Week 3](#week-3)
          * [Week 4 (Plan X hours)](#week-4)
-      * [Second Coding Period](#second-coding-period)
          * [Week 5](#week-5)
          * [Week 6](#week-6)
+      * [Second Coding Period](#second-coding-period)
          * [Week 7](#week-7)
          * [Week 8](#week-8)
-      * [Third Coding Period](#third-coding-period)
          * [Week 9](#week-9)
          * [Week 10](#week-10)
          * [Week 11](#week-11)
@@ -30,17 +29,16 @@ Table of Contents
    * [Slides](#slides)
    * [Final Report](#final-report)
    * [Weekly Reports](#weekly-reports)
-      * [Third Evaluation Period](#third-evaluation-period)
+      * [Second Evaluation Period](#second-evaluation-period)
          * [Week 12](#week-12)
          * [Week 11](#week-11)
          * [Week 10](#week-10)
          * [Week 9](#week-9)
-      * [Second Evaluation Period](#second-evaluation-period)
          * [Week 8](#week-8)
          * [Week 7](#week-7)
+      * [First Evaluation Period](#first-evaluation-period)
          * [Week 6](#week-6)
          * [Week 5](#week-5)
-      * [First Evaluation Period](#first-evaluation-period)
          * [Week 4](#week-4)
          * [Week 3](#week-3)
          * [Week 2](#week-2)
@@ -205,7 +203,9 @@ TBD
 
 # Weekly Reports
 
-## Third Evaluation Period
+## Second Evaluation Period
+
+TBD
 
 ### Week 12
 
@@ -231,6 +231,10 @@ TBD
 
 TBD
 
+## First Evaluation Period
+
+TBD
+
 ### Week 6
 
 TBD
@@ -239,7 +243,6 @@ TBD
 
 TBD
 
-## First Evaluation Period
 
 ### Week 4
 
