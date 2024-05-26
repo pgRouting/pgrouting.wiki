@@ -262,7 +262,7 @@ TBD
 TBD
 
 ### Week 0
-* Report Email [SoC] [pgRouting-dev]
+* Report Email [[SoC]](https://discourse.osgeo.org/t/gsoc-2024-week-0-report-pgrouting-implementing-brandes-betweenness-centrality/28283) [pgRouting-dev] [[pgRouting-dev]](https://discourse.osgeo.org/t/gsoc-2024-week-0-report/28284)
 
 * What I got done this week?
   * Finished Wiki setup
