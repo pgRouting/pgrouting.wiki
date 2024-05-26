@@ -158,7 +158,7 @@ Currently there are no algorithms in pgRouting which compute Graph Metrics like 
 
 ### Week 7
 
-
+Work on feedback from the first evaluation
 
 ### Week 8
 
@@ -205,8 +205,6 @@ TBD
 
 ## Second Evaluation Period
 
-TBD
-
 ### Week 12
 
 TBD
@@ -232,8 +230,6 @@ TBD
 TBD
 
 ## First Evaluation Period
-
-TBD
 
 ### Week 6
 
