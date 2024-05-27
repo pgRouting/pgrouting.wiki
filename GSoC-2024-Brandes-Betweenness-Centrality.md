@@ -211,64 +211,7 @@ TBD
 
 TBD
 
-# Weekly Reports
-
-## Second Evaluation Period
-
-### Week 12
-
-TBD
-
-### Week 11 
-
-TBD
-
-### Week 10 
-
-TBD
-
-### Week 9 
-
-TBD
-
-### Week 8
-
-TBD
-
-### Week 7
-
-TBD
-
-## First Evaluation Period
-
-### Week 6
-
-TBD
-
-### Week 5
-
-TBD
-
-
-### Week 4
-
-TBD
-
-### Week 3 
-
-TBD
-
-### Week 2 
-
-TBD
-
-### Week 1  
-
-TBD
-
-## Community Bonding Period
-
-TBD
+# Community Bonding Period
 
 ### Week 0
 * Report Email [[SoC]](https://discourse.osgeo.org/t/gsoc-2024-week-0-report-pgrouting-implementing-brandes-betweenness-centrality/28283) [[pgRouting-dev]](https://discourse.osgeo.org/t/gsoc-2024-week-0-report/28284)
