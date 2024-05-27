@@ -127,6 +127,16 @@ Currently there are no algorithms in pgRouting which compute Graph Metrics like 
 * Start designing pgr_brandesBetweennessCentrality()
 * Prepare basic framework for C,C++,sql code
 
+***
+
+### Weekly Report
+
+Pull Request of the week: [#376](https://github.com/pgRouting/GSoC-pgRouting/pull/376)
+
+WIP
+
+***
+
 ### Week 2
 
 * Create basic framework for tests and documentation
