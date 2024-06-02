@@ -131,9 +131,22 @@ Currently there are no algorithms in pgRouting which compute Graph Metrics like 
 
 ### Weekly Report
 
-Pull Request of the week: [#376](https://github.com/pgRouting/GSoC-pgRouting/pull/376)
+Pull Request of the week: [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)
 
-WIP
+* Report Email WIP
+
+* What I got done this week?
+  WIP
+
+* What I Plan on doing next week?
+  WIP
+
+* Am I Blocked on anything? 
+  * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. Luckily, I will have my holidays from June 15th and will be able to dedicate more time to cover up for the previous weeks.
+
+* Meetings attended this week:
+  * **May 27th 2024**: Introductory meeting and briefing upon basic tasks to do after missing the first meeting on **May 6th** (missed by me)
+
 
 ***
 
@@ -201,7 +214,7 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-|     [#376](https://github.com/pgRouting/GSoC-pgRouting/pull/376)      |     Week 1 Pull request    | May 27 2024  |  WIP   |
+|    [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)|     Week 1 Pull request    | May 27 2024  |  WIP   |
 
 # Slides
 
