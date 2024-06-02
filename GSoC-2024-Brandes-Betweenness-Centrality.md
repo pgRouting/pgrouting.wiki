@@ -136,16 +136,28 @@ Pull Request of the week: [#378](https://github.com/pgRouting/GSoC-pgRouting/pul
 * Report Email WIP
 
 * What I got done this week?
-  WIP
+- [x] Changed the name of the function from ```pgr_bradesBetweennessCentrality``` to just ```pgr_centrality```
+- [x] Added some of the necessary files for implementing ```pgr_centrality```.
+  - [x] ```doc/metrics/``` - CMakeLists.txt,  metrics-family.rst,  pgr_centrality.rst
+  - [x] ```docqueries/metrics``` - CMakeLists.txt,  doc-centrality.result,  doc-centrality.test.sql,  test.conf
+  - [x] ```sql/metrics``` - CMakeLists.txt, _centrality.sql,  centrality.sql  
+  - [x] ```src/metrics``` - CMakeLists.txt, centrality.c, centrality_driver.cpp
+  - [ ] ```include/drivers``` - Was not sure about what to add since there were two allpairs folders.
+  - [ ] ```pgtap/metrics``` - Did not add as I wont be working on it just yet and I was unsure about what files I had to add.
+- [x] Modified the files in the sql/ and src/ directories (licenses and function names)
+- [x] Added metrics to configuration.conf
+- [x] Studied BGL's Brandes Algorithm for Betweenness Centrality and wrote a small code snippet for it on the sample data.[(Link)](https://github.com/bedupako12mas/pgRouting-Sample-Data/tree/main)
 
 * What I Plan on doing next week?
-  WIP
+  * Finishing up the basic code skeleton by adding the relevant driver files and pgtap files.
+  * Start working on sample test cases for the documentation and on the documentation
 
 * Am I Blocked on anything? 
-  * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. Luckily, I will have my holidays from June 15th and will be able to dedicate more time to cover up for the previous weeks.
+  * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. 
+Luckily, I will have my holidays from June 15th and will be able to dedicate more time to cover up for the previous weeks.
 
 * Meetings attended this week:
-  * **May 27th 2024**: Introductory meeting and briefing upon basic tasks to do after missing the first meeting on **May 6th** (missed by me)
+  * **May 27th 2024**: Workflow for coding period and basic file structure was discussed
 
 
 ***
@@ -243,7 +255,7 @@ TBD
   * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. I will keep the mentors posted on any updates I have which may affect my work with feasible alternatives for both the mentors and I. The work will not be compromised upon and all the deliverables will be completed on time.
 
 * Meetings attended this week:
-  * **May 19th 2024**: File structure and implemtation details, basic output testing and pgtap tests were discussed
+  * **May 19th 2024**: File structure and implementation details, basic output testing and pgtap tests were discussed
 
 ### Week -1 
 
