@@ -177,6 +177,11 @@ Pull Request of the week: [#383](https://github.com/pgRouting/GSoC-pgRouting/pul
 - [x] Attended weekly meeting on 3rd June 2024
 - [x] Worked on and added documenation in pgr_centrality.rst
 - [x] Studied the codebase to make docqueries work.
+- [x] Merged remote tracking branch pgrouting develop into centrality-week2
+- [x] Added remaining necessary file to make the code compile
+  - [x]  include/drivers/metrics/centrality_driver.h
+- [x] Adjusted centrality.c
+- [x] worked on documentation specifically on pgr_centrality.rst
 - [ ] Start implementing pgr_centrality()
   - This week I couldn't work a lot due to frequent power cuts in Pune due to the heavy rainfall. 
 
