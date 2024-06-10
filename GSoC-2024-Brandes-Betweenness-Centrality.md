@@ -136,6 +136,7 @@ Pull Request of the week: [#378](https://github.com/pgRouting/GSoC-pgRouting/pul
 * Report Email WIP
 
 * What I got done this week?
+- [x] Attended weekly meeting on Meeting on May 27th 2024
 - [x] Changed the name of the function from ```pgr_bradesBetweennessCentrality``` to just ```pgr_centrality```
 - [x] Added some of the necessary files for implementing ```pgr_centrality```.
   - [x] ```doc/metrics/``` - CMakeLists.txt,  metrics-family.rst,  pgr_centrality.rst
@@ -156,9 +157,6 @@ Pull Request of the week: [#378](https://github.com/pgRouting/GSoC-pgRouting/pul
   * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. I will restructure the deliverables such that I do most of the work during those 10 days off and hit the mid term evaluation goals on time. 
 Luckily, I will have my holidays from June 15th and will be able to dedicate more time to cover up for the previous weeks.
 
-* Meetings attended this week:
-  * **May 27th 2024**: Workflow for coding period and basic file structure was discussed
-
 
 ***
 
@@ -166,6 +164,32 @@ Luckily, I will have my holidays from June 15th and will be able to dedicate mor
 
 * Create basic framework for tests and documentation
 * Start implementing pgr_brandesBetweennessCentrality()
+
+***
+
+### Weekly Report
+
+Pull Request of the week: [#383](https://github.com/pgRouting/GSoC-pgRouting/pull/383)
+
+* Report Email WIP
+
+* What I got done this week?
+- [x] Attended weekly meeting on 3rd June 2024
+- [x] Worked on and added documenation in pgr_centrality.rst
+- [x] Studied the codebase to make docqueries work.
+- [ ] Start implementing pgr_centrality()
+  - This week I couldn't work a lot due to frequent power cuts in Pune due to the heavy rainfall. 
+
+* What I Plan on doing next week?
+  * Finishing up the basic code skeleton by adding the relevant driver files and pgtap files.
+  * Start working on sample test cases for the documentation and on the documentation
+  * Get the docqueries to work
+  * Fix the problems in the code from the first two pull requests
+
+* Am I Blocked on anything? 
+  * The job that I have right now has me working 12 hour shifts (can be night shifts later on) on a 20 days on and 10 days off split. So the hours that I put in might not be enough right now as I am getting used to the work culture and schedule. **All the time lost and work not done will be compensated in the following two weeks as I have days off from work starting from 13th June 2024 till 22nd June 2024.**
+
+***
 
 ### Week 3
 
