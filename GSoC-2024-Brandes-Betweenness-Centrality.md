@@ -133,7 +133,7 @@ Currently there are no algorithms in pgRouting which compute Graph Metrics like 
 
 Pull Request of the week: [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)
 
-* Report Email WIP
+* Report Email [OSGeo Discourse](https://discourse.osgeo.org/t/gsoc-2024-week-1-report-pgrouting-implementing-brandes-betweenness-centrality/30676)
 
 * What I got done this week?
 - [x] Attended weekly meeting on Meeting on May 27th 2024
@@ -171,7 +171,7 @@ Luckily, I will have my holidays from June 15th and will be able to dedicate mor
 
 Pull Request of the week: [#383](https://github.com/pgRouting/GSoC-pgRouting/pull/383)
 
-* Report Email WIP
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-3-report-pgrouting-implementing-brandes-betweenness-centrality/30776)
 
 * What I got done this week?
 - [x] Attended weekly meeting on 3rd June 2024
