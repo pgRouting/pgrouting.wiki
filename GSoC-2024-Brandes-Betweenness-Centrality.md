@@ -201,6 +201,30 @@ Pull Request of the week: [#383](https://github.com/pgRouting/GSoC-pgRouting/pul
 * Read data from user (postgresql)
 * Start creating pipeline to process SQL data to C function
 
+***
+
+### Weekly Report
+
+Pull Request of the week: [[386]](https://github.com/pgRouting/GSoC-pgRouting/pull/386)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-3-report-pgrouting-implementing-brandes-betweenness-centrality/30794)
+
+* What I got done this week?
+- [x] Attended weekly meeting on 10th June 2024
+- [x] Created an ```include/metrics/centrailty.hpp```
+- [x] Worked on ```include/metrics/centrality.hpp```
+
+
+* What I Plan on doing next week?
+  * Finish up ```centrality.hpp```
+  * Start working on the C and SQL portions of the code
+  * Work on docqueries and docs if possible
+
+* Am I Blocked on anything? 
+  * I am free this week as I am on vacation. I will be leaving for Abu Dhabi on June 23rd (Sunday) and apart from that there are no other commitments.
+
+***
+
 ### Week 4
 
 * Finish data pipeline from SQL to C function 
