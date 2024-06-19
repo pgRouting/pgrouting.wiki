@@ -304,10 +304,10 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-|    [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)|     Week 1 Pull request    | May 27 2024  |  Merged   |
-|    [#383](https://github.com/pgRouting/GSoC-pgRouting/pull/383)|     Week 2 Pull request    | TBD          |  Merged   |
-|    [#386](https://github.com/pgRouting/GSoC-pgRouting/pull/386)|     Week 3 Pull request    | TBD          |  Merged   |
-|    [#388](https://github.com/pgRouting/GSoC-pgRouting/pull/388)|     Week 4 Pull request    | TBD          |  WIP      |
+|    [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)|    Week 1    | May 27 2024  |  Merged   |
+|    [#383](https://github.com/pgRouting/GSoC-pgRouting/pull/383)|    Week 2    | TBD          |  Merged   |
+|    [#386](https://github.com/pgRouting/GSoC-pgRouting/pull/386)|    Week 3    | TBD          |  Merged   |
+|    [#388](https://github.com/pgRouting/GSoC-pgRouting/pull/388)|    Week 4    | TBD          |  WIP      |
 
 # Slides
 
