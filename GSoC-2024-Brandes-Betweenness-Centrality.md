@@ -231,6 +231,31 @@ Pull Request of the week: [[386]](https://github.com/pgRouting/GSoC-pgRouting/pu
 * Write helper class and wrappers
 * C driver to use Boost C++ function 
 
+***
+
+### Weekly Report
+
+Pull Request of the week: [[388]](https://github.com/pgRouting/GSoC-pgRouting/pull/388/commits) 
+
+* Report Email [OSGeo Discourse]
+
+* What I got done this week?
+- [x] Attended weekly meeting on 17th June 2024
+- [x] remove any reference to floydWarshall or johnson in the betweenness centrality code
+- [ ] work on ```include/metrics/centrality.hpp``` to make the code compile
+- [ ] change centrality to betweennesscentrality
+- [ ] prepare docqueries with expected output
+- [ ] adjust the C, C++ and sql code to generate the expected output
+- [ ] code should compile
+
+
+* What I Plan on doing next week?
+  * TBD
+
+* Am I Blocked on anything? 
+  * I now have regular "school" from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out.
+
+***
 ### Week 5 
 
 * Create  sql query examples
@@ -279,7 +304,10 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-|    [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)|     Week 1 Pull request    | May 27 2024  |  WIP   |
+|    [#378](https://github.com/pgRouting/GSoC-pgRouting/pull/378)|     Week 1 Pull request    | May 27 2024  |  Merged   |
+|    [#383](https://github.com/pgRouting/GSoC-pgRouting/pull/383)|     Week 2 Pull request    | TBD          |  Merged   |
+|    [#386](https://github.com/pgRouting/GSoC-pgRouting/pull/386)|     Week 3 Pull request    | TBD          |  Merged   |
+|    [#388](https://github.com/pgRouting/GSoC-pgRouting/pull/388)|     Week 4 Pull request    | TBD          |  WIP      |
 
 # Slides
 
