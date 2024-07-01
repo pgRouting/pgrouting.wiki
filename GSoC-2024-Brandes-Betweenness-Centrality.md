@@ -266,16 +266,20 @@ The code seemed to break everytime and I couldnt figure out the reason yet
 
 ### Weekly Report
 
-Pull Request of the week: (TBD)
+Pull Request of the week: [[390]](https://github.com/pgRouting/GSoC-pgRouting/pull/390)
 
-* Report Email (TBD)
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-5-report-pgrouting-implementing-brandes-betweenness-centrality/30891)
 
 * What I got done this week?
-TBD
+- [x] changed centrality to betweennesscentrality
+- [x] prepared docqueries with expected output
+- [x] adjusted the C, C++ and sql code to generate the expected output
 
 
 * What I Plan on doing next week?
-TBD
+  - minor changes to code to fix expected output problems
+  - work on docqueries and documentation
+  - clean and finish up code to provide basic pgRouting function ```_pgr_betweennessCentrality()``` with documentation as planned in the proposal. 
 
 * Am I Blocked on anything? 
   * I now have regular "school" from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out.
