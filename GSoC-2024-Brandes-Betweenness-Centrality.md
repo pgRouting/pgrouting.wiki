@@ -293,11 +293,12 @@ Pull Request of the week: [[390]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 ### Weekly Report
 
-Pull Request of the week: [[390]](https://github.com/pgRouting/GSoC-pgRouting/pull/390)
+Pull Request of the week: [[392]](https://github.com/pgRouting/GSoC-pgRouting/pull/392)
 
-* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-5-report-pgrouting-implementing-brandes-betweenness-centrality/30891)
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-6-report-pgrouting-implementing-brandes-betweenness-centrality/30920)
 
 * What I got done this week?
+- [x] Attended meeting on 2nd July 2024
 - [x] change betweenness_centrality to centrality
 - [x] change the name of docs from pgr_centrality.rst to pgr_betweennessCentrality.rst
 - [x] Fix the code for directed graphs
