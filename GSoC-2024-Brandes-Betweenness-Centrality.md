@@ -289,8 +289,33 @@ Pull Request of the week: [[390]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 * Finalize the function and documentation
 * Prepare report for first evaluation
+***
+
+### Weekly Report
+
+Pull Request of the week: [[390]](https://github.com/pgRouting/GSoC-pgRouting/pull/390)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-5-report-pgrouting-implementing-brandes-betweenness-centrality/30891)
+
+* What I got done this week?
+- [x] change betweenness_centrality to centrality
+- [x] change the name of docs from pgr_centrality.rst to pgr_betweennessCentrality.rst
+- [x] Fix the code for directed graphs
+- [x] change betweenesscentrality to betweennessCentrality
+- [x]  Finish the docs and pgr_betweennessCentrality to experimental.rst 
+- [x] finish docqueries
+  - [x]  cleanup test.conf
+  - [x]  write explicit, and implicit test cases for directed and undirected graphs
+  - [x] for all docqueries test provide by-hand calculation
 
 
+* What I Plan on doing next week?
+  - work on feedback from the first evaluation
+
+* Am I Blocked on anything? 
+  * I now have regular "school" from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out.
+
+***
 ## Second Coding Period
 
 ### Week 7
