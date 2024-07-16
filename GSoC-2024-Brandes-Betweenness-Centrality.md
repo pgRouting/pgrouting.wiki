@@ -321,7 +321,21 @@ Pull Request of the week: [[392]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 ### Week 7
 
-Work on feedback from the first evaluation
+Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/pull/393)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-7-report-pgrouting-implementing-brandes-betweenness-centrality/30960)
+
+* What I got done this week?
+- [x] made minor changes to docs
+- I was extremely sick for the past week and was barely able to work.
+
+
+* What I Plan on doing next week?
+  - work on feedback from the first evaluation
+  - start working on pgTap tests.
+
+* Am I Blocked on anything? 
+  * I now have regular "school" from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
 
 ### Week 8
 
