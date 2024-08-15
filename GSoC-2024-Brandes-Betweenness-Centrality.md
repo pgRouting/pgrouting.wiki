@@ -315,8 +315,8 @@ Pull Request of the week: [[392]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 * Am I Blocked on anything? 
   * I now have regular "school" from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out.
-
 ***
+
 ## Second Coding Period
 
 ### Week 7
@@ -336,32 +336,93 @@ Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/p
 
 * Am I Blocked on anything? 
   * I now have regular "school" from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
-
+***
 ### Week 8
 
 * Fix all bugs and documentation problems
 * Create example queries for documentation using pgRouting Sample Data
+***
+* What I got done this week?
+- [x]  added pgtap folder and types_check.pg
+
+* I was extremely sick for the past week and was barely able to work. I am still recovering from the flu and food poisoning. Things will get back on track from Week 9 onwards
+
+* What I Plan on doing next week?
+  * start working on pgTap tests.
+* Am I Blocked on anything?
+  * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
+***
 
 ### Week 9
 
 * Fix all bugs and documentation problems
 * Create example queries for documentation using pgRouting Sample Data
+***
 
+* What I got done this week?
+  - [x] changed floydwarshall to betweennesscentrality in ```types_check.pg```
+  - [x] added ```pgtap/metrics/betweenessCentrality/edge_cases.pg```
+  - [x] added ```pgtap/metrics/betweenessCentrality/no_crash_test.pg```
+  - [x] added ```pgtap/metrics/betweenessCentrality/inner_query.pg```
+  - [x] all added pgTap tests pass (81/81)
+  - [x] attended weekly meeting on July 22 2024
+
+
+* What I Plan on doing next week?
+  * Attend the weekly meeting with my mentor
+  * Plan out further tests for my function
+  * Update the wiki by the end of the week upto week 10
+
+* Am I Blocked on anything?
+  * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
+***
 
 ### Week 10
 
 * Fix any remaining bugs and documentation problems
+***
+
+* What I got done this week?
+  - [x] Added all mandatory pgTap tests
+  - [x] Removed all linting errors from ```include/metrics/betweennessCentrality.hpp```
+  - [x] attended weekly meeting on July 29 2024
+
+
+* What I Plan on doing next week?
+  * Attend the weekly meeting with my mentor
+  * Plan out further tests for my function
+  * Update the wiki by the end of the week upto week 11
+
+* Am I Blocked on anything?
+  * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
+***
 
 ### Week 11
 
 * Prepare PR to the develop branch to the main repository
 * Prepare for finalizing the project and review the work
+***
+* What I got done this week?
+- [x] added comments
+- [x] fixed all linting errors in driver code
+- [x] all pgTap tests pass (90/90)
+I was unable to communicate with my mentors due to an error with my gitter account and heavy workload in my job due to 10 hour oil rig drilling practicals and assessments.
+
+* What I Plan on doing next week?
+  * Attend the weekly meeting with my mentor
+  * Plan out further course of action
+  * Merge the function to the main pgRouting repository as an experimental function
+* Am I Blocked on anything?
+  * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am free this week and plan on finishing up the project this week
+
+***
 
 ### Week 12
 
 * Prepare final evaluation report and finish any remaining tasks
 * Submit Final evaluation report
 
+***
 # Log of Pull Requests
 
 Link to all the Pull Requests made in GSoC-pgRouting repository
@@ -374,7 +435,12 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |    [#388](https://github.com/pgRouting/GSoC-pgRouting/pull/388)|    Week 4    | June 17 2024   |  Merged   |
 |    [#390](https://github.com/pgRouting/GSoC-pgRouting/pull/390)|    Week 5    | June 24 2024   |  Merged   |
 |    [#392](https://github.com/pgRouting/GSoC-pgRouting/pull/392)|    Week 6    | July 01 2024   |  Merged   | 
-|    [#393](https://github.com/pgRouting/GSoC-pgRouting/pull/393)|    Week 7    | July 15 2024   |  WIP      | 
+|    [#393](https://github.com/pgRouting/GSoC-pgRouting/pull/393)|    Week 7    | July 15 2024   |  Merged   |
+|    [#396](https://github.com/pgRouting/GSoC-pgRouting/pull/396)|    Week 8    | July 15 2024   |  Merged   |
+|    [#398](https://github.com/pgRouting/GSoC-pgRouting/pull/398)|    Week 9    | July 15 2024   |  Merged   |
+|    [#399](https://github.com/pgRouting/GSoC-pgRouting/pull/399)|    Week 10   | July 15 2024   |  Merged   |
+|    [#402](https://github.com/pgRouting/GSoC-pgRouting/pull/402)|    Week 11   | July 15 2024   |  Merged   |
+|    [#403](https://github.com/pgRouting/GSoC-pgRouting/pull/403)|    Week 12   | July 15 2024   |  WIP      | 
 
 
 # Slides
