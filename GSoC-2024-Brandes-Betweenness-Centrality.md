@@ -318,6 +318,11 @@ Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/p
 ***
 ### Week 8
 
+
+Pull Request of the week: [[396]](https://github.com/pgRouting/GSoC-pgRouting/pull/396)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-8-report-pgrouting-implementing-brandes-betweenness-centrality/30995)
+
 * Fix all bugs and documentation problems
 * Create example queries for documentation using pgRouting Sample Data
 ***
@@ -333,6 +338,10 @@ Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/p
 ***
 
 ### Week 9
+
+Pull Request of the week: [[398]](https://github.com/pgRouting/GSoC-pgRouting/pull/398)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-9-report-pgrouting-implementing-brandes-betweenness-centrality/49595)
 
 * Fix all bugs and documentation problems
 * Create example queries for documentation using pgRouting Sample Data
@@ -358,6 +367,10 @@ Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/p
 
 ### Week 10
 
+Pull Request of the week: [[399]](https://github.com/pgRouting/GSoC-pgRouting/pull/399)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-10-report-pgrouting-implementing-brandes-betweenness-centrality/49660)
+
 * Fix any remaining bugs and documentation problems
 ***
 
@@ -377,6 +390,10 @@ Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/p
 ***
 
 ### Week 11
+
+Pull Request of the week: [[402]](https://github.com/pgRouting/GSoC-pgRouting/pull/402)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-11-report-pgrouting-implementing-brandes-betweenness-centrality/49708)
 
 * Prepare PR to the develop branch to the main repository
 * Prepare for finalizing the project and review the work
@@ -402,6 +419,29 @@ I was unable to communicate with my mentors due to an error with my gitter accou
 * Submit Final evaluation report
 
 ***
+
+Pull Request of the week: [[403]](https://github.com/pgRouting/GSoC-pgRouting/pull/403)
+
+* Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-6-report-pgrouting-implementing-brandes-betweenness-centrality/30920)
+
+* Prepare PR to the develop branch to the main repository
+* Prepare for finalizing the project and review the work
+***
+* What I got done this week?
+- [x] added comments
+- [x] fixed all linting errors in driver code
+- [x] all pgTap tests pass (90/90)
+I was unable to communicate with my mentors due to an error with my gitter account and heavy workload in my job due to 10 hour oil rig drilling practicals and assessments.
+
+* What I Plan on doing next week?
+  * Attend the weekly meeting with my mentor
+  * Plan out further course of action
+  * Merge the function to the main pgRouting repository as an experimental function
+* Am I Blocked on anything?
+  * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am free this week and plan on finishing up the project this week
+
+***
+
 # Log of Pull Requests
 
 Link to all the Pull Requests made in GSoC-pgRouting repository
