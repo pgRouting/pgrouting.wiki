@@ -26,7 +26,6 @@ Table of Contents
          * [Week 11 (August 12 - August 18) (Plan: 15 hours)](#week-11)
          * [Week 12 (August 19 - August 25) (Plan: 15 hours)](#week-12)
    * [Log of Pull Requests](#log-of-pull-requests)
-   * [Slides](#slides)
    * [Final Report](#final-report)
    * [References](#references)
 
@@ -462,10 +461,6 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |    [#403](https://github.com/pgRouting/GSoC-pgRouting/pull/403)|    Week 12   | July 15 2024   |  WIP      | 
 
 
-# Slides
-
-TBD
-
 # Final Report
 
 TBD
@@ -514,15 +509,7 @@ TBD
 * Meetings attended this week:
   * **May 13th 2024**: Introductory meeting and briefing upon basic tasks to do after missing the first meeting on **May 6th** (missed by me)
 
-### Meeting Discussions
-
-TBD
-
 ### Tasks
-
-TBD
-
-## Pre-Bonding Period
 
 TBD
 
