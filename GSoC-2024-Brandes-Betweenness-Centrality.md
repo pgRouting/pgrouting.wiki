@@ -491,7 +491,7 @@ Hello everyone,
 
 With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing experience and great learning, working with the pgRouting community and mentors. This report follows the guidelines set by [Google](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2022-September/004962.html).
 
-**Title:** Implement Cuthill-Mckee Ordering Algorithm for pgRouting by the Boost Graph Library
+**Title:** Implement Brandes Betweenness Centrality Algorithm for pgRouting by the Boost Graph Library
 
 **Organisation:** pgRouting under OSGeo
 
@@ -513,16 +513,12 @@ Cuthill-Mckee Ordering has 3 versions defined in the Boost Graph Library. I have
 
 **Links:**
 
-
-- **Tags:**
-    - Cuthill-Mckee Ordering (2022-shobhit162-cuthillMckeeOrdering-function): https://github.com/pgRouting/GSoC-pgRouting/releases/tag/2022-shobhit162-cuthillMckeeOrdering-function
-
 - **Pull Requests:**
   - **Final Pull Request:** [(#2364)](https://github.com/pgRouting/pgrouting/pull/2364) Experimental Function - cuthillMckeeOrdering (https://github.com/pgRouting/pgrouting/pull/2364).
 
-  - **Intermediate pull requests:** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Ashobhit162
+  - **Intermediate pull requests:** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Abedupako12mas
 
-- **Project Documentation (Wiki Page):** https://github.com/pgRouting/pgrouting/wiki/GSoC-2022-Implement-Cuthill-Mckee-Ordering-Algorithm-for-pgRouting-by-the-Boost-Graph-Library
+- **Project Documentation (Wiki Page):** https://github.com/pgRouting/pgrouting/wiki/GSoC-2024-Brandes-Betweenness-Centrality
 
 
 I am so glad to be a part of the amazing GSoC and OSGeo communities. I have learned a lot during this period and I am sure that it will help me in my future development journey. I would be happy if my code proves beneficial to the community. Last but not the least, thank you everyone for the support!
