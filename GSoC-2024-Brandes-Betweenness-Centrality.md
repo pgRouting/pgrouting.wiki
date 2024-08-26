@@ -489,21 +489,21 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 Hello everyone,
 
-With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing experience and great learning, working with the pgRouting community and mentors. This report follows the guidelines set by [Google](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins](https://lists.osgeo.org/pipermail/soc/2022-September/004962.html).
+With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing experience and great learning, working with the pgRouting community and mentors.
 
 **Title:** Implement Brandes Betweenness Centrality Algorithm for pgRouting by the Boost Graph Library
 
-**Organisation:** pgRouting under OSGeo
+**Organisation:** pgRouting under the umbrella of OSGeo
 
 **Abstract:** This GSoC project dealt with the implementation of one new Graph algorithm in pgRouting. The algorithm is described below:
 
-- **Cuthill-Mckee Ordering:** It is an algorithm used to reduce the bandwidth of a graph by reordering the indices assigned to each vertex. The vertices are basically assigned a breadth-first search order, except that at each step, the adjacent vertices are placed in the queue in order of increasing degree. This algorithm is from the class of Sparse Matrix Ordering of Boost Graph Library.
+- **Betweenness Centrality:** It is an algorithm used to reduce the bandwidth of a graph by reordering the indices assigned to each vertex. The vertices are basically assigned a breadth-first search order, except that at each step, the adjacent vertices are placed in the queue in order of increasing degree. This algorithm is from the class of Sparse Matrix Ordering of Boost Graph Library.
 
 It is used in a linear system of equations, can be used to reduce the size needed to store the sparse matrix, improve the usage of distributed memory, enhance data locality, in constraint satisfaction problems, etc. It is implemented in Boost Graph Library (BGL) as [`boost::cuthill_mckee_ordering`](https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/cuthill_mckee_ordering.html). It is applicable for **undirected** graphs. It has a time complexity of O(m log(m)|V|) where m = max { degree(v) | v in V }.
 
-**State of the Project Before GSoC:** pgRouting currently does not have this algorithm implemented. A single standard function does not exist for this ordering algorithm. This algorithm will be the first one from the Sparse Matrix Ordering family.
+**State of the Project Before GSoC:** pgRouting currently does not have this algorithm implemented. A single standard function does not exist for the betweenness centrality algorithm. This algorithm will be the first one from the Metrics family.
 
-**The addition that my project brought to pgRouting:** The deliverables are code, documentation, documentation tests, and the pgTAP tests of the function.
+**State of the Project After GSoC:** The deliverables are code, documentation, documentation tests, and the pgTAP tests of the function ```pgr_betweennessCentrality```.
 
 **Potential Future Work:**
 
