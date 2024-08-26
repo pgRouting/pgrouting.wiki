@@ -514,7 +514,7 @@ Cuthill-Mckee Ordering has 3 versions defined in the Boost Graph Library. I have
 **Links:**
 
 - **Pull Requests:**
-  - **Final Pull Request:** [(#2364)](https://github.com/pgRouting/pgrouting/pull/2364) Experimental Function - cuthillMckeeOrdering (https://github.com/pgRouting/pgrouting/pull/2364).
+  - **Final Pull Request:** [(#2364)](https://github.com/pgRouting/pgrouting/pull/2647) Experimental Function - betweennessCentrality (https://github.com/pgRouting/pgrouting/pull/2647).
 
   - **Intermediate pull requests:** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Abedupako12mas
 
