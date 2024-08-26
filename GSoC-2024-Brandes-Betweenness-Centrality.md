@@ -575,6 +575,6 @@ Arun Thakur
 
 # References
 
-1) [Boost ```brandes_betweenness_centrailty```](https://www.boost.org/doc/libs/1_86_0/libs/graph/doc/betweenness_centrality.html)
+1) [Boost brandes_betweenness_centrailty](https://www.boost.org/doc/libs/1_86_0/libs/graph/doc/betweenness_centrality.html)
 
 2) [A faster algorithm for Betweenness Centrality](https://snap.stanford.edu/class/cs224w-readings/brandes01centrality.pdf)
