@@ -267,6 +267,7 @@ Pull Request of the week: [[390]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 * Finalize the function and documentation
 * Prepare report for first evaluation
+
 ***
 
 ### Weekly Report
@@ -299,6 +300,12 @@ Pull Request of the week: [[392]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 ### Week 7
 
+* Work on feedback from the first evaluation
+
+***
+
+### Weekly Report
+
 Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/pull/393)
 
 * Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-7-report-pgrouting-implementing-brandes-betweenness-centrality/30960)
@@ -317,14 +324,17 @@ Pull Request of the week: [[393] ](https://github.com/pgRouting/GSoC-pgRouting/p
 ***
 ### Week 8
 
+* Learn how to make pgTap tests
+* Write meaningful pgTap tests
+
+***
+
+### Weekly Report
 
 Pull Request of the week: [[396]](https://github.com/pgRouting/GSoC-pgRouting/pull/396)
 
 * Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-8-report-pgrouting-implementing-brandes-betweenness-centrality/30995)
 
-* Fix all bugs and documentation problems
-* Create example queries for documentation using pgRouting Sample Data
-***
 * What I got done this week?
 - [x]  added pgtap folder and types_check.pg
 
@@ -334,17 +344,21 @@ Pull Request of the week: [[396]](https://github.com/pgRouting/GSoC-pgRouting/pu
   * start working on pgTap tests.
 * Am I Blocked on anything?
   * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
+
 ***
 
 ### Week 9
 
+* Fix all bugs and documentation problems
+* Create example queries for documentation using pgRouting Sample Data
+
+***
+
+### Weekly Report
+
 Pull Request of the week: [[398]](https://github.com/pgRouting/GSoC-pgRouting/pull/398)
 
 * Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-9-report-pgrouting-implementing-brandes-betweenness-centrality/49595)
-
-* Fix all bugs and documentation problems
-* Create example queries for documentation using pgRouting Sample Data
-***
 
 * What I got done this week?
   - [x] changed floydwarshall to betweennesscentrality in ```types_check.pg```
@@ -354,7 +368,6 @@ Pull Request of the week: [[398]](https://github.com/pgRouting/GSoC-pgRouting/pu
   - [x] all added pgTap tests pass (81/81)
   - [x] attended weekly meeting on July 22 2024
 
-
 * What I Plan on doing next week?
   * Attend the weekly meeting with my mentor
   * Plan out further tests for my function
@@ -362,16 +375,20 @@ Pull Request of the week: [[398]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 * Am I Blocked on anything?
   * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
+
 ***
 
 ### Week 10
 
+* Fix any remaining bugs and documentation problems
+
+***
+
+### Weekly Report
+
 Pull Request of the week: [[399]](https://github.com/pgRouting/GSoC-pgRouting/pull/399)
 
 * Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-10-report-pgrouting-implementing-brandes-betweenness-centrality/49660)
-
-* Fix any remaining bugs and documentation problems
-***
 
 * What I got done this week?
   - [x] Added all mandatory pgTap tests
@@ -386,17 +403,22 @@ Pull Request of the week: [[399]](https://github.com/pgRouting/GSoC-pgRouting/pu
 
 * Am I Blocked on anything?
   * I now have regular “school” from 9 am to 5pm in Abu Dhabi (UTC +4:00). Apart from that I have no other commitments and will be able to work consistently from here on out. I am also recovering from food poisoning and the flu. Things will get back on track by next week.
+
 ***
 
 ### Week 11
+
+* Prepare PR to the develop branch to the main repository
+* Prepare for finalizing the project and review the work
+
+***
+
+### Weekly Report
 
 Pull Request of the week: [[402]](https://github.com/pgRouting/GSoC-pgRouting/pull/402)
 
 * Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-11-report-pgrouting-implementing-brandes-betweenness-centrality/49708)
 
-* Prepare PR to the develop branch to the main repository
-* Prepare for finalizing the project and review the work
-***
 * What I got done this week?
 - [x] added comments
 - [x] fixed all linting errors in driver code
@@ -419,13 +441,13 @@ I was unable to communicate with my mentors due to an error with my gitter accou
 
 ***
 
+### Weekly Report
+
 Pull Request of the week: [[403]](https://github.com/pgRouting/GSoC-pgRouting/pull/403)
 
 * Report Email [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-week-6-report-pgrouting-implementing-brandes-betweenness-centrality/30920)
 
-* Prepare PR to the develop branch to the main repository
-* Prepare for finalizing the project and review the work
-***
+
 * What I got done this week?
 - [x] added comments
 - [x] fixed all linting errors in driver code
