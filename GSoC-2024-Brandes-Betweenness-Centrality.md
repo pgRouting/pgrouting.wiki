@@ -485,11 +485,11 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 # Final Report
 
-**Report Mail** - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-September/004965.html), [[pgrouting-dev]](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-September/002322.html) (sent to these two mailing lists of OSGeo).
+**Report Mail** - [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2024-final-report-implementing-brandes-betweenness-centrality-pgrouting/49846)
 
 Hello everyone,
 
-With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing experience and great learning, working with the pgRouting community and mentors.
+With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing learning experience and great time working with the pgRouting community and mentors.
 
 **Title:** Implement Brandes Betweenness Centrality Algorithm for pgRouting by the Boost Graph Library
 
@@ -497,9 +497,9 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
 
 **Abstract:** This GSoC project dealt with the implementation of one new Graph algorithm in pgRouting. The algorithm is described below:
 
-- **Betweenness Centrality:** It is an algorithm used to reduce the bandwidth of a graph by reordering the indices assigned to each vertex. The vertices are basically assigned a breadth-first search order, except that at each step, the adjacent vertices are placed in the queue in order of increasing degree. This algorithm is from the class of Sparse Matrix Ordering of Boost Graph Library.
+- **Betweenness Centrality:** It is an algorithm used to compute the betweenness centrality of all vertices of a graph. Betweenness centrality is a measure that quantifies the importance of a vertex based on its occurrence on shortest paths between other vertices. Higher the betweenness centrality score, higher its importance to the graph as most of the routing will occur through it.
 
-It is used in a linear system of equations, can be used to reduce the size needed to store the sparse matrix, improve the usage of distributed memory, enhance data locality, in constraint satisfaction problems, etc. It is implemented in Boost Graph Library (BGL) as [`boost::cuthill_mckee_ordering`](https://www.boost.org/doc/libs/1_78_0/libs/graph/doc/cuthill_mckee_ordering.html). It is applicable for **undirected** graphs. It has a time complexity of O(m log(m)|V|) where m = max { degree(v) | v in V }.
+It is implemented in Boost Graph Library (BGL) as [`boost::brandes_betweenness_centrality`](https://www.boost.org/doc/libs/1_86_0/libs/graph/doc/betweenness_centrality.html). Brandes's algorithm computes the betweenness centrality score for all vertices in the graph in O(VE) for unweighted graphs and O(VE + V(V+E) log V) for weighted graphs. The space complexity is O(VE)
 
 **State of the Project Before GSoC:** pgRouting currently does not have this algorithm implemented. A single standard function does not exist for the betweenness centrality algorithm. This algorithm will be the first one from the Metrics family.
 
@@ -507,9 +507,11 @@ It is used in a linear system of equations, can be used to reduce the size neede
 
 **Potential Future Work:**
 
-- The implementation of Cuthill-Mckee Ordering completes one algorithm out of five algorithms of the Boost Graph Library in pgRouting. In future, we can implement `King Ordering`, `Sloan Ordering`, `Minimum Degree Ordering`, etc.
+- I would like to provide more tests for my function to promote it from experimental to proposed status.
 
-Cuthill-Mckee Ordering has 3 versions defined in the Boost Graph Library. I have implemented the most practical version which is version 2. There are still left version 1 and version 3. If I will get time then I will definitely implement version 1 myself. It basically lets the user choose the starting vertex i.e. we have to give the starting vertex in the query of the Cuthill-Mckee ordering function. Whereas, version 2 finds the starting vertex itself.
+- My implementation of Betweenness Centrality in pgRouting is based on older pgRouting function templates. I aim to refactor the code into a header-only file, similar to the Boost Library's approach which is the case for some of the pgRouting functions.
+
+- The implementation of Brandes Betweenness Centrality is just one of the several metrics family algorithms in the BGL. I would love to implement all the remaining algorithms in this family after GSoC.
 
 **Links:**
 
@@ -521,7 +523,7 @@ Cuthill-Mckee Ordering has 3 versions defined in the Boost Graph Library. I have
 - **Project Documentation (Wiki Page):** https://github.com/pgRouting/pgrouting/wiki/GSoC-2024-Brandes-Betweenness-Centrality
 
 
-I am so glad to be a part of the amazing GSoC and OSGeo communities. I have learned a lot during this period and I am sure that it will help me in my future development journey. I would be happy if my code proves beneficial to the community. Last but not the least, thank you everyone for the support!
+I am so grateful to be a part of the amazing GSoC and OSGeo communities. I have learned a lot during this program and It has helped me kick start my software development journey. I would be happy if my code proves beneficial to the community. Last but not the least, thank you to my mentors and the entire community for the support!
 
 Thanks and Regards,
 
@@ -571,10 +573,8 @@ Arun Thakur
 * Meetings attended this week:
   * **May 13th 2024**: Introductory meeting and briefing upon basic tasks to do after missing the first meeting on **May 6th** (missed by me)
 
-### Tasks
-
-TBD
-
 # References
 
-TBD
+1) [Boost ```brandes_betweenness_centrailty```](https://www.boost.org/doc/libs/1_86_0/libs/graph/doc/betweenness_centrality.html)
+
+2) [A faster algorithm for Betweenness Centrality](https://snap.stanford.edu/class/cs224w-readings/brandes01centrality.pdf)
