@@ -68,9 +68,9 @@ Currently there are no algorithms in pgRouting which compute Graph Metrics like 
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | TBD| TBD |
-| 2nd Mentor | TBD | TBD |
-| Student Developer | TBD | TBD |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara)| Vicky Vergara |
+| 2nd Mentor | [@krashish8](https://github.com/krashish8)| Ashish Kumar |
+| Student Developer | [@bedupako12mas](https://github.com/bedupako12mas) | Arun Thakur |
 
 # Timeline
 
