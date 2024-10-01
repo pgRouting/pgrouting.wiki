@@ -17,13 +17,13 @@ The project has demonstrated that it has an open, active and healthy user and de
     - [x] code: [GNU General Public License v2.0](https://github.com/pgRouting/pgrouting/blob/main/LICENSE)
     - [x] docs: [Creative Commons Attribution-Share Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/)
 - [x] Open communication channels,
-  - Mailing lists:
-    -  developers https://lists.osgeo.org/mailman/listinfo/pgRouting-dev
-    -  users: https://lists.osgeo.org/mailman/listinfo/pgRouting-user
+  - Mailing /Discourse  lists:
+    -  developers https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17
+    -  users: https://discourse.osgeo.org/c/pgrouting/pgrouting-users/18
   - Twitter: https://twitter.com/pgrouting
   - Gitter: https://gitter.im/pgRouting/pgrouting
   - GitHub Discussions: https://github.com/pgRouting/pgrouting/discussions
-  - pgRouting Discourse: https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17
+  
 - [x] Open decision making process.
   - A [Project Steering Committee](https://pgrouting.org/development.html) exists which was elected by the community on [limesurvey](https://limesurvey.osgeo.org/index.php?r=surveyAdministration/view&iSurveyID=256453). The official announcement is available [here](https://lists.osgeo.org/pipermail/pgrouting-dev/2022-October/002337.html) 
 - [x] Active and healthy community:
