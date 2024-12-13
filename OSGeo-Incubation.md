@@ -8,4 +8,6 @@ Links related to the OSGeo incubation process
 * [Project Status](https://wiki.osgeo.org/wiki/PgRouting_Incubation_Status) (in OSgeo wiki)
 * [[Project Graduation Checklist]]
 * [Issues tagged for OSGeo incubation](https://github.com/pgRouting/pgrouting/issues?q=label%3A%22OSGeo+incubation%22+) (label=OSGeo incubation)
-* Graduation: None at this stage
+* Graduation: Completed
+  * [Incubator Motion to graduate](https://lists.osgeo.org/pipermail/incubator/2024-October/004949.html)
+  * [Board Motion to graduate pgRouting](https://www.loomio.com/p/38BDO21Y/motion-to-approve-pgrouting-as-an-osgeo-project-with-vicky-vergara-as-the-project-officer)
