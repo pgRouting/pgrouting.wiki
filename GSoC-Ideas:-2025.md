@@ -1,4 +1,4 @@
-## pgRouting's GSoC Ideas for 2024
+## pgRouting's GSoC Ideas for 2025
 
 This page is always a work in progress because we admit new ideas!
 
