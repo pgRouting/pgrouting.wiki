@@ -26,7 +26,7 @@ Our mentors can mentor any project (unless otherwise stated).
 [Ashish Kumar](https://github.com/krashish8)|  | 2022~2024 | GSoC-student 2020, 2021, PSC
 [Rahul Chauhan](https://github.com/rahulworld)|  | 2020~2024 | GSoC-student 2017, 2018
 [Iosefa Percival](https://github.com/iosefa)| YES |  | PSC
-
+[Ko Nagase](https://github.com/sanak)| YES |  | PSC
 
 
 # Introduction
