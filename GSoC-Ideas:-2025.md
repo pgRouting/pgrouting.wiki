@@ -133,6 +133,7 @@ Note: The pull request will not be honored, it is just for testing your skills u
 
 Create a new issue on your fork with the following content:
 ```
+- [ ] Work with the most recent contents of the develop branch of the main repository
 - [ ] Install requirements
   * Look in the documentation what are the requirements
 - [ ] Copy/Paste in a comment of this issue the compilation
