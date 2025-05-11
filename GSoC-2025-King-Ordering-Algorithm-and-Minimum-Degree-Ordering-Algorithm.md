@@ -84,9 +84,11 @@ functions.
 
 | Title | GitHub Handle | Name |
 | ----- | ------------- | ---- |
-| 1st Mentor | TBD| TBD |
-| 2nd Mentor | TBD | TBD |
-| Student Developer | TBD | TBD |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara)| Vicky Vergara |
+| 2nd Mentor | [@robe2](https://github.com/robe2) | Regina Obe |
+| 3rd Mentor | [@iosefa](https://github.com/iosefa) | Iosefa Percival|
+| 4th Mentor | [@sanak](https://github.com/sanak) | Ko Nagase |
+| Student Developer | [@wifi](https://github.com/wifiBlack) | Fan Wu |
 
 # Timeline
 
