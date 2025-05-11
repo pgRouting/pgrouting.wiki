@@ -72,7 +72,7 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 | 2nd Mentor | [@robe2](https://github.com/robe2) | Regina Obe |
 | 3rd Mentor | [@iosefa](https://github.com/iosefa) | Iosefa Percival|
 | 4th Mentor | [@sanak](https://github.com/sanak) | Ko Nagase |
-| Student Developer | [@wifi](https://github.com/bipashabg) | Bipasha Gayary |
+| Student Developer | [@bipashabg](https://github.com/bipashabg) | Bipasha Gayary |
 # Timeline
 
 ## Community Bonding Period
