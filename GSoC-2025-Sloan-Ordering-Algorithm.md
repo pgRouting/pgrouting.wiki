@@ -1,0 +1,179 @@
+Table of Contents
+=================
+
+   * [Proposal](#proposal)
+      * [Brief Description](#brief-description)
+      * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+      * [Deliverables](#deliverables)
+      * [Detailed Proposal](#detailed-proposal)
+   * [Participants](#participants)
+   * [Timeline](#timeline)
+      * [Community Bonding Period](#community-bonding-period)
+         * [Week -1](#week--1)
+         * [Week 0](#week-0)
+      * [First Coding Period](#first-coding-period)
+         * [Week 1](#week-1)
+         * [Week 2](#week-2)
+         * [Week 3](#week-3)
+         * [Week 4](#week-4)
+         * [Week 5](#week-5)
+         * [Week 6](#week-6)
+      * [Second Coding Period](#second-coding-period)
+         * [Week 7](#week-7)
+         * [Week 8](#week-8)
+         * [Week 9](#week-9)
+         * [Week 10](#week-10)
+         * [Week 11](#week-11)
+         * [Week 12](#week-12)
+   * [Log of Pull Requests](#log-of-pull-requests)
+   * [Final Report](#final-report)
+   * [References](#references)
+
+# Proposal
+
+## Brief Description
+
+The project aims to add the following algorithm to in pgRouting during GSoC 2024:
+
+* **Sloan Ordering**
+
+Sloan ordering is an algorithm for profile and wavefront reduction of sparse matrices. The algorithm generates an optimal vertex ordering that reduces the profile and bandwidth of a graph, improving the efficiency of matrix operations, finite element analysis, and graph-based computational methods. The Sloan algorithm works by selecting a starting vertex and using a pseudo-peripheral node strategy to systematically reorder graph vertices, with a time complexity of O(V + E) and space complexity of O(V), where V is the number of vertices and E is the number of edges. This implementation will enhance pgRouting's capabilities in graph optimization, benefiting with sparse graph representations.
+
+
+
+## State of the Project Before GSoC
+
+The absence of the Sloan ordering algorithm creates a functionality gap for users working with large network problems where matrix ordering significantly impacts computational efficiency.
+Current workarounds require users to export data to external tools, apply ordering algorithms, and re-import results, breaking workflow continuity and efficiency.
+Some proprietary GIS solutions include matrix ordering capabilities, but no open-source spatial database extension currently offers this functionality.
+The project aligns with pgRouting's roadmap for expanding advanced graph analysis capabilities beyond basic routing functions.
+
+## Deliverables
+
+ * Fully implemented Sloan ordering algorithm
+ * PostgreSQL/pgRouting integration
+ * Comprehensive documentation
+ * Performance benchmarks
+ * Extensive test suite
+ * Usage examples and tutorials plus prepare wiki report.
+
+
+
+
+## Detailed Proposal 
+
+[Detailed Proposal Link (Google Doc)](https://docs.google.com/document/d/1e4bAvNu2_tj4TN_DaEJucZa2EXZ2kx1h1ao1hwHnquE/edit?pli=1&tab=t.0)
+
+## Participants
+
+| Title | GitHub Handle | Name |
+| ----- | ------------- | ---- |
+| 1st Mentor | [@cvvergara](https://github.com/cvvergara)| Vicky Vergara |
+| 2nd Mentor | [@robe2](https://github.com/robe2) | Regina Obe |
+| 3rd Mentor | [@iosefa](https://github.com/iosefa) | Iosefa Percival|
+| 4th Mentor | [@sanak](https://github.com/sanak) | Ko Nagase |
+| Student Developer | [@wifi](https://github.com/bipashabg) | Bipasha Gayary |
+# Timeline
+
+## Community Bonding Period
+
+* Introduce myself to the pgRouting mentor(s) and other community members
+* Set up my development environment 
+* Familiarize myself with the pgRouting codebase and development practices
+* Learn pgTap and Boost Graph Library to help with the project 
+* Setup wiki page for tracking weekly progress of the project
+* Participate in community discussions, meetings, or forums to engage with the project
+* Engage with PostgreSQL and PostGIS to gain more insight and comfort for working on the project
+
+
+### Week -0
+
+TBD
+
+### Week 1
+
+TBD
+
+
+## First Coding Period
+
+### Week 1
+
+TBD
+
+### Week 2
+
+TBD
+
+### Week 3
+
+TBD
+
+### Week 4
+
+TBD
+
+### Week 5 
+
+TBD
+
+### Week 6 
+
+TBD
+
+## Second Coding Period
+
+### Week 7
+
+TBD
+
+### Week 8
+
+TBD
+
+### Week 9
+
+TBD
+
+### Week 10
+
+TBD
+
+### Week 11
+
+TBD
+
+### Week 12
+
+TBD
+
+# Log of Pull Requests
+
+Link to all the Pull Requests made in GSoC-pgRouting repository
+
+| Pull Request | Description | Date | Status |
+| ------------ | ----------- | ---- | ------ |
+|   -  |    -    | -   |  -   |
+ 
+
+
+# Final Report
+
+TBD
+
+**Potential Future Work:**
+
+TBD
+
+**Links:**
+
+- **Pull Requests:**
+  - **Final Pull Request:** TBD
+
+  - **Intermediate pull requests:** TBD
+
+# References
+
+1) [Boost sloan_ordering](https://www.boost.org/doc/libs/1_56_0/libs/graph/doc/sloan_ordering.htm)
+
+2) [Parallelization of Reordering of Sparse Matrices](https://ieeexplore.ieee.org/document/7013062)
