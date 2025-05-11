@@ -57,18 +57,28 @@ Table of Contents
 
 ## Brief Description
 
-TBD
+This project aims to implement the King Ordering Algorithm and Minimum Degree Ordering Algorithm from the Boost Graph Library into pgRouting, expanding its graph reordering capabilities beyond the existing Cuthill-McKee ordering. These algorithms optimize graph structures for improved numerical solver performance in scientific computing and network analysis. The King Ordering Algorithm minimizes graph bandwidth by reordering vertex indices based on pseudo-degree, reducing adjacency gaps and enhancing sparse matrix computations. The Minimum Degree Ordering Algorithm reduces fill-in during Cholesky factorization by reordering matrix rows to minimize nonzero elements introduced during Gaussian elimination. By integrating these algorithms, pgRouting will offer more efficient preprocessing options, benefiting large-scale network analysis and pathfinding tasks. Deliverables include the implementation of pgr_kingOrdering() and pgr_minimumDegreeOrdering(), comprehensive documentation, test cases ensuring correctness, and regular progress updates.
 
 ## State of the Project Before GSoC
 
-TBD
+Before this project, pgRouting did not support the King Ordering or Minimum Degree Ordering
+algorithms. The only implemented graph reordering algorithm available was the Cuthill-McKee
+ordering. Adding these new algorithms will expand pgRouting's capabilities for graph
+preprocessing and optimization.
 
 ## Deliverables
 
-TBD
-
+- Implementation of pgr_kingOrdering() and pgr_minimumDegreeOrdering()
+functions.
+- Code with detailed and essential comments following the style guide and best practices.
+- User documentation for both functions.
+- Basic pgTap test cases to ensure correctness and stability.
+- A wiki page detailing weekly progress.
+- Detailed reports for the first and final evaluations.
 ## Detailed Proposal 
-TBD
+
+[Detailed Proposal Link (Google Doc)](https://docs.google.com/document/d/1hyuFNc9Aw2JAcUMo-Ey4KMF1ZxHCHoUHTyHUrLQ17jU/edit?usp=sharing)
+
 
 ## Participants
 
