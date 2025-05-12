@@ -8,19 +8,19 @@
 * [Timeline](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#timeline)
   * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#community-bonding-period)
   * [First Coding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#first-coding-period)
-    * [Week 1](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-1)
-    * [Week 2](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-2)
-    * [Week 3](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-3)
-    * [Week 4](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-4)
-    * [Week 5](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-5)
-    * [Week 6](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-6)
+    * [Week 1](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-1)
+    * [Week 2](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-2)
+    * [Week 3](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-3)
+    * [Week 4](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-4)
+    * [Week 5](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-5)
+    * [Week 6](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-6)
   * [Second Coding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#second-coding-period)
-    * [Week 7](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-7)
-    * [Week 8](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-8)
-    * [Week 9](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-9)
-    * [Week 10](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-10)
-    * [Week 11](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-11)
-    * [Week 12](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-12)
+    * [Week 7](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-7)
+    * [Week 8](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-8)
+    * [Week 9](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-9)
+    * [Week 10](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-10)
+    * [Week 11](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-11)
+    * [Week 12](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-12)
 * [Log of Pull Requests](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#log-of-pull-requests)
 * [Final Report](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#final-report)
 * [References](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#references)
@@ -29,7 +29,7 @@
 ## Brief Description
 This project aims to add Bandwidth Boost Graph Library Algorithm for pgRouting.
 ## State of the Project Before GSoC
-Until now, bandwidth has not been implemented in pgRouting. However, from the graph metrics of the Boost Graph Library, only [brandes_betweenness_centrality](https://www.boost.org/doc/libs/1_87_0/libs/graph/doc/betweenness_centrality.html) has been implemented in pgRouting so far.
+Bandwidth algorithm has not been implemented in pgRouting. However, from the graph metrics of the Boost Graph Library, only [brandes_betweenness_centrality](https://www.boost.org/doc/libs/1_87_0/libs/graph/doc/betweenness_centrality.html) has been implemented in pgRouting so far.
 ## Deliverables
 *  Implementation of pgr_bandwidth() function.
 *  Code with detailed comments.
