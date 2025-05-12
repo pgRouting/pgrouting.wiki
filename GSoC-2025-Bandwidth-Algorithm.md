@@ -1,0 +1,132 @@
+# Table of Contents 
+* [Proposal](https://github.com/pgRouting/pgrouting/wiki/_new#proposal)
+  * [Brief Description](https://github.com/pgRouting/pgrouting/wiki/_new#brief-description)
+  * [State of the Project Before GSoC](https://github.com/pgRouting/pgrouting/wiki/_new#state-of-the-project-before-gsoc)
+  * [Deliverables](https://github.com/pgRouting/pgrouting/wiki/_new#deliverables)
+  * [Detailed Proposal](https://github.com/pgRouting/pgrouting/wiki/_new#detailed-proposal)
+* [Participants](https://github.com/pgRouting/pgrouting/wiki/_new#participants)
+* [Timeline](https://github.com/pgRouting/pgrouting/wiki/_new#timeline)
+  * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/_new#community-bonding-period)
+  * [First Coding Period](https://github.com/pgRouting/pgrouting/wiki/_new#first-coding-period)
+    * [Week 1](https://github.com/pgRouting/pgrouting/wiki/_new#week-1)
+    * [Week 2](https://github.com/pgRouting/pgrouting/wiki/_new#week-2)
+    * [Week 3](https://github.com/pgRouting/pgrouting/wiki/_new#week-3)
+    * [Week 4](https://github.com/pgRouting/pgrouting/wiki/_new#week-4)
+    * [Week 5](https://github.com/pgRouting/pgrouting/wiki/_new#week-5)
+    * [Week 6](https://github.com/pgRouting/pgrouting/wiki/_new#week-6)
+  * [Second Coding Period](https://github.com/pgRouting/pgrouting/wiki/_new#second-coding-period)
+    * [Week 7](https://github.com/pgRouting/pgrouting/wiki/_new#week-7)
+    * [Week 8](https://github.com/pgRouting/pgrouting/wiki/_new#week-8)
+    * [Week 9](https://github.com/pgRouting/pgrouting/wiki/_new#week-9)
+    * [Week 10](https://github.com/pgRouting/pgrouting/wiki/_new#week-10)
+    * [Week 11](https://github.com/pgRouting/pgrouting/wiki/_new#week-11)
+    * [Week 12](https://github.com/pgRouting/pgrouting/wiki/_new#week-12)
+* [Log of Pull Requests](https://github.com/pgRouting/pgrouting/wiki/_new#log-of-pull-requests)
+* [Final Report](https://github.com/pgRouting/pgrouting/wiki/_new#final-report)
+* [References](https://github.com/pgRouting/pgrouting/wiki/_new#references)
+
+# Proposal
+## Brief Description
+This project aims to add Bandwidth Boost Graph Library Algorithm for pgRouting.
+## State of the Project Before GSoC
+Until now, bandwidth has not been implemented in pgRouting. However, from the graph metrics of the Boost Graph Library, only [brandes_betweenness_centrality](https://www.boost.org/doc/libs/1_87_0/libs/graph/doc/betweenness_centrality.html) has been implemented in pgRouting so far.
+## Deliverables
+*  Implementation of pgr_bandwidth() function.
+*  Code with detailed comments.
+*  User's documentation.
+*  A wiki page for each week's progress and product created.
+*  Basic pgTap tests for the mentioned functions.
+*  Integration examples with existing pgRouting algorithms.
+## Detailed Proposal
+[Detailed Proposal link](https://docs.google.com/document/d/1edcE86PJLIpyETHHRDnmGc62hQ-bvu2CQrVtVfbmDpc/edit?usp=sharing)
+## Participants
+
+Title | GitHub Handle | Name
+--- | --- | ---
+1st Mentor | [@robe2](https://github.com/robe2) | Regina Obe
+2nd Mentor | [@cvvergara](https://github.com/cvvergara) | Vicky Vergara
+3rd Mentor | [@sanak](https://github.com/sanak) | Ko Nagase
+4th Mentor | [@iosefa](https://github.com/iosefa) | Iosefa Percival
+Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kumari
+
+## Timeline
+### Community Bonding Period
+* Introduce myself to the community, interact with my mentors, and learn more about pgRouting. 
+* Understand the coding style, generating documentation, and the interaction of pgRouting with other applications. 
+* Set up a wiki page to keep track of my progress. 
+* Make a branch in the GSoC_pgRouting repository where I will push my weekly code. 
+* Review pgRouting C++ coding style from Google C++ coding style guide. 
+* Participate in community discussions, meetings, or forums to engage with the project
+## First Coding Period
+Week
+
+TBD
+
+Week 2
+
+TBD
+
+Week 3
+
+TBD
+
+Week 4
+
+TBD
+
+Week 5
+
+TBD
+
+Week 6
+
+TBD
+
+## Second Coding Period
+Week 7
+
+TBD
+
+Week 8
+
+TBD
+
+Week 9
+
+TBD
+
+Week 10
+
+TBD
+
+Week 11
+
+TBD
+
+Week 12
+
+TBD
+
+## Log of Pull Requests
+Link to pull requests made in GSoC-pgRouting repository
+
+Pull Request | Description | Date | Status
+--- | --- | --- | ---
+-|-|-|-
+
+## Final Report
+TBD
+
+Potential Future Work : 
+
+TBD
+
+Links:
+
+* Pull Requests:
+  * Final Pull Request: TBD
+  * Intermediate pull requests: TBD
+
+## References
+1. [Bandwidth - Boost Graph Library](https://www.boost.org/doc/libs/1_82_0/libs/graph/doc/bandwidth.html#sec:bandwidth)
+2. [Graph Bandwidth : Wikipedia](https://en.wikipedia.org/wiki/Graph_bandwidth)
