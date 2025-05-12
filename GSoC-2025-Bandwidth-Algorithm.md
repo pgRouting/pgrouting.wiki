@@ -8,19 +8,19 @@
 * [Timeline](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#timeline)
   * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#community-bonding-period)
   * [First Coding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#first-coding-period)
-    * [Week 1](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-1)
-    * [Week 2](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-2)
-    * [Week 3](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-3)
-    * [Week 4](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-4)
-    * [Week 5](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-5)
-    * [Week 6](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-6)
+    * [Week 1](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-1)
+    * [Week 2](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-2)
+    * [Week 3](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-3)
+    * [Week 4](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-4)
+    * [Week 5](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-5)
+    * [Week 6](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-6)
   * [Second Coding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#second-coding-period)
-    * [Week 7](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-7)
-    * [Week 8](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-8)
-    * [Week 9](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-9)
-    * [Week 10](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-10)
-    * [Week 11](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-11)
-    * [Week 12](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-12)
+    * [Week 7](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-7)
+    * [Week 8](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-8)
+    * [Week 9](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-9)
+    * [Week 10](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-10)
+    * [Week 11](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-11)
+    * [Week 12](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm/GSoC-2025-Bandwidth-Algorithm#week-12)
 * [Log of Pull Requests](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#log-of-pull-requests)
 * [Final Report](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#final-report)
 * [References](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#references)
@@ -58,52 +58,52 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Review pgRouting C++ coding style from Google C++ coding style guide. 
 * Participate in community discussions, meetings, or forums to engage with the project
 ## First Coding Period
-Week
+### Week 1
 
 TBD
 
-Week 2
+### Week 2
 
 TBD
 
-Week 3
+### Week 3
 
 TBD
 
-Week 4
+### Week 4
 
 TBD
 
-Week 5
+### Week 5
 
 TBD
 
-Week 6
+### Week 6
 
 TBD
 
 ## Second Coding Period
-Week 7
+### Week 7
 
 TBD
 
-Week 8
+### Week 8
 
 TBD
 
-Week 9
+### Week 9
 
 TBD
 
-Week 10
+### Week 10
 
 TBD
 
-Week 11
+### Week 11
 
 TBD
 
-Week 12
+### Week 12
 
 TBD
 
