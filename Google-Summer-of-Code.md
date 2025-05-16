@@ -5,6 +5,9 @@
 
 ## GSoC Students and Projects
 
+### 2025 Projects
+* Fan Wu ([[GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm | GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm]]) Wuhan University
+
 ### 2024 Projects
 * Arun Thakur ([[GSoC 2024 Brandes Betweenness Centrality | GSoC 2024 Brandes Betweenness Centrality]]) SLB, Indian Institute of Technology, Roorkee
 
