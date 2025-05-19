@@ -8,6 +8,7 @@
 ### 2025 Projects
 * Fan Wu ([[GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm | GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm]]) Wuhan University
 * Bipasha Gayary ([[GSoC 2025 Sloan Ordering Algorithm | GSoC 2025 Sloan Ordering Algorithm ]]) Indian Institute of Technology, Roorkee
+* Saloni Kumari ([[GSoc 2025 Bandwidth Algorithm | GSoc 2025 Bandwidth Algorithm]]) Polaris School of Technology
 
 ### 2024 Projects
 * Arun Thakur ([[GSoC 2024 Brandes Betweenness Centrality | GSoC 2024 Brandes Betweenness Centrality]]) SLB, Indian Institute of Technology, Roorkee
