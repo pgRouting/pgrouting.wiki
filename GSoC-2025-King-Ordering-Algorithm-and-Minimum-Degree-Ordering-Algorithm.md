@@ -300,3 +300,7 @@ TBD
 
 # References
 
+1. [Boost king_ordering](https://www.boost.org/doc/libs/1_56_0/libs/graph/doc/king_ordering.html)
+2. [Boost minimum_degree_ordering](https://www.boost.org/doc/libs/1_56_0/libs/graph/doc/minimum_degree_ordering.html)
+3. [Wikipedia: Minimum degree algorithm](https://en.wikipedia.org/wiki/Minimum_degree_algorithm)
+4. [Sparse Matrix Reordering Algorithms for Cluster Identification](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=e25d8e60bf43d622226c4dc891fb0c2e1a46cb24)
