@@ -277,8 +277,6 @@ TBD
 
 ## Pre-Bonding Period (February 27 - April 8)
 
-- Proposal Mail - [[SoC]](https://lists.osgeo.org/pipermail/soc/2022-April/004849.html)
-
 - [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/400)
 - [Task 2: Experience with GitHub & Git](https://github.com/wifiBlack/GSoC-pgRouting/issues/1)
 - [Task 3: Build locally pgRouting](https://github.com/wifiBlack/GSoC-pgRouting/issues/2)
