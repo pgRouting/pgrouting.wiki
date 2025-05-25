@@ -88,7 +88,11 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 
 ### Week -0
 
-TBD
+* Set up my development environment 
+* Familiarize myself with the pgRouting codebase and development practices
+* Learn pgTap and Boost Graph Library to help with the project 
+* Setup wiki page for tracking weekly progress of the project
+* Update proposal for minor changes.
 
 ### Week 1
 
