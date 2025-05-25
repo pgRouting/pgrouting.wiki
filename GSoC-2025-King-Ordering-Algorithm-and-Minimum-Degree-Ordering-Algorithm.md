@@ -92,12 +92,20 @@ functions.
 
 # Timeline
 
-## Community Bonding Period ( TBD hrs)
-TBD
+## Community Bonding Period
+- Introduce myself to the pgRouting mentors and the broader community to begin building connections.
+- Set up and configure the development environment required for contributing to pgRouting.
+- Explore and understand the pgRouting codebase, development workflow, and best practices.
+- Study pgTap and the Boost Graph Library to prepare for effective development and testing.
+- Create and regularly update a personal wiki page to document weekly project progress.
+- Actively participate in community meetings, discussions, and forums to stay engaged and informed.
+- Deepen my understanding of PostgreSQL and PostGIS to support development and integration tasks.
 
 ### Week -1 
 
-TBD
+- Reach out to pgRouting mentors and community members to introduce myself and begin building rapport.
+- Install and configure all necessary tools to establish a functional development environment for pgRouting.
+- Create a wiki page to document and track the weekly progress of my project.
 
 ### Week 0 
 
