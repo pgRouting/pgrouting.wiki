@@ -273,14 +273,21 @@ TBD
 
 ### Week -1 
 
+- What I got done this week?
+  - Finished up cleaning up the Wiki template and started filling in the relevant fields.
+  - Finished filling up the OSGeos wiki for OSGeo-GSoC 2025.
 
+- What I Plan on doing next week?
+  - Finish up and streamline the wiki and weekly reports.
+  - Go through and study BGL documentation for king ordering algorithm and minimum degree ordering algorithm.
+  - Go through pgRouting docs.
+  - Start planning how to implement pgr_kingOrdering() & pgr_minimumDegreeOrdering and the work for the coding period starting from next week
+  - Create my own branch (from develop/upstream)
+  - Plan out how to structure my weeks and daily routine to meet the Mid-Term Evaluation deliverables
 
-### Meeting Discussions
+- Am I Blocked on anything? 
 
-
-
-### Tasks
-
+  no
 
 
 ## Pre-Bonding Period (February 27 - April 8)
