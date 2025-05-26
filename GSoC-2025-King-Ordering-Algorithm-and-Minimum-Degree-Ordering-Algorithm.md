@@ -289,7 +289,7 @@ TBD
 
 - Am I Blocked on anything? 
 
-  no
+  No
 
 
 ## Pre-Bonding Period (February 27 - April 8)
