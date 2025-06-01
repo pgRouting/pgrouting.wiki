@@ -75,7 +75,7 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 | Student Developer | [@bipashabg](https://github.com/bipashabg) | Bipasha Gayary |
 # Timeline
 
-## Community Bonding Period
+## Community Bonding Period (May 8th- June 1st)
 
 * Introduce myself to the pgRouting mentor(s) and other community members
 * Set up my development environment 
@@ -86,17 +86,16 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 * Engage with PostgreSQL and PostGIS to gain more insight and comfort for working on the project
 
 
-### Week -0
+### Week -0 and 1 (What have I got done?)
 
 * Set up my development environment 
 * Familiarize myself with the pgRouting codebase and development practices
-* Learn pgTap and Boost Graph Library to help with the project 
-* Setup wiki page for tracking weekly progress of the project
-* Update proposal for minor changes.
+* Go over pgTap practices and Boost Graph Library to help with the project and also go through the posgresql docs for the C-language functions.
+* Setup wiki page for tracking weekly progress of the project.
+* Update proposal for minor changes to ensure proper implementation of the function.
+* Attended two weekly meetings during the bonding period.
+* Created my own branch in the GSoC-pgRouting repository and laid out a folder structure where I would be writing the code in.
 
-### Week 1
-
-TBD
 
 
 ## First Coding Period
