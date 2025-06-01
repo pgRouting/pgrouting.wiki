@@ -57,6 +57,15 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Make a branch in the GSoC_pgRouting repository where I will push my weekly code. 
 * Review pgRouting C++ coding style from Google C++ coding style guide. 
 * Participate in community discussions, meetings, or forums to engage with the project
+  ### Community Bonding Period Report 
+  * Created [OSGeo profile](https://wiki.osgeo.org/wiki/User_talk:Saloni2005) and linked it to the GSoC 2025 [Accepted Students wiki page](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2025_Accepted#Accepted_Proposals).
+  * Set up [project wiki page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm) with project summary, and placeholders for weekly reports and deliverables.
+  * Initialized basic folder structure for the Bandwidth algorithm implementation in pgRouting.
+  * Explored pgRouting and Boost Graph Library to understand integration and function design.
+  * Interacted with mentors and participated in community discussions for onboarding and project clarity.
+  * Ready for coding phase with a clear understanding of next steps: C++ implementation, SQL wrapping, and testing setup.
+
+
 ## First Coding Period
 ### Week 1
 
