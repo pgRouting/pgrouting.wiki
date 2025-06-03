@@ -86,7 +86,7 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 * Engage with PostgreSQL and PostGIS to gain more insight and comfort for working on the project
 
 
-### Week -0 and 1 (What have I got done?)
+### Week -1 and 0 (What have I got done?)
 
 * Set up my development environment 
 * Familiarize myself with the pgRouting codebase and development practices
@@ -100,55 +100,87 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 
 ## First Coding Period
 
-### Week 1
+### Week 1- What I plan to do?
 
-TBD
+* Create initial C++ implementation skeleton
+> create:
+
+> * sql/bar/pgr_foo.sql
+> * sql/bar/_pgr_foo.sql
+> * include/drivers/bar_driver.hpp
+> * include/process/bar_process.h
+> * src/bar/bar_driver.cpp
+> * src/bar/bar_process.cpp
+> * src/bar/_foo.c
+
+* Define function signatures and data structures
 
 ### Week 2
 
-TBD
+* Implement core Sloan ordering algorithm logic
+* Begin writing unit tests
+
 
 ### Week 3
 
-TBD
+* Set up continuous integration framework
+* Initial code review and mentor feedback
+
 
 ### Week 4
 
-TBD
+* Refine Sloan ordering implementation
+* Develop PostgreSQL integration methods
+
 
 ### Week 5 
 
-TBD
+* Create comprehensive test cases
+* Begin performance optimization
+
 
 ### Week 6 
 
-TBD
+* Implement error handling and edge cases
+* Midpoint code review with mentors
+
 
 ## Second Coding Period
 
 ### Week 7
 
-TBD
+* Implement weighted graph support
+* Add advanced configuration options
+
 
 ### Week 8
 
-TBD
+* Develop detailed user and developer documentation
+* Begin pgTAP test suite
+
 
 ### Week 9
 
-TBD
+* Prepare integration examples
+* Continue performance improvements
+
 
 ### Week 10
 
-TBD
+* Final code optimization
+* Comprehensive documentation review
+
 
 ### Week 11
 
-TBD
+* Create usage tutorials and examples
+* Final round of testing and bug fixing
 
 ### Week 12
 
-TBD
+* Prepare submission package
+* Final polish
+
 
 # Log of Pull Requests
 
@@ -156,7 +188,7 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-|   -  |    -    | -   |  -   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/440  |    Add my name into doc/src/pgRouting-introduction.rst    | 02-06-2025 |  Open   |
  
 
 
