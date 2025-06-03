@@ -105,13 +105,13 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 * Create initial C++ implementation skeleton
 > create:
 
-> * sql/bar/pgr_foo.sql
-> * sql/bar/_pgr_foo.sql
-> * include/drivers/bar_driver.hpp
-> * include/process/bar_process.h
-> * src/bar/bar_driver.cpp
-> * src/bar/bar_process.cpp
-> * src/bar/_foo.c
+> * sql/ordering/pgr_sloanOrdering.sql
+> * sql/ordering/_pgr_sloanOrdering.sql
+> * include/drivers/ordering_driver.hpp
+> * include/process/ordering_process.h
+> * src/ordering/ordering_driver.cpp
+> * src/ordering/ordering_process.cpp
+> * src/ordering/_sloanOrdering.c
 
 * Define function signatures and data structures
 
