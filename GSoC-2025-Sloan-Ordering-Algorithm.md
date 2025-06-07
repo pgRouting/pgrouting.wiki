@@ -206,6 +206,7 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/440  |    Add my name into doc/src/pgRouting-introduction.rst    | 02-06-2025 |  Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |  Open   |
  
 
 
