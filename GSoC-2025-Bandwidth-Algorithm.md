@@ -67,7 +67,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 
 ## First Coding Period
-### Week 1
+### Week 1 (June 2nd - June 8th)
 * Work Done:
 
   * Created foundational files for pgr_bandwidth() implementation:
