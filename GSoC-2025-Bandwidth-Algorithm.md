@@ -68,8 +68,31 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ## First Coding Period
 ### Week 1
+* Work Done:
 
-TBD
+  * Created foundational files for pgr_bandwidth() implementation:
+
+    * SQL: bandwidth.sql, _bandwidth.sql
+
+    * Include: bandwidth_driver.h, bandwidth.hpp, bandwidth_process.h
+
+    * Src: bandwidth_driver.cpp, bandwidth_process.cpp, bandwidth.c
+
+* Original Plan (from Proposal):
+  * Review BGL’s Bandwidth algorithm.
+
+  * Design data structures for pgr_bandwidth().
+
+* Revised Plan:
+  * Focused on setting up file structure to support later development.
+
+* Plan for Next Week:
+  * No major progress expected due to final exams (June 9–15).
+
+  * Will resume implementation and testing in Week 3.
+
+* Blockers:
+  * Final exams during Week 2 (non-technical).
 
 ### Week 2
 
