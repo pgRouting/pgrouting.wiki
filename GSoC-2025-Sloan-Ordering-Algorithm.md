@@ -100,7 +100,9 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 
 ## First Coding Period
 
-### Week 1- What I plan to do?
+### Week 1
+
+###  What I planned to do?
 
 * Create initial C++ implementation skeleton
 > create:
@@ -114,6 +116,21 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 > * src/ordering/_sloanOrdering.c
 
 * Define function signatures and data structures
+
+###  What I got done?
+
+Added basic structure of the following files:-
+
+> * sql/ordering/sloanOrdering.sql
+> * sql/ordering/_sloanOrdering.sql
+> * include/drivers/ordering/sloanOrdering_driver.hpp
+> * include/process/sloanOrdering_process.h
+> * src/ordering/sloanOrdering_driver.cpp
+> * src/ordering/sloanOrdering_process.cpp
+> * src/ordering/sloanOrdering.c
+
+* Also updated CMakeLists.txt files.
+* Pull request link: [Week 1](https://github.com/pgRouting/GSoC-pgRouting/pull/442)
 
 ### Week 2
 
