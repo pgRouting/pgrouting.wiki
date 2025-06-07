@@ -94,6 +94,8 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Blockers:
   * Final exams during Week 2 (non-technical).
 
+* PR links : [#441 ](https://github.com/pgRouting/GSoC-pgRouting/pull/441)  ,  [#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443)
+
 ### Week 2
 
 TBD
@@ -144,7 +146,8 @@ Link to pull requests made in GSoC-pgRouting repository
 
 Pull Request | Description | Date | Status
 --- | --- | --- | ---
--|-|-|-
+[#441](https://github.com/pgRouting/GSoC-pgRouting/pull/441) |Week 1|June 3|Open
+[#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443) |Week 1|June 7|Open
 
 ## Final Report
 TBD
