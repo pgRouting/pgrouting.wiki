@@ -102,37 +102,45 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 
 ### Week 1
 
-###  What I planned to do?
+#### Original plan from proposal
+
+* Review Boost Graph Library's bandwidth calculation algorithms
+* Design data structures needed for pgr_bandwidth()
+
+
+####  Revised plan
 
 * Create initial C++ implementation skeleton
-> create:
 
-> * sql/ordering/pgr_sloanOrdering.sql
-> * sql/ordering/_pgr_sloanOrdering.sql
-> * include/drivers/ordering_driver.hpp
-> * include/process/ordering_process.h
-> * src/ordering/ordering_driver.cpp
-> * src/ordering/ordering_process.cpp
-> * src/ordering/_sloanOrdering.c
+* sql/ordering/pgr_sloanOrdering.sql
+* sql/ordering/_pgr_sloanOrdering.sql
+* include/drivers/ordering_driver.hpp
+* include/process/ordering_process.h
+* src/ordering/ordering_driver.cpp
+* src/ordering/ordering_process.cpp
+* src/ordering/_sloanOrdering.c
 
-* Define function signatures and data structures
 
-###  What I got done?
+####  What I got done?
 
 Added basic structure of the following files:-
 
-> * sql/ordering/sloanOrdering.sql
-> * sql/ordering/_sloanOrdering.sql
-> * include/drivers/ordering/sloanOrdering_driver.hpp
-> * include/process/sloanOrdering_process.h
-> * src/ordering/sloanOrdering_driver.cpp
-> * src/ordering/sloanOrdering_process.cpp
-> * src/ordering/sloanOrdering.c
-
+* [x] sql/ordering/pgr_sloanOrdering.sql
+* [x] sql/ordering/_pgr_sloanOrdering.sql
+* [x] include/drivers/ordering_driver.hpp
+* [x] include/process/ordering_process.h
+* [x] src/ordering/ordering_driver.cpp
+* [x] src/ordering/ordering_process.cpp
+* [x] src/ordering/_sloanOrdering.c
 * Also updated CMakeLists.txt files.
-* Pull request link: [Week 1](https://github.com/pgRouting/GSoC-pgRouting/pull/442)
+
+Pull requests:
+* [PR 422](https://github.com/pgRouting/GSoC-pgRouting/pull/442)
 
 ### Week 2
+
+
+#### Original plan from proposal
 
 * Implement core Sloan ordering algorithm logic
 * Begin writing unit tests
