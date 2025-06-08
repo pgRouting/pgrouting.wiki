@@ -15,18 +15,17 @@ Table of Contents
          * [Week 2](#week-2)
          * [Week 3](#week-3)
          * [Week 4](#week-4)
-      * [Second Coding Period](#second-coding-period)
          * [Week 5](#week-5)
          * [Week 6](#week-6)
+         
+      * [Second Coding Period](#second-coding-period)
          * [Week 7](#week-7)
          * [Week 8](#week-8)
-      * [Third Coding Period](#third-coding-period)
          * [Week 9](#week-9)
          * [Week 10](#week-10)
          * [Week 11](#week-11)
          * [Week 12](#week-12)
    * [Log of Pull Requests](#log-of-pull-requests)
-   * [Slides](#slides)
    * [Final Report](#final-report)      
    * [Pre-Bonding Period](#pre-bonding-period)
    * [References](#references)
@@ -154,14 +153,14 @@ TBD
 ### Week 4 
 TBD
 
-## Second Coding Period 
-
 ### Week 5 
 TBD
 
 ### Week 6 
 
 TBD
+
+## Second Coding Period 
 
 ### Week 7 
 
@@ -170,8 +169,6 @@ TBD
 ### Week 8 
 
 TBD
-
-## Third Coding Period 
 
 ### Week 9 
 
@@ -195,7 +192,6 @@ TBD
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
 | [# 1604](https://github.com/pgRouting/pgrouting/pull/) | TBD |TBD| TBD |
-# Slides
 
 TBD
 
