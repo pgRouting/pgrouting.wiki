@@ -101,15 +101,11 @@ functions.
 - Actively participate in community meetings, discussions, and forums to stay engaged and informed.
 - Deepen my understanding of PostgreSQL and PostGIS to support development and integration tasks.
 
-### Week -1 
+### Week -1 & Week 0
 
 - Reach out to pgRouting mentors and community members to introduce myself and begin building rapport.
 - Install and configure all necessary tools to establish a functional development environment for pgRouting.
 - Create a wiki page to document and track the weekly progress of my project.
-
-### Week 0 
-
-TBD
 
 ## First Coding Period 
 
