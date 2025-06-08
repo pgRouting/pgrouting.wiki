@@ -256,7 +256,44 @@ TBD
 
 ### Week 1  
 
+- What I got done this week?
+ - [x] Completed tasks planned last week, including studying BGL and pgRouting documentation.
+    
+ - [x] Finalized the wiki and weekly report setup.
+    
+ - [x] Planned the initial implementation structure for pgr_kingOrdering() and pgr_minimumDegreeOrdering()
+    
+ - [x] Opened a pull request with the following contributions:
+    - Added my name to doc/src/pgRouting-introduction.rst.
+    - Built the basic structure for King Ordering and Minimum Degree Ordering algorithms:
+        - include/drivers/ordering/kingOrdering_driver.h
+        - include/drivers/ordering/minimumDegreeOrdering_driver.h
+        - include/ordering/kingOrdering.hpp 
+        - include/ordering/minimumDegreeOrdering.hpp
+        - sql/ordering/_kingOrdering.sql
+        - sql/ordering/_minimumDegreeOrdering.sql
+        - sql/ordering/kingOrdering.sql
+        - sql/ordering/minimumDegreeOrdering.sql
+        - src/ordering/kingOrdering.c
+        - src/ordering/minimumDegreeOrdering.c
+        - src/ordering/ordering_driver.cpp
+        - Updated corresponding CMakeLists.txt in sql/ordering/ and src/ordering/
+            
+- What I Plan on doing next week?
+  - Set up a testing framework using pgTap for both algorithms.   
+  - Document usage and examples.  
+  - Continue refining the wiki and weekly planning.
 
+- Am I Blocked on anything? 
+
+  No
+
+
+- Links
+
+  - [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/444)
+  - [Link to my wiki page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-1)
+  - [Link to forked repository](https://github.com/wifiBlack/GSoC-pgRouting)
 
 ## Community Bonding Period 
 
