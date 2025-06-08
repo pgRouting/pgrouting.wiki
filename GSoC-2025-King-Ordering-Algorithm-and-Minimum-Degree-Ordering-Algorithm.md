@@ -187,13 +187,11 @@ TBD
 
 # Log of Pull Requests
 
-[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Akrashish8)
-
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [# 1604](https://github.com/pgRouting/pgrouting/pull/) | TBD |TBD| TBD |
+| [# 435](https://github.com/pgRouting/GSoC-pgRouting/pull/435) | GSoC 2025 Week 0 |May 27| Closed |
+| [# 444](https://github.com/pgRouting/GSoC-pgRouting/pull/444) | GSoC 2025 Week 1 |Jun 8| Open |
 
-TBD
 
 # Final Report
 
