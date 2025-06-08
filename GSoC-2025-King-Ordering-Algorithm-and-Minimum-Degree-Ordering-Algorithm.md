@@ -27,28 +27,8 @@ Table of Contents
          * [Week 12](#week-12)
    * [Log of Pull Requests](#log-of-pull-requests)
    * [Slides](#slides)
-   * [Final Report](#final-report)
-   * [Weekly Reports](#weekly-reports)
-      * [Third Evaluation Period](#third-evaluation-period)
-         * [Week 12](#week-12)
-         * [Week 11](#week-11)
-         * [Week 10](#week-10)
-         * [Week 9](#week-9)
-      * [Second Evaluation Period](#second-evaluation-period)
-         * [Week 8](#week-8)
-         * [Week 7](#week-7)
-         * [Week 6](#week-6)
-         * [Week 5](#week-5)
-      * [First Evaluation Period](#first-evaluation-period)
-         * [Week 4](#week-4)
-         * [Week 3](#week-3)
-         * [Week 2](#week-2)
-         * [Week 1](#week-1)
-      * [Community Bonding Period](#community-bonding-period)
-         * [Week -1 and Week 0](#week--1--week-0)
-         * [Meeting Discussions](#meeting-discussions)
-         * [Tasks](#tasks)
-      * [Pre-Bonding Period](#pre-bonding-period)
+   * [Final Report](#final-report)      
+   * [Pre-Bonding Period](#pre-bonding-period)
    * [References](#references)
 
 # Proposal
@@ -101,15 +81,68 @@ functions.
 
 ### Week -1 & Week 0
 
-- Reach out to pgRouting mentors and community members to introduce myself and begin building rapport.
-- Install and configure all necessary tools to establish a functional development environment for pgRouting.
-- Create a wiki page to document and track the weekly progress of my project.
+- What I got done this week?
+  - [x] Finished up cleaning up the Wiki template and started filling in the relevant fields.
+  - [x] Finished filling up the OSGeos wiki for OSGeo-GSoC 2025.
+  - [x] Attended introductory meeting on May 19.
+  - [x] Set up local dev environment.
+
+- What I Plan on doing next week?
+  - Finish up and streamline the wiki and weekly reports.
+  - Go through and study BGL documentation for king ordering algorithm and minimum degree ordering algorithm.
+  - Go through pgRouting docs.
+  - Start planning how to implement pgr_kingOrdering() & pgr_minimumDegreeOrdering and the work for the coding period starting from next week.
+  - Create my own branch (from develop/upstream)
+  - Plan out how to structure my weeks and daily routine to meet the Mid-Term Evaluation deliverables
+
+- Am I Blocked on anything? 
+
+  No
+
 
 ## First Coding Period 
 
 ### Week 1 
 
-TBD
+- What I got done this week?
+ - [x] Completed tasks planned last week, including studying BGL and pgRouting documentation.
+    
+ - [x] Finalized the wiki and weekly report setup.
+    
+ - [x] Planned the initial implementation structure for pgr_kingOrdering() and pgr_minimumDegreeOrdering()
+    
+ - [x] Opened a pull request with the following contributions:
+    - Added my name to doc/src/pgRouting-introduction.rst.
+    - Built the basic structure for King Ordering and Minimum Degree Ordering algorithms:
+        - include/drivers/ordering/kingOrdering_driver.h
+        - include/drivers/ordering/minimumDegreeOrdering_driver.h
+        - include/ordering/kingOrdering.hpp 
+        - include/ordering/minimumDegreeOrdering.hpp
+        - sql/ordering/_kingOrdering.sql
+        - sql/ordering/_minimumDegreeOrdering.sql
+        - sql/ordering/kingOrdering.sql
+        - sql/ordering/minimumDegreeOrdering.sql
+        - src/ordering/kingOrdering.c
+        - src/ordering/minimumDegreeOrdering.c
+        - src/ordering/ordering_driver.cpp
+        - Updated corresponding CMakeLists.txt in sql/ordering/ and src/ordering/
+            
+- What I Plan on doing next week?
+  - Set up a testing framework using pgTap for both algorithms.   
+  - Document usage and examples.  
+  - Continue refining the wiki and weekly planning.
+
+- Am I Blocked on anything? 
+
+  No
+
+
+- Links
+
+  - [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/444)
+  - [Link to my wiki page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-1)
+  - [Link to forked repository](https://github.com/wifiBlack/GSoC-pgRouting)
+
 
 ### Week 2 
 TBD
@@ -196,129 +229,8 @@ TBD
 
 TBD
 
-# Weekly Reports
 
-## Third Evaluation Period
-
-### Week 12 
-
-* **Report Mail** - TBD
-
-* **What did I get done this week?**
-
-TBD
-
-* **What do I plan on doing next week?**
-TBD
-
-### Week 11 
-TBD
-
-
-
-### Week 10 
-
-
-
-### Week 9 
-
-
-
-### Week 8 
-
-
-
-### Week 7 
-
-
-
-### Week 6 
-
-
-
-### Week 5 
-
-
-
-## First Evaluation Period 
-
-### Week 4 
-
-
-
-### Week 3 
-
-
-
-### Week 2 
-
-
-
-### Week 1  
-
-- What I got done this week?
- - [x] Completed tasks planned last week, including studying BGL and pgRouting documentation.
-    
- - [x] Finalized the wiki and weekly report setup.
-    
- - [x] Planned the initial implementation structure for pgr_kingOrdering() and pgr_minimumDegreeOrdering()
-    
- - [x] Opened a pull request with the following contributions:
-    - Added my name to doc/src/pgRouting-introduction.rst.
-    - Built the basic structure for King Ordering and Minimum Degree Ordering algorithms:
-        - include/drivers/ordering/kingOrdering_driver.h
-        - include/drivers/ordering/minimumDegreeOrdering_driver.h
-        - include/ordering/kingOrdering.hpp 
-        - include/ordering/minimumDegreeOrdering.hpp
-        - sql/ordering/_kingOrdering.sql
-        - sql/ordering/_minimumDegreeOrdering.sql
-        - sql/ordering/kingOrdering.sql
-        - sql/ordering/minimumDegreeOrdering.sql
-        - src/ordering/kingOrdering.c
-        - src/ordering/minimumDegreeOrdering.c
-        - src/ordering/ordering_driver.cpp
-        - Updated corresponding CMakeLists.txt in sql/ordering/ and src/ordering/
-            
-- What I Plan on doing next week?
-  - Set up a testing framework using pgTap for both algorithms.   
-  - Document usage and examples.  
-  - Continue refining the wiki and weekly planning.
-
-- Am I Blocked on anything? 
-
-  No
-
-
-- Links
-
-  - [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/444)
-  - [Link to my wiki page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-1)
-  - [Link to forked repository](https://github.com/wifiBlack/GSoC-pgRouting)
-
-## Community Bonding Period 
-
-### Week -1 & Week 0
-
-- What I got done this week?
-  - [x] Finished up cleaning up the Wiki template and started filling in the relevant fields.
-  - [x] Finished filling up the OSGeos wiki for OSGeo-GSoC 2025.
-  - [x] Attended introductory meeting on May 19.
-  - [x] Set up local dev environment.
-
-- What I Plan on doing next week?
-  - Finish up and streamline the wiki and weekly reports.
-  - Go through and study BGL documentation for king ordering algorithm and minimum degree ordering algorithm.
-  - Go through pgRouting docs.
-  - Start planning how to implement pgr_kingOrdering() & pgr_minimumDegreeOrdering and the work for the coding period starting from next week.
-  - Create my own branch (from develop/upstream)
-  - Plan out how to structure my weeks and daily routine to meet the Mid-Term Evaluation deliverables
-
-- Am I Blocked on anything? 
-
-  No
-
-
-## Pre-Bonding Period (February 27 - April 8)
+# Pre-Bonding Period (February 27 - April 8)
 
 - [Task 1: Intent of application](https://github.com/pgRouting/GSoC-pgRouting/issues/400)
 - [Task 2: Experience with GitHub & Git](https://github.com/wifiBlack/GSoC-pgRouting/issues/1)
