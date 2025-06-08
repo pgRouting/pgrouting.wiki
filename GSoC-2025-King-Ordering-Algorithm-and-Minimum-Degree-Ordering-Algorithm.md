@@ -9,7 +9,7 @@ Table of Contents
    * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
-         * [Week -1 and Week 0](#Week -1 and Week 0)
+         * [Week -1 & Week 0](#week--1--week-0)
       * [First Coding Period](#first-coding-period)
          * [Week 1](#week-1)
          * [Week 2](#week-2)
@@ -45,7 +45,7 @@ Table of Contents
          * [Week 2](#week-2)
          * [Week 1](#week-1)
       * [Community Bonding Period](#community-bonding-period)
-         * [Week -1 and Week 0](#Week -1 and Week 0)
+         * [Week -1 and Week 0](#week--1--week-0)
          * [Meeting Discussions](#meeting-discussions)
          * [Tasks](#tasks)
       * [Pre-Bonding Period](#pre-bonding-period)
@@ -99,7 +99,7 @@ functions.
 - Actively participate in community meetings, discussions, and forums to stay engaged and informed.
 - Deepen my understanding of PostgreSQL and PostGIS to support development and integration tasks.
 
-### Week -1 and Week 0
+### Week -1 & Week 0
 
 - Reach out to pgRouting mentors and community members to introduce myself and begin building rapport.
 - Install and configure all necessary tools to establish a functional development environment for pgRouting.
@@ -260,7 +260,7 @@ TBD
 
 ## Community Bonding Period 
 
-### Week -1 and Week 0
+### Week -1 & Week 0
 
 - What I got done this week?
   - [x] Finished up cleaning up the Wiki template and started filling in the relevant fields.
