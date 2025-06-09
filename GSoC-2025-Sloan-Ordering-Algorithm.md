@@ -123,6 +123,7 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 
 ####  What I got done?
 
+* Attended this week's weekly meeting on 2/06/2025
 Added basic structure of the following files:-
 
 * [x] sql/ordering/pgr_sloanOrdering.sql
