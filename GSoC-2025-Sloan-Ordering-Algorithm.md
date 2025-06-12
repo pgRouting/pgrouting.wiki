@@ -9,8 +9,7 @@ Table of Contents
    * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
-         * [Week -1](#week--1)
-         * [Week 0](#week-0)
+         * [Week -1 and 0](#week--1-and-0)
       * [First Coding Period](#first-coding-period)
          * [Week 1](#week-1)
          * [Week 2](#week-2)
@@ -101,6 +100,7 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 ## First Coding Period
 
 ### Week 1
+#### (2nd June- 8th June)
 
 #### Original plan from proposal
 
@@ -139,7 +139,7 @@ Pull requests:
 * [PR 422](https://github.com/pgRouting/GSoC-pgRouting/pull/442)
 
 ### Week 2
-
+#### (9th June- 15th June)
 
 #### Original plan from proposal
 
