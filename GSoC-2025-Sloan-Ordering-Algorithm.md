@@ -146,6 +146,32 @@ Pull requests:
 * Implement core Sloan ordering algorithm logic
 * Begin writing unit tests
 
+#### Revised Plan
+
+* Fix naming of files.
+* Fix the licenses.
+* Fix compilation errors.
+* Add include/ordering/sloanOrdering.hpp file.
+* Update the CMakeLists.txt files.
+
+####  What I got done?
+
+* [x] Attended this week's weekly meetings on 8/06/2025 and 9/06/2025
+* [x] Add include/ordering/sloanOrdering.hpp file.
+* [x] Update the CMakeLists.txt files.
+* [x] Fix naming of files.
+  * [src/ordering] sloanOrdering_process.cpp -> ordering_process.cpp
+  * [src/ordering] sloanOrdering_driver.cpp -> ordering_driver.cpp
+  * [include/drivers] ordering_driver.hpp
+  * [include/process] sloanOrdering_process.h -> ordering_process.h
+* [x] Fix the licenses.
+* [x] Fix compilation errors.
+
+
+Pull requests:
+* [PR 446](https://github.com/pgRouting/GSoC-pgRouting/pull/446)
+
+
 
 ### Week 3
 
@@ -214,8 +240,9 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/440  |    Add my name into doc/src/pgRouting-introduction.rst    | 02-06-2025 |  Open   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |  Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/440  |    Add my name into doc/src/pgRouting-introduction.rst    | 02-06-2025 |  Closed   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/446  |    GSoC 2025 Week-2    | 09-06-2025 |   Open   |
  
 
 
