@@ -71,6 +71,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 ### Week 1 (June 2nd - June 8th)
 
 * Original Plan 
+
   * Review BGL’s Bandwidth algorithm.
 
   * Design data structures for pgr_bandwidth().
@@ -100,7 +101,49 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 2
 
-TBD
+* Original Plan:
+
+  * Create initial SQL function interface
+
+  * Develop C++ bandwidth calculation algorithm
+
+* Revised Plan:
+  * Focus shifted to resolving structural and naming issues across files
+
+  * Postpone logic implementation until after final exams
+
+  * Prioritize clean, consistent codebase setup for upcoming development
+
+* Work Done:
+  * Fixed naming issues and removed duplicate/unnecessary files
+
+  * Renamed files for consistency and clarity
+
+  * Updated license headers across all implementation files
+
+  * Modified CMakeLists.txt accordingly
+
+  * Attended project meetings (June 8 & 9)
+
+  * Implemented mentor feedback
+
+  * Updated wiki documentation
+
+* Links:
+
+[PR link : ](https://github.com/pgRouting/GSoC-pgRouting/pull/445)
+
+* Plan for Week 3:
+
+  * Resolve compilation errors
+
+  * Resume full development
+
+  * Catch up on pending work
+
+* Blockers:
+
+None
 
 ### Week 3
 
@@ -148,8 +191,9 @@ Link to pull requests made in GSoC-pgRouting repository
 
 Pull Request | Description | Date | Status
 --- | --- | --- | ---
-[#441](https://github.com/pgRouting/GSoC-pgRouting/pull/441) |Week 1|June 3|Open
-[#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443) |Week 1|June 7|Open
+[#441](https://github.com/pgRouting/GSoC-pgRouting/pull/441) |Week 1|June 3|Closed
+[#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443) |Week 1|June 7|Merged
+[#445](https://github.com/pgRouting/GSoC-pgRouting/pull/445) |Week 2|June 9|Open
 
 ## Final Report
 TBD
