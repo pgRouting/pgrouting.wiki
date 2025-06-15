@@ -139,12 +139,36 @@ functions.
 - Links
 
   - [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/444)
-  - [Link to my wiki page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-1)
-  - [Link to forked repository](https://github.com/wifiBlack/GSoC-pgRouting)
+  - [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-1)
+  - [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting)
 
 
 ### Week 2 
-TBD
+- What I got done this week?
+ - [x] Added new core driver and process interfaces.
+    - include/drivers/ordering/ordering_driver.hpp – defines unified driver function signature.
+    - include/ordering/ordering_process.h – defines C-compatible processing interface.
+    - src/ordering/ordering_process.cpp – implements the shared processing logic for all ordering algorithms.
+    
+ - [x] Added run.sh script with my macOS system compatibility to automate build and testing steps.
+    
+ - [x] Temporarily adjusted CMakeLists.txt to comment out incomplete SQL and C files for smooth building.
+            
+- What I Plan on doing next week?
+  - Continue completing C implementation for King and Minimum Degree Ordering. 
+  - Set up unit testing using pgTap.
+  - Add initial documentation and examples for both algorithms.
+
+- Am I Blocked on anything? 
+
+  No
+
+
+- Links
+
+  - [Linke to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/449)
+  - [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-2)
+  - [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting)
 
 ### Week 3 
 
