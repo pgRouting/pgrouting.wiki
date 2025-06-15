@@ -141,7 +141,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 * Blockers:
 
-None
+  * None
 
 ### Week 3
 
