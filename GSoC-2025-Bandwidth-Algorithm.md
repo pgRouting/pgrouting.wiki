@@ -129,9 +129,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * Updated wiki documentation
 
-* Links:
-
-[PR link : ](https://github.com/pgRouting/GSoC-pgRouting/pull/445)
+* PR link : [#445](https://github.com/pgRouting/GSoC-pgRouting/pull/445)
 
 * Plan for Week 3:
 
