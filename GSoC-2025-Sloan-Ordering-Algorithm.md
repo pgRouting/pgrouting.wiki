@@ -174,9 +174,29 @@ Pull requests:
 
 
 ### Week 3
+#### (9th June- 15th June)
+
+#### Original plan from proposal
 
 * Set up continuous integration framework
 * Initial code review and mentor feedback
+
+#### Revised Plan
+
+* Clear all compilation errors and warnings so far.
+* Fix parameters and data types according to Boost implementation.
+
+####  What I got done?
+
+* [x] Attended this week's weekly meeting on 16/06/2025
+* [x] Clear all compilation errors and warnings so far.
+* [x] Fix parameters and data types according to Boost implementation.
+* [x] Update ordering_process.cpp file.
+* [x] Fix code in SQL file.
+
+
+Pull requests:
+* [PR 451](https://github.com/pgRouting/GSoC-pgRouting/pull/451)
 
 
 ### Week 4
@@ -242,7 +262,8 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 | ------------ | ----------- | ---- | ------ |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/440  |    Add my name into doc/src/pgRouting-introduction.rst    | 02-06-2025 |  Closed   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |   Closed and Merged   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/446  |    GSoC 2025 Week-2    | 09-06-2025 |   Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/446  |    GSoC 2025 Week-2    | 09-06-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-3    | 16-06-2025 |   Open   |
  
 
 
