@@ -172,7 +172,29 @@ functions.
 
 ### Week 3 
 
-TBD
+- What I got done this week?
+ - [x] Refactored function parameters and renamed variables for consistency.
+ - [x] Reached a stable, compilable state.
+ - [x] Updated basic structure for pgr_kingOrdering & pgr_minDegreeOrdering to prepare for future development.
+ - [x] Updated driver and include files to integrate both ordering functions.
+ - [x] Cleaned up unused or outdated code.
+ - [x] Created initial test file framework for both algorithms to facilitate testing setup.
+            
+- What I Plan on doing next week?
+  * Continue pgr_kingOrdering & pgr_minDegreeOrdering deeper implementation.
+  * Expand and run pgTap test cases for both ordering methods.
+  * Start working on SQL interface and documentation updates.
+
+- Am I Blocked on anything? 
+
+  No
+
+
+- Links
+
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/452)
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-3)
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-3-king-minDegree-ordering)
 
 ### Week 4 
 TBD
@@ -215,7 +237,8 @@ TBD
 | ------------ | ----------- | ---- | ------ |
 | [# 435](https://github.com/pgRouting/GSoC-pgRouting/pull/435) | GSoC 2025 Week 0 |May 27| Closed |
 | [# 444](https://github.com/pgRouting/GSoC-pgRouting/pull/444) | GSoC 2025 Week 1 |Jun 8| Closed |
-| [# 449](https://github.com/pgRouting/GSoC-pgRouting/pull/449) | GSoC 2025 Week 2 |Jun 15| Open |
+| [# 449](https://github.com/pgRouting/GSoC-pgRouting/pull/449) | GSoC 2025 Week 2 |Jun 15| Closed |
+| [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Open |
 
 
 # Final Report
