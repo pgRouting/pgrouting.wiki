@@ -145,7 +145,42 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 3
 
-TBD
+* Original Plan:
+
+  * Implement basic driver to connect SQL and C++
+
+  * Create data pipeline from SQL input to graph representation
+
+* Revised Plan:
+
+  * Focus shifted to resolving compilation errors.
+
+  * Focused on resolving conflicts.
+
+* Work Done:
+  * Fixed parameters and data types based on my algorithm
+
+  * Resolved the merge conflicts
+
+  * Resolved compilation errors to reach a stable compilation point
+
+  * Attended project meetings (June 16 & 20)
+
+  * Implemented mentor feedback
+
+  * Updated wiki documentation
+
+* PR link : [#454](https://github.com/pgRouting/GSoC-pgRouting/pull/454) , [#453](https://github.com/pgRouting/GSoC-pgRouting/pull/453) , [#450](https://github.com/pgRouting/GSoC-pgRouting/pull/450)
+
+* Plan for Week 4:
+
+  * Start testing processes.
+
+  * Develop PostgreSQL integration methods
+
+* Blockers:
+
+  * None
 
 ### Week 4
 
@@ -191,7 +226,8 @@ Pull Request | Description | Date | Status
 --- | --- | --- | ---
 [#441](https://github.com/pgRouting/GSoC-pgRouting/pull/441) |Week 1|June 3|Closed
 [#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443) |Week 1|June 7|Merged
-[#445](https://github.com/pgRouting/GSoC-pgRouting/pull/445) |Week 2|June 9|Open
+[#445](https://github.com/pgRouting/GSoC-pgRouting/pull/445) |Week 2|June 9|Merged
+[#454](https://github.com/pgRouting/GSoC-pgRouting/pull/454) |Week 3|June 20|Merged
 
 ## Final Report
 TBD
