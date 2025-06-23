@@ -266,7 +266,7 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/440  |    Add my name into doc/src/pgRouting-introduction.rst    | 02-06-2025 |  Closed   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/446  |    GSoC 2025 Week-2    | 09-06-2025 |   Closed and Merged   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-3    | 16-06-2025 |   Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-3    | 16-06-2025 |   Closed and Merged   |
  
 
 
