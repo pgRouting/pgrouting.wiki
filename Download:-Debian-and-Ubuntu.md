@@ -14,10 +14,13 @@ The distributions are called codename-pgdg. The codename can be obtained with:
 $(lsb_release -cs)
 ```
 
-Create `/etc/apt/sources.list.d/pgdg.list`. 
+Run the following to setup the distro
 ```
-sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg-testing main ${{ matrix.psql }}" > /etc/apt/sources.list.d/pgdg.list'
+sudo curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/apt.postgresql.org.gpg >/dev/null
+apt update
 ```
+
 
 * Import the repository key, update the package lists
 
@@ -28,10 +31,10 @@ wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-
 sudo apt update
 ```
 
-* Install pgrouting based on your postgres Installation: for this example is 9.3
+* Install pgrouting based on your postgres Installation: for this example is 17
 
 ```
-sudo apt install postgresql-9.3-pgrouting
+sudo apt install postgresql-17-pgrouting
 ```
 
 This will also install all required packages such as PostgreSQL and PostGIS if not installed yet.
@@ -39,7 +42,7 @@ This will also install all required packages such as PostgreSQL and PostGIS if n
 * To be up-to-date with changes and improvements
 
 ```
-sudo apt-get update && sudo apt-get upgrade
+sudo apt update && sudo apt upgrade
 ```
 
 [[Back to Downloads |Notes on Download, Installation and building pgRouting]]
