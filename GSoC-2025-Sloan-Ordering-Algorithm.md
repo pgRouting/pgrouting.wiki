@@ -200,6 +200,9 @@ Pull requests:
 
 
 ### Week 4
+#### (23rd June- 29th June)
+
+#### Original plan from proposal
 
 * Refine Sloan ordering implementation
 * Develop PostgreSQL integration methods
