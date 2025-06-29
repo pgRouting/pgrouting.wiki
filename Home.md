@@ -1,10 +1,10 @@
 
 ## Status
 
-| Branch | [Github CI](https://github.com/pgRouting/pgrouting/actions) | [Appveyor](https://ci.appveyor.com/project/Georepublic/pgrouting/history) | [Winnie](https://winnie.postgis.net/view/pgRouting/)  |
-| ---- | ---- | ---- | ---- |
-| main  | ![](https://github.com/pgRouting/pgrouting/actions/workflows/ubuntu.yml/badge.svg?branch=main)  | <img src="https://ci.appveyor.com/api/projects/status/github/pgRouting/pgrouting?branch=main&svg=true" alt="Appveyor Status"/> | <img src="https://winnie.postgis.net/buildStatus/icon?job=pgRouting_matrix_main" alt="Jenkins Status"/>
-| develop | <img src="https://github.com/pgRouting/pgrouting/actions/workflows/ubuntu.yml/badge.svg?branch=develop" alt="Build Status"/> | <img src="https://ci.appveyor.com/api/projects/status/github/pgRouting/pgrouting?branch=develop&svg=true" alt="Appveyor Status"/> | <img src="https://winnie.postgis.net/buildStatus/icon?job=pgRouting_matrix_branch_develop" alt="Jenkins Status"/> |
+| Branch | [Github CI](https://github.com/pgRouting/pgrouting/actions) | [Winnie](https://winnie.postgis.net/view/pgRouting/)  |
+| ---- | ---- | ---- |
+| main  | ![](https://github.com/pgRouting/pgrouting/actions/workflows/ubuntu.yml/badge.svg?branch=main)  | <img src="https://winnie.postgis.net/buildStatus/icon?job=pgRouting_matrix_main" alt="Jenkins Status"/>
+| develop | <img src="https://github.com/pgRouting/pgrouting/actions/workflows/ubuntu.yml/badge.svg?branch=develop" alt="Build Status"/> | <img src="https://winnie.postgis.net/buildStatus/icon?job=pgRouting_matrix_branch_develop" alt="Jenkins Status"/> |
 
 | [Bessie & Bessie32](https://debbie.postgis.net/view/pgRouting/builds) | |
 | ---- | --- |
