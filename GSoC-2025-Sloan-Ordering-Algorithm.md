@@ -104,8 +104,8 @@ The project aligns with pgRouting's roadmap for expanding advanced graph analysi
 
 #### Original plan from proposal
 
-* Review Boost Graph Library's bandwidth calculation algorithms
-* Design data structures needed for pgr_bandwidth()
+* Review Boost Graph Library's sloan ordering algorithm
+* Design data structures needed for pgr_sloanOrdering()
 
 
 ####  Revised plan
@@ -207,8 +207,26 @@ Pull requests:
 * Refine Sloan ordering implementation
 * Develop PostgreSQL integration methods
 
+#### Revised Plan
 
-### Week 5 
+* Fix ordering driver file and wrap the updated code.
+* Replace sloanOrdering.hpp file with ordering.hpp file to write basic skeleton for calling boost function.
+* Fix more compilation errors due to ordering_driver.cpp file. (Need to be refined more)
+* Create types_check.pg file for sloan ordering
+
+####  What I got done?
+
+* [x] Attended this week's weekly meeting on 23/06/2025
+* [x] Fix ordering driver file and wrap the updated code.
+* [x] Replace sloanOrdering.hpp file with ordering.hpp file to write basic skeleton for calling boost function.
+* [x] Fix more compilation errors due to ordering_driver.cpp file. (Need to be refined more)
+* [x] Create types_check.pg file for sloan ordering
+
+
+Pull requests:
+* [PR 457](https://github.com/pgRouting/GSoC-pgRouting/pull/457)
+
+### Week 5 (June 30 - July 6)
 
 * Create comprehensive test cases
 * Begin performance optimization
@@ -267,6 +285,7 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/446  |    GSoC 2025 Week-2    | 09-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-3    | 16-06-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-4    | 23-06-2025 |   Open   |
  
 
 
