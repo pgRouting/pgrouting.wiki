@@ -184,7 +184,45 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 4
 
-TBD
+* Original Plan:
+
+  * Incorporate core bandwidth calculation logic
+
+  * Develop error handling and edge cases
+
+* Revised Plan:
+
+  * Focus shifted to resolving compilation errors
+
+  * Focused on resolving parameter mismatches and type issues in C++ binding
+
+* Work Done:
+
+  * Fixed parameters and data types based on Boost algorithm implementation
+
+  * Resolved all compilation errors to achieve a stable build
+
+  * Resolved previous merge conflicts
+
+  * Added types_check.pg test file to begin testing the input types
+
+  * Attended project meetings (June 23)
+
+  * Collaborated with mentors for review and feedback
+
+  * Updated the wiki documentation
+
+* PR link: [#456](https://github.com/pgRouting/GSoC-pgRouting/pull/456)
+
+* Plan for Week 4 (June 30 – July 6):
+
+  * Start the doc-queries testing process
+
+  * Begin work on PostgreSQL integration methods for testing
+
+* Blockers:
+
+  * None
 
 ### Week 5
 
@@ -228,6 +266,7 @@ Pull Request | Description | Date | Status
 [#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443) |Week 1|June 7|Merged
 [#445](https://github.com/pgRouting/GSoC-pgRouting/pull/445) |Week 2|June 9|Merged
 [#454](https://github.com/pgRouting/GSoC-pgRouting/pull/454) |Week 3|June 20|Merged
+[#456](https://github.com/pgRouting/GSoC-pgRouting/pull/456) |Week 4|June 23|Merged
 
 ## Final Report
 TBD
