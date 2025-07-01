@@ -104,13 +104,10 @@ functions.
 ### Week 1 
 
 - What I got done this week?
- - [x] Completed tasks planned last week, including studying BGL and pgRouting documentation.
-    
- - [x] Finalized the wiki and weekly report setup.
-    
- - [x] Planned the initial implementation structure for pgr_kingOrdering() and pgr_minimumDegreeOrdering()
-    
- - [x] Opened a pull request with the following contributions:
+  * [x] Completed tasks planned last week, including studying BGL and pgRouting documentation.
+  * [x] Finalized the wiki and weekly report setup.  
+  * [x] Planned the initial implementation structure for pgr_kingOrdering() and pgr_minimumDegreeOrdering().   
+  * [x] Opened a pull request with the following contributions:
     - Added my name to doc/src/pgRouting-introduction.rst.
     - Built the basic structure for King Ordering and Minimum Degree Ordering algorithms:
         - include/drivers/ordering/kingOrdering_driver.h
@@ -145,14 +142,12 @@ functions.
 
 ### Week 2 
 - What I got done this week?
- - [x] Added new core driver and process interfaces.
+  * [x] Added new core driver and process interfaces.
     - include/drivers/ordering/ordering_driver.hpp – defines unified driver function signature.
     - include/ordering/ordering_process.h – defines C-compatible processing interface.
     - src/ordering/ordering_process.cpp – implements the shared processing logic for all ordering algorithms.
-    
- - [x] Added run.sh script with my macOS system compatibility to automate build and testing steps.
-    
- - [x] Temporarily adjusted CMakeLists.txt to comment out incomplete SQL and C files for smooth building.
+  * [x] Added run.sh script with my macOS system compatibility to automate build and testing steps.  
+  * [x] Temporarily adjusted CMakeLists.txt to comment out incomplete SQL and C files for smooth building.
             
 - What I Plan on doing next week?
   - Continue completing C implementation for King and Minimum Degree Ordering. 
@@ -163,7 +158,6 @@ functions.
 
   No
 
-
 - Links
 
   - [Linke to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/449)
@@ -173,12 +167,12 @@ functions.
 ### Week 3 
 
 - What I got done this week?
- - [x] Refactored function parameters and renamed variables for consistency.
- - [x] Reached a stable, compilable state.
- - [x] Updated basic structure for pgr_kingOrdering & pgr_minDegreeOrdering to prepare for future development.
- - [x] Updated driver and include files to integrate both ordering functions.
- - [x] Cleaned up unused or outdated code.
- - [x] Created initial test file framework for both algorithms to facilitate testing setup.
+  * [x] Refactored function parameters and renamed variables for consistency.
+  * [x] Reached a stable, compilable state.
+  * [x] Updated basic structure for pgr_kingOrdering & pgr_minDegreeOrdering to prepare for future development.
+  * [x] Updated driver and include files to integrate both ordering functions.
+  * [x] Cleaned up unused or outdated code.
+  * [x] Created initial test file framework for both algorithms to facilitate testing setup.
             
 - What I Plan on doing next week?
   * Continue pgr_kingOrdering & pgr_minDegreeOrdering deeper implementation.
@@ -189,7 +183,6 @@ functions.
 
   No
 
-
 - Links
 
   * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/452)
@@ -197,7 +190,29 @@ functions.
   * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-3-king-minDegree-ordering)
 
 ### Week 4 
-TBD
+- What I got done this week?
+
+  * [x] Added pgTap scripts to check function existence and argument signatures.
+  * [x] Implemented version-aware logic to conditionally run tests for PostgreSQL ≥ 4.0.0.
+  * [x] Verified function headers and ensured argument types are correctly defined.
+  * [x] Reached a clean, testable state for the SQL interfaces of both ordering functions.
+
+- What I plan on doing next week?
+
+  * Remove unnecessary comments in ordering_driver.cpp.
+  * Refactor misplaced logic in the driver file.
+  * Replace II_r_t with standard int64_t and fix related usages.
+  * Remove redundant includes in kingOrdering.c.
+  * Review and simplify the C implementation of pgr_kingOrdering.
+
+- Am I blocked on anything?
+
+  No
+
+- Links
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/459)
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-4)
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-4-king-minimum-ordering-try2)
 
 ### Week 5 
 TBD
@@ -238,7 +253,8 @@ TBD
 | [# 435](https://github.com/pgRouting/GSoC-pgRouting/pull/435) | GSoC 2025 Week 0 |May 27| Closed |
 | [# 444](https://github.com/pgRouting/GSoC-pgRouting/pull/444) | GSoC 2025 Week 1 |Jun 8| Closed |
 | [# 449](https://github.com/pgRouting/GSoC-pgRouting/pull/449) | GSoC 2025 Week 2 |Jun 15| Closed |
-| [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Open |
+| [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Closed |
+| [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Open |
 
 
 # Final Report
