@@ -1,3 +1,9 @@
+- [Introduction](https://github.com/pgRouting/pgrouting/wiki/Developer-Guide/_edit#introduction)
+- [Installation for developing](https://github.com/pgRouting/pgrouting/wiki/Developer-Guide/_edit#installation-for-developing)
+- [Git branching model](https://github.com/pgRouting/pgrouting/wiki/Developer-Guide/_edit#git-branching-model)
+  - [Some git commands](https://github.com/pgRouting/pgrouting/wiki/Developer-Guide/_edit#some-basic-git-commands)
+- [File conventions](https://github.com/pgRouting/pgrouting/wiki/Developer-Guide/_edit#introduction)
+
 ## Introduction
 
 This documentation is focused on the developer of [pgRouting](http://pgrouting.org).
@@ -16,7 +22,7 @@ The following steps are based on:
 written by Mohamed Zia
   - [Git Branch Model](http://nvie.com/posts/a-successful-git-branching-model)
 
-## install_sec Installation for developing
+## Installation for developing
 
 
 Step by Step processing
@@ -116,7 +122,7 @@ git switch -c myFeature-idea1
 git status
 ```
 
-## up_to_date Keep Fork Up to Date
+## Keep Fork Up to Date
 
 1. To keep your local repository up-to-date
 ```
@@ -186,7 +192,10 @@ bash myscript.sh
 **warning** Don't add your tool `myscript.sh` to the repository, its for your development only.
 
 
-## file_convetions File conventions
+
+
+
+## File conventions
 
 Some conventions for directories and files:
 Keep your work on same subdirectories
