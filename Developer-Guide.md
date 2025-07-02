@@ -1,4 +1,4 @@
-## intro_sec Introduction
+## Introduction
 
 This documentation is focused on the developer of [pgRouting](http://pgrouting.org).
 
@@ -62,7 +62,7 @@ upstream        https://github.com/acountName/pgrouting (fetch)
 upstream        https://github.com/acountName/pgrouting (push)
 ```
 
-## branch_model Git Branching Model
+## Git Branching Model
 
 We are making big efforts to start using the Git Branching Model
 So here are some basic rules about Master and develop:
