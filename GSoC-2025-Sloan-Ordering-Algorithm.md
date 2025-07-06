@@ -226,11 +226,40 @@ Pull requests:
 Pull requests:
 * [PR 457](https://github.com/pgRouting/GSoC-pgRouting/pull/457)
 
-### Week 5 (June 30 - July 6)
+### Week 5 
+#### (June 30 - July 6)
+
+#### Original Plan from Proposal
 
 * Create comprehensive test cases
 * Begin performance optimization
 
+#### Revised Plan
+
+* Fix input parameters in SQL file.
+* Create the initial files of the documentation queries.
+* Fix the intial pgTap test file.
+* Delete unused code.
+* Adjust build configuration files to include new and updated source and documentation files.
+* Refactor function signatures and parameter types, replacing custom tuple types with int64_t arrays.
+* Remove extra whitespace and corrected function signature in comments.
+* Simplify result tuple logic and removed unused helper and type includes.
+
+#### What I got done?
+
+* [x] Attended this week's weekly meeting on 30/06/2025
+* [x] Fix input parameters in SQL file.
+* [x] Create the initial files of the documentation queries.
+* [x] Fix the intial pgTap test file.
+* [x] Delete unused code.
+* [x] Adjust build configuration files to include new and updated source and documentation files.
+* [x] Refactor function signatures and parameter types, replacing custom tuple types with int64_t arrays.
+* [x] Remove extra whitespace and corrected function signature in comments.
+* [x] Simplify result tuple logic and removed unused helper and type includes.
+* [x] Minor formatting and include adjustments; no logic changes.
+
+Pull requests:
+* [PR 460](https://github.com/pgRouting/GSoC-pgRouting/pull/460)
 
 ### Week 6 
 
@@ -285,7 +314,8 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/442  |    GSoC 2025 Week-1    | 07-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/446  |    GSoC 2025 Week-2    | 09-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-3    | 16-06-2025 |   Closed and Merged   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-4    | 23-06-2025 |   Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-4    | 23-06-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-5    | 30-06-2025 |   Closed and Merged   |
  
 
 
