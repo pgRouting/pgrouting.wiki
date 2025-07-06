@@ -274,7 +274,9 @@ TBD
 | [# 444](https://github.com/pgRouting/GSoC-pgRouting/pull/444) | GSoC 2025 Week 1 |Jun 8| Closed |
 | [# 449](https://github.com/pgRouting/GSoC-pgRouting/pull/449) | GSoC 2025 Week 2 |Jun 15| Closed |
 | [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Closed |
-| [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Open |
+| [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Closed |
+| [# 461](https://github.com/pgRouting/GSoC-pgRouting/pull/461) | GSoC 2025 Week 5 |Jul 6| Closed |
+
 
 
 # Final Report
