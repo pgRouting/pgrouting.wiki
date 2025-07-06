@@ -215,7 +215,27 @@ functions.
   * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-4-king-minimum-ordering-try2)
 
 ### Week 5 
-TBD
+
+- What I got done this week?
+  * [x] Replaced all usage of the custom II_t_rt data structure with standard int64_t types across the codebase.
+  * [x] Refactored ordering function interfaces to return std::vector<std::vector<int64_t>> instead of custom types.
+  * [x] Reduced SQL output columns from 3 to 2 and updated corresponding C function definitions.
+  * [x] Adjusted function signatures and removed legacy structures.
+  * [x] Cleaned up pgTap test files to reflect the updated function return structure.
+
+- What I plan on doing next week?
+  * Implement kingOrdering and minDegreeOrdering functionality in ordering.hpp.
+  * Add additional pgTap test cases.
+  * Continue improving test coverage for kingOrdering and minDegreeOrdering.
+
+- Am I blocked on anything?
+
+  No
+
+- Links
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/461)
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-5)
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-5-king-minimum-ordering)
 
 ### Week 6 
 
