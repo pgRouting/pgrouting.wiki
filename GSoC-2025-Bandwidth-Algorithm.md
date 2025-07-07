@@ -214,7 +214,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 * PR link: [#456](https://github.com/pgRouting/GSoC-pgRouting/pull/456)
 
-* Plan for Week 4 (June 30 – July 6):
+* Plan for Week 5 (June 30 – July 6):
 
   * Start the doc-queries testing process
 
@@ -226,7 +226,33 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 5
 
-TBD
+* Original plan
+
+  * Write comprehensive documentation
+  * Add performance optimizations
+  * Prepare for midterm evaluation
+
+* Revised plan 
+
+  * Focus shifted to resolving compilation errors
+  * Started testing process
+
+* Work done
+
+  * Fixed parameters and data types based on my algorithm
+  * Resolved the merge conflicts
+  * Resolved compilation errors to reach a stable compilation point
+  * Implemented mentor feedback
+  * Updated wiki documentation
+
+* PR link: [#463](https://github.com/pgRouting/GSoC-pgRouting/pull/463)
+
+* Plan for Week 6 (July 7 – July 14)
+
+  * Develop PostgreSQL integration methods
+
+* Blockers:
+  * None
 
 ### Week 6
 
@@ -267,6 +293,7 @@ Pull Request | Description | Date | Status
 [#445](https://github.com/pgRouting/GSoC-pgRouting/pull/445) |Week 2|June 9|Merged
 [#454](https://github.com/pgRouting/GSoC-pgRouting/pull/454) |Week 3|June 20|Merged
 [#456](https://github.com/pgRouting/GSoC-pgRouting/pull/456) |Week 4|June 23|Merged
+[#463](https://github.com/pgRouting/GSoC-pgRouting/pull/463) |Week 5|July 1|Merged
 
 ## Final Report
 TBD
