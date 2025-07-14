@@ -256,7 +256,41 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 6
 
-TBD
+* Original Plan:
+
+  * Write comprehensive documentation
+
+  * Add performance optimizations
+
+* Revised Plan:
+
+  * Focus shifted to resolving compilation errors
+
+  * Started testing process
+
+* Work Done:
+
+  * Fixed parameters and data types based on my algorithm
+  * Passed the `style_check` and `check_query` test
+  * Added initial `docqueries/metrics/bandwidth.result` file for test comparisons
+  * Removed trailing whitespaces and cleaned up `metrics_process.cpp` and `bandwidth.c`
+  * Commented out unnecessary code in `metrics_driver.c` to focus on current scope
+  * Updated result files to reflect latest changes
+
+  * Implemented mentor feedback
+  * Attended project meetings (July 7)
+  * Collaborated with mentors for review and feedback
+  * Updated wiki documentation
+
+* PR Link: [#465](https://github.com/pgRouting/GSoC-pgRouting/pull/465)
+
+* Plan for Week 7:
+
+  * Develop PostgreSQL integration methods
+
+* Blockers:
+
+  * None
 
 ## Second Coding Period
 ### Week 7
@@ -294,6 +328,7 @@ Pull Request | Description | Date | Status
 [#454](https://github.com/pgRouting/GSoC-pgRouting/pull/454) |Week 3|June 20|Merged
 [#456](https://github.com/pgRouting/GSoC-pgRouting/pull/456) |Week 4|June 23|Merged
 [#463](https://github.com/pgRouting/GSoC-pgRouting/pull/463) |Week 5|July 1|Merged
+[#465](https://github.com/pgRouting/GSoC-pgRouting/pull/465) |Week 6|July 7|Merged
 
 ## Final Report
 TBD
