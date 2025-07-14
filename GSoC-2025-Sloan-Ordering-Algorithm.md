@@ -274,6 +274,8 @@ Pull requests:
 * Add result file for initial docqueries testing.
 * Mark unneeded code.
 * Resolve subsequent compilation errors.
+* Ensured all checks are passing at this stage.
+* Improvised code in `sloanOrdering.c` file to house boost implementation.
 
 #### What I got done?
 
@@ -282,6 +284,8 @@ Pull requests:
 * [x] Add result file for initial docqueries testing.
 * [x] Mark unneeded code.
 * [x] Resolve subsequent compilation errors.
+* [x] Ensured all checks are passing at this stage.
+* [x] Improvised code in `sloanOrdering.c` file to house boost implementation.
 
 Pull requests:
 * [PR 466](https://github.com/pgRouting/GSoC-pgRouting/pull/466)
