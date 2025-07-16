@@ -239,7 +239,27 @@ functions.
 
 ### Week 6 
 
-TBD
+- **What I got done this week?**  
+  * [x] Updated function signatures in both C and C++ ordering-related files:
+    - Replaced C-style `const char*` with `std::string`.
+  * [x] Changed the return type of `kingOrdering` to `std::vector<int64_t>` and integrated Boost king ordering logic.  
+  * [x] Added blank line separation after memory context switches in `kingOrdering.c` and `minDegreeOrdering.c` for clarity.
+
+- **What I plan on doing next week?**  
+  - Continue the implementation of `minDegreeOrdering` with Boost and unify its interface with `kingOrdering`.  
+  - Write pgTap tests to validate the new argument handling and return behavior.  
+  - Begin to write documentation and usage examples.
+
+- **Am I blocked on anything?**  
+
+  No
+
+- **Links**
+
+  - [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/464)  
+  - [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-6)  
+  - [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-6-king-minimum-ordering)
+
 
 ## Second Coding Period 
 
@@ -276,6 +296,7 @@ TBD
 | [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Closed |
 | [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Closed |
 | [# 461](https://github.com/pgRouting/GSoC-pgRouting/pull/461) | GSoC 2025 Week 5 |Jul 6| Closed |
+| [# 464](https://github.com/pgRouting/GSoC-pgRouting/pull/464) | GSoC 2025 Week 6 |Jul 13| Closed |
 
 
 
