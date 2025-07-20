@@ -293,10 +293,33 @@ Pull requests:
 ## Second Coding Period
 
 ### Week 7
+#### (July 14 - July 20) Mid Term Period
 
+#### Original Plan from Proposal
 * Implement weighted graph support
 * Add advanced configuration options
 
+#### Revised Plan
+* Make necessary changes in the sloanOrdering.hpp file to call the correct boost function call.
+* Add sloan ordering version without weighted graph support.
+* Fix existing errors in ordering_driver.cpp file and make the previously disabled code reach a compilable stage.
+* Fix necessary code alignment and style issues.
+* Call the get_results function to generate results table from function call.
+* Remove unrequired code block from sloanOrdering.c file and modified the logic for calling boost function.
+* Add example boost query to sloanOrdering.pg file in docqueries/ordering.
+
+### What I got done?
+* [x] Attended this week's weekly meeting on 14/07/2025
+* [x] Make necessary changes in the sloanOrdering.hpp file to call the correct boost function call.
+* [x] Add sloan ordering version without weighted graph support.
+* [x] Fix existing errors in ordering_driver.cpp file and make the previously disabled code reach a compilable stage.
+* [x] Fix necessary code alignment and style issues.
+* [x] Call the get_results function to generate results table from function call.
+* [x] Remove unrequired code block from sloanOrdering.c file and modified the logic for calling boost function.
+* [x] Add example boost query to sloanOrdering.pg file in docqueries/ordering.
+
+Pull requests:
+* [PR 469](https://github.com/pgRouting/GSoC-pgRouting/pull/469)
 
 ### Week 8
 
@@ -339,7 +362,8 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/451  |    GSoC 2025 Week-3    | 16-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/457  |    GSoC 2025 Week-4    | 23-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/460  |    GSoC 2025 Week-5    | 30-06-2025 |   Closed and Merged   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/466  |    GSoC 2025 Week-6    | 30-06-2025 |   Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/466  |    GSoC 2025 Week-6    | 07-07-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/469  |    GSoC 2025 Week-7    | 17-07-2025 |   Open   |
 
 
 
