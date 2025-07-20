@@ -265,7 +265,27 @@ functions.
 
 ### Week 7 
 
-TBD
+- **What I got done this week?**  
+  * [x] Refactored kingOrdering and minDegreeOrdering to improve type safety and memory handling.
+    - Updated their return types and replaced raw pointers with modern C++ types (std::vector<int64_t>).
+  * [x] Activated previously disabled logic in ordering_driver.cpp for algorithm selection and output checks.
+  * [x] Added a new SQL test file (docqueries/ordering/kingOrdering.pg) to create and populate the kot test table (initial version; pending minor syntax fixes).
+
+- **What I plan on doing next week?**  
+  - Finalize and correct the SQL in kingOrdering.pg.
+  - Continue integrating minDegreeOrdering with Boost backend.
+  - Expand pgTap test coverage for both algorithms.
+
+- **Am I blocked on anything?**  
+
+  No
+
+- **Links**
+
+  - [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/467)  
+  - [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-7)  
+  - [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-7-king-minimum-ordering)
+
 
 ### Week 8 
 
@@ -297,7 +317,7 @@ TBD
 | [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Closed |
 | [# 461](https://github.com/pgRouting/GSoC-pgRouting/pull/461) | GSoC 2025 Week 5 |Jul 6| Closed |
 | [# 464](https://github.com/pgRouting/GSoC-pgRouting/pull/464) | GSoC 2025 Week 6 |Jul 13| Closed |
-
+| [# 467](https://github.com/pgRouting/GSoC-pgRouting/pull/467) | GSoC 2025 Week 7 |Jul 20| Closed |
 
 
 # Final Report
