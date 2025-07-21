@@ -340,7 +340,8 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * Start performance benchmarking and edge-case handling
 
- * Blockers:
+* Blockers:
+
   * None
 
 ### Week 8
