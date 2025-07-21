@@ -295,7 +295,53 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 ## Second Coding Period
 ### Week 7
 
-TBD
+* Original Plan:
+
+  * Address feedback from midterm evaluation
+
+  * Review pgTap test framework details
+
+  * Begin writing unit tests for pgr_bandwidth()
+
+  * Test with various input formats
+
+* Revised Plan:
+
+  * Submitted the midterm evaluation
+
+  * Began fixing code issues causing test failures
+
+  * Postponed new test writing until stable build is achieved
+
+* Work Done:
+
+  * Updated test.conf with relevant PostgreSQL entries
+
+  * Cleaned up result output to match expected formatting
+
+  * Validated output against expected results
+
+  * Resolved all Ctrl+M line ending issues
+
+  * Re-ran check_query and style_check; initially passed but later failed due to further code issues
+
+  * Coordinated with mentors for final review and midterm readiness
+  * Attended project meetings (July 14)
+
+  * Wiki documentation updated
+
+* PR Link: [#470](https://github.com/pgRouting/GSoC-pgRouting/pull/470)
+
+* Plan for Week 8:
+
+  * Review feedback and plan for second coding phase
+
+  * Fix the Bandwidth algorithm logic
+
+  * Start performance benchmarking and edge-case handling
+
+ * Blockers:
+  * None
 
 ### Week 8
 
@@ -329,6 +375,7 @@ Pull Request | Description | Date | Status
 [#456](https://github.com/pgRouting/GSoC-pgRouting/pull/456) |Week 4|June 23|Merged
 [#463](https://github.com/pgRouting/GSoC-pgRouting/pull/463) |Week 5|July 1|Merged
 [#465](https://github.com/pgRouting/GSoC-pgRouting/pull/465) |Week 6|July 7|Merged
+[#470](https://github.com/pgRouting/GSoC-pgRouting/pull/470) |Week 7|July 14|Merged
 
 ## Final Report
 TBD
