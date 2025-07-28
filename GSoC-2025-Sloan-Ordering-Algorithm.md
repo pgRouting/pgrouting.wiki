@@ -322,10 +322,33 @@ Pull requests:
 * [PR 469](https://github.com/pgRouting/GSoC-pgRouting/pull/469)
 
 ### Week 8
+#### (July 21 - July 27) 
 
+#### Original Plan from Proposal
 * Develop detailed user and developer documentation
 * Begin pgTAP test suite
 
+#### Revised Plan
+* Begin writing the rest of pgTap tests.
+* Write no_crash_test.pg
+* Write inner_query,pg
+* Modify structure of return queries according to mentor's feedback
+* Remove unrequired testing queries
+* Mark todo for unsure test queries
+* Create edge_cases.pg
+
+### What I got done?
+* [x] Attended this week's weekly meeting on 21/07/2025
+* [x] Begin writing the rest of pgTap tests.
+* [x] Write no_crash_test.pg
+* [x] Write inner_query,pg
+* [x] Modify structure of return queries according to mentor's feedback
+* [x] Remove unrequired testing queries
+* [x] Mark todo for unsure test queries
+* [x] Create edge_cases.pg
+
+Pull requests:
+* [PR 472](https://github.com/pgRouting/GSoC-pgRouting/pull/472)
 
 ### Week 9
 
@@ -363,7 +386,8 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/457  |    GSoC 2025 Week-4    | 23-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/460  |    GSoC 2025 Week-5    | 30-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/466  |    GSoC 2025 Week-6    | 07-07-2025 |   Closed and Merged   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/469  |    GSoC 2025 Week-7    | 17-07-2025 |   Open   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/469  |    GSoC 2025 Week-7    | 17-07-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/4  |    GSoC 2025 Week-8    | 21-07-2025 |   Open   |
 
 
 
