@@ -356,8 +356,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 * Revised Plan:
 
-
-  * * Created pgtap test files
+  * Created pgtap test files
 
 * Work Done:
 
