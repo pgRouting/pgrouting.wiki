@@ -346,7 +346,40 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 8
 
-TBD
+* Original Plan:
+
+  * Create comprehensive pgTap tests
+
+  * Write tests for edge cases and error handling
+
+  * Set up test queries with sample data
+
+* Revised Plan:
+
+
+  * * Created pgtap test files
+
+* Work Done:
+
+  * Updated `no_crash_test.sql` to add pgr_bandwidth
+  * Added `pgtap/metrics/bandwidth/no_crash_test.pg` 
+  * Added `pgtap/metrics/bandwidth/inner_query.pg` 
+  * Added `pgtap/metrics/bandwidth/edge_cases.pg` 
+  * Updated the code as the mentors reviewed.
+  * Coordinated with mentors for reviews.
+  * Removed unnecessary edge cases. 
+
+* PR Link: [#473](https://github.com/pgRouting/GSoC-pgRouting/pull/473)
+
+* Plan for Week 9:
+
+  * Review feedback 
+
+  * Check why check_query is failing and then fix it.
+
+* Blockers:
+
+  * None
 
 ### Week 9
 
@@ -377,6 +410,7 @@ Pull Request | Description | Date | Status
 [#463](https://github.com/pgRouting/GSoC-pgRouting/pull/463) |Week 5|July 1|Merged
 [#465](https://github.com/pgRouting/GSoC-pgRouting/pull/465) |Week 6|July 7|Merged
 [#470](https://github.com/pgRouting/GSoC-pgRouting/pull/470) |Week 7|July 14|Merged
+[#473](https://github.com/pgRouting/GSoC-pgRouting/pull/473) |Week 8|July 22|Merged
 
 ## Final Report
 TBD
