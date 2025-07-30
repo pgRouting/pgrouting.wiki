@@ -289,7 +289,28 @@ functions.
 
 ### Week 8 
 
-TBD
+- **What I got done this week?**
+  - [x] Refined output mapping of kingOrdering and minDegreeOrdering to return vertex IDs instead of internal indices.
+  - [x] Replaced exception-based error handling with PostgreSQL-compatible NOTICE messages and safe early returns in the driver.
+  - [x] Finalized and corrected SQL test file `docqueries/ordering/kingOrdering.pg`, removing incorrect table setup logic.
+  - [x] Added comprehensive pgTAP test coverage:
+    - Crash-resilience and edge case tests for both ordering algorithms.
+    - Inner query tests with conditional execution based on PostgreSQL version.
+  - [x] Ensured both algorithms now return valid, testable outputs in SQL and PL/pgSQL contexts.
+
+- **What I Plan on doing next week?**
+  * Continue improving the `inner_query` part in pgTap and enhance test coverage.
+  * Start writing documentation for both `pgr_kingOrdering` and `pgr_minDegreeOrdering`.
+
+- **Am I Blocked on anything?**
+
+  No
+
+- **Links**
+
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/471)
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-8)
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-8-king-minimum-ordering)
 
 ### Week 9 
 
@@ -318,6 +339,7 @@ TBD
 | [# 461](https://github.com/pgRouting/GSoC-pgRouting/pull/461) | GSoC 2025 Week 5 |Jul 6| Closed |
 | [# 464](https://github.com/pgRouting/GSoC-pgRouting/pull/464) | GSoC 2025 Week 6 |Jul 13| Closed |
 | [# 467](https://github.com/pgRouting/GSoC-pgRouting/pull/467) | GSoC 2025 Week 7 |Jul 20| Closed |
+| [# 471](https://github.com/pgRouting/GSoC-pgRouting/pull/471) | GSoC 2025 Week 8 |Jul 27| Closed |
 
 
 # Final Report
