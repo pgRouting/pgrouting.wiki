@@ -314,7 +314,34 @@ functions.
 
 ### Week 9 
 
-TBD
+- **What I got done this week?**
+  - [x] Completed documentation for `pgr_kingOrdering` and `pgr_minDegreeOrdering`:
+    - Added `.rst` files for both functions.
+    - Updated `ordering-family.rst` and added marker directives to `pgr_cuthillMckeeOrdering.rst`.
+    - Registered new documentation in `CMakeLists.txt` and `docqueries`.
+  - [x] Added and enhanced pgTAP test coverage:
+    - Crash-resilience and edge case tests for both algorithms.
+    - Added `inner_query` tests with PostgreSQL version conditionals.
+  - [x] Cleaned up and corrected SQL test files:
+    - Removed incorrect table setup code from `kingOrdering.pg`.
+    - Ensured both algorithms now return valid, testable outputs in SQL and PL/pgSQL contexts.
+  - [x] Removed obsolete C/C++ driver header files:
+    - Deleted `kingOrdering_driver.h` and `minimumDegreeOrdering_driver.h`.
+
+- **What I plan on doing next week?**
+  * Continue refining the documentation for both `pgr_kingOrdering` and `pgr_minDegreeOrdering`.
+  * Investigate and fix the crash issue caused by 1-vertex and 2-vertices pgTAP tests in `minDegreeOrdering`.
+  * Continue debugging the inconsistent outputs issue when running the same graph input multiple times.
+
+- **Am I Blocked on anything?**
+
+  No
+
+- **Links**
+
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/476)
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-9)
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-9-king-minimum-ordering)
 
 ### Week 10 
 
@@ -331,15 +358,16 @@ TBD
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [# 435](https://github.com/pgRouting/GSoC-pgRouting/pull/435) | GSoC 2025 Week 0 |May 27| Closed |
-| [# 444](https://github.com/pgRouting/GSoC-pgRouting/pull/444) | GSoC 2025 Week 1 |Jun 8| Closed |
-| [# 449](https://github.com/pgRouting/GSoC-pgRouting/pull/449) | GSoC 2025 Week 2 |Jun 15| Closed |
-| [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Closed |
-| [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Closed |
-| [# 461](https://github.com/pgRouting/GSoC-pgRouting/pull/461) | GSoC 2025 Week 5 |Jul 6| Closed |
-| [# 464](https://github.com/pgRouting/GSoC-pgRouting/pull/464) | GSoC 2025 Week 6 |Jul 13| Closed |
-| [# 467](https://github.com/pgRouting/GSoC-pgRouting/pull/467) | GSoC 2025 Week 7 |Jul 20| Closed |
-| [# 471](https://github.com/pgRouting/GSoC-pgRouting/pull/471) | GSoC 2025 Week 8 |Jul 27| Closed |
+| [# 435](https://github.com/pgRouting/GSoC-pgRouting/pull/435) | GSoC 2025 Week 0 |May 27| Merged |
+| [# 444](https://github.com/pgRouting/GSoC-pgRouting/pull/444) | GSoC 2025 Week 1 |Jun 8| Merged |
+| [# 449](https://github.com/pgRouting/GSoC-pgRouting/pull/449) | GSoC 2025 Week 2 |Jun 15| Merged |
+| [# 452](https://github.com/pgRouting/GSoC-pgRouting/pull/452) | GSoC 2025 Week 3 |Jun 22| Merged |
+| [# 459](https://github.com/pgRouting/GSoC-pgRouting/pull/459) | GSoC 2025 Week 4 |Jun 29| Merged |
+| [# 461](https://github.com/pgRouting/GSoC-pgRouting/pull/461) | GSoC 2025 Week 5 |Jul 6| Merged |
+| [# 464](https://github.com/pgRouting/GSoC-pgRouting/pull/464) | GSoC 2025 Week 6 |Jul 13| Merged |
+| [# 467](https://github.com/pgRouting/GSoC-pgRouting/pull/467) | GSoC 2025 Week 7 |Jul 20| Merged |
+| [# 471](https://github.com/pgRouting/GSoC-pgRouting/pull/471) | GSoC 2025 Week 8 |Jul 27| Merged |
+| [# 476](https://github.com/pgRouting/GSoC-pgRouting/pull/476) | GSoC 2025 Week 9 |Aug 3| Merged |
 
 
 # Final Report
