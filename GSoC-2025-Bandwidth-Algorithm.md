@@ -382,7 +382,38 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 9
 
-TBD
+* Original Plan:
+
+  * Create advanced usage examples
+  * Test with real-world road network data
+  * Add performance benchmarks
+  * Update documentation with performance notes
+
+* Revised Plan:
+
+  * Started the documentation of the algorithm
+
+* Work Done:
+
+  * Updated `bandwidth.pg` & `bandwidth.result` to pass the check queries.
+  * Added `doc/metrics/pgr_bandwidth.rst`
+  * Updated `doc/metrics/CMakeLists.txt` to add pgr_bandwidth
+  * Updated `doc/_static/page_history.js` to include the new page with history for bandwidth
+  * Updated the code as the mentors reviewed.
+  * Coordinated with mentors for reviews.
+  * Attended weekly meet which was held on 28th of July 2025
+
+* PR Link: [#474](https://github.com/pgRouting/GSoC-pgRouting/pull/474)
+
+* Plan for Week 10:
+
+  * Review feedback 
+
+  * Continue with documentation
+
+* Blockers:
+
+  * None
 
 ### Week 10
 
@@ -410,6 +441,7 @@ Pull Request | Description | Date | Status
 [#465](https://github.com/pgRouting/GSoC-pgRouting/pull/465) |Week 6|July 7|Merged
 [#470](https://github.com/pgRouting/GSoC-pgRouting/pull/470) |Week 7|July 14|Merged
 [#473](https://github.com/pgRouting/GSoC-pgRouting/pull/473) |Week 8|July 22|Merged
+[#474](https://github.com/pgRouting/GSoC-pgRouting/pull/474) |Week 9|July 29|Merged
 
 ## Final Report
 TBD
