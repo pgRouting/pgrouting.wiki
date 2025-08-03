@@ -351,10 +351,29 @@ Pull requests:
 * [PR 472](https://github.com/pgRouting/GSoC-pgRouting/pull/472)
 
 ### Week 9
+#### (July 28 - August 3) 
 
+#### Original Plan from Proposal
 * Prepare integration examples
 * Continue performance improvements
 
+#### Revised Plan
+* Created the documentation files for sloan ordering and add new file pgr_sloanOrdering.rst in doc/ordering
+* Updated ordering-family.rst file to add the new documentation
+* Modify the number of planned tests
+* Updated CMakeLists
+* Add new page entry for version 4.0
+
+### What I got done?
+* [x] Attended this week's weekly meeting on 27/07/2025
+* [x] Created the documentation files for sloan ordering and add new file pgr_sloanOrdering.rst in doc/ordering
+* [x] Updated ordering-family.rst file to add the new documentation
+* [x] Modify the number of planned tests
+* [x] Updated CMakeLists
+* [x] Add new page entry for version 4.0
+
+Pull requests:
+* [PR 475](https://github.com/pgRouting/GSoC-pgRouting/pull/475)
 
 ### Week 10
 
@@ -387,8 +406,8 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/460  |    GSoC 2025 Week-5    | 30-06-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/466  |    GSoC 2025 Week-6    | 07-07-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/469  |    GSoC 2025 Week-7    | 17-07-2025 |   Closed and Merged   |
-|   https://github.com/pgRouting/GSoC-pgRouting/pull/4  |    GSoC 2025 Week-8    | 21-07-2025 |   Open   |
-
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/472  |    GSoC 2025 Week-8    | 21-07-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/475  |    GSoC 2025 Week-9    | 28-07-2025 |   Closed and Merged   |
 
 
 # Final Report
