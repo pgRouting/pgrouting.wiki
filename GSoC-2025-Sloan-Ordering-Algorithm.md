@@ -376,10 +376,27 @@ Pull requests:
 * [PR 475](https://github.com/pgRouting/GSoC-pgRouting/pull/475)
 
 ### Week 10
+#### (August 4 - August 10) 
 
+#### Original Plan from Proposal
 * Final code optimization
 * Comprehensive documentation review
 
+#### Revised Plan
+* Add test query for 3 connected vertices in edge_cases.pg
+* Modified the documentation files
+* Added example graph from boost
+* Modify number of planned tests
+
+### What I got done?
+* [] Attended this week's weekly meeting on 4/08/2025
+* [x] Add test query for 3 connected vertices in edge_cases.pg
+* [x] Modified the documentation files
+* [x] Added example graph from boost
+* [x] Modify number of planned tests
+
+Pull requests:
+* [PR 479](https://github.com/pgRouting/GSoC-pgRouting/pull/479)
 
 ### Week 11
 
@@ -408,7 +425,7 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/469  |    GSoC 2025 Week-7    | 17-07-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/472  |    GSoC 2025 Week-8    | 21-07-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/475  |    GSoC 2025 Week-9    | 28-07-2025 |   Closed and Merged   |
-
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/479  |    GSoC 2025 Week-10    | 28-07-2025 |   Open   |
 
 # Final Report
 
