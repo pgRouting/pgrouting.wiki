@@ -345,7 +345,27 @@ functions.
 
 ### Week 10 
 
-TBD
+- **What I got done this week?**
+  - [x] Expanded documentation for `pgr_kingOrdering` and `pgr_minDegreeOrdering`:
+    - Added detailed descriptions, algorithm characteristics, and complexity notes.
+    - Included example queries with sample data and expected results.
+    - Added Graphviz diagrams to illustrate execution flow.
+  - [x] Internally refactored ordering algorithm implementation:
+    - Unified internal types to match `G::V` for consistency.
+    - Made degree precomputation explicit for clarity.
+
+- **What I Plan on doing next week?**
+  * Continue refining documentation for both `pgr_kingOrdering` and `pgr_minDegreeOrdering`.
+  * Enhance and extend test coverage for both algorithms.
+  * Resolve issue with `pgr_minDegreeOrdering` not handling directed graph inputs.
+
+- **Am I Blocked on anything?**  
+  No
+
+- **Links**
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/477)  
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-10)  
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-10-king-minimum-ordering)  
 
 ### Week 11  
 TBD
@@ -368,6 +388,8 @@ TBD
 | [# 467](https://github.com/pgRouting/GSoC-pgRouting/pull/467) | GSoC 2025 Week 7 |Jul 20| Merged |
 | [# 471](https://github.com/pgRouting/GSoC-pgRouting/pull/471) | GSoC 2025 Week 8 |Jul 27| Merged |
 | [# 476](https://github.com/pgRouting/GSoC-pgRouting/pull/476) | GSoC 2025 Week 9 |Aug 3| Merged |
+| [# 477](https://github.com/pgRouting/GSoC-pgRouting/pull/477) | GSoC 2025 Week 10 |Aug 10| Merged |
+
 
 
 # Final Report
