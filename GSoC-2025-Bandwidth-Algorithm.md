@@ -6,21 +6,21 @@
   * [Detailed Proposal](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#detailed-proposal)
 * [Participants](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#participants)
 * [Timeline](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#timeline)
-  * [Community Bonding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#community-bonding-period)
+  * [Community Bonding Period (May 8 - June 1)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#community-bonding-period) 
   * [First Coding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#first-coding-period)
-    * [Week 1](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-1)
-    * [Week 2](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-2)
-    * [Week 3](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-3)
-    * [Week 4](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-4)
-    * [Week 5](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-5)
-    * [Week 6](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-6)
+    * [Week 1 (June 2 - June 8)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-1)
+    * [Week 2 (June 9 - June 15)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-2)
+    * [Week 3 (June 16 - June 22)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-3)
+    * [Week 4 (June 23 - June 29)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-4)
+    * [Week 5 (June 30 - July 6)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-5)
+    * [Week 6 (July 7 - July 13)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-6)
   * [Second Coding Period](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#second-coding-period)
-    * [Week 7](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-7)
-    * [Week 8](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-8)
-    * [Week 9](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-9)
-    * [Week 10](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-10)
-    * [Week 11](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-11)
-    * [Week 12](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-12)
+    * [Week 7 (July 15 - July 20)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-7)
+    * [Week 8 (July 21 - July 27)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-8)
+    * [Week 9 (July 28 - August 3)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-9)
+    * [Week 10 (August 4 - August 10)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-10)
+    * [Week 11 (August 11 - August 17)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-11)
+    * [Week 12 (August 18 - August 24)](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#week-12)
 * [Log of Pull Requests](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#log-of-pull-requests)
 * [Final Report](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#final-report)
 * [References](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-Bandwidth-Algorithm#references)
@@ -50,7 +50,7 @@ Title | GitHub Handle | Name
 Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kumari
 
 ## Timeline
-### Community Bonding Period
+### Community Bonding Period (May 8 - June 1)
 * Introduce myself to the community, interact with my mentors, and learn more about pgRouting. 
 * Understand the coding style, generating documentation, and the interaction of pgRouting with other applications. 
 * Set up a wiki page to keep track of my progress. 
@@ -68,7 +68,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ## First Coding Period
 
-### Week 1 (June 2nd - June 8th)
+### Week 1 (June 2 - June 8)
 
 * Original Plan 
 
@@ -99,7 +99,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 * PR links : [#441 ](https://github.com/pgRouting/GSoC-pgRouting/pull/441)  ,  [#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443)
 
-### Week 2
+### Week 2 (June 9 - June 15)
 
 * Original Plan:
 
@@ -143,7 +143,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 3
+### Week 3 (June 16 - June 22)
 
 * Original Plan:
 
@@ -182,7 +182,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 4
+### Week 4 (June 23 - June 29)
 
 * Original Plan:
 
@@ -224,7 +224,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 5
+### Week 5 (June 30 - July 6)
 
 * Original plan
 
@@ -254,7 +254,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Blockers:
   * None
 
-### Week 6
+### Week 6 (July 7 - July 13)
 
 * Original Plan:
 
@@ -293,7 +293,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
   * None
 
 ## Second Coding Period
-### Week 7
+### Week 7 (July 14 - July 20)
 
 * Original Plan:
 
@@ -344,7 +344,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 8
+### Week 8 (July 21 - July 27)
 
 * Original Plan:
 
@@ -380,7 +380,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 9
+### Week 9 (July 28 - August 3)
 
 * Original Plan:
 
@@ -415,7 +415,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 10
+### Week 10 (August 4 - August 10)
 
 * Original Plan:
 
@@ -450,11 +450,11 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 11
+### Week 11 (August 11 - August 17)
 
 TBD
 
-### Week 12
+### Week 12 (August 18 - August 24)
 
 TBD
 
