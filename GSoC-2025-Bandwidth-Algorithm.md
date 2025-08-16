@@ -443,7 +443,6 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Plan for Week 11:
 
   * Review feedback 
-
   * Complete with documentation
 
 * Blockers:
@@ -452,7 +451,37 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 11 (August 11 - August 17)
 
-TBD
+* Original Plan:
+
+ * Final code review and cleanup
+ * Ensure all tests pass across environments
+ * Complete project documentation
+ * Prepare and submit final evaluation report
+
+* Revised Plan:
+
+  * Complete the documentation
+  * Inserted the vertices in order of their id
+  * To pass all the checks
+
+* Work Done:
+
+  * Updated `src/metrics/metrics_driver.cpp` to insert vertices in order of id
+  * Updated `bandwidth.result` as per new order of id
+  * Updated the code as the mentors reviewed.
+  * Coordinated with mentors for reviews.
+
+* PR Link: [#481](https://github.com/pgRouting/GSoC-pgRouting/pull/481)
+
+* Plan for Week 12:
+
+  * Review feedback 
+
+  * Make the final report
+
+* Blockers:
+
+  * None
 
 ### Week 12 (August 18 - August 24)
 
@@ -473,7 +502,8 @@ Pull Request | Description | Date | Status
 [#470](https://github.com/pgRouting/GSoC-pgRouting/pull/470) |Week 7|July 14|Merged
 [#473](https://github.com/pgRouting/GSoC-pgRouting/pull/473) |Week 8|July 22|Merged
 [#474](https://github.com/pgRouting/GSoC-pgRouting/pull/474) |Week 9|July 29|Merged
-[#478](https://github.com/pgRouting/GSoC-pgRouting/pull/474) |Week 10|August 5|Merged
+[#478](https://github.com/pgRouting/GSoC-pgRouting/pull/478) |Week 10|August 5|Merged
+[#481](https://github.com/pgRouting/GSoC-pgRouting/pull/481) |Week 11|August 14|Merged
 
 ## Final Report
 TBD
