@@ -68,7 +68,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ## First Coding Period
 
-### Week 1 (June 2 - June 8)
+### Week 1
 
 * Original Plan 
 
@@ -143,7 +143,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 3 (June 16 - June 22)
+### Week 3
 
 * Original Plan:
 
@@ -182,7 +182,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 4 (June 23 - June 29)
+### Week 4
 
 * Original Plan:
 
@@ -224,7 +224,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 5 (June 30 - July 6)
+### Week 5
 
 * Original plan
 
@@ -254,7 +254,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Blockers:
   * None
 
-### Week 6 (July 7 - July 13)
+### Week 6
 
 * Original Plan:
 
@@ -293,7 +293,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
   * None
 
 ## Second Coding Period
-### Week 7 (July 14 - July 20)
+### Week 7
 
 * Original Plan:
 
@@ -344,7 +344,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 8 (July 21 - July 27)
+### Week 8
 
 * Original Plan:
 
@@ -380,7 +380,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 9 (July 28 - August 3)
+### Week 9
 
 * Original Plan:
 
@@ -415,7 +415,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 10 (August 4 - August 10)
+### Week 10
 
 * Original Plan:
 
@@ -449,7 +449,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 11 (August 11 - August 17)
+### Week 11
 
 * Original Plan:
 
@@ -483,7 +483,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
   * None
 
-### Week 12 (August 18 - August 24)
+### Week 12
 
 TBD
 
