@@ -99,7 +99,7 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 * PR links : [#441 ](https://github.com/pgRouting/GSoC-pgRouting/pull/441)  ,  [#443](https://github.com/pgRouting/GSoC-pgRouting/pull/443)
 
-### Week 2 (June 9 - June 15)
+### Week 2
 
 * Original Plan:
 
