@@ -32,7 +32,7 @@ Table of Contents
 
 ## Brief Description
 
-The project aims to add the following algorithm to in pgRouting during GSoC 2024:
+The project aims to add the following algorithm to in pgRouting during GSoC 2025:
 
 * **Sloan Ordering**
 
