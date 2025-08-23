@@ -368,7 +368,31 @@ functions.
   * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-10-king-minimum-ordering)  
 
 ### Week 11  
-TBD
+
+- **What I got done this week?**
+  - [x] Expanded documentation for `pgr_kingOrdering` and `pgr_minDegreeOrdering`:
+    - Added dedicated `.rst` files with detailed descriptions, usage examples, and expected results.  
+    - Updated `ordering-family.rst` and integrated into `CMake` and `docqueries`.  
+  - [x] Extended test coverage for both functions:  
+    - Added new `pgTAP` tests for edge cases, crash-resilience, and PostgreSQL version–specific queries.  
+    - Cleaned and corrected SQL test files to ensure stable and verifiable outputs.  
+  - [x] Refactored internal implementation of ordering algorithms:  
+    - Improved type consistency, code readability, and maintainability.  
+
+- **What I Plan on doing next week?**
+  * Continue refining documentation for both `pgr_kingOrdering` and `pgr_minDegreeOrdering`.  
+  * Organize and clean up commits in preparation.  
+  * Open a final consolidated PR to the main pgRouting repository.  
+
+- **Am I Blocked on anything?**
+
+  No  
+
+- **Links**
+
+  * [Link to PR](https://github.com/pgRouting/GSoC-pgRouting/pull/480)  
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-12)  
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-12-king-minimum-ordering)  
 
 ### Week 12 
 
@@ -389,6 +413,7 @@ TBD
 | [# 471](https://github.com/pgRouting/GSoC-pgRouting/pull/471) | GSoC 2025 Week 8 |Jul 27| Merged |
 | [# 476](https://github.com/pgRouting/GSoC-pgRouting/pull/476) | GSoC 2025 Week 9 |Aug 3| Merged |
 | [# 477](https://github.com/pgRouting/GSoC-pgRouting/pull/477) | GSoC 2025 Week 10 |Aug 10| Merged |
+| [# 480](https://github.com/pgRouting/GSoC-pgRouting/pull/480) | GSoC 2025 Week 11 |Aug 17| Merged |
 
 
 
