@@ -414,6 +414,7 @@ TBD
 | [# 476](https://github.com/pgRouting/GSoC-pgRouting/pull/476) | GSoC 2025 Week 9 |Aug 3| Merged |
 | [# 477](https://github.com/pgRouting/GSoC-pgRouting/pull/477) | GSoC 2025 Week 10 |Aug 10| Merged |
 | [# 480](https://github.com/pgRouting/GSoC-pgRouting/pull/480) | GSoC 2025 Week 11 |Aug 17| Merged |
+| [# 484](https://github.com/pgRouting/GSoC-pgRouting/pull/484) | GSoC 2025 Week 12 |Aug 24| Merged |
 
 
 
