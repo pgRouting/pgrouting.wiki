@@ -453,10 +453,10 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 * Original Plan:
 
- * Final code review and cleanup
- * Ensure all tests pass across environments
- * Complete project documentation
- * Prepare and submit final evaluation report
+  * Final code review and cleanup
+  * Ensure all tests pass across environments
+  * Complete project documentation
+  * Prepare and submit final evaluation report
 
 * Revised Plan:
 
@@ -476,7 +476,6 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 * Plan for Week 12:
 
   * Review feedback 
-
   * Make the final report
 
 * Blockers:
@@ -485,7 +484,29 @@ Student Developer | [@Saloni-2005](https://github.com/Saloni-2005) | Saloni Kuma
 
 ### Week 12
 
-TBD
+* Original Plan:
+
+  * Final code review and cleanup
+  * Ensure all tests pass across environments
+  * Complete project documentation
+  * Prepare and submit final evaluation report
+
+* Revised Plan:
+
+  * Raise the final PR
+  * Make sure all the checks are paasing
+  * Review feedback
+
+* Work Done:
+
+  * Raised the issue in pgRouting/pgrouting repo
+  * Raise the final PR in pgRouting/pgrouting repo in develop branch
+  * Did some last moment sql changes
+  * Added my name to introduction.rst
+  * Attended meeting on August 20
+
+* PR Link: [#2953](https://github.com/pgRouting/pgrouting/pull/2953)
+* Issue Link :  [#2951](https://github.com/pgRouting/pgrouting/issues/2951)
 
 ## Log of Pull Requests
 Link to pull requests made in GSoC-pgRouting repository
@@ -504,6 +525,7 @@ Pull Request | Description | Date | Status
 [#474](https://github.com/pgRouting/GSoC-pgRouting/pull/474) |Week 9|July 29|Merged
 [#478](https://github.com/pgRouting/GSoC-pgRouting/pull/478) |Week 10|August 5|Merged
 [#481](https://github.com/pgRouting/GSoC-pgRouting/pull/481) |Week 11|August 14|Merged
+[#2953](https://github.com/pgRouting/pgrouting/pull/2953)    |Week 12|August 20|Merged
 
 ## Final Report
 TBD
