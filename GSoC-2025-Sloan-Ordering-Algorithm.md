@@ -412,7 +412,7 @@ Pull requests:
 * Update documentation of the function
 
 ### What I got done?
-* [x] Add result query in sloanOrdering.pg file
+* [x] Add result query in `sloanOrdering.pg` file
 * [x] Update ordering_driver.cpp to insert vertices in order of id
 * [x] Fix other configuration and build errors
 * [x] Update documentation of the function
@@ -421,9 +421,31 @@ Pull requests:
 * [PR 482](https://github.com/pgRouting/GSoC-pgRouting/pull/482)
 
 ### Week 12
+#### (August 18 - August 24) 
 
+#### Original Plan from Proposal
 * Prepare submission package
 * Final polish
+
+#### Revised Plan
+* Add name in `doc/src/pgRouting-introduction.rst` file
+* Raise the final PR
+* Ensure all the checks are passing
+* Review and work on feedback
+* Attend weekly meeting with mentors on 24/08/2025
+
+### What I got done?
+* [x] Add name in `doc/src/pgRouting-introduction.rst` file
+* [x] Raise the final PR
+* [x] Ensure all the checks are passing
+* [x] Review and work on feedback
+* [x] Attend weekly meeting with mentors on 24/08/2025
+
+Pull requests:
+* [PR 485](https://github.com/pgRouting/GSoC-pgRouting/pull/485)
+* [Final PR](https://github.com/pgRouting/pgrouting/pull/2957)
+Issue link:
+* [Issue 2955](https://github.com/pgRouting/pgrouting/issues/2955)
 
 
 # Log of Pull Requests
@@ -444,6 +466,8 @@ Link to all the Pull Requests made in GSoC-pgRouting repository
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/475  |    GSoC 2025 Week-9    | 28-07-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/479  |    GSoC 2025 Week-10    | 05-08-2025 |   Closed and Merged   |
 |   https://github.com/pgRouting/GSoC-pgRouting/pull/482  |    GSoC 2025 Week-11    | 16-08-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/GSoC-pgRouting/pull/485  |    GSoC 2025 Week-12    | 21-08-2025 |   Closed and Merged   |
+|   https://github.com/pgRouting/pgrouting/pull/2957  |    Final PR    | 24-08-2025 |   Closed and Merged   |
 # Final Report
 
 TBD
