@@ -396,7 +396,23 @@ functions.
 
 ### Week 12 
 
-TBD
+- **What I got done this week?**
+  - [x] Raise the final PR in pgRouting/pgrouting repo.
+  - [x] Added my name to introduction.rst. 
+  - [x] Review and work on feedback
+
+- **What I Plan on doing next week?**
+  * Complete the final report
+
+- **Am I Blocked on anything?**
+
+  No  
+
+- **Links**
+
+  * [Link to PR](https://github.com/pgRouting/pgrouting/pull/2956)  
+  * [Link to Wiki Page](https://github.com/pgRouting/pgrouting/wiki/GSoC-2025-King-Ordering-Algorithm-and-Minimum-Degree-Ordering-Algorithm#week-12)  
+  * [Link to forked Repo](https://github.com/wifiBlack/GSoC-pgRouting/tree/week-12-king-minimum-ordering)   
 
 # Log of Pull Requests
 
