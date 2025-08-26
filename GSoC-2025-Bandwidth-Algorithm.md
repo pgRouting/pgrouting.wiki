@@ -528,17 +528,43 @@ Pull Request | Description | Date | Status
 [#2953](https://github.com/pgRouting/pgrouting/pull/2953)    |Week 12|August 20|Merged
 
 ## Final Report
-TBD
 
-Potential Future Work : 
+Hello everyone,
 
-TBD
+With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing experience and great learning, working with the pgRouting community and mentors. This report follows the guidelines set by [Google](https://developers.google.com/open-source/gsoc/help/work-product) 
 
-Links:
+### Title:
+
+  * Implementation of Bandwidth Algorithm to pgRouting
+### Organisation:
+
+  * pgRouting under OSGeo
+### Abstract:
+
+  * This GSoC project deals with the implementation of the bandwidth algorithm in pgRouting.
+  * `pgr_bandwidth()` : This function is used to Calculate the bandwidth of an undirected graph.
+
+
+### The addition that my project brought to pgRouting: 
+  * My project added the code, documentation (with the docqueries), and the pgTAP tests of `pgr_bandwidth`
+
+### The State of the Project Before GSoC:
+
+  * Until now, bandwidth has not been implemented in pgRouting. However, from the graph metrics of the Boost Graph Library, only [brandes_betweenness_centrality](https://www.boost.org/doc/libs/1_87_0/libs/graph/doc/betweenness_centrality.html) has been implemented in pgRouting so far.
+
+### Potential Future Work : 
+
+  * Improve the bandwidth calculation to work with more types of graphs
+  * Find better ways to reduce graph bandwidth automatically
+  * Create tools to help people understand how graph bandwidth works
+  * Make the algorithm faster and more efficient for large networks
+  * Add more ways to visualize and analyze graph structure
+
+### Links:
 
 * Pull Requests:
-  * Final Pull Request: TBD
-  * Intermediate pull requests: TBD
+  * Final Pull Request: [#2953 : Final PR](https://github.com/pgRouting/pgrouting/pull/2953)
+  * Intermediate pull requests: [Intermediate PRs](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+is%3Aclosed+author%3ASaloni-2005)
 
 ## References
 1. [Bandwidth - Boost Graph Library](https://www.boost.org/doc/libs/1_82_0/libs/graph/doc/bandwidth.html#sec:bandwidth)
