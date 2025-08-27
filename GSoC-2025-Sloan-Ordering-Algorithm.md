@@ -485,7 +485,7 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
 
 * **Sloan Ordering:** It is an algorithm for profile and wavefront reduction of sparse matrices. The algorithm generates an optimal vertex ordering that reduces the profile and bandwidth of a graph, improving the efficiency of matrix operations, finite element analysis, and graph-based computational methods. The Sloan algorithm works by selecting a starting vertex and using a pseudo-peripheral node strategy to systematically reorder graph vertices, with a time complexity of O(V + E) and space complexity of O(V), where V is the number of vertices and E is the number of edges. This implementation will enhance pgRouting's capabilities in graph optimization, benefiting with sparse graph representations.
 
-It is implemented in Boost Graph Library (BGL) as [`boost::sloan_ordering`](https://www.boost.org/doc/libs/1_89_0/libs/graph/doc/sloan_ordering.html). 
+It is implemented in Boost Graph Library (BGL) as [`boost::sloan_ordering`](https://www.boost.org/doc/libs/1_89_0/libs/graph/doc/sloan_ordering.htm). 
 
 **State of the Project Before GSoC:** pgRouting currently does not have this algorithm implemented. Currently, only the experimental reverse Cuthill Mckee Algorithm has been implemented from the Sparse Matrix Ordering Algorithms family.
 
