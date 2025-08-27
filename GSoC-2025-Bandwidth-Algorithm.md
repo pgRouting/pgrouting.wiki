@@ -528,6 +528,7 @@ Pull Request | Description | Date | Status
 [#2953](https://github.com/pgRouting/pgrouting/pull/2953)    |Week 12|August 20|Merged
 
 ## Final Report
+Report Mail : [OSGeo Discourse](https://discourse.osgeo.org/t/gsoc-2025-final-report-implementation-of-bandwidth-algorithm-to-pgrouting/149100)
 
 Hello everyone,
 
