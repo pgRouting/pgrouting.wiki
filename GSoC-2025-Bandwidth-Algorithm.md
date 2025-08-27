@@ -566,6 +566,10 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
   * Final Pull Request: [#2953 : Final PR](https://github.com/pgRouting/pgrouting/pull/2953)
   * Intermediate pull requests: [Intermediate PRs](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+is%3Aclosed+author%3ASaloni-2005)
 
+### Acknowledgments:
+
+I am deeply grateful to the pgRouting and OSGeo community for being so welcoming and supportive throughout my GSoC journey. The encouragement, collaborative spirit, and openness to share knowledge created an environment where I could learn, contribute, and grow with confidence. The sense of belonging within the community made this experience truly enjoyable and inspiring.
+
 ## References
 1. [Bandwidth - Boost Graph Library](https://www.boost.org/doc/libs/1_82_0/libs/graph/doc/bandwidth.html#sec:bandwidth)
 2. [Graph Bandwidth : Wikipedia](https://en.wikipedia.org/wiki/Graph_bandwidth)
