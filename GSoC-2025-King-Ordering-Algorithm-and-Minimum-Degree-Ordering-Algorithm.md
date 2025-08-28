@@ -494,6 +494,7 @@ Participating in GSoC under the OSGeo umbrella has been a transformative experie
 Thanks once again to everyone who made this journey meaningful!
 
 Best regards,
+
 Fan Wu
 
 # Pre-Bonding Period (February 27 - April 8)
