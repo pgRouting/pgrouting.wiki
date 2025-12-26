@@ -190,6 +190,10 @@ and that we want to follow more of the `cppcoreguidelines`
   - [ ] Repeat the above until you find one that generate warnings/errors
   - [ ] Fix the errors/warnings
   - [ ] Commit and make a PR to develop branch of pgRouting
+    - Use a meaningful to the project commit message 
+      - do not use: task4 ..... that is meaningful for the application but not for the project,
+      - Something like: clang-tidy: check and fix cppcoreguidelines-avoid-reference-coroutine-parameters
+    - Do a commit amend if there is a need to change the commit message and force the push  
 ```
 
 ## Task 5:  Get familiar with pgRouting
