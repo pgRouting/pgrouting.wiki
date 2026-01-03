@@ -151,6 +151,7 @@ Create a new issue on your fork with the following content:
 - [ ] push the newly created branch with the change
 - [ ] Create a pull request to https://github.com/pgRouting/GSoC-pgRouting
 - [ ] put link of the PR and of the issue on a comment on the issue you created on [GSoC-pgRouting](https://github.com/pgRouting/GSoC-pgRouting) repository
+  - [ ] The initial PR message must be written by you
 - [ ] Answer the following questions
   - Command to find the differences between main and develop?
   - Command to check the remotes?
@@ -171,7 +172,7 @@ Create a new issue on your fork with the following content:
 - [ ] Work with the most recent contents of the v4.0.0/develop branch of the main repository
   * copy the developer/run.sh and developer/taptest.sh to the repository root
   * execute run.sh
-- [ ] Copy/Paste in a comment of this issue the compilation & tests done when using the run.shscript (develop branch only)
+- [ ] Copy/Paste in a comment of this issue the compilation & tests done when using the run.sh script (develop branch only)
 - [ ] Put the link of this issue on a comment of the issue of task 1
 ```
 
@@ -192,6 +193,7 @@ and that we want to follow more of the `cppcoreguidelines`
   - [ ] Repeat the above until you find one that generate warnings/errors
   - [ ] Fix the errors/warnings
   - [ ] Commit and make a PR to develop branch of pgRouting
+    - [ ] The initial PR message must be written by you
 
 Note about commits:
 - Use a meaningful commit message to the project 
