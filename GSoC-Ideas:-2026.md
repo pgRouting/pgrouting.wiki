@@ -140,6 +140,7 @@ Create a new issue on your fork with the following content:
 ```
 - [ ] Fork the [GSoC-pgRouting](https://github.com/pgRouting/GSoC-pgRouting) repository
 - [ ] activate issues in your GSoC-pgRouting fork
+- [ ] Enable actions on your fork
 - [ ] open an issue in your fork and put this content on the issue
 - [ ] Clone your fork repository in your computer
 - [ ] Create remote named `upstream` pointing to https://github.com/pgRouting/pgRouting
@@ -183,6 +184,7 @@ based on the [List of checks](https://clang.llvm.org/extra/clang-tidy/checks/lis
 and that we want to follow more of the `cppcoreguidelines`
 - [ ] Create a working branch on your pgRouting fork departing from develop branch
   - [ ] Note: you might need to fetch/pull/merge/rebase upstream to catch changes done on the pgRouting repository
+- [ ] Enable actions on your fork
 - [ ] Modify .clang-tidy
   - [ ] add a new cppcoreguidelines
   - if it does not generate warning/errors
