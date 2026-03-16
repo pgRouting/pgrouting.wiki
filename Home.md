@@ -6,9 +6,8 @@
 | main  | [![Update test](https://github.com/pgRouting/pgrouting/actions/workflows/update.yml/badge.svg?branch=main)](https://github.com/pgRouting/pgrouting/actions/workflows/update.yml)  | <img src="https://winnie.postgis.net/buildStatus/icon?job=pgRouting_matrix_main" alt="Jenkins Status"/>
 | develop | [![Update test](https://github.com/pgRouting/pgrouting/actions/workflows/update.yml/badge.svg?branch=develop)](https://github.com/pgRouting/pgrouting/actions/workflows/update.yml) | <img src="https://winnie.postgis.net/buildStatus/icon?job=pgRouting_matrix_branch_develop" alt="Jenkins Status"/> |
 
-| [Bessie & Bessie32](https://debbie.postgis.net/view/pgRouting/builds) | |
+| [Bessie](https://debbie.postgis.net/view/pgRouting/builds) | |
 | ---- | --- |
-| Bessie32 | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie32) |
 | Bessie | ![](https://debbie.postgis.net/buildStatus/icon?job=pgRouting_GitHubHook_Push/label=bessie) |
 
 For the past releases, refer [[pgRouting Release History]]
