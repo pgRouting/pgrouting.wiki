@@ -111,12 +111,8 @@ Report:
 
 </details>
 
-## First Coding Period 
-
 <details>
 <summary> week 7 </summary>
-
-
 
 ### Week 7
 Dates: (TBD)
@@ -266,10 +262,11 @@ Report:
 [Link to report mail](TBD)
 </details>
 
-<details>
-<summary> Bonding period </summary>
 
 ## Community Bonding Period ( TBD hrs)
+
+<details>
+<summary> Bonding period </summary>
 
 > Here goes what you planned as bonding period on your proposal
 
