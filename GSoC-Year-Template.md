@@ -263,7 +263,7 @@ Report:
 </details>
 
 
-## Community Bonding Period ( TBD hrs)
+## Community Bonding Period
 
 <details>
 <summary> Bonding period </summary>
