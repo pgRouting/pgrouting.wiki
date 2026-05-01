@@ -57,18 +57,24 @@ Table of Contents
 
 ## Brief Description
 
-TBD
+TBD based on your proposal
 
 ## State of the Project Before GSoC
 
-TBD
+TBD based on your proposal
 
 ## Deliverables
 
-TBD
+Proposed:
+TBD based on your proposal
+
+Delivered:
+Link to PR or to Tag based on the final status
 
 ## Detailed Proposal 
-TBD
+
+Link to proposal pdf
+
 
 ## Participants
 
@@ -78,68 +84,200 @@ TBD
 | 2nd Mentor | TBD | TBD |
 | Student Developer | TBD | TBD |
 
-# Timeline
-
-## Community Bonding Period ( TBD hrs)
-TBD
-
-### Week -1 
-
-TBD
-
-### Week 0 
-
-TBD
-
-## First Coding Period 
-
-### Week 1 
-
-TBD
-
-### Week 2 
-TBD
-
-### Week 3 
-
-TBD
-
-### Week 4 
-TBD
+# Timeline & weekly report
+Note: in reverse order: the most recent is first
 
 ## Second Coding Period 
 
-### Week 5 
-TBD
+### Week 9 
+Dates: (TBD)
 
-### Week 6 
 
-TBD
+Proposed:
+TDB copy of proposal timeline
 
-### Week 7 
+Plan for the week:
+- TBD
+- TBD
 
-TBD
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
 
 ### Week 8 
+Dates: (TBD)
 
-TBD
+Proposed:
+TDB copy of proposal timeline
 
-## Third Coding Period 
+Plan for the week:
+- TBD
+- TBD
 
-### Week 9 
 
-TBD
+Report:
 
-### Week 10 
+- [ ] foo
+- [ ] bar
+[Link to report mail](TBD)
 
-TBD
+## First Coding Period 
 
-### Week 11  
-TBD
+### Week 7
+Dates: (TBD)
 
-### Week 12 
+Proposed:
+TDB copy of proposal timeline
 
-TBD
+Plan for the week:
+- TBD
+- TBD
+
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
+
+### Week 6 
+Dates: (TBD)
+
+[Link to report mail](TBD)
+
+Proposed:
+
+TDB copy of proposal timeline
+
+Plan for the week:
+- TBD
+- TBD
+
+
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
+
+### Week 5 
+Dates: (TBD)
+
+Proposed:
+TDB copy of proposal timeline
+
+Plan for the week:
+- TBD
+- TBD
+
+
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
+
+### Week 4
+Dates: (TBD)
+
+Proposed:
+TDB copy of proposal timeline
+
+Plan for the week:
+- TBD
+- TBD
+
+Report:
+
+- [ ] foo
+- [ ] bar
+[Link to report mail](TBD)
+
+### Week 3 
+Dates: (TBD)
+
+Proposed:
+TDB copy of proposal timeline
+
+Plan for the week:
+- TBD
+- TBD
+
+
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
+
+### Week 2
+Dates: (TBD)
+
+Proposed:
+TDB copy of proposal timeline
+
+Plan for the week:
+- TBD
+- TBD
+
+
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
+
+### Week 1 
+Dates: (May 25 ~ May 31)
+
+Proposed:
+TDB copy of proposal timeline
+
+Report:
+
+- [ ] foo
+- [ ] bar
+
+[Link to report mail](TBD)
+
+## Community Bonding Period ( TBD hrs)
+
+> Here goes what you planned as bonding period on your proposal
+
+
+### Week -1 
+
+> TBD List of activities you performed
+
+- [ ] foo
+- [ ] bar
+
+### Week -2 
+
+> TBD List of activities you performed
+
+- [ ] foo
+- [ ] bar
+
+### Week -3
+
+> TBD List of activities you performed: 
+- [ ] Bonding period meeting
+- [ ] Prepare Wiki
+- [ ] foo
+- [ ] bar
+
+
+
+
+
 
 # Log of Pull Requests
 
@@ -181,90 +319,6 @@ TBD
 8. **Media**:
 
 TBD
-
-# Weekly Reports
-
-## Third Evaluation Period
-
-### Week 12 
-
-* **Report Mail** - TBD
-
-* **What did I get done this week?**
-
-TBD
-
-* **What do I plan on doing next week?**
-TBD
-
-### Week 11 
-TBD
-
-
-
-### Week 10 
-
-
-
-### Week 9 
-
-
-
-### Week 8 
-
-
-
-### Week 7 
-
-
-
-### Week 6 
-
-
-
-### Week 5 
-
-
-
-## First Evaluation Period 
-
-### Week 4 
-
-
-
-### Week 3 
-
-
-
-### Week 2 
-
-
-
-### Week 1  
-
-
-
-## Community Bonding Period 
-
-
-
-### Week 0 
-
-
-### Week -1 
-
-
-
-### Meeting Discussions
-
-
-
-### Tasks
-
-
-
-## Pre-Bonding Period 
-
 
 
 # References
