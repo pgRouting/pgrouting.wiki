@@ -56,7 +56,7 @@ Link to PR or to Tag based on the final status
 
 Link to proposal pdf
 
-<\details>
+</details>
 
 ## Participants
 
@@ -71,6 +71,8 @@ Note: in reverse order: the most recent is first
 
 ## Second Coding Period 
 
+<details>
+<summary> week 9 </summary>
 ### Week 9 
 Dates: (TBD)
 
@@ -89,6 +91,11 @@ Report:
 
 [Link to report mail](TBD)
 
+</details>
+
+
+<details>
+<summary> week 8 </summary>
 ### Week 8 
 Dates: (TBD)
 
@@ -106,7 +113,14 @@ Report:
 - [ ] bar
 [Link to report mail](TBD)
 
+</details>
+
 ## First Coding Period 
+
+<details>
+<summary> week 7 </summary>
+
+
 
 ### Week 7
 Dates: (TBD)
@@ -124,6 +138,12 @@ Report:
 - [ ] bar
 
 [Link to report mail](TBD)
+
+
+</details>
+
+<details>
+<summary> week 6 </summary>
 
 ### Week 6 
 Dates: (TBD)
@@ -145,6 +165,10 @@ Report:
 - [ ] bar
 
 [Link to report mail](TBD)
+</details>
+
+<details>
+<summary> week 5 </summary>
 
 ### Week 5 
 Dates: (TBD)
@@ -163,6 +187,10 @@ Report:
 - [ ] bar
 
 [Link to report mail](TBD)
+</details>
+
+<details>
+<summary> week 4 </summary>
 
 ### Week 4
 Dates: (TBD)
@@ -179,6 +207,10 @@ Report:
 - [ ] foo
 - [ ] bar
 [Link to report mail](TBD)
+</details>
+
+<details>
+<summary> week 3 </summary>
 
 ### Week 3 
 Dates: (TBD)
@@ -197,6 +229,10 @@ Report:
 - [ ] bar
 
 [Link to report mail](TBD)
+</details>
+
+<details>
+<summary> week 2 </summary>
 
 ### Week 2
 Dates: (TBD)
@@ -215,6 +251,10 @@ Report:
 - [ ] bar
 
 [Link to report mail](TBD)
+</details>
+
+<details>
+<summary> week 1 </summary>
 
 ### Week 1 
 Dates: (May 25 ~ May 31)
@@ -228,6 +268,10 @@ Report:
 - [ ] bar
 
 [Link to report mail](TBD)
+</details>
+
+<details>
+<summary> Bonding period </summary>
 
 ## Community Bonding Period ( TBD hrs)
 
@@ -256,10 +300,7 @@ Report:
 - [ ] foo
 - [ ] bar
 
-
-
-
-
+</details>
 
 # Log of Pull Requests
 
