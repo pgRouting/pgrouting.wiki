@@ -31,6 +31,9 @@ Table of Contents
    * [Final Report](#final-report)
    * [References](#references)
 
+<details>
+<summary> Proposal </summary>
+
 # Proposal
 
 ## Brief Description
@@ -53,6 +56,7 @@ Link to PR or to Tag based on the final status
 
 Link to proposal pdf
 
+<\details>
 
 ## Participants
 
