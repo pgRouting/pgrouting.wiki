@@ -9,7 +9,6 @@ Table of Contents
    * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
-      * [Week -1](#week--1)
       * [Week 0](#week-0)
       * [Week 1](#week-1)
       * [Week 2](#week-2)
