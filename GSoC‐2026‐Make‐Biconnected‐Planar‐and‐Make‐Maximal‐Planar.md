@@ -74,7 +74,14 @@ TBD based on your proposal
 ## Deliverables
 
 Proposed:
-TBD based on your proposal
+- Implementation of pgr_makeBiconnectedPlanar()
+- Implementation of pgr_makeMaximalPlanar()
+- Stretch goal: pgr_findOddCycle()
+- Code with clear comments following pgRouting style guides
+- User documentation (RST format) for each new function
+- pgTap test cases for all functions
+- Weekly wiki progress reports
+- Detailed reports for midterm and final evaluations
 
 Delivered:
 Link to PR or to Tag based on the final status
