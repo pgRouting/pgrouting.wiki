@@ -49,7 +49,7 @@ Link to PR or to Tag based on the final status
 
 ## Detailed Proposal 
 
-Link to proposal pdf: https://docs.google.com/document/d/1oBRIi2BeM8xjnd8vazMc8FYTTlOw9RRExNLy7aQS_Do/edit?tab=t.0
+Link to proposal pdf
 
 </details>
 
