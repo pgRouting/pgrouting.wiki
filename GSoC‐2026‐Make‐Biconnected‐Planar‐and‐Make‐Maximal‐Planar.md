@@ -6,7 +6,14 @@ Table of Contents
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
       * [Detailed Proposal](#detailed-proposal)
-   * [Participants](#participants)
+## Participants
+
+| Title | GitHub Handle | Name |
+|------|--------------|------|
+| 1st Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
+| 2nd Mentor | [@cvvergara](https://github.com/cvvergara) | Vicky Vergara|
+| 3rd Mentor | [@robe2](https://github.com/robe2)     | Regina Obe  |
+| Student Developer | [@Mohit242-bit](https://github.com/Mohit242-bit) | Mohit Rawat |
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
       * [Week 1](#week-1)
