@@ -8,12 +8,6 @@ Table of Contents
       * [Detailed Proposal](#detailed-proposal)
 ## Participants
 
-| Title | GitHub Handle | Name |
-|------|--------------|------|
-| 1st Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
-| 2nd Mentor | [@cvvergara](https://github.com/cvvergara) | Vicky Vergara|
-| 3rd Mentor | [@robe2](https://github.com/robe2)     | Regina Obe  |
-| Student Developer | [@Mohit242-bit](https://github.com/Mohit242-bit) | Mohit Rawat |
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
       * [Week 1](#week-1)
@@ -63,10 +57,11 @@ Link to proposal pdf
 ## Participants
 
 | Title | GitHub Handle | Name |
-| ----- | ------------- | ---- |
-| 1st Mentor | TBD| TBD |
-| 2nd Mentor | TBD | TBD |
-| Student Developer | TBD | TBD |
+|------|--------------|------|
+| 1st Mentor | [@krashish8](https://github.com/krashish8) | Ashish Kumar |
+| 2nd Mentor | [@cvvergara](https://github.com/cvvergara) | Vicky Vergara|
+| 3rd Mentor | [@robe2](https://github.com/robe2)     | Regina Obe  |
+| Student Developer | [@Mohit242-bit](https://github.com/Mohit242-bit) | Mohit Rawat |
 
 # Timeline & weekly report
 Note: in reverse order: the most recent is first
