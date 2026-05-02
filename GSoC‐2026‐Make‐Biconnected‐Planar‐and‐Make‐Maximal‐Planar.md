@@ -6,8 +6,7 @@ Table of Contents
       * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
       * [Deliverables](#deliverables)
       * [Detailed Proposal](#detailed-proposal)
-## Participants
-
+   * [Participants](#participants)
    * [Timeline](#timeline)
       * [Community Bonding Period](#community-bonding-period)
       * [Week 1](#week-1)
@@ -50,7 +49,7 @@ Link to PR or to Tag based on the final status
 
 ## Detailed Proposal 
 
-Link to proposal pdf
+Link to proposal pdf: https://docs.google.com/document/d/1oBRIi2BeM8xjnd8vazMc8FYTTlOw9RRExNLy7aQS_Do/edit?tab=t.0
 
 </details>
 
