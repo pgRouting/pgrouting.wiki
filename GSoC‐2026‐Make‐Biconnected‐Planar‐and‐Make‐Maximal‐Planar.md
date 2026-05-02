@@ -31,11 +31,47 @@ Table of Contents
 
 # Proposal
 
+
 ## Brief Description
+This project completes pgRouting's planar graph pipeline by implementing two missing 
+Boost Graph Library algorithms:
+
+- **pgr_makeBiconnectedPlanar** — adds the minimum set of edges to a connected planar 
+graph to eliminate all articulation points, producing a biconnected graph while preserving planarity.
+
+- **pgr_makeMaximalPlanar** — triangulates a biconnected planar graph by adding edges 
+until every face is a triangle, reaching the maximum edge count E = 3V − 6 permitted by Euler's formula.
+
+Together with the existing pgr_makeConnected, these form a complete pipeline:
+pgr_makeConnected → pgr_makeBiconnectedPlanar → pgr_makeMaximalPlanar
+
+This pipeline unlocks downstream Boost layout algorithms (chrobak_payne_straight_line_drawing, 
+planar_canonical_ordering) that are currently inaccessible to pgRouting users.
+
+Estimated size: ~350 hours (Large project)
+
+Stretch goal (if time permits): pgr_findOddCycle — returns the exact vertex sequence of 
+the odd cycle that certifies non-bipartiteness, as a diagnostic complement to pgr_bipartite.
 
 TBD based on your proposal
 
 ## State of the Project Before GSoC
+pgRouting already provides partial support for planar graph preprocessing:
+
+- pgr_makeConnected (Step 1 of the planar pipeline) — exists
+- pgr_isPlanar / pgr_boyerMyrvold (planarity testing) — exists
+- pgr_bipartite (2-coloring) — exists
+
+Three concrete gaps remain:
+
+1. No biconnection for planar graphs — after pgr_makeConnected, there is no function 
+   to eliminate articulation points while preserving planarity.
+
+2. No triangulation — a biconnected planar graph cannot be triangulated within pgRouting, 
+   making chrobak_payne_drawing and straight_line_drawing completely inaccessible.
+
+3. No diagnostic on bipartite failure — pgr_bipartite returns an empty set for 
+   non-bipartite graphs with no information about the offending cycle.
 
 TBD based on your proposal
 
@@ -49,7 +85,7 @@ Link to PR or to Tag based on the final status
 
 ## Detailed Proposal 
 
-Link to proposal pdf
+[Link to proposal pdf](https://docs.google.com/document/d/1oBRIi2BeM8xjnd8vazMc8FYTTlOw9RRExNLy7aQS_Do/edit?tab=t.0)
 
 </details>
 
