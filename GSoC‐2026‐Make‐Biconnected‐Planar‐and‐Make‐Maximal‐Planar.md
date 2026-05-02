@@ -26,8 +26,6 @@ Table of Contents
    * [Final Report](#final-report)
    * [References](#references)
 
-<details>
-
 # Proposal
 
 ## Brief Description
