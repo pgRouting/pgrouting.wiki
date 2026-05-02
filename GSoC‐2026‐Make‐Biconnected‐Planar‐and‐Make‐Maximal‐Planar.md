@@ -27,10 +27,8 @@ Table of Contents
    * [References](#references)
 
 <details>
-<summary> Proposal </summary>
 
 # Proposal
-
 
 ## Brief Description
 This project completes pgRouting's planar graph pipeline by implementing two missing 
