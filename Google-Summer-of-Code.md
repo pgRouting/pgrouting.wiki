@@ -5,6 +5,9 @@
 
 ## GSoC Students and Projects
 
+### 2026 Projects 
+* Mohit Rawat ([[GSoC-2026-Make-Biconnected-Planar-and-Make-Maximal-Planar | GSoC 2026 Make Biconnected Planar and Make Maximal Planar]]) Pimpri Chinchwad College of Engineering, Pune
+
 ### 2025 Projects
 * Fan Wu ([[GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm | GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm]]) Wuhan University
 * Bipasha Gayary ([[GSoC 2025 Sloan Ordering Algorithm | GSoC 2025 Sloan Ordering Algorithm ]]) Indian Institute of Technology, Roorkee
