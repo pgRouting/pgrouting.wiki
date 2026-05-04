@@ -8,7 +8,7 @@
 ### 2026 Projects 
 * Mohit Rawat ([[GSoC-2026-Make-Biconnected-Planar-and-Make-Maximal-Planar | GSoC 2026 Make Biconnected Planar and Make Maximal Planar]]) Pimpri Chinchwad College of Engineering, Pune
 * MD sakir ahmed ([GSoC 2026 Planar Face Extraction and K-Core Decomposition](https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Planar-Face-Extraction-and-K%E2%80%90Core-Decomposition)) Polaris School of Technology, Bengaluru
-* Mayur Galhate ([GSoC 2026 Maximum Weighted Matching](https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Maximum-Weighted-Matching-Algorithm#brief-description)) CSMSS Chh. Shahu College Of Engineering, Chh. Sambhajinagar
+* Mayur Galhate ([GSoC 2026 Maximum Weighted Matching Algorithm](https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Maximum-Weighted-Matching-Algorithm)) CSMSS Chh. Shahu College Of Engineering, Chh. Sambhajinagar
 
 ### 2025 Projects
 * Fan Wu ([[GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm | GSoC 2025 King Ordering Algorithm and Minimum Degree Ordering Algorithm]]) Wuhan University
