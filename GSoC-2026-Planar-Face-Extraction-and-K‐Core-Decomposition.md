@@ -62,7 +62,7 @@ This project will bridge that gap by implementing these algorithms within pgRout
 
 ### Detailed Proposal
 
-[Proposal link](https://drive.google.com/file/d/1KEDC5mkRIu9GPaK5hWs4gPmd0RgyVhXx/view?usp=sharing)
+[Proposal link](https://docs.google.com/document/d/1bMHBGcnJSAX1s9eXC24z7CT7mVBbxZb6/edit?usp=sharing&ouid=105293172083504329582&rtpof=true&sd=true)
 
 Proposed:
 TBD based on your proposal
@@ -80,8 +80,8 @@ Link to proposal pdf
 
 | Title             | GitHub Handle | Name            |
 |------------------|--------------|-----------------|
-| 1st Mentor       | [@robe2](https://github.com/robe2)| Regina Obe      |
-| 2nd Mentor       | [@cvvergara](https://github.com/cvvergara)   | Vicky Vergara   |
+| 1st Mentor       | [@cvvergara](https://github.com/cvvergara)   | Vicky Vergara     |
+| 2nd Mentor       | [@robe2](https://github.com/robe2)| Regina Obe    |
 | Student Developer| [@sakirr05](https://github.com/sakirr05)    | Md Sakir Ahmed  |
 
 # Timeline & weekly report
