@@ -399,8 +399,10 @@ Report:
  
 
 ### Week -3 (May 1 – May 10)
-- [ ] Discussed proposal with mentors 
+- [X] Bonding period meeting
+- [X] Prepared Wiki (copied from proposal ) 
 - [ ] Worked on edges problem ( maximal planar and biconnected planar should return edges or not in the output ) 
+
  
 </details>
 
