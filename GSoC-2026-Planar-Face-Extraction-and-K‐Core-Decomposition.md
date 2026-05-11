@@ -62,7 +62,7 @@ This project will bridge that gap by implementing these algorithms within pgRout
 
 ### Detailed Proposal
 
-[Proposal link](https://docs.google.com/document/d/1bMHBGcnJSAX1s9eXC24z7CT7mVBbxZb6/edit?usp=sharing&ouid=105293172083504329582&rtpof=true&sd=true)
+[Proposal link](https://docs.google.com/document/d/1hyXv3dp4KDvaJ1Q0B-vm99irFGf6tfE4/edit?usp=sharing&ouid=105293172083504329582&rtpof=true&sd=true)
 
 
 
