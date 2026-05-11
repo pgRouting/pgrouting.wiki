@@ -393,24 +393,15 @@ Report:
  
 ### Week -1 (May 19 – May 24)
  
-- [ ] Run standalone tests of `boost::make_biconnected_planar` on path/tree graphs and `boost::make_maximal_planar` on simple planar graphs (C₄ → K₄)
-- [ ] Write pseudocode for both C++ wrapper classes and share with mentors for review
-- [ ] Design specific test graphs using pgRouting sample data subsets; submit to mentors for approval
-- [ ] Clarify open design questions with mentors (edge_index map strategy, error reporting pattern, embedding parameter)
+
 
 ### Week -2 (May 11 – May 18)
  
-- [ ] Read `make_biconnected_planar.hpp` and `make_maximal_planar.hpp` in full Boost source
-- [ ] Write a private walkthrough document for each: data flow in, Boost function called, mapping back to pgRouting IDs, return type — share with mentors for feedback
-- [ ] Study existing pgRouting planar module files: `boyerMyrvold.hpp`, `boyerMyrvold_driver.cpp`, `boyerMyrvold.c`
 
 ### Week -3 (May 1 – May 10)
+- [ ] Discussed proposal with mentors 
+- [ ] Worked on edges problem ( maximal planar and biconnected planar should return edges or not in the output ) 
  
-- [ ] Bonding period meeting with mentors
-- [ ] Introduce myself on pgrouting-dev and soc@osgeo mailing lists
-- [ ] Verify pgRouting builds from source with all planar tests passing; document any build issues
-- [ ] Set up wiki progress page at the pgRouting GSoC wiki
-- [ ] Prepare Wiki
 </details>
 
 # Log of Pull Requests
