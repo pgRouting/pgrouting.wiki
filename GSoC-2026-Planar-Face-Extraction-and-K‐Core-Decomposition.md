@@ -155,129 +155,163 @@ Report:
 <details>
 <summary> week 6 </summary>
 
-### Week 6 
-Dates: (TBD)
-
-[Link to report mail](TBD)
+### Week 6
+Dates: (June 29 ~ July 5)
 
 Proposed:
-
-TDB copy of proposal timeline
+Finalize `pgr_planarFaces()` stabilization and integrate initial `pgr_coreNumbers()` implementation into pgRouting graph abstraction.
 
 Plan for the week:
-- TBD
-- TBD
-
+- Finalize `pgr_planarFaces()` edge-case handling
+- Integrate standalone Batagelj–Zaversnik implementation with `UndirectedGraph`
+- Validate descriptor-space indexing and vertex ID mapping
+- Prepare midterm deliverables and mentor review notes
 
 Report:
 
-- [ ] foo
-- [ ] bar
+- [ ] `pgr_planarFaces()` stabilized
+- [ ] `pgr_coreNumbers()` integrated with pgRouting graph pipeline
+- [ ] Vertex descriptor mapping validated
+- [ ] Midterm deliverables prepared
 
 [Link to report mail](TBD)
+
 </details>
+
 
 <details>
 <summary> week 5 </summary>
 
-### Week 5 
-Dates: (TBD)
+### Week 5
+Dates: (June 22 ~ June 28)
 
 Proposed:
-TDB copy of proposal timeline
+Begin standalone `pgr_coreNumbers()` implementation using Batagelj–Zaversnik decomposition.
 
 Plan for the week:
-- TBD
-- TBD
-
+- Implement degree peeling logic
+- Implement bucket-sort structure for O(V+E)
+- Validate correctness on path, cycle, clique, and mixed graphs
+- Study duplicate-edge and self-loop handling behavior
 
 Report:
 
-- [ ] foo
-- [ ] bar
+- [ ] Degree peeling logic implemented
+- [ ] Bucket-sort decomposition working
+- [ ] Core decomposition validated on test graphs
+- [ ] Edge-handling behavior documented
 
 [Link to report mail](TBD)
+
 </details>
+
 
 <details>
 <summary> week 4 </summary>
 
 ### Week 4
-Dates: (TBD)
+Dates: (June 15 ~ June 21)
 
 Proposed:
-TDB copy of proposal timeline
+Documentation and stabilization for `pgr_planarFaces()` — complete pgTap tests, documentation, and validation on planar datasets.
 
 Plan for the week:
-- TBD
-- TBD
+- Write pgTap `edge_cases.pg`
+- Write `inner_query.pg`, `no_crash_test.pg`, `types_check.pg`
+- Complete RST documentation and examples
+- Validate traversal correctness on larger planar graphs
 
 Report:
 
-- [ ] foo
-- [ ] bar
+- [ ] pgTap `edge_cases.pg` completed
+- [ ] `inner_query.pg` completed
+- [ ] `no_crash_test.pg` completed
+- [ ] `types_check.pg` completed
+- [ ] Documentation completed
+
 [Link to report mail](TBD)
+
 </details>
+
 
 <details>
 <summary> week 3 </summary>
 
-### Week 3 
-Dates: (TBD)
+### Week 3
+Dates: (June 8 ~ June 14)
 
 Proposed:
-TDB copy of proposal timeline
+Integrate SQL wrappers and PostgreSQL result pipeline for `pgr_planarFaces()`.
 
 Plan for the week:
-- TBD
-- TBD
-
+- Implement SQL wrapper and SRF C wrapper
+- Implement PostgreSQL result tuple generation
+- Map Boost descriptors back to pgRouting IDs
+- Verify end-to-end SQL execution
 
 Report:
 
-- [ ] foo
-- [ ] bar
+- [ ] SQL wrapper implemented
+- [ ] SRF C wrapper implemented
+- [ ] Vertex ID mapping working
+- [ ] End-to-end SQL execution verified
 
 [Link to report mail](TBD)
+
 </details>
+
 
 <details>
 <summary> week 2 </summary>
 
 ### Week 2
-Dates: (TBD)
+Dates: (June 1 ~ June 7)
 
 Proposed:
-TDB copy of proposal timeline
+Implement planar face traversal logic and face recording workflow.
 
 Plan for the week:
-- TBD
-- TBD
-
+- Implement `FaceRecorderVisitor`
+- Integrate `planar_face_traversal()`
+- Verify face boundary traversal on cycle and grid graphs
+- Study outer-face traversal behavior in detail
 
 Report:
 
-- [ ] foo
-- [ ] bar
+- [ ] `FaceRecorderVisitor` implemented
+- [ ] `planar_face_traversal()` integrated
+- [ ] Face boundaries extracted correctly
+- [ ] Outer-face traversal behavior validated
 
 [Link to report mail](TBD)
+
 </details>
+
 
 <details>
 <summary> week 1 </summary>
 
-### Week 1 
+### Week 1
 Dates: (May 25 ~ May 31)
 
 Proposed:
-TDB copy of proposal timeline
+Begin `pgr_planarFaces()` implementation — study embedding generation and integrate Boyer–Myrvold planarity testing with embedding storage.
+
+Plan for the week:
+- Run `boyer_myrvold_planarity_test` with embedding storage enabled
+- Verify embedding vectors populate correctly on test graphs
+- Study `EdgeIndexMap` construction and embedding structure
+- Create Phase 1 file scaffolding and update CMakeLists.txt
 
 Report:
 
-- [ ] foo
-- [ ] bar
+- [ ] Embedding generation verified on test graphs
+- [ ] `EdgeIndexMap` structure studied
+- [ ] Phase 1 file structure created
+- [ ] CMakeLists.txt updated
 
 [Link to report mail](TBD)
+
 </details>
 
 
@@ -286,30 +320,54 @@ Report:
 <details>
 <summary> Bonding period </summary>
 
-> Here goes what you planned as bonding period on your proposal
+> Goal: arrive at Week 1 with , proposal reviewed by mentors, study implementation of algorithms, and a clear understanding of pgRouting architecture.
 
 
-### Week -1 
+### Week -3 (May 19 ~ May 24)
 
-> TBD List of activities you performed
+[Link to report mail](TBD)
 
-- [ ] foo
-- [ ] bar
 
-### Week -2 
+### Week -2 (May 11 ~ May 18)
 
-> TBD List of activities you performed
+Proposed:
+Study planar face traversal behavior using Graphviz examples and Boost documentation. 
 
-- [ ] foo
-- [ ] bar
+Plan for the week:
+- Study `boyer_myrvold_planarity_test` embedding generation
+- Experiment with Graphviz planar graph examples
+- Research `planar_face_traversal` visitor workflow
+- Study pgRouting SQL → C wrapper → C++ driver → Boost pipeline
+- Revise implementation approach after architecture study
 
-### Week -3
+Report:
 
-> TBD List of activities you performed: 
-- [ ] Bonding period meeting
-- [ ] Prepare Wiki
-- [ ] foo
-- [ ] bar
+- [x] studies Graphviz planar examples 
+- [x] `planar_face_traversal` workflow studied
+- [ ] pgRouting execution pipeline studied
+- [ ] researched Implementation approach of pgr_coreNumbers from scratch
+
+[Link to report mail](TBD)
+
+
+### Week -1 (May 1 ~ May 10)
+
+Plan for the week:
+- Bonding period meeting with mentors
+- Prepare GSoC wiki structure from proposal
+- Revise proposal after deeper algorithm research
+- Research outer-face handling during planar traversal
+- Study third algorithm/stretch-goal feasibility as homework
+
+Report:
+
+- [X] Bonding period meeting completed
+- [X] GSoC wiki prepared from proposal
+- [X] Proposal revision and implementation planning started
+- [X] Outer-face traversal behavior researched
+- [ ] Third algorithm/stretch-goal research in progress
+
+[Link to report mail](TBD)
 
 </details>
 
