@@ -387,8 +387,8 @@ Report:
   - `include/maximum_weighted_matching/maximum_weighted_matching.hpp`
   - `src/maximum_weighted_matching/maximum_weighted_matching_driver.cpp`
   - `src/maximum_weighted_matching/maximum_weighted_matching.cpp`
-- [x] Prepared documentation and testing file structure
-- [x] Updated related `CMakeLists.txt` files
+- [ ] Prepared documentation and testing file structure
+- [ ] Updated related `CMakeLists.txt` files
 
 
 [Link to report mail](TBD)
