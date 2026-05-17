@@ -454,7 +454,7 @@ Report:
 
 - [x] Bonding period meeting
 - [x] Prepared Wiki (copied from proposal)
-- [ ] Worked on edges problem (maximal planar and biconnected planar should return edges or not in the output)
+- [x] Worked on edges problem (maximal planar and biconnected planar should return edges or not in the output)
 
 [Link to report mail](TBD)
 
