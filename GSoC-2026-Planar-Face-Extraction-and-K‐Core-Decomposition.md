@@ -41,7 +41,7 @@ By integrating these algorithms, pgRouting will support more advanced graph anal
 
 ### State of the Project Before GSoC
 
-Currently, pgRouting does not provide functions for planar face extraction or k-core decomposition. While these algorithms are available in the Boost Graph Library, they have not yet been integrated into pgRouting.
+Currently, pgRouting does not provide functions for planar face extraction or k-core decomposition. While planar face extraction  algorithms is available in the Boost Graph Library also k-core decomposition would be implemented from sctratch with standalone function, they have not yet been integrated into pgRouting.
 
 This project will bridge that gap by implementing these algorithms within pgRouting’s existing architecture and exposing them through SQL interfaces.
 
@@ -62,7 +62,7 @@ This project will bridge that gap by implementing these algorithms within pgRout
 
 ### Detailed Proposal
 
-[Proposal link](https://docs.google.com/document/d/1hyXv3dp4KDvaJ1Q0B-vm99irFGf6tfE4/edit?usp=sharing&ouid=105293172083504329582&rtpof=true&sd=true)
+[Proposal link](https://drive.google.com/file/d/1mqDbU2YlvbKzPVllwwXmmE-YDX1BBUQE/view?usp=sharing)
 
 
 
@@ -342,12 +342,16 @@ Plan for the week:
 
 Report:
 
-- [x] studies Graphviz planar examples 
-- [x] `planar_face_traversal` workflow studied
-- [ ] pgRouting execution pipeline studied
-- [ ] researched Implementation approach of pgr_coreNumbers from scratch
+- [x] Studied Graphviz planar traversal examples
+- [x] Researched `planar_face_traversal` workflow and visitor behavior
+- [ ] Investigated outer-face traversal handling using Boost documentation and Graphviz experiments
+- [x] Studied pgRouting execution pipeline (SQL → C wrapper → C++ driver → Boost)
+- [x] Restructured proposal after deeper architecture study
+- [x] Planned standalone `pgr_coreNumbers()` implementation approach
+- [x] Researched core-number computation workflow and graph abstraction integration
+- [x] Explored Boost Graph Library references related to k-core decomposition
+- [x] Created discussion notes/questions regarding traversal behavior and implementation details
 
-[Link to report mail](TBD)
 
 
 ### Week -1 (May 1 ~ May 10)
