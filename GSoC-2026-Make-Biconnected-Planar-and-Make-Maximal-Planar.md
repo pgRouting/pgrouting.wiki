@@ -433,10 +433,10 @@ Plan for the week:
 
 Report:
 
+- [x] Studied `boyer_myrvold_planarity_test` embedding generation
 - [x] Studied Graphviz planar examples
 - [x] `planar_face_traversal` workflow studied
-- [ ] pgRouting execution pipeline studied
-- [ ] Researched implementation approach from scratch
+- [x] pgRouting execution pipeline studied
 
 [Link to report mail](TBD)
 
