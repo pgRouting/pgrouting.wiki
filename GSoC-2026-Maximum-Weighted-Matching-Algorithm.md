@@ -57,7 +57,7 @@ algorithm has been integrated into pgRouting so far.
 * Detailed reports for the first and final evaluations.
 
 ## Detailed Proposal
-[Detailed Proposal link](https://drive.google.com/file/d/1zFZmXupsgi9qAkItWOTYBGaNH5x7KbQY/view?usp=drive_link)
+[Detailed Proposal link](https://drive.google.com/file/d/1zFZmXupsgi9qAkItWOTYBGaNH5x7KbQY/view?usp=sharing)
 
 ## Participants
 
