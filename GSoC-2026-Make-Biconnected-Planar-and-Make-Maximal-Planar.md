@@ -85,19 +85,6 @@ Dates: (August 10 - August 16)
 Proposed:
 Final polish - clean up all code, squash commits, format documentation, write final blog post / GSoC wiki summary, prepare final report.
 
-Plan for the week:
-- Clean up all code and squash commits
-- Finalize all RST documentation
-- Write final GSoC wiki summary
-- Prepare and submit final evaluation report
-
-Report:
-
-- [ ] Code cleanup and commit squashing complete
-- [ ] All documentation finalized
-- [ ] Final wiki summary written
-- [ ] Final report submitted
-
 [Link to report mail](TBD)
 
 </details>
@@ -110,19 +97,6 @@ Dates: (August 3 - August 9)
 
 Proposed:
 Additional integration testing and performance benchmarking on OSM datasets (>1M edges). Address any remaining mentor feedback from Phase 2.
-
-Plan for the week:
-- Run full pipeline integration tests on large OSM datasets
-- Performance benchmarking on large real-world networks
-- Address any remaining mentor feedback
-- Begin drafting final report
-
-Report:
-
-- [ ] Integration tests on large OSM datasets complete
-- [ ] Performance benchmarking done
-- [ ] Mentor feedback addressed
-- [ ] Final report draft started
 
 [Link to report mail](TBD)
 
@@ -137,19 +111,6 @@ Dates: (July 27 - August 2)
 Proposed:
 Pipeline Integration & Deliverable - fix any cross-function ID mapping issues. Deliverable: working `pgr_makeMaximalPlanar` with full tests and docs. Address mentor feedback from Phase 2 midterm review.
 
-Plan for the week:
-- Fix any cross-function ID mapping issues
-- Confirm `pgr_makeMaximalPlanar` is at merged quality
-- Full pipeline integration test: `makeConnected -> makeBiconnectedPlanar -> makeMaximalPlanar`
-- Address mentor feedback from Phase 2 review
-
-Report:
-
-- [ ] Cross-function ID mapping issues fixed
-- [ ] `pgr_makeMaximalPlanar` at merged quality
-- [ ] Full pipeline end-to-end integration test passing
-- [ ] Mentor feedback addressed
-
 [Link to report mail](TBD)
 
 </details>
@@ -162,19 +123,6 @@ Dates: (July 20 - July 26)
 
 Proposed:
 Phase 2: Documentation & Idempotency - complete RST docs and docqueries for `pgr_makeMaximalPlanar`. Verify idempotency (re-run returns empty, `pgr_isPlanar` still true). Full pipeline integration test.
-
-Plan for the week:
-- Complete RST documentation for `pgr_makeMaximalPlanar`
-- Write and verify docquery examples
-- Verify idempotency: re-running on augmented graph returns 0 rows
-- Verify `pgr_isPlanar` returns true after adding returned edges
-
-Report:
-
-- [ ] RST documentation for `pgr_makeMaximalPlanar` complete
-- [ ] Docquery examples written and verified
-- [ ] Idempotency verified (re-run returns 0 rows)
-- [ ] Planarity preserved after augmentation confirmed
 
 [Link to report mail](TBD)
 
@@ -189,20 +137,6 @@ Dates: (July 13 - July 19)
 Proposed:
 Phase 2: Testing - write comprehensive pgTap tests for `pgr_makeMaximalPlanar`. Verify E = 3V-6 on all test graphs. Verify no parallel edges or self-loops introduced.
 
-Plan for the week:
-- Write pgTap `edge_cases.pg`: K3 (already maximal), C4 square (adds 2 diagonals), wheel graph W5, K5 (non-planar -> error)
-- Write `inner_query.pg`, `no_crash_test.pg`, `types_check.pg`
-- Verify E = 3V-6 post-augmentation on all test graphs
-- Verify no parallel edges or self-loops introduced
-
-Report:
-
-- [ ] pgTap `edge_cases.pg` complete
-- [ ] pgTap `inner_query.pg` complete
-- [ ] pgTap `no_crash_test.pg` complete
-- [ ] pgTap `types_check.pg` complete
-- [ ] E = 3V-6 verified on all test graphs
-
 [Link to report mail](TBD)
 
 </details>
@@ -215,17 +149,6 @@ Dates: (July 6 - July 12)
 
 Proposed:
 Phase 2: Core Logic & Edge Cases - handle all error conditions for `pgr_makeMaximalPlanar`. Handle already-maximal-planar case (empty return). Verify E = 3V-6.
-
-Plan for the week:
-- Handle error conditions: not-biconnected input, not-planar input, fewer than 3 vertices
-- Handle already-maximal-planar case (all faces triangles -> empty return)
-- Verify E = 3V-6 holds on all test graphs
-
-Report:
-
-- [ ] Error conditions handled: not-biconnected, not-planar, < 3 vertices
-- [ ] Already-maximal-planar returns empty set correctly
-- [ ] E = 3V-6 verified on all test graphs
 
 [Link to report mail](TBD)
 
@@ -242,19 +165,6 @@ Dates: (June 29 - July 5)
 Proposed:
 Phase 2: `pgr_makeMaximalPlanar` begins - implement `triangulation_visitor` with timestamp trick for O(1) neighbor marking. Connect to `planar_face_traversal`. Get basic triangulation working on C4 -> K4 (adds 2 diagonals).
 
-Plan for the week:
-- Implement `triangulation_visitor` with timestamp trick for O(1) neighbor marking
-- Connect to `planar_face_traversal`
-- Get basic triangulation working on C4 -> K4 (adds 2 diagonals, E = 6)
-- Midterm evaluation: `pgr_makeBiconnectedPlanar` at merged quality; `pgr_makeMaximalPlanar` basic triangulation passing
-
-Report:
-
-- [ ] `triangulation_visitor` implemented with timestamp trick
-- [ ] Connected to `planar_face_traversal`
-- [ ] C4 -> K4 triangulation working (adds 2 diagonals)
-- [ ] Midterm deliverables submitted
-
 [Link to report mail](TBD)
 
 </details>
@@ -267,19 +177,6 @@ Dates: (June 22 - June 28)
 
 Proposed:
 Phase 1 -> Phase 2 Transition - address mentor feedback from Week 4. Create Phase 2 file scaffolding (`src/planar/makeMaximalPlanar.*`). Study `triangulation_visitor` source and `end_face()` phases 1-6 in detail.
-
-Plan for the week:
-- Address all mentor feedback from Week 4
-- Create Phase 2 file scaffolding: `makeMaximalPlanar.hpp`, driver files, SQL files
-- Study `triangulation_visitor` and `end_face()` logic in detail
-- Update CMakeLists.txt for Phase 2 files
-
-Report:
-
-- [ ] All Phase 1 mentor feedback addressed
-- [ ] Phase 2 file scaffolding created
-- [ ] `triangulation_visitor` and `end_face()` studied
-- [ ] CMakeLists.txt updated for Phase 2
 
 [Link to report mail](TBD)
 
@@ -294,19 +191,6 @@ Dates: (June 15 - June 21)
 Proposed:
 Phase 1: Documentation & Delivery - complete RST documentation, write docquery examples, verify idempotency. Deliverable: working `pgr_makeBiconnectedPlanar` with full tests and docs.
 
-Plan for the week:
-- Complete RST documentation for `pgr_makeBiconnectedPlanar`
-- Write and verify docquery examples
-- Verify idempotency: re-run returns 0 rows; `pgr_isPlanar` returns true after augmentation
-- Submit Phase 1 deliverable for mentor review
-
-Report:
-
-- [ ] RST documentation complete
-- [ ] Docquery examples written and verified
-- [ ] Idempotency verified
-- [ ] Phase 1 deliverable submitted for mentor review
-
 [Link to report mail](TBD)
 
 </details>
@@ -319,20 +203,6 @@ Dates: (June 8 - June 14)
 
 Proposed:
 Phase 1: Edge Cases & Output Mapping - handle already-biconnected (empty return), not-connected error, not-planar error. Write comprehensive pgTap tests: path graphs P3/P4/P5, cycle graphs, tree graphs, disconnected input.
-
-Plan for the week:
-- Handle edge cases: already-biconnected (empty), not-connected (error), not-planar (error)
-- Write pgTap `edge_cases.pg`: path graphs P3/P4/P5, cycle graphs C4/C5, tree graphs, K5 (non-planar -> error)
-- Write `inner_query.pg`, `no_crash_test.pg`, `types_check.pg`
-- Map Boost vertex descriptors -> pgRouting IDs correctly
-
-Report:
-
-- [ ] Edge cases handled: already-biconnected, not-connected, not-planar
-- [ ] pgTap `edge_cases.pg` complete
-- [ ] pgTap `inner_query.pg` complete
-- [ ] pgTap `no_crash_test.pg` complete
-- [ ] pgTap `types_check.pg` complete
 
 [Link to report mail](TBD)
 
@@ -347,19 +217,6 @@ Dates: (June 1 - June 7)
 Proposed:
 Phase 1: Core Algorithm - connect `EdgeIndexMap` and embedding to `boost::make_biconnected_planar`. Implement `pgr_collect_edges_visitor`. Map Boost vertex descriptors back to pgRouting IDs. Get a working end-to-end function on the 7-vertex walkthrough graph.
 
-Plan for the week:
-- Connect `EdgeIndexMap` and planar embedding to `boost::make_biconnected_planar`
-- Implement `pgr_collect_edges_visitor` (records (u,v) pairs without mutating graph)
-- Map Boost vertex descriptors back to pgRouting IDs
-- Get end-to-end working on 7-vertex walkthrough graph (adds edges (1,5) and (3,7))
-
-Report:
-
-- [ ] `EdgeIndexMap` connected to `boost::make_biconnected_planar`
-- [ ] `pgr_collect_edges_visitor` implemented
-- [ ] Vertex descriptor -> pgRouting ID mapping working
-- [ ] End-to-end working on 7-vertex walkthrough graph
-
 [Link to report mail](TBD)
 
 </details>
@@ -372,19 +229,6 @@ Dates: (May 25 - May 31)
 
 Proposed:
 Phase 1: `pgr_makeBiconnectedPlanar` begins - build and test `EdgeIndexMap` construction in isolation using `BGL_FORALL_EDGES`. Run `boyer_myrvold_planarity_test` with embedding storage enabled; verify embedding vector populates correctly on test graphs.
-
-Plan for the week:
-- Build and test `EdgeIndexMap` construction using `BGL_FORALL_EDGES` in isolation
-- Run `boyer_myrvold_planarity_test` with embedding storage enabled on test graphs
-- Verify embedding vector populates correctly on path, cycle, and tree graphs
-- Create all 12 new files for Phase 1 file structure; update CMakeLists.txt
-
-Report:
-
-- [ ] `EdgeIndexMap` construction built and tested in isolation
-- [ ] `boyer_myrvold_planarity_test` with embedding storage verified on test graphs
-- [ ] All Phase 1 file structure created
-- [ ] CMakeLists.txt updated
 
 [Link to report mail](TBD)
 
