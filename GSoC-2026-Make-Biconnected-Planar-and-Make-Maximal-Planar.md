@@ -250,16 +250,14 @@ Plan for the week:
 - Run standalone tests of `boost::make_biconnected_planar` on path/tree graphs
 - Run standalone tests of `boost::make_maximal_planar` on simple planar graphs (C4 -> K4)
 - Write pseudocode for both C++ wrapper classes and share with mentors for review
-- Design specific test graphs for docqueries and submit to mentors for approval
-- Clarify with mentors: edge_index map construction, preferred error reporting, and embedding parameter approach
+- Study maximal planar in detail and confirm the visitor should be non-mutating OR mutating 
 
 Report:
 
-- [ ] Standalone tests of `boost::make_biconnected_planar` run
-- [ ] Standalone tests of `boost::make_maximal_planar` run
-- [ ] Pseudocode for both wrappers shared with mentors
-- [ ] Test graphs designed and submitted for approval
-- [ ] Mentor clarifications received
+- [x] Standalone tests of `boost::make_biconnected_planar` run
+- [x] Standalone tests of `boost::make_maximal_planar` run
+- [x] Pseudocode for both wrappers(will link in report)
+- [x] Studied maximal planar graph (revised proposal edit: mutating visitor ) 
 
 [Link to report mail](TBD)
 
