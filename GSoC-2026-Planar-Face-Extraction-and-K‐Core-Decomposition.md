@@ -290,7 +290,7 @@ Report:
 - [x] Bonding period meeting
 - [x] Prepared Wiki (copied from proposal)
 - [x] Revised proposal timeline and implementation strategy
-- [ ] Researh about `planar_face_traversal` visitor workflow and outer-face handling
+- [ ] Research about `planar_face_traversal` visitor workflow and outer-face handling
 - [x] Investigated standalone `pgr_coreNumbers()` implementation feasibility
 - [x] Studied pgRouting execution pipeline and Boost graph integration workflow
 - [x] Researched Batagelj–Zaversnik degree-peeling decomposition process
