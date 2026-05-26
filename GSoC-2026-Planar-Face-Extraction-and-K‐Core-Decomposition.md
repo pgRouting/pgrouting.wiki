@@ -83,25 +83,62 @@ Link to PR or to Tag based on the final status
 # Timeline & weekly report
 Note: in reverse order: the most recent is first
 
-## Second Coding Period 
+## Second Coding Period
+
+<details>
+<summary> week 12 </summary>
+
+### Week 12
+Dates: (August 10 ~ August 16)
+
+Proposed:
+Final project polishing, retrospective cleanup, and post-review integration validation.
+
+
+[Link to report mail](TBD)
+
+</details>
+
+
+<details>
+<summary> week 11 </summary>
+
+### Week 11
+Dates: (August 3 ~ August 9)
+
+Proposed:
+Finalize merge-ready stabilization, rebasing, and review resolution.
+
+
+[Link to report mail](TBD)
+
+</details>
+
+
+<details>
+<summary> week 10 </summary>
+
+### Week 10
+Dates: (July 27 ~ August 2)
+
+Proposed:
+Perform large-scale validation and review-driven stabilization for both features.
+
+
+[Link to report mail](TBD)
+
+</details>
+
 
 <details>
 <summary> week 9 </summary>
-### Week 9 
-Dates: (TBD)
 
+### Week 9
+Dates: (July 20 ~ July 26)
 
 Proposed:
-TDB copy of proposal timeline
+Complete documentation, validation, and integration cleanup for both algorithms.
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
 
 [Link to report mail](TBD)
 
@@ -110,47 +147,35 @@ Report:
 
 <details>
 <summary> week 8 </summary>
-### Week 8 
-Dates: (TBD)
+
+### Week 8
+Dates: (July 13 ~ July 19)
 
 Proposed:
-TDB copy of proposal timeline
-
-Plan for the week:
-- TBD
-- TBD
+Stabilize `pgr_coreNumbers()` implementation with pgTap validation, benchmarks, and CI compatibility fixes.
 
 
-Report:
-
-- [ ] foo
-- [ ] bar
 [Link to report mail](TBD)
 
 </details>
+
 
 <details>
 <summary> week 7 </summary>
 
 ### Week 7
-Dates: (TBD)
+Dates: (July 6 ~ July 12)
 
 Proposed:
-TDB copy of proposal timeline
+Integrate PostgreSQL wrappers and SQL result pipeline for `pgr_coreNumbers()`.
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
 
 [Link to report mail](TBD)
 
-
 </details>
+
+
+## First Coding Period
 
 <details>
 <summary> week 6 </summary>
@@ -159,20 +184,8 @@ Report:
 Dates: (June 29 ~ July 5)
 
 Proposed:
-Finalize `pgr_planarFaces()` stabilization and integrate initial `pgr_coreNumbers()` implementation into pgRouting graph abstraction.
+Begin standalone `pgr_coreNumbers()` implementation using Batagelj–Zaversnik decomposition integrated with pgRouting graph structures.
 
-Plan for the week:
-- Finalize `pgr_planarFaces()` edge-case handling
-- Integrate standalone Batagelj–Zaversnik implementation with `UndirectedGraph`
-- Validate descriptor-space indexing and vertex ID mapping
-- Prepare midterm deliverables and mentor review notes
-
-Report:
-
-- [ ] `pgr_planarFaces()` stabilized
-- [ ] `pgr_coreNumbers()` integrated with pgRouting graph pipeline
-- [ ] Vertex descriptor mapping validated
-- [ ] Midterm deliverables prepared
 
 [Link to report mail](TBD)
 
@@ -186,20 +199,8 @@ Report:
 Dates: (June 22 ~ June 28)
 
 Proposed:
-Begin standalone `pgr_coreNumbers()` implementation using Batagelj–Zaversnik decomposition.
+Finalize `pgr_planarFaces()` review-ready integration and begin `pgr_coreNumbers()` architecture preparation.
 
-Plan for the week:
-- Implement degree peeling logic
-- Implement bucket-sort structure for O(V+E)
-- Validate correctness on path, cycle, clique, and mixed graphs
-- Study duplicate-edge and self-loop handling behavior
-
-Report:
-
-- [ ] Degree peeling logic implemented
-- [ ] Bucket-sort decomposition working
-- [ ] Core decomposition validated on test graphs
-- [ ] Edge-handling behavior documented
 
 [Link to report mail](TBD)
 
@@ -213,21 +214,8 @@ Report:
 Dates: (June 15 ~ June 21)
 
 Proposed:
-Documentation and stabilization for `pgr_planarFaces()` — complete pgTap tests, documentation, and validation on planar datasets.
+Stabilize `pgr_planarFaces()` integration and complete validation/testing workflow.
 
-Plan for the week:
-- Write pgTap `edge_cases.pg`
-- Write `inner_query.pg`, `no_crash_test.pg`, `types_check.pg`
-- Complete RST documentation and examples
-- Validate traversal correctness on larger planar graphs
-
-Report:
-
-- [ ] pgTap `edge_cases.pg` completed
-- [ ] `inner_query.pg` completed
-- [ ] `no_crash_test.pg` completed
-- [ ] `types_check.pg` completed
-- [ ] Documentation completed
 
 [Link to report mail](TBD)
 
@@ -241,20 +229,8 @@ Report:
 Dates: (June 8 ~ June 14)
 
 Proposed:
-Integrate SQL wrappers and PostgreSQL result pipeline for `pgr_planarFaces()`.
+Begin PostgreSQL integration for `pgr_planarFaces()` with minimal wrapper and result pipeline support.
 
-Plan for the week:
-- Implement SQL wrapper and SRF C wrapper
-- Implement PostgreSQL result tuple generation
-- Map Boost descriptors back to pgRouting IDs
-- Verify end-to-end SQL execution
-
-Report:
-
-- [ ] SQL wrapper implemented
-- [ ] SRF C wrapper implemented
-- [ ] Vertex ID mapping working
-- [ ] End-to-end SQL execution verified
 
 [Link to report mail](TBD)
 
@@ -268,20 +244,8 @@ Report:
 Dates: (June 1 ~ June 7)
 
 Proposed:
-Implement planar face traversal logic and face recording workflow.
+Implement core planar face traversal logic and face recording workflow in isolated C++ prototypes.
 
-Plan for the week:
-- Implement `FaceRecorderVisitor`
-- Integrate `planar_face_traversal()`
-- Verify face boundary traversal on cycle and grid graphs
-- Study outer-face traversal behavior in detail
-
-Report:
-
-- [ ] `FaceRecorderVisitor` implemented
-- [ ] `planar_face_traversal()` integrated
-- [ ] Face boundaries extracted correctly
-- [ ] Outer-face traversal behavior validated
 
 [Link to report mail](TBD)
 
@@ -295,20 +259,8 @@ Report:
 Dates: (May 25 ~ May 31)
 
 Proposed:
-Begin `pgr_planarFaces()` implementation — study embedding generation and integrate Boyer–Myrvold planarity testing with embedding storage.
+Study existing `pgr_isPlanar()` infrastructure and integrate Boyer–Myrvold embedding generation with reusable embedding storage for `pgr_planarFaces()`.
 
-Plan for the week:
-- Run `boyer_myrvold_planarity_test` with embedding storage enabled
-- Verify embedding vectors populate correctly on test graphs
-- Study `EdgeIndexMap` construction and embedding structure
-- Create Phase 1 file scaffolding and update CMakeLists.txt
-
-Report:
-
-- [ ] Embedding generation verified on test graphs
-- [ ] `EdgeIndexMap` structure studied
-- [ ] Phase 1 file structure created
-- [ ] CMakeLists.txt updated
 
 [Link to report mail](TBD)
 
@@ -324,6 +276,24 @@ Report:
 
 
 ### Week -3 (May 19 ~ May 24)
+
+Proposed:
+Study pgRouting architecture and refine implementation strategy after deeper analysis of planar traversal and k-core decomposition workflows.
+
+Plan for the week:
+- Research outer-face traversal handling and visitor traversal order
+- Investigate standalone implementation strategy for `pgr_coreNumbers()`
+- Study pgRouting SQL → C wrapper → C++ driver → Boost integration pipeline
+- Research Batagelj–Zaversnik k-core decomposition workflow
+
+Report:
+- [x] Bonding period meeting
+- [x] Prepared Wiki (copied from proposal)
+- [x] Revised proposal timeline and implementation strategy
+- [ ] Researh about `planar_face_traversal` visitor workflow and outer-face handling
+- [x] Investigated standalone `pgr_coreNumbers()` implementation feasibility
+- [x] Studied pgRouting execution pipeline and Boost graph integration workflow
+- [x] Researched Batagelj–Zaversnik degree-peeling decomposition process
 
 [Link to report mail](TBD)
 
@@ -369,7 +339,7 @@ Report:
 - [X] GSoC wiki prepared from proposal
 - [X] Proposal revision and implementation planning started
 - [X] Outer-face traversal behavior researched
-- [ ] Third algorithm/stretch-goal research in progress
+- [x] Third algorithm/stretch-goal research in progress
 
 [Link to report mail](TBD)
 
@@ -417,5 +387,17 @@ TBD
 TBD
 
 
-# References
+## 3. References
 
+- pgRouting Documentation — https://docs.pgrouting.org/
+- Diagram tools — Diagrams were created using Python (NetworkX + Matplotlib) and Draw.io
+- Boost Graph Library — https://www.boost.org/doc/libs/release/libs/graph/
+- Planar Face Traversal (Boost) —  
+  https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html
+- Boyer-Myrvold Planarity Test (Boost) —  
+  https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html
+- Batagelj, V. and Zaversnik, M.  
+  *An O(m) Algorithm for Cores Decomposition of Networks.*  
+  arXiv:cs/0310049, 2003.
+- OSGeo GSoC Guidelines —  
+  https://wiki.osgeo.org/wiki/Google_Summer_of_Code
