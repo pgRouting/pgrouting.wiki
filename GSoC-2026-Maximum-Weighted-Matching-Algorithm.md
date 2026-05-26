@@ -81,14 +81,6 @@ Dates: (August 10th – August 16th)
 Proposed:
 - Prepare and submit the final project report.
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
 
 [Link to report mail](TBD)
 
@@ -106,15 +98,6 @@ Proposed:
 - Preparing for Final Delivery
 - Integrating to develop branch in the main repository
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
-
 [Link to report mail](TBD)
 
 
@@ -131,15 +114,6 @@ Proposed:
 - Fixing remaining bugs, test and documentation details
 - Wiki page
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
-
 [Link to report mail](TBD)
 
 
@@ -155,15 +129,6 @@ Dates: (July 20th – July 26th)
 Proposed:
 - Developer and User’s Documentation
 - Suitable Query using sample data on pgrouting documentation.
-
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
 
 [Link to report mail](TBD)
 
@@ -183,15 +148,6 @@ Proposed:
 - No server crash test
 - pgtAP Unit tests
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
-
 [Link to report mail](TBD)
 
 
@@ -209,14 +165,6 @@ Proposed:
 - Bug fixing
 - Prepare second coding period Synopsis
 
-Plan for the week:
-- TBD
-- TBD
-
-Report:
-
-- [ ] foo
-- [ ] bar
 
 [Link to report mail](TBD)
 
@@ -235,17 +183,6 @@ Proposed:
 - Finalize the function and documentation
 - Prepare report for first evaluation
 
-Plan for the week:
-- Complete the remaining implementation and documentation work.
-- Prepare the evaluation report and review project progress.
-
-Report:
-
-- [ ] Worked on finalizing the implementation of the function.
-- [ ] Updated and improved the project documentation.
-- [ ] Prepared progress notes and report for the first evaluation.
-
-
 [Link to report mail](TBD)
 
 
@@ -261,16 +198,6 @@ Dates: (June 22nd – June 28th)
 Proposed:
 - Create sql query examples
 - Prepare for midterm evaluation
-
-Plan for the week:
-- Work on sample SQL queries for testing and documentation.
-- Prepare project updates and progress for the midterm evaluation.
-
-Report:
-
-- [ ] Worked on creating sample SQL query examples.
-- [ ] Prepared documentation and progress updates for the midterm evaluation.
-- [ ] Reviewed current implementation and fixed minor issues.
 
 [Link to report mail](TBD)
 
@@ -289,16 +216,6 @@ Proposed:
 - Write helper class and wrappers
 - C driver to use Boost C++ function
 
-Plan for the week:
-- Complete the connection between SQL input and the C layer.
-- Work on helper classes, wrappers, and Boost function integration.
-
-Report:
-
-- [ ] Worked on finalizing the connection between SQL input and the C layer.
-- [ ] Started writing helper classes and wrapper functions.
-- [ ] Began integrating the C driver with the Boost C++ implementation.
-
 [Link to report mail](TBD)
 
 
@@ -314,17 +231,6 @@ Dates: (June 8th – June 14th)
 Proposed:
 - Read data from User
 - Start building the pipeline from SQL input to the C interface.
-
-Plan for the week:
-- Handle input data from SQL queries.
-- Start connecting SQL input with the C code.
-
-Report:
-
-- [ ] Worked on reading input data from SQL queries.
-- [ ] Started connecting the SQL layer with the C interface.
-- [ ] Added basic data handling for graph inputs.
-- [ ] Fixed build and compilation issues.
 
 [Link to report mail](TBD)
 
@@ -342,19 +248,7 @@ Proposed:
 - Set up the initial framework for tests and documentation.
 - Start implementing `pgr_maximumWeightedMatching()`
 
-Plan for the week:
-- Create basic test files and documentation setup.
-- Start coding `pgr_maximumWeightedMatching()`.
-
-Report:
-
-- [ ] Set up the initial testing framework.
-- [ ] Added basic documentation structure for the new function.
-- [ ] Started implementing `pgr_maximumWeightedMatching()`.
-- [ ] Added the initial function skeleton and integrated it into the build system.
-
 [Link to report mail](TBD)
-
 
 </details>
 
@@ -369,30 +263,7 @@ Proposed:
 - Go through BGL concepts
 - Design data structures needed for `pgr_maximumWeightedMatching()`
 
-Plan for the week:
-- Create initial implementation skeleton and project structure
-- Prepare source, header, SQL, documentation, and test files
-- Set up directory structure for future development
-- Update related `CMakeLists.txt` files
-
-
-Report:
-
-- [ ] Reviewed BGL concepts related to weighted matching
-- [ ] Explored pgRouting module structure and workflow
-- [ ] Added initial structure for:
-  - `sql/maximum_weighted_matching/maximum_weighted_matching.sql`
-  - `sql/maximum_weighted_matching/_maximum_weighted_matching.sql`
-  - `include/drivers/maximum_weighted_matching/maximum_weighted_matching.h`
-  - `include/maximum_weighted_matching/maximum_weighted_matching.hpp`
-  - `src/maximum_weighted_matching/maximum_weighted_matching_driver.cpp`
-  - `src/maximum_weighted_matching/maximum_weighted_matching.cpp`
-- [ ] Prepared documentation and testing file structure
-- [ ] Updated related `CMakeLists.txt` files
-
-
 [Link to report mail](TBD)
-
 
 </details>
 
@@ -414,20 +285,66 @@ Report:
 
 ### Week -1 (May 1 ~ May 10)
 
-- [ ] Introduce myself to the pgRouting mentors and community members.
-- [ ] Take part in community chats, meetings, and discussions.
-- [ ] Create a wiki page to track weekly progress and updates.
+Proposed: Community bonding and initial preparation — introduce myself to the pgRouting mentors and community members, participate in discussions, and prepare the wiki page for tracking progress.
 
-### Week -2 (May 11 – May 18)
+Plan for the week:
 
-- [ ] Set up my local development environment and tools.
-- [ ] Get familiar with the pgRouting codebase and how development is done.
+- Introduce myself to the pgRouting mentors and community members
+- Participate in community chats, meetings, and discussions
+- Create a wiki page to track weekly progress and updates
+- Understand the project goals and workflow
 
-### Week -3 (May 19 – May 24)
+Report:
 
-- [ ] foo
-- [ ] bar
+- [x] Participated in bonding period meetings
+- [x] Introduced myself to mentors and community members
+- [x] Prepared the wiki progress page
+- [x] Discussed project ideas and proposal with mentors
 
+[Link to report mail](TBD)
+
+
+### Week -2 (May 11 ~ May 18)
+
+Proposed: Environment setup and codebase exploration — set up the local development environment, build pgRouting from source, and understand the project structure and workflow.
+
+Plan for the week:
+
+- Set up the local development environment and required tools
+- Build pgRouting from source
+- Explore the pgRouting codebase structure
+- Understand the development workflow and build system
+
+Report:
+
+- [x] Local development environment successfully configured
+- [x] Built pgRouting from source
+- [x] Studied the pgRouting codebase and workflow
+- [x] Explored the project structure and build process
+
+[Link to report mail](TBD)
+
+
+
+### Week -3 (May 19 ~ May 24)
+
+Proposed: Technical preparation for the project — study Boost Graph Library concepts related to Maximum Weighted Matching and discuss implementation ideas with mentors.
+
+Plan for the week:
+
+- Study Boost Graph Library (BGL) concepts related to Maximum Weighted Matching
+- Discuss implementation details and proposal ideas with mentors
+- Learn basics of pgTap testing framework
+- Study PostgreSQL and PostGIS integration with pgRouting
+
+Report:
+
+- [x] Discussed project proposal and implementation ideas with mentors
+- [x] Studied BGL concepts for Maximum Weighted Matching
+- [x] Learned basics of pgTap testing framework
+- [x] Studied PostgreSQL and PostGIS integration with pgRouting
+
+[Link to report mail](TBD)
 
 </details>
 
