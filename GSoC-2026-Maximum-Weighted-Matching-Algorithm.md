@@ -263,6 +263,13 @@ Proposed:
 - Go through BGL concepts
 - Design data structures needed for `pgr_maximumWeightedMatching()`
 
+Work done:
+
+Create the files to be worked on during the program
+
+- maximum_weighted_matching_driver.h
+- maximumWeightedMatching.hpp
+
 [Link to report mail](TBD)
 
 </details>
