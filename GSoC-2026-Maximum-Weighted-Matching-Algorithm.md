@@ -23,7 +23,7 @@ Table of Contents
          * [Week 10](#week-10)
          * [Week 11](#week-11)
          * [Week 12](#week-12)
-   * [Log of Pull Requests](#log-of-pull-requests)
+   * [log of Pull Requests](#log-of-pull-requests)
    * [Slides](#slides)
    * [Final Report](#final-report)
    * [References](#references)
@@ -357,7 +357,7 @@ Report:
 
 # Log of Pull Requests
 
-[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3sakirr-2026)
+[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=label%3Aashish-2021+)
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
