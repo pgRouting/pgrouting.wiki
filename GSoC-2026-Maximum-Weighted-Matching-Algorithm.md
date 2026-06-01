@@ -361,7 +361,10 @@ Report:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [# 1604](https://github.com/pgRouting/pgrouting/pull/) | TBD |TBD| TBD |
+| [# 551](https://github.com/pgRouting/GSoC-pgRouting/pull/551) | First attemment while learn | TBD| not merged |
+| [# 552](https://github.com/pgRouting/GSoC-pgRouting/pull/552) | Work for week2 on  pgr_foo | TBD| merged |
+
+
 # Slides
 
 TBD
