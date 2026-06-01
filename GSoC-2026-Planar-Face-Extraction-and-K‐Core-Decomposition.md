@@ -282,10 +282,6 @@ Study existing `pgr_isPlanar()` infrastructure and integrate Boyer–Myrvold emb
   - [PR #555](https://github.com/pgRouting/GSoC-pgRouting/pull/555) for `pgr_coreNumbers`, had one issue where the sig file entries
     were in the wrong position (recieved query check failure), fixed the sort order and all checks passed after that
 
-- **Plan for Next Week:**
-  - Start implementing `pgr_planarFaces` using Boost planar face traversal
-  - Add pgTAP tests for if everything goes well with adding pgr_planarFaces from boost
-
 - **PR links:**
   [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555),
   [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556)
