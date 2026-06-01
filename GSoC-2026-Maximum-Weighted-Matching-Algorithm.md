@@ -357,7 +357,7 @@ Report:
 
 # Log of Pull Requests
 
-[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Akrashish8)
+[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3sakirr-2026)
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
