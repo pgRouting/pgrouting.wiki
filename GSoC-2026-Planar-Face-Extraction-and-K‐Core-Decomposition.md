@@ -261,6 +261,37 @@ Dates: (May 25 ~ May 31)
 Proposed:
 Study existing `pgr_isPlanar()` infrastructure and integrate Boyer–Myrvold embedding generation with reusable embedding storage for `pgr_planarFaces()`.
 
+- **Revised plam:**
+  - Create skeleton file struture for `pgr_planarFaces`
+  - Create skeleton file structure for `pgr_coreNumbers`
+  - Follow the process-driver pattern shown by mentor
+
+- **Work Done:**
+  - Had a Monday meeting where my mentor Vicky showed how to create skeleton files using Dijkstra as example
+    ([PR #548](https://github.com/pgRouting/GSoC-pgRouting/pull/548),
+    [PR #549](https://github.com/pgRouting/GSoC-pgRouting/pull/549))
+  - Had exams so couldnt work till Thursday
+  - Made first attempt at `pgr_planarFaces` skeleton ([PR #551](https://github.com/pgRouting/GSoC-pgRouting/pull/551)) but most CI checks 
+    were failing and the commit history got too messy so I closed it and started fresh
+  - Rebuilt both skeletons from scratch:
+    - SQL layer: internal C stub + public wrapper
+    - C layer: PostgreSQL SRF entry point
+    - C++ layer: process layer + driver stub
+    - Build system: CMakeLists, configuration.conf, sig file
+  - [PR #556](https://github.com/pgRouting/GSoC-pgRouting/pull/556) for `pgr_planarFaces`, all CI checks passing
+  - [PR #555](https://github.com/pgRouting/GSoC-pgRouting/pull/555) for `pgr_coreNumbers`, had one issue where the sig file entries
+    were in the wrong position (recieved query check failure), fixed the sort order and all checks passed after that
+
+- **Plan for Next Week:**
+  - Start implementing `pgr_planarFaces` using Boost planar face traversal
+  - Add pgTAP tests for if everything goes well with adding pgr_planarFaces from boost
+
+- **PR links:**
+  [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555),
+  [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556)
+
+[Link to report mail](TBD)
+
 
 [Link to report mail](TBD)
 
@@ -347,11 +378,13 @@ Report:
 
 # Log of Pull Requests
 
-[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Akrashish8)
+[Link to all the Pull Requests made in GSoC-pgRouting repository](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asakirr05)
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [# 1604](https://github.com/pgRouting/pgrouting/pull/) | TBD |TBD| TBD |
+| [#551](https://github.com/pgRouting/GSoC-pgRouting/pull/551) | Week1: pgr_planarFaces skeleton (closed) | May 28, 2026 | Closed |
+| [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555) | Week1: pgr_CoreNumbers skeleton | May 29, 2026 | Open |
+| [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556) | Week1: pgr_planarFaces skeleton | May 29, 2026 and May 30, 2026 | Open |
 # Slides
 
 TBD
@@ -389,15 +422,15 @@ TBD
 
 ## 3. References
 
-- pgRouting Documentation — https://docs.pgrouting.org/
-- Diagram tools — Diagrams were created using Python (NetworkX + Matplotlib) and Draw.io
-- Boost Graph Library — https://www.boost.org/doc/libs/release/libs/graph/
-- Planar Face Traversal (Boost) —  
+- pgRouting Documentation -- https://docs.pgrouting.org/
+- Diagram tools -- Diagrams were created using Python (NetworkX + Matplotlib) and Draw.io
+- Boost Graph Library -- https://www.boost.org/doc/libs/release/libs/graph/
+- Planar Face Traversal (Boost) -- 
   https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html
-- Boyer-Myrvold Planarity Test (Boost) —  
+- Boyer-Myrvold Planarity Test (Boost) -- 
   https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html
 - Batagelj, V. and Zaversnik, M.  
   *An O(m) Algorithm for Cores Decomposition of Networks.*  
   arXiv:cs/0310049, 2003.
-- OSGeo GSoC Guidelines —  
+- OSGeo GSoC Guidelines -- 
   https://wiki.osgeo.org/wiki/Google_Summer_of_Code
