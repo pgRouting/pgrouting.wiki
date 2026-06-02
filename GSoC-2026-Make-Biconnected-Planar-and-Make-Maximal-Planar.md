@@ -275,7 +275,7 @@ Report:
 - [x] Pseudocode for both wrappers(will link in report)
 - [x] Studied maximal planar graph (revised proposal edit: mutating visitor ) 
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implement-make-biconnected-planar-and-make-maximal-planar-algorithms-for-pgrouting/153872)
 
 ### Week -2 (May 11 ~ May 18)
 
@@ -296,7 +296,7 @@ Report:
 - [x] `planar_face_traversal` workflow studied
 - [x] pgRouting execution pipeline studied
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implement-make-biconnected-planar-and-make-maximal-planar-algorithms-for-pgrouting/153872)
 
 ### Week -3 (May 1 ~ May 10)
 
@@ -314,7 +314,7 @@ Report:
 - [x] Prepared Wiki (copied from proposal)
 - [x] Worked on edges problem (maximal planar and biconnected planar should return edges or not in the output)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implement-make-biconnected-planar-and-make-maximal-planar-algorithms-for-pgrouting/153872)
 
 </details>
 
@@ -324,8 +324,10 @@ Report:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| TBD | `pgr_makeBiconnectedPlanar` - Phase 1 implementation | TBD | TBD |
-| TBD | `pgr_makeMaximalPlanar` - Phase 2 implementation | TBD | TBD |
+| TBD | `pgr_makeBiconnectedPlanar` Skeleton files implemention | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/558|
+| TBD | `pgr_makeMaximalPlanar` - Phase 2 implementation | TBD | (https://github.com/pgRouting/GSoC-pgRouting/pull/553) |
+| TBD | `pgr_makeBiconnectedPlanar` Skeleton files implemention | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/560|
+| TBD | `pgr_makeMaximalPlanar` - Phase 2 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/553|
 
 # Slides
 
