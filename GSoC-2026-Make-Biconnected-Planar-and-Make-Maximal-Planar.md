@@ -246,7 +246,7 @@ Report:
 - [x] Add signatures of both functions to `sql/sigs/pgrouting--4.1.sig`
 - [x] Open Pull Requests to initiate GSoC review
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-1-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/153950)
 
 </details>
 
