@@ -230,6 +230,22 @@ Dates: (May 25 - May 31)
 Proposed:
 Phase 1: `pgr_makeBiconnectedPlanar` begins - build and test `EdgeIndexMap` construction in isolation using `BGL_FORALL_EDGES`. Run `boyer_myrvold_planarity_test` with embedding storage enabled; verify embedding vector populates correctly on test graphs.
 
+Plan: 
+- Create foundational file structure for `pgr_makeBiconnectedPlanar`
+- Create foundational file structure for `pgr_makeMaximalPlanar`
+- Register new source files in `src/planar/CMakeLists.txt`
+- Register new SQL files in `sql/planar/CMakeLists.txt`
+- Add signatures of both functions to `sql/sigs/pgrouting--4.1.sig`
+- Open Pull Requests to initiate GSoC review
+
+Report:
+- [x] Create foundational file structure for `pgr_makeBiconnectedPlanar`
+- [x] Create foundational file structure for `pgr_makeMaximalPlanar`
+- [x] Register new source files in `src/planar/CMakeLists.txt`
+- [x] Register new SQL files in `sql/planar/CMakeLists.txt`
+- [x] Add signatures of both functions to `sql/sigs/pgrouting--4.1.sig`
+- [x] Open Pull Requests to initiate GSoC review
+
 [Link to report mail](TBD)
 
 </details>
