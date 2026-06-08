@@ -248,7 +248,19 @@ Proposed:
 - Set up the initial framework for tests and documentation.
 - Start implementing `pgr_maximumWeightedMatching()`
 
-[Link to report mail](TBD)
+Plan:
+
+- Implement the core algorithm logic using Boost `pgr_maximumWeightedMatching`
+- Add `.rst` documentation and test files (`.pg` , `.resultt`) under `doc/max_flow/` and `docqueries/max_flow/` 
+- Add `maximumWeightedMatching.hpp` and update localization files (`.po` , `.pot`)
+
+Report:
+
+- [x] Implemented the core algorithm logic using Boost `pgr_maximumWeightedMatching`
+- [x] Added `.rst` documentation and test files (`.pg` , `.resultt`) under `doc/max_flow/` and `docqueries/max_flow/` 
+- [x] Added `maximumWeightedMatching.hpp` and updated localization files (`.po` , `.pot`)
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-2-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154034)
 
 </details>
 
@@ -395,7 +407,9 @@ Report:
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
 | [# 562](https://github.com/pgRouting/GSoC-pgRouting/pull/562) | GSoC-2026 Week-01: pgr_maximumWeightedMatching | June 1st, 2026 | Merged |
-| [# 565](https://github.com/pgRouting/GSoC-pgRouting/pull/565) | GSoC-2026 Week-02: pgr_maximumWeightedMatching | TBD | Open |
+| [# 565](https://github.com/pgRouting/GSoC-pgRouting/pull/565) | GSoC-2026 Week-02: pgr_maximumWeightedMatching | June 7th, 2026 | Closed |
+| [# 566](https://github.com/pgRouting/GSoC-pgRouting/pull/566) | GSoC-2026 Week-02: pgr_maximumWeightedMatching | June 8th, 2026 | Merged |
+
 
 
 # Slides
