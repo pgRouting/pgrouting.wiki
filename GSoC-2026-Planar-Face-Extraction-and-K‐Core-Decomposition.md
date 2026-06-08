@@ -246,8 +246,35 @@ Dates: (June 1 ~ June 7)
 Proposed:
 Implement core planar face traversal logic and face recording workflow in isolated C++ prototypes.
 
+- **Revised plan:**
+  - Implement `pgr_planarFaces` algorithm and add pgtap tests
+  - Move `pgr_coreNumbers` files to `metrics/` module and fix naming conventions
 
-[Link to report mail](TBD)
+- **Work Done:**
+  - Attended Monday meeting where mentor Vicky reviewed Week 1 PRs and gave feedback on file structure and naming conventions
+  - **pgr_planarFaces (PR #563):**
+    - Implemented face traversal algorithm using Boost's `boyer_myrvold_planarity_test` and `planar_face_traversal`
+      with a custom `FaceVisitor` that records `seq`, `face_id`, `edge_id`, `side`
+    - Rewrote driver and C SRF entry to follow the planar module pattern (matching `isPlanar` / `boyerMyrvold`)
+    - Removed old `planarFaces_process.cpp` and `planarFaces_driver.hpp` — replaced with new driver pattern
+    - Fixed file naming convention - removed incorrect `pgr_` prefix from filenames to match planar directory
+    - Added 4 pgtap test files (69 tests total):
+      `edge_cases.pg` (6), `types_check.pg` (4), `no_crash_test.pg` (5), `inner_query.pg` (54)
+    - Verified algorithm output against real PostgreSQL database - all 69 tests pass locally and in CI
+  - **pgr_coreNumbers (PR #564):**
+    - Relocated all coreNumbers files from standalone `coreNumbers/` directory into `metrics/` module
+      (alongside `betweennessCentrality` and `bandwidth`)
+    - Renamed files to follow metrics naming convention - removed `pgr_` prefix,
+      renamed `_process.h` → `_driver.h`, `_driver.hpp` → `.hpp`
+    - Updated build configs: `src/metrics/CMakeLists.txt`, `sql/metrics/CMakeLists.txt`,
+      `configuration.conf`, `code_checker.sh`
+    - Fixed driver header, SQL files, and C SRF entry to follow `betweennessCentrality` pattern
+
+- **PR links:**
+  [#563](https://github.com/pgRouting/GSoC-pgRouting/pull/563),
+  [#564](https://github.com/pgRouting/GSoC-pgRouting/pull/564)
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-2-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154031)
 
 </details>
 
