@@ -226,7 +226,7 @@ Plan:
 Report:
 - [x] Implemented the core algorithm logic using Boost’s `make_biconnected_planar` and `make_maximal_planar`.
 - [x] Built the `EdgeIndexMap` and planar embedding infrastructure required by the Boost calls.
-- [x] Implemented `pgr_collect_edges_visitor` to extract the added edges.
+- [x] Implemented `planar_visitor` to extract the added edges.
 - [x] Added standard error handling returning `std::string` messages.
 
 [Link to report mail](TBD)
