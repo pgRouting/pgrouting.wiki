@@ -217,6 +217,18 @@ Dates: (June 1 - June 7)
 Proposed:
 Phase 1: Core Algorithm - connect `EdgeIndexMap` and embedding to `boost::make_biconnected_planar`. Implement `pgr_collect_edges_visitor`. Map Boost vertex descriptors back to pgRouting IDs. Get a working end-to-end function on the 7-vertex walkthrough graph.
 
+Plan: 
+-Implement the core algorithm logic using Boost’s make_biconnected_planar and make_maximal_planar
+-Build the EdgeIndexMap and planar embedding infrastructure needed by the Boost calls
+-Implement pgr_collect_edges_visitor
+-Begin documentation for the new functionalities
+
+Report:
+- [x] Implemented the core algorithm logic using Boost’s `make_biconnected_planar` and `make_maximal_planar`.
+- [x] Built the `EdgeIndexMap` and planar embedding infrastructure required by the Boost calls.
+- [x] Implemented `pgr_collect_edges_visitor` to extract the added edges.
+- [x] Added standard error handling returning `std::string` messages.
+
 [Link to report mail](TBD)
 
 </details>
