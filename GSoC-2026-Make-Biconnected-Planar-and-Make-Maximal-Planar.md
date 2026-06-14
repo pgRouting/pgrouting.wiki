@@ -204,7 +204,17 @@ Dates: (June 8 - June 14)
 Proposed:
 Phase 1: Edge Cases & Output Mapping - handle already-biconnected (empty return), not-connected error, not-planar error. Write comprehensive pgTap tests: path graphs P3/P4/P5, cycle graphs, tree graphs, disconnected input.
 
-[Link to report mail](TBD)
+Plan:
+- Refactor the code architecture to use a shared `planar_driver` and `planar_process` pattern.
+- Clean up the workspace by removing old, individual driver/process files.
+- Discussed and finalised the implementation of Makebiconnected algorithm and MakeMaximal planar algorithm implementation (disconnected components input case)
+
+Report:
+- [x] Refactored the core logic of `pgr_makeBiconnectedPlanar` and `pgr_makeMaximalPlanar` to use the shared 3-layer `planar_driver` and `planar_process` architecture.
+- [x] Cleaned up the codebase by removing obsolete files.
+- [x] Discussed and finalised the implementation of Makebiconnected algorithm and MakeMaximal planar algorithm implementation (disconnected components input case)
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-3-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154125)
 
 </details>
 
