@@ -228,11 +228,33 @@ Stabilize `pgr_planarFaces()` integration and complete validation/testing workfl
 ### Week 3
 Dates: (June 8 ~ June 14)
 
-Proposed:
-Begin PostgreSQL integration for `pgr_planarFaces()` with minimal wrapper and result pipeline support.
+Proposed: Begin PostgreSQL integration for `pgr_planarFaces()` with minimal wrapper and result pipeline support.
 
+* Revised plan:
+    - Restructure `pgr_planarFaces` to 3-layer process/driver architecture
+    - Add documentation and docqueries for `pgr_planarFaces`
+    - Fix `pgr_coreNumbers` SQL and copyright issues
 
-[Link to report mail](TBD)
+* Work Done:
+    - pgr_planarFaces [#568](https://github.com/pgRouting/GSoC-pgRouting/pull/568):
+        * Restructured algorithm to 3-layer process/driver architecture matching `dijkstra`, `astar`, `spanningTree`, `coloring`, and `ordering` modules
+        * Created algorithm-specific `planarFaces_process.cpp` and `planarFaces_driver.cpp` for SPI connection, timing, error reporting, edge fetching, and graph construction
+        * Updated `planarFaces.c` to call `pgr_process_planarFaces()` instead of directly calling the driver
+        * Created RST documentation (`pgr_planarFaces.rst`) and added to experimental toctree
+        * Created docquery files (`planarFaces.pg` and `planarFaces.result`) with correct BEGIN/ROLLBACK wrapper format
+        * Fixed cpplint errors (include ordering, missing `<utility>` header)
+        * Refactored from shared `planar_process`/`planar_driver` to algorithm-specific files to avoid return type conflicts (`PlanarFace_rt` vs `II_t_rt`) with other planar algorithms
+        * All CI checks passing- build, pgtap tests, docqueries, and cpplint
+    - pgr_coreNumbers [#567](https://github.com/pgRouting/GSoC-pgRouting/pull/567):
+        * Fixed `_coreNumbers.sql` LANGUAGE property from `IMMUTABLE` to `VOLATILE` to match `betweennessCentrality` pattern
+        * Corrected copyright years in `coreNumbers.hpp` and `coreNumbers.cpp`
+        * All CI checks passing
+
+- **PR links:**
+  [#567](https://github.com/pgRouting/GSoC-pgRouting/pull/567),
+  [#568](https://github.com/pgRouting/GSoC-pgRouting/pull/568)
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-3-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154128)
 
 </details>
 
