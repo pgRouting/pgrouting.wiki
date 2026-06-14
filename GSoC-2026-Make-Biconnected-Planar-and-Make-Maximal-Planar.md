@@ -351,6 +351,8 @@ Report:
 | TBD | `pgr_makeMaximalPlanar` Skeleton files implemention | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/554|
 | TBD | `pgr_makeBiconnectedPlanar` - Week 2 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/558|
 | TBD | `pgr_makeMaximalPlanar` Week 2 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/560|
+| TBD | `pgr_makeBiconnectedPlanar` - Week 3 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/570|
+| TBD | `pgr_makeMaximalPlanar` Week 3 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/571|
 
 
 
