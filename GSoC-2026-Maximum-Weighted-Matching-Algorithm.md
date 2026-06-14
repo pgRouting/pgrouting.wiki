@@ -232,7 +232,39 @@ Proposed:
 - Read data from User
 - Start building the pipeline from SQL input to the C interface.
 
-[Link to report mail](TBD)
+Plan:
+
+* Rename `maximumWeightedMatching` to `maxWeightedMatching` across the project for consistent naming.
+
+* Remove obsolete and duplicate files as part of the codebase cleanup.
+
+* Add the new `include/drivers/maxWeightedMatching_driver.hpp` driver interface.
+
+* Update shared enums and utility mappings to support the renamed function.
+
+* Reorganize related files to align with the updated project structure.
+
+* Fix license headers across the affected files to comply with project standards.
+
+* Update `CMakeLists.txt` files to reflect the new structure.
+
+Report:
+
+- [x] Renamed `maximumWeightedMatching` to `maxWeightedMatching` across the project for consistent naming.
+
+- [x] Removed obsolete and duplicate files as part of the codebase cleanup.
+
+- [x] Added the new `include/drivers/maxWeightedMatching_driver.hpp` driver interface.
+
+- [x] Updated shared enums and utility mappings to support the renamed function.
+
+- [x] Reorganized related files to align with the updated project structure.
+
+- [x] Fixed license headers across the affected files to comply with project standards.
+
+- [x] Updated `CMakeLists.txt` files to reflect the new structure.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-3-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154127)
 
 
 </details>
@@ -409,6 +441,9 @@ Report:
 | [# 562](https://github.com/pgRouting/GSoC-pgRouting/pull/562) | GSoC-2026 Week-01: pgr_maximumWeightedMatching | June 1st, 2026 | Merged |
 | [# 565](https://github.com/pgRouting/GSoC-pgRouting/pull/565) | GSoC-2026 Week-02: pgr_maximumWeightedMatching | June 7th, 2026 | Closed |
 | [# 566](https://github.com/pgRouting/GSoC-pgRouting/pull/566) | GSoC-2026 Week-02: pgr_maximumWeightedMatching | June 8th, 2026 | Merged |
+| [# 569](https://github.com/pgRouting/GSoC-pgRouting/pull/569) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 8th, 2026 | Closed |
+| [# 572](https://github.com/pgRouting/GSoC-pgRouting/pull/572) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 14th, 2026| Merged |
+
 
 
 
