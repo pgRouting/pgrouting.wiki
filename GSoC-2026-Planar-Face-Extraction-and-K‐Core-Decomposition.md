@@ -427,10 +427,15 @@ Report:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| [#551](https://github.com/pgRouting/GSoC-pgRouting/pull/551) | Week1: pgr_planarFaces skeleton (closed) | May 28, 2026 | Closed |
-| [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555) | Week1: pgr_CoreNumbers skeleton | May 29, 2026 | Open |
-| [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556) | Week1: pgr_planarFaces skeleton | May 29, 2026 and May 30, 2026 | Open |
+| [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555) | Week 1: pgr_coreNumbers skeleton | May 29, 2026 | Merged |
+| [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556) | Week 1: pgr_planarFaces skeleton | May 30, 2026 | Merged |
+| [#563](https://github.com/pgRouting/GSoC-pgRouting/pull/563) | Week 2: pgr_planarFaces | June 7, 2026 | Merged |
+| [#564](https://github.com/pgRouting/GSoC-pgRouting/pull/564) | Week 2: pgr_coreNumbers | June 7, 2026 | Merged |
+| [#567](https://github.com/pgRouting/GSoC-pgRouting/pull/567) | Week 3: pgr_coreNumbers | June 13, 2026 | Merged |
+| [#568](https://github.com/pgRouting/GSoC-pgRouting/pull/568) | Week 3: pgr_planarFaces | June 13, 2026 | Merged |
+
 # Slides
+
 
 TBD
 
