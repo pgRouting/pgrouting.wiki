@@ -216,7 +216,27 @@ Proposed:
 - Write helper class and wrappers
 - C driver to use Boost C++ function
 
-[Link to report mail](TBD)
+Plan :
+
+- Implement and integrate `pgr_maxWeightedMatching` into pgRouting.
+
+- Add comprehensive pgTap tests (types_check.pg, inner_query.pg, no_crash_test.pg, and edge_cases.pg).
+
+- Update documentation queries and expected result files.
+
+- Improve reliability through automated testing and edge-case validation.
+
+Report :
+
+- [x] Successfully implemented and integrated `pgr_maxWeightedMatching` for pgRouting.
+
+- [x] Wrote and executed comprehensive pgTap tests (types_check.pg, inner_query.pg, no_crash_test.pg, and edge_cases.pg), with all 74 tests passing.
+
+- [x] Updated documentation queries and expected result files (`maxWeightedMatching.result`).
+
+- [x] Enhanced reliability through edge-case validation, automated testing, and regression protection.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-4-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154210)
 
 
 </details>
@@ -443,6 +463,7 @@ Report:
 | [# 566](https://github.com/pgRouting/GSoC-pgRouting/pull/566) | GSoC-2026 Week-02: pgr_maximumWeightedMatching | June 8th, 2026 | Merged |
 | [# 569](https://github.com/pgRouting/GSoC-pgRouting/pull/569) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 8th, 2026 | Closed |
 | [# 572](https://github.com/pgRouting/GSoC-pgRouting/pull/572) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 14th, 2026| Merged |
+| [# 575](https://github.com/pgRouting/GSoC-pgRouting/pull/575) | GSoC-2026 Week-04: pgr_maximumWeightedMatching | June 22th, 2026| Merged |
 
 
 
