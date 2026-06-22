@@ -213,14 +213,39 @@ Finalize `pgr_planarFaces()` review-ready integration and begin `pgr_coreNumbers
 ### Week 4
 Dates: (June 15 ~ June 21)
 
-Proposed:
-Stabilize `pgr_planarFaces()` integration and complete validation/testing workflow.
+Proposed: Stabilize `pgr_planarFaces()` integration and complete validation/testing workflow.
 
+* Revised plan:
+    - Create Week 4 branches and PRs following the weekly workflow
+    - Polish `pgr_planarFaces` documentation and docqueries
+    - Implement `pgr_coreNumbers` algorithm (Batagelj–Zaversnik) and switch to `II_t_rt`
+    - Add partial documentation, docqueries, and initial pgtap tests for `pgr_coreNumbers`
 
-[Link to report mail](TBD)
+* Work Done:
+    - pgr_planarFaces [#577](https://github.com/pgRouting/GSoC-pgRouting/pull/577):
+        * Enhanced `pgr_planarFaces.rst` with clearer face description, guidance to run `pgr_isPlanar` first, and an Explanation section
+        * Added Additional Examples: planarity check before face extraction, and triangle graph example (2 faces, 6 rows)
+        * Extended docquery files (`planarFaces.pg` and `planarFaces.result`) with `q2` (isPlanar check) and `q3` (triangle example); docquery tests pass
+    - pgr_coreNumbers [#576](https://github.com/pgRouting/GSoC-pgRouting/pull/576):
+        * Switched return type from custom `CoreNumbers_rt` to shared `II_t_rt` (`d1` -> node, `d2` -> core; `seq` generated in C SRF layer)
+        * Removed `include/c_types/coreNumbers_rt.h` and updated process, driver, and algorithm layers
+        * Implemented k-core decomposition manually using Batagelj–Zaversnik algorithm (Boost used only for graph construction)
+        * Addressed mentor review: renamed `deg` -> `degree`, extracted `bin_sort_vertices()` helper, used `std::max_element()` for max-degree lookup
+        * Added partial RST documentation (`pgr_coreNumbers.rst`) and registered in `doc/metrics/CMakeLists.txt` and `metrics-family.rst`
+        * Created docquery files (`coreNumbers.pg` and `coreNumbers.result`) with correct BEGIN/ROLLBACK wrapper format
+        * Added initial pgtap tests: `types_check.pg` and `no_crash_test.pg` (both passing)
+        * All CI checks passing
+    - Still in progress (planned for Week 5):
+        * Complete `pgr_coreNumbers.rst` (academic prose, Batagelj & Zaversnik citation, pipeline example with `pgr_planarFaces`)
+        * Remaining pgtap tests (`inner_query.pg`, `edge_cases.pg`)
+
+- **PR links:**
+  [#576](https://github.com/pgRouting/GSoC-pgRouting/pull/576),
+  [#577](https://github.com/pgRouting/GSoC-pgRouting/pull/577)
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-4-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154211)
 
 </details>
-
 
 <details>
 <summary> week 3 </summary>
@@ -433,6 +458,10 @@ Report:
 | [#564](https://github.com/pgRouting/GSoC-pgRouting/pull/564) | Week 2: pgr_coreNumbers | June 7, 2026 | Merged |
 | [#567](https://github.com/pgRouting/GSoC-pgRouting/pull/567) | Week 3: pgr_coreNumbers | June 13, 2026 | Merged |
 | [#568](https://github.com/pgRouting/GSoC-pgRouting/pull/568) | Week 3: pgr_planarFaces | June 13, 2026 | Merged |
+| [#576](https://github.com/pgRouting/GSoC-pgRouting/pull/576) | Week 4: pgr_planarFaces | June 21, 2026 | Merged |
+| [#577](https://github.com/pgRouting/GSoC-pgRouting/pull/577) | Week 4: pgr_planarFaces | June 21, 2026 | Merged |
+
+
 
 # Slides
 
