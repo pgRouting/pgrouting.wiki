@@ -199,7 +199,17 @@ Proposed:
 - Create sql query examples
 - Prepare for midterm evaluation
 
-[Link to report mail](TBD)
+Plan:
+
+- Optimize and update the documentation for `pgr_maxWeightedMatching`.
+- Improve and optimize the pgTAP unit tests (`edge_cases.pg` and `inner_query.pg`).
+
+Report:
+
+- [x] Optimized and updated the documentation for `pgr_maxWeightedMatching`.
+- [x] Improved and optimized the pgTAP unit tests (`edge_cases.pg` and `inner_query.pg`).
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-5-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154278)
 
 
 </details>
@@ -464,6 +474,7 @@ Report:
 | [# 569](https://github.com/pgRouting/GSoC-pgRouting/pull/569) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 8th, 2026 | Closed |
 | [# 572](https://github.com/pgRouting/GSoC-pgRouting/pull/572) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 14th, 2026| Merged |
 | [# 575](https://github.com/pgRouting/GSoC-pgRouting/pull/575) | GSoC-2026 Week-04: pgr_maximumWeightedMatching | June 22th, 2026| Merged |
+| [# 582](https://github.com/pgRouting/GSoC-pgRouting/pull/582) | GSoC-2026 Week-05: pgr_maximumWeightedMatching | June 28th, 2026| Merged |
 
 
 
