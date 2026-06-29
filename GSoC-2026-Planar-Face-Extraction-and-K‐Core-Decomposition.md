@@ -198,11 +198,36 @@ Begin standalone `pgr_coreNumbers()` implementation using Batagelj–Zaversnik d
 ### Week 5
 Dates: (June 22 ~ June 28)
 
-Proposed:
-Finalize `pgr_planarFaces()` review-ready integration and begin `pgr_coreNumbers()` architecture preparation.
+Proposed: Complete `pgr_coreNumbers` documentation and testing; polish `pgr_planarFaces` documentation.
 
+* Revised plan:
+    - Create Week 5 branches and PRs following the weekly workflow
+    - Finish remaining `pgr_coreNumbers` pgtap tests (`inner_query.pg`, `edge_cases.pg`)
+    - Complete `pgr_coreNumbers.rst` (academic prose, Batagelj & Zaversnik citation)
+    - Refine `pgr_planarFaces.rst` explanation and description wording
 
-[Link to report mail](TBD)
+* Work Done:
+    - pgr_planarFaces [#578](https://github.com/pgRouting/GSoC-pgRouting/pull/578):
+        * Refined the Explanation section: clarified success on planar input, noted the unbounded exterior face, and described counterclockwise traversal for `side = 'l'` / `'r'`
+        * Corrected row-count wording in the Description section (`2|E|` rows when the graph has `|E|` edges)
+        * No new algorithm or test changes; existing docqueries and pgtap tests from Week 3-4 remain passing
+    - pgr_coreNumbers [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579):
+        * Expanded `pgr_coreNumbers.rst`: added k-core definition, algorithm context, Batagelj & Zaversnik citation, and Boost Graph Inside marker
+        * Fixed Availability section formatting to match pgRouting RST conventions
+        * Added `inner_query.pg` pgtap test using the standard `style_dijkstra` pattern (54 inner-query style checks)
+        * Added `edge_cases.pg` pgtap test covering subgraphs (`id < 2`, `id < 4`, `id < 5`, `id < 10`) and empty-graph input
+        * Updated See Also links (`pgr_betweennessCentrality`, `metrics-family`)
+        * All CI checks passing
+    - Still in progress (planned for Week 6):
+        * Add pipeline example linking `pgr_coreNumbers` with `pgr_planarFaces` in documentation
+        * Additional Examples section for `pgr_coreNumbers` (subgraph and edge-case docqueries)
+        * Cross-link `pgr_isPlanar` in `pgr_planarFaces` See Also section
+
+- **PR links:**
+  [#578](https://github.com/pgRouting/GSoC-pgRouting/pull/578),
+  [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579)
+
+[Link to report mail]()
 
 </details>
 
@@ -458,8 +483,12 @@ Report:
 | [#564](https://github.com/pgRouting/GSoC-pgRouting/pull/564) | Week 2: pgr_coreNumbers | June 7, 2026 | Merged |
 | [#567](https://github.com/pgRouting/GSoC-pgRouting/pull/567) | Week 3: pgr_coreNumbers | June 13, 2026 | Merged |
 | [#568](https://github.com/pgRouting/GSoC-pgRouting/pull/568) | Week 3: pgr_planarFaces | June 13, 2026 | Merged |
-| [#576](https://github.com/pgRouting/GSoC-pgRouting/pull/576) | Week 4: pgr_planarFaces | June 21, 2026 | Merged |
+| [#576](https://github.com/pgRouting/GSoC-pgRouting/pull/576) | Week 4: pgr_coreNumbers | June 21, 2026 | Merged |
 | [#577](https://github.com/pgRouting/GSoC-pgRouting/pull/577) | Week 4: pgr_planarFaces | June 21, 2026 | Merged |
+| [#578](https://github.com/pgRouting/GSoC-pgRouting/pull/578) | Week 5: pgr_planarFaces | June 29, 2026 | Merged |
+| [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579) | Week 5: pgr_coreNumbers | June 29, 2026 | Merged |
+
+
 
 
 
