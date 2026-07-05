@@ -183,7 +183,19 @@ Proposed:
 - Finalize the function and documentation
 - Prepare report for first evaluation
 
-[Link to report mail](TBD)
+Plan:
+
+* Add an additional example for `pgr_maxWeightedMatching` with before/after graph illustrations.
+* Update the documentation, images, and supporting query/result files.
+
+Report:
+
+* [x] Added an additional example with before/after graph images to `pgr_maxWeightedMatching`.
+* [x] Updated `pgr_maxWeightedMatching.rst`, `CMakeLists.txt`, image files (`before.png`, `after.png`), and the corresponding `maxWeightedMatching.pg` and `maxWeightedMatching.result` files.
+
+
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-6-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154350)
 
 
 </details>
@@ -475,6 +487,7 @@ Report:
 | [# 572](https://github.com/pgRouting/GSoC-pgRouting/pull/572) | GSoC-2026 Week-03: pgr_maximumWeightedMatching | June 14th, 2026| Merged |
 | [# 575](https://github.com/pgRouting/GSoC-pgRouting/pull/575) | GSoC-2026 Week-04: pgr_maximumWeightedMatching | June 22th, 2026| Merged |
 | [# 582](https://github.com/pgRouting/GSoC-pgRouting/pull/582) | GSoC-2026 Week-05: pgr_maximumWeightedMatching | June 28th, 2026| Merged |
+| [# 589](https://github.com/pgRouting/GSoC-pgRouting/pull/589) | GSoC-2026 Week-06: pgr_maximumWeightedMatching | July 5th,  2026| Merged |
 
 
 
