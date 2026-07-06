@@ -183,9 +183,11 @@ Integrate PostgreSQL wrappers and SQL result pipeline for `pgr_coreNumbers()`.
 ### Week 6
 Dates: (June 29 ~ July 5)
 
-Proposed:
-Begin standalone `pgr_coreNumbers()` implementation using Batagelj–Zaversnik decomposition integrated with pgRouting graph structures.
-
+Completed:
+Expanded `pgr_planarFaces()` and `pgr_coreNumbers()` documentation to Dijkstra-style depth: prose, graphviz diagrams, and numbered examples with explanations.
+Extended docqueries for both functions and updated expected `.result` files.
+Fixed CI failures by removing cross-module docquery/RST dependencies between planar and metrics mentor branches.
+Opened and merged Week 6 PRs: `week6-planarFaces` (#591) and `week6-coreNumbers` (#590).
 
 [Link to report mail](TBD)
 
@@ -487,6 +489,9 @@ Report:
 | [#577](https://github.com/pgRouting/GSoC-pgRouting/pull/577) | Week 4: pgr_planarFaces | June 21, 2026 | Merged |
 | [#578](https://github.com/pgRouting/GSoC-pgRouting/pull/578) | Week 5: pgr_planarFaces | June 29, 2026 | Merged |
 | [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579) | Week 5: pgr_coreNumbers | June 29, 2026 | Merged |
+| [#591](https://github.com/pgRouting/GSoC-pgRouting/pull/591) | Week 6: pgr_planarFaces | July 6, 2026 | Merged |
+| [#590](https://github.com/pgRouting/GSoC-pgRouting/pull/590) | Week 6: pgr_coreNumbers | June 6, 2026 | Merged |
+
 
 
 
