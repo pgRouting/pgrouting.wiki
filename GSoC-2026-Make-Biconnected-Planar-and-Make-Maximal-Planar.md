@@ -379,21 +379,22 @@ Report:
 
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
-| TBD | `pgr_makeBiconnectedPlanar` Skeleton files implemention | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/550|
-| TBD | `pgr_makeMaximalPlanar` - Implementation (Closed : wrong branch )| TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/553 |
-| TBD | `pgr_makeMaximalPlanar` Skeleton files implemention | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/554|
-| TBD | `pgr_makeBiconnectedPlanar` - Week 2 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/558|
-| TBD | `pgr_makeMaximalPlanar` Week 2 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/560|
-| TBD | `pgr_makeBiconnectedPlanar` - Week 3 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/570|
-| TBD | `pgr_makeMaximalPlanar` Week 3 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/571|
-| TBD | `pgr_makeBiconnectedPlanar` - Week 4 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/574|
-| TBD | `pgr_makeMaximalPlanar` Week 4 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/573|
-| TBD | `pgr_makeBiconnectedPlanar` - Wrong branch(closed)| TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/580|
-| TBD | `pgr_makeMaximalPlanar` Wrong branch(closed)| TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/581|
-| TBD | `pgr_makeBiconnectedPlanar` - Week 5 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/584|
-| TBD | `pgr_makeMaximalPlanar` Week 5 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/583|
-| TBD | `pgr_makeBiconnectedPlanar` - Week 6 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/588|
-| TBD | `pgr_makeMaximalPlanar` Week 6 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/587|
+| [#550](https://github.com/pgRouting/GSoC-pgRouting/pull/550) | `pgr_makeBiconnectedPlanar` Week 1 Skeleton files implemention | 2026-06-01 | Merged |
+| [#553](https://github.com/pgRouting/GSoC-pgRouting/pull/553) | `pgr_makeMaximalPlanar` -  Week 1Implementation (Closed : wrong branch ) | 2026-05-28 | Closed |
+| [#554](https://github.com/pgRouting/GSoC-pgRouting/pull/554) | `pgr_makeMaximalPlanar` Week 1 Skeleton files implemention | 2026-06-01 | Merged |
+| [#558](https://github.com/pgRouting/GSoC-pgRouting/pull/558) | `pgr_makeBiconnectedPlanar` - Week 2 implementation | 2026-06-08 | Merged |
+| [#560](https://github.com/pgRouting/GSoC-pgRouting/pull/560) | `pgr_makeMaximalPlanar` Week 2 Implementation | 2026-06-08 | Merged |
+| [#570](https://github.com/pgRouting/GSoC-pgRouting/pull/570) | `pgr_makeBiconnectedPlanar` - Week 3 implementation | 2026-06-14 | Merged |
+| [#571](https://github.com/pgRouting/GSoC-pgRouting/pull/571) | `pgr_makeMaximalPlanar` Week 3 Implementation | 2026-06-14 | Merged |
+| [#574](https://github.com/pgRouting/GSoC-pgRouting/pull/574) | `pgr_makeBiconnectedPlanar` - Week 4 implementation | 2026-06-22 | Merged |
+| [#573](https://github.com/pgRouting/GSoC-pgRouting/pull/573) | `pgr_makeMaximalPlanar` Week 4 Implementation | 2026-06-22 | Merged |
+| [#580](https://github.com/pgRouting/GSoC-pgRouting/pull/580) | `pgr_makeBiconnectedPlanar` - Wrong branch(closed)| 2026-06-23 | Closed |
+| [#581](https://github.com/pgRouting/GSoC-pgRouting/pull/581) | `pgr_makeMaximalPlanar` Wrong branch(closed)| 2026-06-23 | Closed |
+| [#584](https://github.com/pgRouting/GSoC-pgRouting/pull/584) | `pgr_makeBiconnectedPlanar` - Week 5 implementation | 2026-06-29 | Merged |
+| [#583](https://github.com/pgRouting/GSoC-pgRouting/pull/583) | `pgr_makeMaximalPlanar` Week 5 Implementation | 2026-06-29 | Merged |
+| [#588](https://github.com/pgRouting/GSoC-pgRouting/pull/588) | `pgr_makeBiconnectedPlanar` - Week 6 implementation | 2026-07-05 | Merged |
+| [#587](https://github.com/pgRouting/GSoC-pgRouting/pull/587) | `pgr_makeMaximalPlanar` Week 6 Implementation | 2026-07-05 | Merged |
+
 
 
 
