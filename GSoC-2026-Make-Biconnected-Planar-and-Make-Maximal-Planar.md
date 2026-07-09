@@ -380,7 +380,7 @@ Report:
 | Pull Request | Description | Date | Status |
 | ------------ | ----------- | ---- | ------ |
 | [#550](https://github.com/pgRouting/GSoC-pgRouting/pull/550) | `pgr_makeBiconnectedPlanar` Week 1 Skeleton files implemention | 2026-06-01 | Merged |
-| [#553](https://github.com/pgRouting/GSoC-pgRouting/pull/553) | `pgr_makeMaximalPlanar` -  Week 1Implementation (Closed : wrong branch ) | 2026-05-28 | Closed |
+| [#553](https://github.com/pgRouting/GSoC-pgRouting/pull/553) | `pgr_makeMaximalPlanar` -  Week 1 Implementation (Closed:wrong branch) | 2026-05-28 | Closed |
 | [#554](https://github.com/pgRouting/GSoC-pgRouting/pull/554) | `pgr_makeMaximalPlanar` Week 1 Skeleton files implemention | 2026-06-01 | Merged |
 | [#558](https://github.com/pgRouting/GSoC-pgRouting/pull/558) | `pgr_makeBiconnectedPlanar` - Week 2 implementation | 2026-06-08 | Merged |
 | [#560](https://github.com/pgRouting/GSoC-pgRouting/pull/560) | `pgr_makeMaximalPlanar` Week 2 Implementation | 2026-06-08 | Merged |
