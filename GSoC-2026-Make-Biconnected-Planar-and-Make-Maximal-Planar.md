@@ -165,6 +165,14 @@ Dates: (June 29 - July 5)
 Proposed:
 Phase 2: `pgr_makeMaximalPlanar` begins - implement `triangulation_visitor` with timestamp trick for O(1) neighbor marking. Connect to `planar_face_traversal`. Get basic triangulation working on C4 -> K4 (adds 2 diagonals).
 
+Plan for the week:
+-Present the fully tested, and documented implementations of pgr_makeBiconnectedPlanar and pgr_makeMaximalPlanar to mentors for review.
+-Address any mentor review feedback or requested optimizations on the algorithm or pgtap files.
+
+Report:
+- [x] Documentation Structure & Standardisation: Restructured the official Sphinx documentation for both pgr_makeBiconnectedPlanar.rst and pgr_makeMaximalPlanar.rst. Prioritised the core graph theory definitions and algorithm descriptions at the very beginning of the documentation. Standardised the “Main characteristics” sections (undirected graph, planar graph requirements, empty set returns for invalid inputs) and refined the running time mathematical notation to strictly follow :math:O(|V_G| + |E_G|)where:math:G(V_G, E_G) is the input graph.
+- [x] Planar Diagram & Visual Layout Optimization: Redesigned and updated the visual sample graph diagrams (sampledata, line, and 5cycle diagrams) to guarantee strict two-dimensional planar representations with zero edge crossings. Positioned isolated components (such as 2-4 and 13-14) cleanly apart from the main graph structure to visually clarify multi-component behavior.
+
 [Link to report mail](TBD)
 
 </details>
@@ -178,6 +186,17 @@ Dates: (June 22 - June 28)
 Proposed:
 Phase 1 -> Phase 2 Transition - address mentor feedback from Week 4. Create Phase 2 file scaffolding (`src/planar/makeMaximalPlanar.*`). Study `triangulation_visitor` source and `end_face()` phases 1-6 in detail.
 
+Plan for the week:
+
+-Discuss on the official .rst documentation and C++ docqueries for both pgr_makeBiconnectedPlanar and pgr_makeMaximalPlanar so they are fully ready for the official release.
+-Present my completed work to the mentors, gather feedback on the disconnected components architecture, and implement any performance optimizations requested.
+
+Report: 
+
+- [x] Deterministic Edge Sorting & Normalization: Updated the core C++ implementations of both pgr_makeBiconnectedPlanar and pgr_makeMaximalPlanar. Enforced edge normalization (start_vid < end_vid) and deterministic sorting by (start_vid, end_vid) across both single-component and multi-component graphs, guaranteeing consistent results independent of internal Boost traversal order.
+- [x] Refined & Simplified pgTAP Test Suite: Restructured edge_cases.pg for both algorithms using clean inline SQL queries, eliminating complex named prepared statements while maintaining comprehensive coverage. Thoroughly tested graph theory concepts including self-loops, P3 path bridging, C4 triangulation, disconnected forest graphs, disjoint road networks, and non-planar K5 rejection. All 71+ tests pass with 100% success rate.
+- [x] Official Sphinx Documentation & Documentation Queries: Standardised pgr_makeBiconnectedPlanar.rst and pgr_makeMaximalPlanar.rst to follow official pgRouting documentation guidelines. Updated docqueries .result files to reflect normalized edge outputs and verified zero-warning HTML generation
+
 [Link to report mail](TBD)
 
 </details>
@@ -190,6 +209,20 @@ Dates: (June 15 - June 21)
 
 Proposed:
 Phase 1: Documentation & Delivery - complete RST documentation, write docquery examples, verify idempotency. Deliverable: working `pgr_makeBiconnectedPlanar` with full tests and docs.
+
+Plan for the week:
+-Work on the `pgr_makeBiconnectedPlanar` and `pgr_makeMaximalPlanar` implementation for the disconnected components input case.
+-Edge Cases & Output Mapping -handle different types of edge cases and erros.
+-Write comprehensive pgTap tests: path graphs P3/P4/P5, cycle graphs, tree graphs, disconnected input.
+-Start RST documentation and docqueries .
+
+Report:
+
+- [x] Implemented Disconnected Graph Support: Successfully implemented pgr_makeMaximalPlanar and pgr_makeBiconnectedPlanar for disconnected component inputs using a multi-component bucket architecture without dropping graph accuracy.
+- [x]Architectural Cleanup: Maintained the core pgRouting 3-layer architecture by removing outdated redundant validation checks that blocked disconnected graphs, and enforcing the mutable planar_visitor pattern for accurate edge traversal.
+- [x]Memory Safety & Robustness: Extensively handled edge cases, memory bounds, and vertex indices mapping between Boost components and pgRouting components.
+- [x]Comprehensive pgTAP Tests: Wrote and executed a full suite of pgTAP tests (including types_check.pg, inner_query.pg, no_crash_test.pg, and edge_cases.pg) for both algorithms. Tested memory crashes and input data issues. All 71+ tests pass successfully.
+- [x]Documentation & Standardisation: Wrote documentation of algorithms with proper syntax.
 
 [Link to report mail](TBD)
 
