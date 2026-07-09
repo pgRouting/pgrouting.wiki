@@ -386,6 +386,14 @@ Report:
 | TBD | `pgr_makeMaximalPlanar` Week 2 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/560|
 | TBD | `pgr_makeBiconnectedPlanar` - Week 3 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/570|
 | TBD | `pgr_makeMaximalPlanar` Week 3 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/571|
+| TBD | `pgr_makeBiconnectedPlanar` - Week 4 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/574|
+| TBD | `pgr_makeMaximalPlanar` Week 4 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/573|
+| TBD | `pgr_makeBiconnectedPlanar` - Wrong branch(closed)| TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/580|
+| TBD | `pgr_makeMaximalPlanar` Wrong branch(closed)| TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/581|
+| TBD | `pgr_makeBiconnectedPlanar` - Week 5 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/584|
+| TBD | `pgr_makeMaximalPlanar` Week 5 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/583|
+| TBD | `pgr_makeBiconnectedPlanar` - Week 6 implementation | TBD | https://github.com/pgRouting/GSoC-pgRouting/pull/588|
+| TBD | `pgr_makeMaximalPlanar` Week 6 Implementation | TBD |https://github.com/pgRouting/GSoC-pgRouting/pull/587|
 
 
 
