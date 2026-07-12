@@ -173,7 +173,7 @@ Report:
 - [x] Documentation Structure & Standardisation: Restructured the official Sphinx documentation for both pgr_makeBiconnectedPlanar.rst and pgr_makeMaximalPlanar.rst. Prioritised the core graph theory definitions and algorithm descriptions at the very beginning of the documentation. Standardised the “Main characteristics” sections (undirected graph, planar graph requirements, empty set returns for invalid inputs) and refined the running time mathematical notation to strictly follow :math:O(|V_G| + |E_G|)where:math:G(V_G, E_G) is the input graph.
 - [x] Planar Diagram & Visual Layout Optimization: Redesigned and updated the visual sample graph diagrams (sampledata, line, and 5cycle diagrams) to guarantee strict two-dimensional planar representations with zero edge crossings. Positioned isolated components (such as 2-4 and 13-14) cleanly apart from the main graph structure to visually clarify multi-component behavior.
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-6-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154362)
 
 </details>
 
@@ -197,8 +197,7 @@ Report:
 - [x] Refined & Simplified pgTAP Test Suite: Restructured edge_cases.pg for both algorithms using clean inline SQL queries, eliminating complex named prepared statements while maintaining comprehensive coverage. Thoroughly tested graph theory concepts including self-loops, P3 path bridging, C4 triangulation, disconnected forest graphs, disjoint road networks, and non-planar K5 rejection. All 71+ tests pass with 100% success rate.
 - [x] Official Sphinx Documentation & Documentation Queries: Standardised pgr_makeBiconnectedPlanar.rst and pgr_makeMaximalPlanar.rst to follow official pgRouting documentation guidelines. Updated docqueries .result files to reflect normalized edge outputs and verified zero-warning HTML generation
 
-[Link to report mail](TBD)
-
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-5-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154291)
 </details>
 
 <details>
@@ -224,7 +223,7 @@ Report:
 - [x]Comprehensive pgTAP Tests: Wrote and executed a full suite of pgTAP tests (including types_check.pg, inner_query.pg, no_crash_test.pg, and edge_cases.pg) for both algorithms. Tested memory crashes and input data issues. All 71+ tests pass successfully.
 - [x]Documentation & Standardisation: Wrote documentation of algorithms with proper syntax.
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-4-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154209)
 
 </details>
 
