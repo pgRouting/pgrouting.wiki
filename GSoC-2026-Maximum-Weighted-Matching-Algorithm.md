@@ -148,7 +148,17 @@ Proposed:
 - No server crash test
 - pgtAP Unit tests
 
-[Link to report mail](TBD)
+### Plan:
+
+* Rewrite the `edge_cases.pg` tests for `pgr_maxWeightedMatching`.
+* Test the updated edge cases and fix any issues.
+
+### Report:
+
+* [x] Rewrote the `edge_cases.pg` tests for `pgr_maxWeightedMatching`.
+* [x] Tested the updated edge cases and fixed the identified issues.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-8-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154648)
 
 
 </details>
@@ -500,7 +510,8 @@ Report:
 | [# 575](https://github.com/pgRouting/GSoC-pgRouting/pull/575) | GSoC-2026 Week-04: pgr_maximumWeightedMatching | June 22th, 2026| Merged |
 | [# 582](https://github.com/pgRouting/GSoC-pgRouting/pull/582) | GSoC-2026 Week-05: pgr_maximumWeightedMatching | June 28th, 2026| Merged |
 | [# 589](https://github.com/pgRouting/GSoC-pgRouting/pull/589) | GSoC-2026 Week-06: pgr_maximumWeightedMatching | July 5th,  2026| Merged |
-| [# 594](https://github.com/pgRouting/GSoC-pgRouting/pull/594) | GSoC-2026 Week-06: pgr_maximumWeightedMatching | July 13th, 2026| Merged |
+| [# 594](https://github.com/pgRouting/GSoC-pgRouting/pull/594) | GSoC-2026 Week-07: pgr_maximumWeightedMatching | July 13th, 2026| Merged |
+| [# 599](https://github.com/pgRouting/GSoC-pgRouting/pull/599) | GSoC-2026 Week-08: pgr_maximumWeightedMatching | July 21th, 2026| Merged |
 
 
 
