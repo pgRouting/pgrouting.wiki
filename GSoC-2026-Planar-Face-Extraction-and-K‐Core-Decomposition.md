@@ -136,9 +136,37 @@ Perform large-scale validation and review-driven stabilization for both features
 ### Week 9
 Dates: (July 20 ~ July 26)
 
-Proposed:
-Complete documentation, validation, and integration cleanup for both algorithms.
+Proposed: Complete documentation, validation, and integration cleanup for both algorithms.
 
+* Revised plan:
+    - Act on the Discourse answer about multigraph input semantics for `pgr_coreNumbers`
+    - Sync both integration branches with upstream `pgrouting/develop`
+    - Complete the git hygiene exercise assigned by the mentors on a separate branch
+
+* Work Done:
+    - pgr_coreNumbers [#602](https://github.com/pgRouting/GSoC-pgRouting/pull/602):
+        * Acted on the Discourse thread about parallel edges and self loops; @cvvergara pointed at `insert_min_edges_no_parallel` in `base_graph.hpp`, already used by `pgr_prim`, so used that instead of writing new code
+        * Switched `coreNumbers_driver.cpp` from `insert_edges()` to `insert_min_edges_no_parallel()` so parallel edges collapse to a single minimum-cost edge before peeling starts
+        * Two parallel edges between the same pair previously gave both vertices core 2 and three gave core 3; both now correctly give core 1, since edge multiplicity is not additional neighbours under k-core
+        * Verified no regressions: K4 clique unchanged (all core 3), sampledata `id < 10` unchanged, self loop plus edge unchanged
+        * Extended `edge_cases.pg` from 25 to 26 plans: rewrote the two-parallel-edge test and added a three-parallel-edge test; documented the collapsing behaviour under Description in `pgr_coreNumbers.rst`
+    - Develop sync [#611](https://github.com/pgRouting/GSoC-pgRouting/pull/611):
+        * Merged `pgrouting/develop` into both integration branches, bringing in the components refactor (62 files) which removes the individual `*_driver.cpp` files and moves component functions onto the shared process pattern
+        * `sakir-2026-face-extraction` had conflicts only in the two generated locale files, none in source or docs; `sakir-2026-core-decomposition` merged clean with no conflicts
+        * Rebuilt and reran the full pgTap suite on both branches after the merge: coreNumbers 92 tests and planar family 153 tests all passing
+    - Git exercise [#615](https://github.com/pgRouting/GSoC-pgRouting/pull/615):
+        * Exercise assigned by the mentors to practice removing obsolete files and restoring pristine files from upstream, kept on a branch separate from feature work
+        * Removed `src/components/bridges_driver.cpp` and `include/drivers/components/makeConnected_driver.h` with `git rm`, one commit per file
+        * Restored `src/components/bridges.c` from `pgrouting/develop` using `git checkout <remote>/<branch> -- <file>`
+        * All three files are leftovers from the components refactor, so once the integration branch had develop merged in, the branch converged to a 0-diff PR
+    - Still in progress (planned for Week 10):
+        * Self loop handling for `pgr_coreNumbers`; a vertex with only a self loop currently returns core 2 because boost counts it as degree 2, which is wrong for k-core
+        * Regenerate `locale/pot/pgrouting_doc_strings.pot` with the new coreNumbers doc strings
+
+- **PR links:**
+  [#602](https://github.com/pgRouting/GSoC-pgRouting/pull/602),
+  [#611](https://github.com/pgRouting/GSoC-pgRouting/pull/611),
+  [#615](https://github.com/pgRouting/GSoC-pgRouting/pull/615)
 
 [Link to report mail](TBD)
 
@@ -150,10 +178,34 @@ Complete documentation, validation, and integration cleanup for both algorithms.
 
 ### Week 8
 Dates: (July 13 ~ July 19)
+wasn't able to work on 15july and 18th july because of exams happening in my university 
 
-Proposed:
-Stabilize `pgr_coreNumbers()` implementation with pgTap validation, benchmarks, and CI compatibility fixes.
 
+Proposed: Stabilize `pgr_coreNumbers()` implementation with pgTap validation, benchmarks, and CI compatibility fixes.
+
+* Revised plan:
+    - Rework the `pgr_planarFaces` return type after mentor review on `seq` and the `side` field
+    - Expand `pgr_coreNumbers` documentation with a complete graph example
+    - Add pgTap coverage for higher cores, multigraph input and result ordering
+
+* Work Done:
+    - pgr_planarFaces [#600](https://github.com/pgRouting/GSoC-pgRouting/pull/600):
+        * Removed `seq` from `planarFaces_rt.h` and fixed the consequences across all four layers
+        * Changed `side` from `char` to `int` so the function returns 1 and 2 instead of `'l'` and `'r'`
+        * Updated `FaceVisitor` to assign side as an int visit count, and fixed `seq` numbering in the C SRF layer
+        * Updated `edge_cases.pg` to expect the int values, and regenerated the documentation queries
+        * Documented `side` as INTEGER with values 1 and 2 in the rst
+    - pgr_coreNumbers [#601](https://github.com/pgRouting/GSoC-pgRouting/pull/601):
+        * Fixed the edge labels in the coreNumbers diagram and clarified the core column description
+        * Added a K4 complete graph example showing core 3, in both `pgr_coreNumbers.rst` and the docqueries
+        * Added pgTap tests covering higher cores, multigraph input and result ordering
+    - Still in progress (planned for Week 9):
+        * Act on the Discourse answer about multigraph semantics
+        * Sync both integration branches with upstream develop
+
+- **PR links:**
+  [#600](https://github.com/pgRouting/GSoC-pgRouting/pull/600),
+  [#601](https://github.com/pgRouting/GSoC-pgRouting/pull/601)
 
 [Link to report mail](TBD)
 
@@ -165,10 +217,36 @@ Stabilize `pgr_coreNumbers()` implementation with pgTap validation, benchmarks, 
 
 ### Week 7
 Dates: (July 6 ~ July 12)
+wasn't able to work from 7th till 10th july because of monsoon crisis in assam, thus there was powercut for 3days
 
-Proposed:
-Integrate PostgreSQL wrappers and SQL result pipeline for `pgr_coreNumbers()`.
+Proposed: Integrate PostgreSQL wrappers and SQL result pipeline for `pgr_coreNumbers()`.
 
+* Revised plan:
+    - Create the planar family documentation page and wire it into the experimental index
+    - Set up release note infrastructure for both functions
+    - Expand pgTap coverage toward the official promotion bar
+
+* Work Done:
+    - pgr_planarFaces [#595](https://github.com/pgRouting/GSoC-pgRouting/pull/595):
+        * Created `planar-family.rst` with `official-start` and `experimental-start` sections listing `pgr_isPlanar` and `pgr_planarFaces`
+        * Wired it into `experimental.rst` using include directives, replacing the direct doc links
+        * Extended `edge_cases.pg` from 6 to 8 plans with two new edge case tests
+        * Updated `NEWS.md`, `page_history.js` and `release_notes.rst` with include directives for automated release note generation
+    - pgr_coreNumbers [#596](https://github.com/pgRouting/GSoC-pgRouting/pull/596):
+        * Fixed the `Availability` block formatting in `pgr_coreNumbers.rst` using the same `.. rubric::` pattern
+        * Updated `NEWS.md`, `page_history.js` and `release_notes.rst` with include directives
+        * Extended `edge_cases.pg` from 9 to 13 plans, adding subgraph boundary coverage for `id < 3` (3-node chain) and `id < 8` (8-edge subgraph)
+        * Extended `no_crash_test.pg` from 5 to 8 plans, adding `null_ret` / `null_ret_arr` prepared statements and a `throw_on_empty_edges_sql` test for the empty SQL error path
+        * Added `COST` and `ROWS` planner hints to the `_pgr_coreNumbers` SQL wrapper
+        * Fixed the sort comparator in `coreNumbers.cpp` to take `II_t_rt` by const reference instead of by value
+        * All CI checks passing
+    - Still in progress (planned for Week 8):
+        * Rework the `pgr_planarFaces` return type after mentor review on `seq` and `side`
+        * Complete graph example for `pgr_coreNumbers` documentation
+
+- **PR links:**
+  [#595](https://github.com/pgRouting/GSoC-pgRouting/pull/595),
+  [#596](https://github.com/pgRouting/GSoC-pgRouting/pull/596)
 
 [Link to report mail](TBD)
 
@@ -491,10 +569,13 @@ Report:
 | [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579) | Week 5: pgr_coreNumbers | June 29, 2026 | Merged |
 | [#591](https://github.com/pgRouting/GSoC-pgRouting/pull/591) | Week 6: pgr_planarFaces | July 6, 2026 | Merged |
 | [#590](https://github.com/pgRouting/GSoC-pgRouting/pull/590) | Week 6: pgr_coreNumbers | June 6, 2026 | Merged |
-
-
-
-
+| [#595](https://github.com/pgRouting/GSoC-pgRouting/pull/595) | Week 7: pgr_planarFaces | July 6, 2026 | Merged |
+| [#596](https://github.com/pgRouting/GSoC-pgRouting/pull/596) | Week 7: pgr_coreNumbers | July 10, 2026 | Merged |
+| [#600](https://github.com/pgRouting/GSoC-pgRouting/pull/600) | Week 8: pgr_planarFaces | July 15, 2026 | Merged |
+| [#601](https://github.com/pgRouting/GSoC-pgRouting/pull/601) | Week 8: pgr_coreNumbers | July 15, 2026 | Merged |
+| [#602](https://github.com/pgRouting/GSoC-pgRouting/pull/602) | Week 9: pgr_coreNumbers | July 22, 2026 | Merged |
+| [#611](https://github.com/pgRouting/GSoC-pgRouting/pull/611) | Week 9: merge develop into planarFaces | July 29, 2026 | Merged |
+| [#615](https://github.com/pgRouting/GSoC-pgRouting/pull/615) | Week 9: git exercise | August 3, 2026 | Merged |
 
 
 # Slides
