@@ -15,7 +15,7 @@ http://lists.osgeo.org/mailman/listinfo/pgrouting-dev
 5. Pick a bug and learn to debug it (see [wiki](https://github.com/pgRouting/pgrouting/wiki) pages on development).
 6. Ask questions - there are a lot of moving pieces and it is not expected that you to understand them all initially.
 7. If you get a fix, generate a pull request.
-8. Go back to #5, or pick an enhancement or new feature you would like to add and start a discussion about it on the [discourse channel] (https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17). You will get a lot of valuable feedback from the experts here.
+8. Go back to #5, or pick an enhancement or new feature you would like to add and start a discussion about it on the [discourse channel](https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17). You will get a lot of valuable feedback from the experts here.
 
 We welcome students and developer that want to get involved with pgRouting. Most of us work on this because we love the project and devote a lot of free time to support it.
 
