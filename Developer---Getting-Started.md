@@ -1,38 +1,38 @@
 # Developer - Getting Started
-Getting started in a new development environment is always very hard because there are a lot of things to learn all at once. I hope this page will give you a good starting point and set you on the right path. I'm pretty old school and do everything from the command line. There may be other even better ways to do a lot of this stuff and if so, I hope other will add to the documentation.
+Getting started in a new development environment is always very hard because there are lots of things to learn all at once. Hopefully, this page gives you a good starting point and sets you on the right path. I am pretty old school and do everything from the command line so there may be other, even better, ways to do a lot of this stuff and if so, hopefully, others will add to the documentation.
 
-If you plan to implement something for inclusion into pgRouting, I would recommend discussing it on the pgrouting-dev list and writing an RFC that describes what you are planning and how you plan to implement it. This give you a chance to layout an initial design and get feedback for the other developers on the list. You do not need to do an RFC if you plan to fix bugs or just update the documentation. There is a PSC (at this time I may be the only active member of that left on the list), and [RFC 01](http://www.pgrouting.org/rfc/rfc-01.html) describe the administrative process and it would be a good idea to read through that one page.
+If you plan to implement something for inclusion into pgRouting, it is recommended to discuss it on the pgrouting-dev list and write a Request For Comments (RFC) that describes what you plan and how you plan to implement it. This give you a chance to layout an initial design and get a feedback from the other developers on the list. You do not need to do an RFC if you plan to fix bugs or just update the documentation. There is a Project Steering Committee (PSC) and the [RFC 01](http://www.pgrouting.org/rfc/rfc-01.html) page describes the administrative process. It would be a good idea to read through that one page.
 
 ## Overview of getting started
 
-First and foremost, subscribe to the prgrouting-dev list pgrouting-dev@lists.osgeo.org at
+First and foremost, subscribe to the pgrouting-dev list pgrouting-dev@lists.osgeo.org at
 http://lists.osgeo.org/mailman/listinfo/pgrouting-dev
 
-1. install postgresql 9.2+ and postgis 2.1+
-2. create a fork on github of pgRouting
-3. clone and compile your fork and install
-4. run through the new workshop exercises
-5. pick a bug and learn to debug it (see wiki pages on development)
-6. ask questions - there are a lot of moving pieces and we do not expect you to understand them all initially.
-7. if you get a fix, generate a pull request
-8. go to #5, or pick an enhancement or new feature you would like to add and start a discussion about it on the dev list. You will get a lot of valuable feedback from the experts here.
+1. Install Postgresql 16+ and PostGIS 3.4+ (newer available stable versions may also be used).
+2. Create a fork on github of pgRouting.
+3. Clone and compile your fork and install.
+4. Run through the [workshop exercises](https://workshop.pgrouting.org/dev/en/index.html).
+5. Pick a bug and learn to debug it (see [wiki](https://github.com/pgRouting/pgrouting/wiki) pages on development).
+6. Ask questions - there are a lot of moving pieces and it is not expected that you to understand them all initially.
+7. If you get a fix, generate a pull request.
+8. Go back to #5, or pick an enhancement or new feature you would like to add and start a discussion about it on the [discourse channel] (https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17). You will get a lot of valuable feedback from the experts here.
 
 We welcome students and developer that want to get involved with pgRouting. Most of us work on this because we love the project and devote a lot of free time to support it.
 
 READ: [Developer How to debug](Developer---How-to-debug)
 
 
-Ok, lets get down to the real stuff the brought you to this page ...
+Ok, lets get down to the real stuff that brought you to this page ...
 
 ## Step 1 - We need some source code to work with!
-So we can grab a copy from github with:
+So we can grab a copy from Github with:
 
 ~~~
 git clone git@github.com:pgRouting/pgrouting.git
 cd pgrouting
 ~~~
 
-Next we should try to compile and install this, and if we don't have all the prerequisites than we need to resolve them. Resolving the prerequisites is specific to the OS distribution you are using so I will not try to cover it here. If you need help post a message on the pgrouting list and ask for help.
+Next we shall try to compile and install this, and if we do not have all the prerequisites than we need to resolve them. Resolving the prerequisites is specific to the OS distribution you are using so I will not try to cover it here. If you need help post a message on the [pgrouting list](https://discourse.osgeo.org/c/pgrouting/pgrouting-dev/17) and ask for help.
 
 
 ~~~
