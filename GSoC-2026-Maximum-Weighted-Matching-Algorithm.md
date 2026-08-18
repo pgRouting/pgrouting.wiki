@@ -114,7 +114,19 @@ Proposed:
 - Fixing remaining bugs, test and documentation details
 - Wiki page
 
-[Link to report mail](TBD)
+### Plan:
+
+* Improve the pgTap test suites for `pgr_maxWeightedMatching`.
+* Rework `inner_query.pg` , `no_crash_test.pg` , and `types_check.pg` to improve test structure and coverage.
+* Update the pgr_maxWeightedMatching documentation and rename the example images for clearer references.
+
+### Report:
+
+* [x] Reworked the `inner_query.pg` , `no_crash_test.pg` , and `types_check.pg` test suites to improve test structure and coverage for different inputs and function behaviour.
+* [x] Updated the `pgr_maxWeightedMatching` documentation.
+* [x] Renamed the example images to `mwm_graph.png` and `mwm_result.png` for clearer references.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-10-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154825)
 
 
 </details>
@@ -130,7 +142,19 @@ Proposed:
 - Developer and User’s Documentation
 - Suitable Query using sample data on pgrouting documentation.
 
-[Link to report mail](TBD)
+### Plan:
+
+* Improve the `types_check.pg` pgTap test for pgr_maxWeightedMatching.
+* Refine and validate the `pgr_maxWeightedMatching` implementation.
+* Complete the mentor-assigned exercise to remove redundant files from the GSoC branches and prepare them for future merging with the main pgRouting develop branch.
+
+### Report:
+
+* [x] Improved the `types_check.pg` pgTap test.
+* [x] Refined the `pgr_maxWeightedMatching` implementation.
+* [x] Removed redundant files from the GSoC branches as part of the mentor-assigned exercise, helping keep the branches clean and making future merging with the main pgRouting develop branch easier.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-9-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154765)
 
 
 </details>
@@ -449,7 +473,7 @@ Report:
 - [x] Prepared the wiki progress page
 - [x] Discussed project ideas and proposal with mentors
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implementation-of-maximum-weighted-matching-algorithm/153874)
 
 
 ### Week -2 (May 11 ~ May 18)
@@ -470,7 +494,7 @@ Report:
 - [x] Studied the pgRouting codebase and workflow
 - [x] Explored the project structure and build process
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implementation-of-maximum-weighted-matching-algorithm/153874)
 
 
 
@@ -492,7 +516,7 @@ Report:
 - [x] Learned basics of pgTap testing framework
 - [x] Studied PostgreSQL and PostGIS integration with pgRouting
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implementation-of-maximum-weighted-matching-algorithm/153874)
 
 </details>
 
@@ -512,6 +536,13 @@ Report:
 | [# 589](https://github.com/pgRouting/GSoC-pgRouting/pull/589) | GSoC-2026 Week-06: pgr_maximumWeightedMatching | July 5th,  2026| Merged |
 | [# 594](https://github.com/pgRouting/GSoC-pgRouting/pull/594) | GSoC-2026 Week-07: pgr_maximumWeightedMatching | July 13th, 2026| Merged |
 | [# 599](https://github.com/pgRouting/GSoC-pgRouting/pull/599) | GSoC-2026 Week-08: pgr_maximumWeightedMatching | July 21th, 2026| Merged |
+| [# 608](https://github.com/pgRouting/GSoC-pgRouting/pull/608) | GSoC-2026 Week-09: pgr_maximumWeightedMatching | July 24th, 2026| Closed |
+| [# 609](https://github.com/pgRouting/GSoC-pgRouting/pull/609) | GSoC-2026 Week-09: pgr_maximumWeightedMatching | July 24th, 2026| Merged |
+| [# 618](https://github.com/pgRouting/GSoC-pgRouting/pull/618) | GSoC-2026 Week-09: Exercise                    |August 4th, 2026| Merged |
+| [# 617](https://github.com/pgRouting/GSoC-pgRouting/pull/617) | GSoC-2026 Week-10: pgr_maximumWeightedMatching |August 4th, 2026| Merged |
+| [# 617](https://github.com/pgRouting/GSoC-pgRouting/pull/617) | GSoC-2026 Week-11: pgr_maximumWeightedMatching |August 17th,2026| Merged |
+| [# 634](https://github.com/pgRouting/GSoC-pgRouting/pull/634) | Boost version    : pgr_maximumWeightedMatching |August 17th,2026| Open   |
+| [# 635](https://github.com/pgRouting/GSoC-pgRouting/pull/635) | GSoC-2026 Week-12: pgr_maximumWeightedMatching |August 17th,2026| Open   |
 
 
 
