@@ -439,6 +439,20 @@ Report:
 | [#583](https://github.com/pgRouting/GSoC-pgRouting/pull/583) | `pgr_makeMaximalPlanar` Week 5 Implementation | 2026-06-29 | Merged |
 | [#588](https://github.com/pgRouting/GSoC-pgRouting/pull/588) | `pgr_makeBiconnectedPlanar` - Week 6 implementation | 2026-07-05 | Merged |
 | [#587](https://github.com/pgRouting/GSoC-pgRouting/pull/587) | `pgr_makeMaximalPlanar` Week 6 Implementation | 2026-07-05 | Merged |
+| [#593](https://github.com/pgRouting/GSoC-pgRouting/pull/593) | `pgr_makeBiconnectedPlanar` - Week 7 implementation | 2026-07-12 | Merged |
+| [#592](https://github.com/pgRouting/GSoC-pgRouting/pull/592) | `pgr_makeMaximalPlanar` - Week 7 Implementation | 2026-07-12 | Merged |
+| [#598](https://github.com/pgRouting/GSoC-pgRouting/pull/598) | `pgr_makeBiconnectedPlanar` - Week 8 implementation | 2026-07-19 | Merged |
+| [#597](https://github.com/pgRouting/GSoC-pgRouting/pull/597) | `pgr_makeMaximalPlanar` - Week 8 Implementation | 2026-07-19 | Merged |
+| [#604](https://github.com/pgRouting/GSoC-pgRouting/pull/604) | `pgr_makeBiconnectedPlanar` - Week 9 implementation | 2026-07-26 | Merged |
+| [#605](https://github.com/pgRouting/GSoC-pgRouting/pull/605) | `pgr_makeMaximalPlanar` - Week 9 Implementation | 2026-07-26 | Merged |
+| [#612](https://github.com/pgRouting/GSoC-pgRouting/pull/612) | Exercise Week 9 | 2026-07-26 | Merged |
+| [#619](https://github.com/pgRouting/GSoC-pgRouting/pull/619) | `pgr_makeBiconnectedPlanar` - Week 10 implementation | 2026-08-02 | Merged |
+| [#613](https://github.com/pgRouting/GSoC-pgRouting/pull/613) | `pgr_makeMaximalPlanar` - Week 10 Implementation | 2026-08-02 | Merged |
+| TBD | `pgr_makeBiconnectedPlanar` - Week 11 implementation | 2026-08-09 | Open |
+| TBD | `pgr_makeMaximalPlanar` - Week 11 Implementation | 2026-08-09 | Open |
+| TBD | `pgr_makeMaximalPlanar` - Week 11a Implementation | 2026-08-09 | Open |
+| TBD | `pgr_makeBiconnectedPlanar` - Week 12 implementation | 2026-08-16 | Open |
+| TBD | `pgr_makeMaximalPlanar` - Week 12 Implementation | 2026-08-16 | Open |
 
 
 
