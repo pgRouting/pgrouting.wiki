@@ -176,7 +176,7 @@ Report:
 - [x] Replaced bulky prepared statements with clean inline SQL for greater readability and test isolation.
 - [x] Verified edge additions on complex isolated components and non-planar input rejection.
 
-[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-8-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154656)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-8-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154618)
 
 </details>
 
