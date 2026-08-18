@@ -64,13 +64,8 @@ This project will bridge that gap by implementing these algorithms within pgRout
 
 [Proposal link](https://drive.google.com/file/d/1mqDbU2YlvbKzPVllwwXmmE-YDX1BBUQE/view?usp=sharing)
 
-
-
 Delivered:
 Link to PR or to Tag based on the final status
-
-
-</details>
 
 ## Participants
 
@@ -106,9 +101,28 @@ Final project polishing, retrospective cleanup, and post-review integration vali
 ### Week 11
 Dates: (August 3 ~ August 9)
 
-Proposed:
-Finalize merge-ready stabilization, rebasing, and review resolution.
+Proposed: Finalize merge-ready stabilization, rebasing, and review resolution.
 
+* Revised plan:
+    - Start the routine of diffing against `pgrouting/develop` and merging the changes in, as asked by the mentor
+    - Apply the process/driver consolidation to `pgr_planarFaces` as well
+
+* Work Done:
+    - pgr_coreNumbers [#620](https://github.com/pgRouting/GSoC-pgRouting/pull/620):
+        * Started the habit requested by @cvvergara of running `git diff --name-status` against `pgrouting/develop` and catching the changes with a merge instead of waiting for them to come up in a meeting
+        * Merged `pgrouting/develop` into the coreNumbers branch: 34 files, bringing in the `breadthFirstSearch` to `traversal` directory reorganisation, the `BINARYBFS` enumeration, the `pgr_dijkstraVia` `std::bad_alloc` fix and the driving distance negative value fix
+        * The merge was clean; the `CORENUMBERS` entries in `enums.h` and `utilities.cpp` sit in different regions from the new `BINARYBFS` entries so nothing conflicted
+        * Rebuilt and reran the suites after the merge: metrics 338 tests, coloring and components 652 tests, all passing
+    - pgr_planarFaces [#621](https://github.com/pgRouting/GSoC-pgRouting/pull/621):
+        * Changed the return type from the custom `PlanarFace_rt` to the shared `IID_t_rt`, mapping `face_id` to `from_vid`, `edge_id` to `to_vid` and `side` to `cost`. `side` only ever takes the values 1 and 2, both exactly representable, so the SQL output is unchanged: `side` is still `INTEGER` with values 1 and 2
+        * Added `PLANARFACES` to the enumeration and to `get_name`
+        * Created `planar_process.h`, `planar_driver.hpp`, `planar_process.cpp` and `planar_driver.cpp` for the planar family, with a `switch` dispatch and a `case PLANARFACES`
+        * Pointed `planarFaces.c` at `pgr_process_planar` and removed the now unused `planarFaces_process.cpp`, `planarFaces_process.h`, `planarFaces_driver.cpp`, `planarFaces_driver.hpp` and `planarFaces_rt.h`, then fixed `CMakeLists.txt`
+        * Verified after the change that the output is identical, each edge still borders exactly two faces, both Euler checks still hold, the non-planar graph still raises the error and `pgr_isPlanar` agrees, and the 155 planar pgTap tests still pass
+
+- **PR links:**
+  [#620](https://github.com/pgRouting/GSoC-pgRouting/pull/620),
+  [#621](https://github.com/pgRouting/GSoC-pgRouting/pull/621)
 
 [Link to report mail](TBD)
 
@@ -121,9 +135,31 @@ Finalize merge-ready stabilization, rebasing, and review resolution.
 ### Week 10
 Dates: (July 27 ~ August 2)
 
-Proposed:
-Perform large-scale validation and review-driven stabilization for both features.
+Proposed: Perform large-scale validation and review-driven stabilization for both features.
 
+* Revised plan:
+    - Verify the face count against Euler's formula for `pgr_planarFaces`
+    - Handle self loops in `pgr_coreNumbers`
+    - Apply the process/driver consolidation shown by the mentor in the August 7 meeting
+
+* Work Done:
+    - pgr_planarFaces [#614](https://github.com/pgRouting/GSoC-pgRouting/pull/614):
+        * Added pgTap tests checking that the face count satisfies Euler's formula, `V - E + F = 2` on a connected subgraph
+        * While writing them found that test 4 was wrong: it said "Triangle has 6 rows (2 faces x 3 edges)" but edges 8, 10, 12 are 7-11, 7-8, 8-12, which is an open path and not a triangle, so it has 1 face and not 2. The row count of 6 was right for the wrong reason, so the description was corrected
+        * Verified the numbers by hand on several subgraphs first: edges 8,10,12 give V=4 E=3 F=1; `id < 10` gives V=9 E=9 F=2; the full graph gives V=17 E=18 F=7
+        * The full graph works out to 6 and not 2 because it has 3 connected components (confirmed with `pgr_connectedComponents`); the traversal walks the outer face of each component separately, so the relation generalises to `V - E + F = 2C`
+        * Added tests for both the connected and the disconnected case and documented the formula in the rst; `edge_cases.pg` went from 8 to 10 plans
+    - pgr_coreNumbers [#616](https://github.com/pgRouting/GSoC-pgRouting/pull/616):
+        * Self loop fix: a vertex whose only edge was a self loop was returning core 2, because Boost counts a self loop as degree 2 on an undirected graph. That is wrong for k-core, since a k-core requires k actual neighbours in the subgraph
+        * Added a filter that drops self loops before peeling, so a self-loop-only vertex now returns no result and a self loop next to a real edge no longer inflates the core number
+        * Updated the pgTap test for that case and documented the corrected behaviour in `pgr_coreNumbers.rst`
+        * Applied the consolidation demonstrated by @cvvergara in the August 7 meeting: switched `coreNumbers.c` to use `coloring_process.h`, added `CORENUMBERS` to the enumeration and to `get_name`, and joined the self loop removal, the `insert_min_edges_no_parallel` call and a `case CORENUMBERS` into `coloring_driver.cpp`
+        * Removed the now unused `coreNumbers_process.cpp`, `coreNumbers_process.h`, `coreNumbers_driver.cpp` and `coreNumbers_driver.hpp`, then fixed `CMakeLists.txt`
+        * Verified that none of the other functions sharing `coloring_driver.cpp` broke: `makeConnected`, `connectedComponents`, `biconnectedComponents`, `strongComponents`, `sequentialVertexColoring`, `bipartite` and `edgeColoring` all still return correct results
+
+- **PR links:**
+  [#614](https://github.com/pgRouting/GSoC-pgRouting/pull/614),
+  [#616](https://github.com/pgRouting/GSoC-pgRouting/pull/616)
 
 [Link to report mail](TBD)
 
@@ -178,7 +214,7 @@ Proposed: Complete documentation, validation, and integration cleanup for both a
 
 ### Week 8
 Dates: (July 13 ~ July 19)
-wasn't able to work on 15july and 18th july because of exams happening in my university 
+wasn't able to work on 15july and 18th july because of exams happening in my university
 
 
 Proposed: Stabilize `pgr_coreNumbers()` implementation with pgTap validation, benchmarks, and CI compatibility fixes.
@@ -352,6 +388,7 @@ Proposed: Stabilize `pgr_planarFaces()` integration and complete validation/test
 
 </details>
 
+
 <details>
 <summary> week 3 </summary>
 
@@ -450,7 +487,7 @@ Study existing `pgr_isPlanar()` infrastructure and integrate Boyer–Myrvold emb
     ([PR #548](https://github.com/pgRouting/GSoC-pgRouting/pull/548),
     [PR #549](https://github.com/pgRouting/GSoC-pgRouting/pull/549))
   - Had exams so couldnt work till Thursday
-  - Made first attempt at `pgr_planarFaces` skeleton ([PR #551](https://github.com/pgRouting/GSoC-pgRouting/pull/551)) but most CI checks 
+  - Made first attempt at `pgr_planarFaces` skeleton ([PR #551](https://github.com/pgRouting/GSoC-pgRouting/pull/551)) but most CI checks
     were failing and the commit history got too messy so I closed it and started fresh
   - Rebuilt both skeletons from scratch:
     - SQL layer: internal C stub + public wrapper
@@ -464,9 +501,6 @@ Study existing `pgr_isPlanar()` infrastructure and integrate Boyer–Myrvold emb
 - **PR links:**
   [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555),
   [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556)
-
-[Link to report mail](TBD)
-
 
 [Link to report mail](TBD)
 
@@ -507,7 +541,7 @@ Report:
 ### Week -2 (May 11 ~ May 18)
 
 Proposed:
-Study planar face traversal behavior using Graphviz examples and Boost documentation. 
+Study planar face traversal behavior using Graphviz examples and Boost documentation.
 
 Plan for the week:
 - Study `boyer_myrvold_planarity_test` embedding generation
@@ -568,7 +602,7 @@ Report:
 | [#578](https://github.com/pgRouting/GSoC-pgRouting/pull/578) | Week 5: pgr_planarFaces | June 29, 2026 | Merged |
 | [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579) | Week 5: pgr_coreNumbers | June 29, 2026 | Merged |
 | [#591](https://github.com/pgRouting/GSoC-pgRouting/pull/591) | Week 6: pgr_planarFaces | July 6, 2026 | Merged |
-| [#590](https://github.com/pgRouting/GSoC-pgRouting/pull/590) | Week 6: pgr_coreNumbers | June 6, 2026 | Merged |
+| [#590](https://github.com/pgRouting/GSoC-pgRouting/pull/590) | Week 6: pgr_coreNumbers | July 6, 2026 | Merged |
 | [#595](https://github.com/pgRouting/GSoC-pgRouting/pull/595) | Week 7: pgr_planarFaces | July 6, 2026 | Merged |
 | [#596](https://github.com/pgRouting/GSoC-pgRouting/pull/596) | Week 7: pgr_coreNumbers | July 10, 2026 | Merged |
 | [#600](https://github.com/pgRouting/GSoC-pgRouting/pull/600) | Week 8: pgr_planarFaces | July 15, 2026 | Merged |
@@ -576,55 +610,69 @@ Report:
 | [#602](https://github.com/pgRouting/GSoC-pgRouting/pull/602) | Week 9: pgr_coreNumbers | July 22, 2026 | Merged |
 | [#611](https://github.com/pgRouting/GSoC-pgRouting/pull/611) | Week 9: merge develop into planarFaces | July 29, 2026 | Merged |
 | [#615](https://github.com/pgRouting/GSoC-pgRouting/pull/615) | Week 9: git exercise | August 3, 2026 | Merged |
+| [#614](https://github.com/pgRouting/GSoC-pgRouting/pull/614) | Week 10: pgr_planarFaces | August 2, 2026 | Merged |
+| [#616](https://github.com/pgRouting/GSoC-pgRouting/pull/616) | Week 10: pgr_coreNumbers | August 3, 2026 | Merged |
+| [#620](https://github.com/pgRouting/GSoC-pgRouting/pull/620) | Week 11: pgr_coreNumbers | August 10, 2026 | Merged |
+| [#621](https://github.com/pgRouting/GSoC-pgRouting/pull/621) | Week 11: pgr_planarFaces | August 10, 2026 | Merged |
 
 
 # Slides
-
 
 TBD
 
 # Final Report
 
-TBD
+Report Mail - [[OSGeo Discourse]](TBD)
 
-6. **Links**:
+Hello everyone,
 
-(i) **Code Documentation**:
+With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing learning experience and a great time working with the pgRouting community and mentors.
 
-TBD
+**Title:** Implementing Planar Face Extraction and K-Core Decomposition Algorithms to pgRouting
 
-(ii) **Tags**:
+**Organisation:** pgRouting under the umbrella of OSGeo
 
-TBD
+**Abstract:** This GSoC project dealt with the implementation of two new graph algorithms in pgRouting. The algorithms are described below:
 
-(iii) **Pull Requests**:
+* **Planar Face Extraction (`pgr_planarFaces`):** Given a planar undirected graph, the function computes a planar embedding and performs a face traversal, identifying each face of the embedding and returning every edge-face incidence as a row indicating which face the edge borders and on which side. It uses the Boyer-Myrvold planarity test to compute the embedding and then walks the faces, so the result has one row per edge-side pair and a graph with `|E|` edges yields `2|E|` rows. The number of faces obeys Euler's formula, `|V| - |E| + |F| = 2` on a connected planar graph, generalising to `|V| - |E| + |F| = 2C` on a graph with `C` components. Running time is `O(|V| + |E|)`. It is implemented in the Boost Graph Library as [`boost::planar_face_traversal`](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html) and [`boost::boyer_myrvold_planarity_test`](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html).
 
-TBD
+* **K-Core Decomposition (`pgr_coreNumbers`):** The core number of a vertex is the largest value `k` such that the vertex belongs to the k-core of the graph, where the k-core is the maximal subgraph in which every vertex has degree at least `k` within that subgraph. The decomposition iteratively removes vertices of degree less than `k` until none remain, increasing `k` at each stage, assigning one core number to every vertex in `O(m)` time on a graph with `m` edges. It is implemented from scratch using the Batagelj-Zaversnik degree-peeling algorithm, with Boost used only for graph construction.
 
-(iv) **Wiki Pages**:
+**State of the Project Before GSoC:** pgRouting did not provide functions for planar face extraction or k-core decomposition. Only `pgr_isPlanar` and `pgr_boyerMyrvold` existed in the planar family, and neither returned the faces of an embedding. The metrics family had `pgr_betweennessCentrality`, `pgr_degree` and `pgr_bandwidth`, but no core decomposition.
 
-TBD
+**State of the Project After GSoC:** The deliverables are the code, documentation, documentation queries and pgTap tests of the functions `pgr_planarFaces` and `pgr_coreNumbers`, both integrated into pgRouting's shared process and driver architecture.
 
-7. **Images**:
+**Potential Future Work:**
 
-TBD
+* Promote both functions from experimental to official once they have had more exposure and community feedback.
+* Regenerate and maintain the locale template so the new documentation strings are available to translators.
+* Coordinate the planar family structure with the other planar functions being added in the same cycle, so that `pgr_isPlanar`, `pgr_boyerMyrvold`, `pgr_planarFaces`, `pgr_makeMaximalPlanar` and `pgr_makeBiconnectedPlanar` share a consistent process and driver arrangement.
+* Explore a pipeline example combining `pgr_planarFaces` with `pgr_coreNumbers` for urban block extraction and network hierarchy analysis.
 
-8. **Media**:
+**Links:**
 
-TBD
+* **Pull Requests:**
+  * **Final Pull Request:** TBD
+  * **Intermediate pull requests:** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asakirr05
+* **Project Documentation (Wiki Page):** https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Planar-Face-Extraction-and-K%E2%80%90Core-Decomposition
 
+I am so grateful to be a part of the amazing GSoC and OSGeo communities. I have learned a lot during this program and it has helped me improve my existing knowledge of contributing to open source and also got me better at programming. Last but not the least, thank you to my mentors and the entire community for the continuous support, guidance and helpful communication!
 
-## 3. References
+Thank you and Regards,
+
+Md Sakir Ahmed
+
+# References
 
 - pgRouting Documentation -- https://docs.pgrouting.org/
 - Diagram tools -- Diagrams were created using Python (NetworkX + Matplotlib) and Draw.io
 - Boost Graph Library -- https://www.boost.org/doc/libs/release/libs/graph/
-- Planar Face Traversal (Boost) -- 
+- Planar Face Traversal (Boost) --
   https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html
-- Boyer-Myrvold Planarity Test (Boost) -- 
+- Boyer-Myrvold Planarity Test (Boost) --
   https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html
-- Batagelj, V. and Zaversnik, M.  
-  *An O(m) Algorithm for Cores Decomposition of Networks.*  
+- Batagelj, V. and Zaversnik, M.
+  *An O(m) Algorithm for Cores Decomposition of Networks.*
   arXiv:cs/0310049, 2003.
-- OSGeo GSoC Guidelines -- 
+- OSGeo GSoC Guidelines --
   https://wiki.osgeo.org/wiki/Google_Summer_of_Code
