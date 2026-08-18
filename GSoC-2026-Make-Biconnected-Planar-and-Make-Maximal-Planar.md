@@ -98,6 +98,15 @@ Dates: (August 3 - August 9)
 Proposed:
 Additional integration testing and performance benchmarking on OSM datasets (>1M edges). Address any remaining mentor feedback from Phase 2.
 
+Plan for the week:
+Completely migrate the algorithms from the custom planar processing layers to the official pgRouting coloring process and driver architecture.
+
+Report:
+- [x] Executed a massive architectural refactor, removing the custom `planar_process` and `planar_driver` boilerplate entirely.
+- [x] Migrated `makeBiconnectedPlanar` and `makeMaximalPlanar` to utilize the unified core `coloring_driver.cpp` and `coloring_process.h`.
+- [x] Streamlined the internal `std::sort` logic, moving it exclusively to the algorithm header files to avoid redundancy in the driver loop.
+
+
 [Link to report mail](TBD)
 
 </details>
@@ -109,9 +118,23 @@ Additional integration testing and performance benchmarking on OSM datasets (>1M
 Dates: (July 27 - August 2)
 
 Proposed:
-Pipeline Integration & Deliverable - fix any cross-function ID mapping issues. Deliverable: working `pgr_makeMaximalPlanar` with full tests and docs. Address mentor feedback from Phase 2 midterm review.
+Pipeline Integration & Deliverable - fix any cross-function ID mapping issues. Deliverable: working `pgr_makeMaximalPlanar` with full tests and docs. Address mentor feedback from Phase 2 midterm review.Plan for the week:
+Address architectural linting errors, standardize the codebase to match the coloring process, and resolve pending code review feedback.
 
-[Link to report mail](TBD)
+Report:
+- [x] Cleaned up code style inconsistencies across the core files (indentations, converting tabs to spaces).
+- [x] Aligned the process definitions step-by-step with `coloring_process`, laying the groundwork for the major Week 11 migration.
+- [x] Simplified edge_cases structure in pgTAP files to match upstream standards.
+
+Plan for the week:
+Address architectural linting errors, standardize the codebase to match the coloring process, and resolve pending code review feedback.
+
+Report:
+- [x] Cleaned up code style inconsistencies across the core files (indentations, converting tabs to spaces).
+- [x] Aligned the process definitions step-by-step with `coloring_process`, laying the groundwork for the major Week 11 migration.
+- [x] Simplified edge_cases structure in pgTAP files to match upstream standards.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-10-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154822)
 
 </details>
 
@@ -124,7 +147,15 @@ Dates: (July 20 - July 26)
 Proposed:
 Phase 2: Documentation & Idempotency - complete RST docs and docqueries for `pgr_makeMaximalPlanar`. Verify idempotency (re-run returns empty, `pgr_isPlanar` still true). Full pipeline integration test.
 
-[Link to report mail](TBD)
+Plan for the week:
+Integrate algorithms into the official planar family documentation and enforce strict function signature matching with existing process drivers.
+
+Report:
+- [x] Authored and added `planar-family.rst` to the documentation structure, successfully grouping the new algorithms under the official planar classification.
+- [x] Adjusted boolean parameters (e.g., `directed` vs undirected flags) in the process interfaces to exactly match the upstream architectural standard.
+
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-9-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154747)
 
 </details>
 
@@ -137,7 +168,15 @@ Dates: (July 13 - July 19)
 Proposed:
 Phase 2: Testing - write comprehensive pgTap tests for `pgr_makeMaximalPlanar`. Verify E = 3V-6 on all test graphs. Verify no parallel edges or self-loops introduced.
 
-[Link to report mail](TBD)
+Plan for the week:
+Greatly expand pgTAP edge cases coverage using inline syntax and ensure both single and multi-component graphs are tested.
+
+Report:
+- [x] Expanded the `edge_cases.pg` test suite for `makeMaximalPlanar` up to 13 distinct robust tests.
+- [x] Replaced bulky prepared statements with clean inline SQL for greater readability and test isolation.
+- [x] Verified edge additions on complex isolated components and non-planar input rejection.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-8-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154656)
 
 </details>
 
@@ -150,7 +189,14 @@ Dates: (July 6 - July 12)
 Proposed:
 Phase 2: Core Logic & Edge Cases - handle all error conditions for `pgr_makeMaximalPlanar`. Handle already-maximal-planar case (empty return). Verify E = 3V-6.
 
-[Link to report mail](TBD)
+Plan for the week:
+Optimize sample graph visual documentation and refactor the earliest pgTAP edge case tests.
+
+Report:
+- [x] Simplified the pgTAP test files across both algorithms to eliminate legacy testing overhead.
+- [x] Designed and updated the sample graph image for the documentation, moving vertices to strictly planar locations (e.g., placing vertices inside the 7-11-10-6 face) and pushing isolated components far away to guarantee zero visual edge crossings.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-7-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154449)
 
 </details>
 
