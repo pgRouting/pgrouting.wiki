@@ -86,11 +86,11 @@ Proposed:
 Final polish - clean up all code, squash commits, format documentation, write final blog post / GSoC wiki summary, prepare final report.
 
 Plan for the week:
-- Open PR: `mohit-2026-boost-poc-1.80-algo` → `maximal-planar-newfun-try1` and report CI results
-- Open PR: `biconnected-planar-newfun-try1` → `week11-biconnected-planar` and report CI results
-- Create `biconnected-planar-newfun-try1` as the mirror of `maximal-planar-newfun-try1` (fully clean, from `pgrouting/develop`)
-- Final image update in maximal docs (replace sample data image)
-- Prepare final PRs to `pgrouting/develop`
+- Test both algorithms against historical Boost versions (1.79, 1.80, 1.81) to establish compatibility via CI matrix.
+- Perform strict conflict resolution and exact diff checks against the latest `pgrouting/develop` to ensure a clean merge.
+- Create the final clean branches (`biconnected-planar-newfun-try1`, `new-function-pgr-maximal-planar`) rebased directly on `pgrouting/develop` with a clean 6-commit structure.
+- Finalize RST documentation images and docqueries output.
+- Open the final PRs to `pgrouting/develop`: PR #3134 (`pgr_makeMaximalPlanar`) and PR #3135 (`pgr_makeBiconnectedPlanar`).
 
 Report:
 - [x] Tested the algorithms against historical Boost versions (1.56 through 1.86) to establish compatibility boundaries and updated GitHub Actions CI matrix to test all supported versions.
@@ -111,7 +111,11 @@ Proposed:
 Additional integration testing and performance benchmarking on OSM datasets (>1M edges). Address any remaining mentor feedback from Phase 2.
 
 Plan for the week:
-Completely migrate the algorithms from the custom planar processing layers to the official pgRouting coloring process and driver architecture, adding comprehensive pgTAP tests and Boost POCs.
+- Migrate `makeBiconnectedPlanar` and `makeMaximalPlanar` from the custom planar processing layers to the official pgRouting coloring process and driver architecture.
+- Delete old custom boilerplate driver/process files.
+- Add `MAXIMALPLANAR` and `BICONNECTEDPLANAR` cases to `src/coloring/coloring_driver.cpp`.
+- Create `mohit-2026-boost-poc-1.80-algo` and `biconnected-planar-newfun-try1` branches for Boost Proof-of-Concept CI testing.
+- Add comprehensive pgTAP edge case tests for both algorithms.
 
 Report:
 - [x] Implemented `Pgr_makeMaximalPlanar<G>` and `makeBiconnectedPlanar` using shared `coloring_driver` / `coloring_process` (the correct modern pattern) — **no custom driver/process files**.
@@ -155,8 +159,10 @@ Proposed:
 Phase 2: Documentation & Idempotency - complete RST docs and docqueries for `pgr_makeMaximalPlanar`. Verify idempotency (re-run returns empty, `pgr_isPlanar` still true). Full pipeline integration test.
 
 Plan for the week:
-Follow makeConnected algorithm approach , match planar driver and process files with coloring process and drivers.
-pgtap files optimization.
+- Follow `pgr_makeConnected` approach to match the planar driver and process files with the coloring process and driver.
+- Create the `planar-family.rst` index page to group all planar functions correctly in the Table of Contents.
+- Perform the mentor exercise: remove the remaining redundant files from GSoC branches so future merges to `pgrouting/develop` are clean.
+- Optimize pgtap files.
 
 Report:
 - [x] Planar Family Documentation: I created the `planar-family.rst` index page. I grouped all the planar functions (`pgr_isPlanar`, `pgr_makeBiconnectedPlanar`, and `pgr_makeMaximalPlanar`) so they appear correctly in the Table of Contents.
@@ -176,7 +182,9 @@ Proposed:
 Phase 2: Testing - write comprehensive pgTap tests for `pgr_makeMaximalPlanar`. Verify E = 3V-6 on all test graphs. Verify no parallel edges or self-loops introduced.
 
 Plan for the week:
-Shift focus back to the documentation and continue writing and structuring the pgTAP test files to ensure comprehensive coverage of all remaining edge cases and standard scenarios for the planar family of functions.
+- Rewrite `edge_cases.pg` tests to accurately cover 0-vertex, 1-vertex, and 2-vertex graph inputs.
+- Align all pgTAP queries to use the standard pgRouting edges sample dataset instead of arbitrary mock data.
+- Ensure comprehensive coverage of all remaining edge cases for both `makeBiconnectedPlanar` and `makeMaximalPlanar`.
 
 Report:
 - [x] Edge Cases Validation: I rewrote the `edge_cases.pg` tests to accurately test 0-vertex, 1-vertex, and 2-vertex graphs.
@@ -196,9 +204,10 @@ Proposed:
 Phase 2: Core Logic & Edge Cases - handle all error conditions for `pgr_makeMaximalPlanar`. Handle already-maximal-planar case (empty return). Verify E = 3V-6.
 
 Plan for the week:
-Planar Family Documentation: Create the `planar-family.rst` index page.
-Graphviz Visual Redraw: Redraw the `maximal_planar_sampledata` diagram using Graphviz to explicitly reposition nodes so that zero edges cross.
-Open Official PRs: Create the final pull requests for the biconnected and maximal planar branches.
+- Create the `planar-family.rst` index page to group all planar functions in the documentation Table of Contents.
+- Redraw the `maximal_planar_sampledata` diagram using Graphviz to explicitly reposition nodes so that zero edges cross.
+- Simplify pgTAP test files: remove redundant `UPDATE` statements and unused `PREPARE` statements.
+- Open the official final pull requests for the biconnected and maximal planar branches to `pgrouting/develop`.
 
 Report:
 - [x] pgTAP Simplification: Removed redundant UPDATE statements (like `cost = sign(cost)`) from the `edge_cases.pg` files for both `makeBiconnectedPlanar` and `makeMaximalPlanar`. Since these algorithms are strictly topological and do not consider edge weights, preparing costs was unnecessary.
@@ -501,9 +510,9 @@ TBD
 
 # References
 
-1. [boost::make_biconnected_planar - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/make_biconnected_planar.html)
+1. [boost::make_biconnected_planar - Boost Graph Library](https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/planar/make_biconnected_planar.html)
 
-2. [boost::make_maximal_planar - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/make_maximal_planar.html)
+2. [boost::make_maximal_planar - Boost Graph Library](https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/planar/make_maximal_planar.html)
 
 3. [Boyer-Myrvold Planarity Testing/Embedding - Boost Graph Library](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html)
 
