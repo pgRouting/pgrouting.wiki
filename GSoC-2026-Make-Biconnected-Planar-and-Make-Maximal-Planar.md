@@ -474,10 +474,6 @@ Report:
 | [#633](https://github.com/pgRouting/GSoC-pgRouting/pull/633) | `pgr_makeMaximalPlanar` - Week 12 Implementation | 2026-08-17 | Merged|
 
 
-# Slides
-
-TBD
-
 # Final Report
 
 Report Mail - [[OSGeo Discourse]](TBD)
