@@ -97,7 +97,7 @@ Report:
 - [x] Performed strict conflict resolution and exact difference checks against the latest upstream `pgrouting/develop` branch to guarantee a perfectly clean integration.
 - [x] Finalized the documentation images and RST files, fixed locale generation conflicts, and ensured all docqueries output accurately reflects edge additions.
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-12-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154967)
 
 </details>
 
