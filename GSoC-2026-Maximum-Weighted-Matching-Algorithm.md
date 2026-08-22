@@ -81,8 +81,22 @@ Dates: (August 10th – August 16th)
 Proposed:
 - Prepare and submit the final project report.
 
+### Plan:
 
-[Link to report mail](TBD)
+1. Raise the issue and submit the final PR to the `pgRouting/pgrouting` repository targeting the `develop` branch.
+2. Add my name to `doc/src/pgRouting-introduction.rst`.
+3. Update `doc/src/release_notes.rst` with the relevant changes for `pgr_maxWeightedMatching`.
+4. Complete the final documentation and cleanup changes before submitting the PR.
+
+### Report:
+
+* [x] Raised the issue and submitted the final PR to the `pgRouting/pgrouting` repository targeting the `develop` branch.
+* [x] Added my name to `doc/src/pgRouting-introduction.rst`.
+* [x] Updated `doc/src/release_notes.rst` with the relevant changes for `pgr_maxWeightedMatching`.
+* [x] Completed the final documentation and cleanup changes before submitting the PR.
+
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-12-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154969)
 
 
 </details>
@@ -92,24 +106,29 @@ Proposed:
 <summary> week 11 </summary>
 
 ### Week 11
-Dates: (August 10th – August 16th)
+Dates: (August 3rd – August 9th)
 
 Proposed:
 - Preparing for Final Delivery
 - Integrating to develop branch in the main repository
 
 ### Plan:
-- Consolidate pgr_maxWeightedMatching using the shared IID_t_rt process/driver architecture.
-- Add MAXWEIGHTEDMATCHING integration and update the required enumeration, driver, and C wrapper.
-- Update documentation, resolve merge conflicts, and start the Boost version PoC.
+
+1. Check the existing process/driver options for `pgr_maxWeightedMatching` and determine whether one supports the `IID_t_rt` return type.
+2. Since no existing process/driver fits `IID_t_rt`, create the required process and driver files for the new return type.
+3. Add `pgr_maxWeightedMatching` to the new process/driver using the `MAXWEIGHTEDMATCHING` case.
+4. Update the enumeration, `get_name()`, and function entry point to use the new process architecture.
+5. Resolve merge conflicts and synchronize the changes with the latest branch.
+6. Open a Boost version proof-of-concept PR to begin testing Boost compatibility in CI.
 
 ### Report:
 
-* [x] Applied the pgr_coreNumbers consolidation approach using the shared IID_t_rt process/driver architecture.
-* [x] Added MAXWEIGHTEDMATCHING integration and updated the enumeration, get_name(), and C wrapper.
-* [x] Updated pgRouting-introduction.rst and release_notes.rst.
+* [x] Checked the existing process/driver options and confirmed that none supported the `IID_t_rt` return type required by `pgr_maxWeightedMatching`.
+* [x] Created the required process and driver files for the new `IID_t_rt` return type.
+* [x] Integrated `pgr_maxWeightedMatching` using the `MAXWEIGHTEDMATCHING` case.
+* [x] Updated the enumeration, `get_name()`, and function entry point to use the new process architecture.
 * [x] Resolved merge conflicts and synchronized the changes with the latest branch.
-* [x] Opened Boost version PoC PR #634 to test Boost compatibility in CI.
+* [x] Opened Boost version PoC PR #634 to begin testing Boost compatibility in CI.
 
 [Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-11-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154964)
 
@@ -381,17 +400,21 @@ Proposed:
 - Set up the initial framework for tests and documentation.
 - Start implementing `pgr_maximumWeightedMatching()`
 
-Plan:
+### Plan:
 
-- Implement the core algorithm logic using Boost `pgr_maximumWeightedMatching`
-- Add `.rst` documentation and test files (`.pg` , `.resultt`) under `doc/max_flow/` and `docqueries/max_flow/` 
-- Add `maximumWeightedMatching.hpp` and update localization files (`.po` , `.pot`)
+1. Implement the initial `pgr_maxWeightedMatching` function and integrate it into the pgRouting source structure.
+2. Add the required SQL interface, C/C++ driver, and process implementation.
+3. Set up the initial pgTAP test files for `pgr_maxWeightedMatching`.
+4. Add the initial documentation files, documentation queries, and required CMake entries.
+5. Set up the required directory structure and supporting files for the new function.
 
-Report:
+### Report:
 
-- [x] Implemented the core algorithm logic using Boost `pgr_maximumWeightedMatching`
-- [x] Added `.rst` documentation and test files (`.pg` , `.resultt`) under `doc/max_flow/` and `docqueries/max_flow/` 
-- [x] Added `maximumWeightedMatching.hpp` and updated localization files (`.po` , `.pot`)
+* [x] Implemented the initial `pgr_maxWeightedMatching` function with the required C/C++ driver and process implementation.
+* [x] Added the SQL interface and CMake configuration for the new function.
+* [x] Created the initial pgTAP test files for `pgr_maxWeightedMatching`.
+* [x] Added the initial documentation and documentation query files.
+* [x] Set up the required directory structure and supporting files for the new function.
 
 [Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-2-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154034)
 
@@ -553,52 +576,60 @@ Report:
 | [# 609](https://github.com/pgRouting/GSoC-pgRouting/pull/609) | GSoC-2026 Week-09: pgr_maximumWeightedMatching | July 24th, 2026| Merged |
 | [# 618](https://github.com/pgRouting/GSoC-pgRouting/pull/618) | GSoC-2026 Week-09: Exercise                    |August 4th, 2026| Merged |
 | [# 617](https://github.com/pgRouting/GSoC-pgRouting/pull/617) | GSoC-2026 Week-10: pgr_maximumWeightedMatching |August 4th, 2026| Merged |
-| [# 617](https://github.com/pgRouting/GSoC-pgRouting/pull/617) | GSoC-2026 Week-11: pgr_maximumWeightedMatching |August 17th,2026| Merged |
-| [# 634](https://github.com/pgRouting/GSoC-pgRouting/pull/634) | Boost version    : pgr_maximumWeightedMatching |August 17th,2026| Open   |
-| [# 635](https://github.com/pgRouting/GSoC-pgRouting/pull/635) | GSoC-2026 Week-12: pgr_maximumWeightedMatching |August 17th,2026| Open   |
+| [# 622](https://github.com/pgRouting/GSoC-pgRouting/pull/622) | GSoC-2026 Week-11: pgr_maximumWeightedMatching |August 15th,2026| Merged |
+| [# 634](https://github.com/pgRouting/GSoC-pgRouting/pull/634) | Boost version    : pgr_maximumWeightedMatching |August 17th,2026| Closed |
+| [# 635](https://github.com/pgRouting/GSoC-pgRouting/pull/635) | GSoC-2026 Week-12: pgr_maximumWeightedMatching |August 17th,2026| Merged |
 
 
 
-
-# Slides
-
-TBD
 
 # Final Report
+ 
+Report Mail - [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2026-final-report-implementing-maximum-weighted-matching-algorithm-to-pgrouting/154970)
 
-TBD
+Hello everyone,
 
-6. **Links**:
+With GSoC coming to an end, I hereby present my final report of the work I have done over the past three months. It has been an amazing learning experience and a great time working with the pgRouting community and mentors.
 
-(i) **Code Documentation**:
+**Title:** Implementing Maximum Weighted Matching Algorithm to pgRouting from the Boost Graph Library
 
-TBD
+**Organisation:** pgRouting under the umbrella of OSGeo
 
-(ii) **Tags**:
+**Abstract:** This GSoC project dealt with the implementation of one new graph algorithm in pgRouting. The algorithm is described below:
 
-TBD
+* **Maximum Weighted Matching:** It is an algorithm that finds a matching in an undirected graph with the maximum possible total edge weight, where no two selected edges share a common vertex. The implementation uses the Boost Graph Library’s maximum weighted matching algorithm and returns the selected matching edges along with their associated costs. The algorithm has a time complexity of **O(V³)** and a space complexity of **O(V + E)**, where **V** is the number of vertices and **E** is the number of edges. This addition enhances pgRouting’s capabilities for solving weighted graph matching and optimization problems.
 
-(iii) **Pull Requests**:
+It is implemented in Boost Graph Library (BGL) as [`boost::maximum_weighted_matching`](https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/network_flow/maximum_weighted_matching.html)
 
-TBD
+**State of the Project Before GSoC:** pgRouting did not have a Maximum Weighted Matching algorithm implemented. The project lacked a built-in function for finding a `maximum_weighted_matching` in an undirected graph.
 
-(iv) **Wiki Pages**:
+**State of the Project After GSoC:** The deliverables include the implementation of `pgr_maxWeightedMatching`, along with its documentation, documentation tests, and pgTAP tests. The new function provides maximum weighted matching capabilities within pgRouting.
 
-TBD
+**Potential Future Work:**
 
-7. **Images**:
+* Continue improving `pgr_maxWeightedMatching()` by addressing potential bugs, edge cases, and usability issues identified through community feedback and extended testing.
+* Explore optimizations to improve the algorithm’s performance and memory usage for larger graphs.
+* Investigate support for additional graph configurations and matching use cases to expand the applicability of `pgr_maxWeightedMatching()`.
+* Explore parallel or performance-oriented improvements where applicable to make weighted matching more efficient for large-scale graph processing.
 
-TBD
+**Links:**
 
-8. **Media**:
+* **Final Pull Requests:**
+  * [(#3139)](https://github.com/pgRouting/pgrouting/pull/3139) Experimental Function - pgr_maxWeightedMatching
+*  **Intermediate Pull Requests:** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Amayurgalhate+
+*    **Project Documentation (Wiki Page):** (https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Maximum-Weighted-Matching-Algorithm) 
 
-TBD
+I am so grateful to be a part of the amazing GSoC and OSGeo communities. I have learned a massive amount during this program, which has helped me improve my C++ architecture skills, my understanding of the Boost Graph Library, and how to effectively contribute to open source. Last but not least, a huge thank you to my mentors and the entire community for the continuous support, guidance, and helpful communication!
+
+Thank you and Regards,
+
+Mayur Galhate
 
 
 # References
-- https://www.boost.org/doc/libs/latest/libs/graph/doc/maximum_weighted_matching.html
-- https://www.boost.org/doc/libs/latest/libs/graph/example/weighted_matching_example.cpp
-- https://www.boost.org/doc/libs/1_82_0/libs/graph/doc/index.html
+- https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/network_flow/maximum_weighted_matching.html
+- https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/network_flow/maximum_weighted_matching.html#_example
+- https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/index.html
 - https://en.wikipedia.org/wiki/Maximum-weight_matching
 - https://docs.pgrouting.org/latest/en/sampledata.html
 - https://github.com/pgRouting/pgrouting
