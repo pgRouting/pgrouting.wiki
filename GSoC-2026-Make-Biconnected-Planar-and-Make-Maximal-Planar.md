@@ -468,8 +468,8 @@ Report:
 | [#623](https://github.com/pgRouting/GSoC-pgRouting/pull/623) | `pgr_makeMaximalPlanar` - Week 11 Implementation | 2026-08-13 | Merged |
 | [#624](https://github.com/pgRouting/GSoC-pgRouting/pull/624) | `pgr_makeBiconnectedPlanar` - Week 11 implementation | 2026-08-13 | Merged |
 | [#626](https://github.com/pgRouting/GSoC-pgRouting/pull/626) | `pgr_makeMaximalPlanar` - Week 11a Implementation | 2026-08-15 | Merged |
-| [#630](https://github.com/pgRouting/GSoC-pgRouting/pull/630) | `pgr_makeBiconnectedPlanar` - Boost check | 2026-08-17 | Merged |
-| [#631](https://github.com/pgRouting/GSoC-pgRouting/pull/631) | `pgr_makeMaximalPlanar` - Boost check| 2026-08-17 | Merged |
+| [#630](https://github.com/pgRouting/GSoC-pgRouting/pull/630) | `pgr_makeBiconnectedPlanar` - Boost check | 2026-08-17 | Closed |
+| [#631](https://github.com/pgRouting/GSoC-pgRouting/pull/631) | `pgr_makeMaximalPlanar` - Boost check| 2026-08-17 | Closed |
 | [#632](https://github.com/pgRouting/GSoC-pgRouting/pull/632) | `pgr_makeBiconnectedPlanar` - Week 12 implementation | 2026-08-17 | Merged |
 | [#633](https://github.com/pgRouting/GSoC-pgRouting/pull/633) | `pgr_makeMaximalPlanar` - Week 12 Implementation | 2026-08-17 | Merged|
 
