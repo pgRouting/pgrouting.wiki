@@ -92,13 +92,26 @@ Proposed:
 <summary> week 11 </summary>
 
 ### Week 11
-Dates: (August 3rd – August 9th)
+Dates: (August 10th – August 16th)
 
 Proposed:
 - Preparing for Final Delivery
 - Integrating to develop branch in the main repository
 
-[Link to report mail](TBD)
+### Plan:
+- Consolidate pgr_maxWeightedMatching using the shared IID_t_rt process/driver architecture.
+- Add MAXWEIGHTEDMATCHING integration and update the required enumeration, driver, and C wrapper.
+- Update documentation, resolve merge conflicts, and start the Boost version PoC.
+
+### Report:
+
+* [x] Applied the pgr_coreNumbers consolidation approach using the shared IID_t_rt process/driver architecture.
+* [x] Added MAXWEIGHTEDMATCHING integration and updated the enumeration, get_name(), and C wrapper.
+* [x] Updated pgRouting-introduction.rst and release_notes.rst.
+* [x] Resolved merge conflicts and synchronized the changes with the latest branch.
+* [x] Opened Boost version PoC PR #634 to test Boost compatibility in CI.
+
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-11-report-implementation-of-maximum-weighted-matching-algorithm-to-pgrouting/154964)
 
 
 </details>
