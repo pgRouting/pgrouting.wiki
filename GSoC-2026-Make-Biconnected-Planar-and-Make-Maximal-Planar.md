@@ -476,7 +476,7 @@ Report:
 
 # Final Report
 
-Report Mail - [[OSGeo Discourse]](TBD)
+Report Mail - [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2026-final-report-implementing-make-biconnected-algorithm-and-make-maximal-planar-algorithm-to-pgrouting/154968)
 
 Hello everyone,
 
