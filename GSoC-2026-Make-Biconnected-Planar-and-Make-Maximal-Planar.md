@@ -82,6 +82,9 @@ Note: in reverse order: the most recent is first
 ### Week 12
 Dates: (August 10 - August 16)
 
+Proposed:
+Final polish - clean up all code, squash commits, format documentation, write final blog post / GSoC wiki summary, prepare final report.
+
 Plan for the week:
 - Open PR: `mohit-2026-boost-poc-1.80-algo` → `maximal-planar-newfun-try1` and report CI results
 - Open PR: `biconnected-planar-newfun-try1` → `week11-biconnected-planar` and report CI results
@@ -104,6 +107,9 @@ Report:
 ### Week 11
 Dates: (August 3 - August 9)
 
+Proposed:
+Additional integration testing and performance benchmarking on OSM datasets (>1M edges). Address any remaining mentor feedback from Phase 2.
+
 Plan for the week:
 Completely migrate the algorithms from the custom planar processing layers to the official pgRouting coloring process and driver architecture, adding comprehensive pgTAP tests and Boost POCs.
 
@@ -122,6 +128,9 @@ Report:
 
 ### Week 10
 Dates: (July 27 - August 2)
+
+Proposed:
+Pipeline Integration & Deliverable - fix any cross-function ID mapping issues. Deliverable: working `pgr_makeMaximalPlanar` with full tests and docs. Address mentor feedback from Phase 2 midterm review.
 
 Plan for the week:
 Address any PR review from mentors regarding architecture pattern.
@@ -142,6 +151,9 @@ Report:
 ### Week 9
 Dates: (July 20 - July 26)
 
+Proposed:
+Phase 2: Documentation & Idempotency - complete RST docs and docqueries for `pgr_makeMaximalPlanar`. Verify idempotency (re-run returns empty, `pgr_isPlanar` still true). Full pipeline integration test.
+
 Plan for the week:
 Follow makeConnected algorithm approach , match planar driver and process files with coloring process and drivers.
 pgtap files optimization.
@@ -160,6 +172,9 @@ Report:
 ### Week 8
 Dates: (July 13 - July 19)
 
+Proposed:
+Phase 2: Testing - write comprehensive pgTap tests for `pgr_makeMaximalPlanar`. Verify E = 3V-6 on all test graphs. Verify no parallel edges or self-loops introduced.
+
 Plan for the week:
 Shift focus back to the documentation and continue writing and structuring the pgTAP test files to ensure comprehensive coverage of all remaining edge cases and standard scenarios for the planar family of functions.
 
@@ -176,6 +191,9 @@ Report:
 
 ### Week 7
 Dates: (July 6 - July 12)
+
+Proposed:
+Phase 2: Core Logic & Edge Cases - handle all error conditions for `pgr_makeMaximalPlanar`. Handle already-maximal-planar case (empty return). Verify E = 3V-6.
 
 Plan for the week:
 Planar Family Documentation: Create the `planar-family.rst` index page.
@@ -198,6 +216,9 @@ Report:
 ### Week 6
 Dates: (June 29 - July 5)
 
+Proposed:
+Phase 2: `pgr_makeMaximalPlanar` begins - implement `triangulation_visitor` with timestamp trick for O(1) neighbor marking. Connect to `planar_face_traversal`. Get basic triangulation working on C4 -> K4 (adds 2 diagonals).
+
 Plan for the week:
 -Present the fully tested, and documented implementations of pgr_makeBiconnectedPlanar and pgr_makeMaximalPlanar to mentors for review.
 -Address any mentor review feedback or requested optimizations on the algorithm or pgtap files.
@@ -215,6 +236,9 @@ Report:
 
 ### Week 5
 Dates: (June 22 - June 28)
+
+Proposed:
+Phase 1 -> Phase 2 Transition - address mentor feedback from Week 4. Create Phase 2 file scaffolding (`src/planar/makeMaximalPlanar.*`). Study `triangulation_visitor` source and `end_face()` phases 1-6 in detail.
 
 Plan for the week:
 
@@ -236,6 +260,9 @@ Report:
 ### Week 4
 Dates: (June 15 - June 21)
 
+Proposed:
+Phase 1: Documentation & Delivery - complete RST documentation, write docquery examples, verify idempotency. Deliverable: working `pgr_makeBiconnectedPlanar` with full tests and docs.
+
 Plan for the week:
 -Work on the `pgr_makeBiconnectedPlanar` and `pgr_makeMaximalPlanar` implementation for the disconnected components input case.
 -Edge Cases & Output Mapping -handle different types of edge cases and erros.
@@ -245,10 +272,10 @@ Plan for the week:
 Report:
 
 - [x] Implemented Disconnected Graph Support: Successfully implemented pgr_makeMaximalPlanar and pgr_makeBiconnectedPlanar for disconnected component inputs using a multi-component bucket architecture without dropping graph accuracy.
-- [x]Architectural Cleanup: Maintained the core pgRouting 3-layer architecture by removing outdated redundant validation checks that blocked disconnected graphs, and enforcing the mutable planar_visitor pattern for accurate edge traversal.
-- [x]Memory Safety & Robustness: Extensively handled edge cases, memory bounds, and vertex indices mapping between Boost components and pgRouting components.
-- [x]Comprehensive pgTAP Tests: Wrote and executed a full suite of pgTAP tests (including types_check.pg, inner_query.pg, no_crash_test.pg, and edge_cases.pg) for both algorithms. Tested memory crashes and input data issues. All 71+ tests pass successfully.
-- [x]Documentation & Standardisation: Wrote documentation of algorithms with proper syntax.
+- [x] Architectural Cleanup: Maintained the core pgRouting 3-layer architecture by removing outdated redundant validation checks that blocked disconnected graphs, and enforcing the mutable planar_visitor pattern for accurate edge traversal.
+- [x] Memory Safety & Robustness: Extensively handled edge cases, memory bounds, and vertex indices mapping between Boost components and pgRouting components.
+- [x] Comprehensive pgTAP Tests: Wrote and executed a full suite of pgTAP tests (including types_check.pg, inner_query.pg, no_crash_test.pg, and edge_cases.pg) for both algorithms. Tested memory crashes and input data issues. All 71+ tests pass successfully.
+- [x] Documentation & Standardisation: Wrote documentation of algorithms with proper syntax.
 
 [Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-4-report-implementation-of-make-biconnected-planar-and-make-maximal-planar-algorithm-to-pgrouting/154209)
 
@@ -259,6 +286,9 @@ Report:
 
 ### Week 3
 Dates: (June 8 - June 14)
+
+Proposed:
+Phase 1: Edge Cases & Output Mapping - handle already-biconnected (empty return), not-connected error, not-planar error. Write comprehensive pgTap tests: path graphs P3/P4/P5, cycle graphs, tree graphs, disconnected input.
 
 Plan:
 - Refactor the code architecture to use a shared `planar_driver` and `planar_process` pattern.
@@ -279,6 +309,9 @@ Report:
 
 ### Week 2
 Dates: (June 1 - June 7)
+
+Proposed:
+Phase 1: Core Algorithm - connect `EdgeIndexMap` and embedding to `boost::make_biconnected_planar`. Implement `pgr_collect_edges_visitor`. Map Boost vertex descriptors back to pgRouting IDs. Get a working end-to-end function on the 7-vertex walkthrough graph.
 
 Plan: 
 - Implement the core algorithm logic using Boost’s make_biconnected_planar and make_maximal_planar
@@ -301,6 +334,9 @@ Report:
 
 ### Week 1
 Dates: (May 25 - May 31)
+
+Proposed:
+Phase 1: `pgr_makeBiconnectedPlanar` begins - build and test `EdgeIndexMap` construction in isolation using `BGL_FORALL_EDGES`. Run `boyer_myrvold_planarity_test` with embedding storage enabled; verify embedding vector populates correctly on test graphs.
 
 Plan: 
 - Create foundational file structure for `pgr_makeBiconnectedPlanar`
@@ -331,6 +367,9 @@ Report:
 
 ### Week -1 (May 19 ~ May 24)
 
+Proposed:
+Pre-Coding Preparation - run standalone tests of `boost::make_biconnected_planar` on path/tree graphs and `boost::make_maximal_planar` on simple planar graphs (C4 -> K4). Share pseudocode of C++ wrapper classes with mentors for review. Design specific test graphs for docqueries.
+
 Plan for the week:
 - Run standalone tests of `boost::make_biconnected_planar` on path/tree graphs
 - Run standalone tests of `boost::make_maximal_planar` on simple planar graphs (C4 -> K4)
@@ -347,6 +386,9 @@ Report:
 [Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implement-make-biconnected-planar-and-make-maximal-planar-algorithms-for-pgrouting/153872)
 
 ### Week -2 (May 11 ~ May 18)
+
+Proposed:
+Deep Codebase Reading - read `make_biconnected_planar.hpp` and `make_maximal_planar.hpp` in full Boost source. Write a private walkthrough document for each file and share with mentors for feedback.
 
 Plan for the week:
 - Study `boyer_myrvold_planarity_test` embedding generation
@@ -365,6 +407,9 @@ Report:
 [Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implement-make-biconnected-planar-and-make-maximal-planar-algorithms-for-pgrouting/153872)
 
 ### Week -3 (May 1 ~ May 10)
+
+Proposed:
+Environment and Community - introduce myself on pgrouting-dev and soc@osgeo mailing lists. Verify pgRouting builds from source with all planar tests passing. Set up wiki progress page.
 
 Plan for the week:
 - Introduce myself on pgrouting-dev and soc@osgeo mailing lists
