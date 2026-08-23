@@ -65,8 +65,8 @@ This project will bridge that gap by implementing these algorithms within pgRout
 [Proposal link](https://drive.google.com/file/d/1mqDbU2YlvbKzPVllwwXmmE-YDX1BBUQE/view?usp=sharing)
 
 Delivered:
-* `pgr_coreNumbers` — [pgrouting#3137](https://github.com/pgRouting/pgrouting/pull/3137)
-* `pgr_planarFaces` — [pgrouting#3138](https://github.com/pgRouting/pgrouting/pull/3138)
+* `pgr_coreNumbers` - [pgrouting#3137](https://github.com/pgRouting/pgrouting/pull/3137)
+* `pgr_planarFaces` - [pgrouting#3138](https://github.com/pgRouting/pgrouting/pull/3138)
 
 ## Participants
 
@@ -90,36 +90,32 @@ Dates: (August 17 ~ August 23)
 Proposed: Final project polishing, retrospective cleanup, and post-review integration validation.
 
 * Revised plan:
-    - Settle the process/driver architecture question for the planar family with the mentors
+    - Settle the process/driver architecture question with the mentors
     - Finish the Boost version proof of concept for both algorithms
-    - Run a full verification pass over both algorithms and fix whatever it turns up
+    - Run a full verification pass and fix whatever it turns up
     - Open the final pull requests against `pgrouting/develop`
 
 * Work Done:
     - Architecture question:
-        * Asked on Discourse whether the process/driver pair is organised per family or per return type, since `pgr_planarFaces` returns `IID_t_rt` and `allpairs_process` already uses that type
-        * @cvvergara answered that the **return type** is the organising unit: if an existing pair matches, use it; if none does, create one; and if two students independently need the same new type, both create their own and she consolidates later
-        * Checked `do_allpairs` and found it dispatches with `if (which == JOHNSON) {...} else {floydWarshall}` rather than a `switch`, and routes everything through `matrix_to_tuple`, which cannot shape face-traversal output. `betweennessCentrality` and `boyerMyrvold` also return `IID_t_rt` and still have standalone drivers, so `planar_process` / `planar_driver` stays as it is
+        * @cvvergara answered on Discourse that the **return type** is the organising unit, not the family: use an existing pair if it matches, create one if none does, and if two students need the same new type both create their own and she consolidates later
+        * `do_allpairs` dispatches with `if (which == JOHNSON) {...} else {floydWarshall}` rather than a `switch` and routes everything through `matrix_to_tuple`, which cannot shape face output. `betweennessCentrality` and `boyerMyrvold` also return `IID_t_rt` and still have standalone drivers, so `planar_process` / `planar_driver` stays as it is
     - pgr_planarFaces [#627](https://github.com/pgRouting/GSoC-pgRouting/pull/627):
-        * Corrected `pgr_isPlanar` in `planar-family.rst`: it was listed under `official-start` although `pgr_isPlanar.rst` declares itself Experimental
-        * Corrected the main sample-graph diagram. Edges 9 through 18 did not match the `edges` table: edge 9 was drawn as `1 -- 9` instead of `11 -- 16`, edge 10 as `3 -- 12` instead of `7 -- 8`, edge 18 as `8 -- 12` instead of `13 -- 14`. All 18 edges now match `sampledata`, verified by diffing the diagram against a live query
-        * Named the exact error raised on non-planar input, `ERROR: Graph is not planar`, confirmed by running a K5 through the function
-        * Removed non-ASCII quotes, fixed a duplicated word, and tightened the description
+        * Corrected `pgr_isPlanar` in `planar-family.rst`, it sat under `official-start` although its own page declares Experimental
+        * Corrected the main sample-graph diagram: edges 1 to 8 were right but 9 to 18 did not match the `edges` table (edge 9 drawn `1 -- 9` when it is `11 -- 16`, edge 18 `8 -- 12` when it is `13 -- 14`). Fixed all ten, verified by diffing the diagram against a live query
+        * Documented the exact error on non-planar input, `ERROR: Graph is not planar`, confirmed by running a K5
     - pgr_coreNumbers [#637](https://github.com/pgRouting/GSoC-pgRouting/pull/637):
-        * Corrected the 2-core vertex list in the full-graph example. It described the 2-core as vertices 6 through 12 plus 15, 16 and 17, but that range wrongly includes vertex 9. Vertex 9 hangs off vertex 8 by edge 14 alone, so it is peeled first and is core 1. The 2-core is 6, 7, 8, 10, 11, 12, 15, 16, 17, confirmed against the docquery result file
+        * Corrected the 2-core list in the full-graph example. It said vertices 6 through 12 plus 15, 16, 17, but that includes vertex 9, which hangs off vertex 8 by edge 14 alone and is core 1. The 2-core is 6, 7, 8, 10, 11, 12, 15, 16, 17
         * Replaced three descriptive paragraphs with a bullet list
-    - Boost version proof of concept [#625](https://github.com/pgRouting/GSoC-pgRouting/pull/625) and [#636](https://github.com/pgRouting/GSoC-pgRouting/pull/636):
-        * Pinned `boost_minor` to `[55, 56, 57]` so that 1.55 fails and proves 1.56 is genuinely the floor, matching `BOOST_MINIMUM_VERSION` in `CMakeLists.txt`
-        * Switched the download from SourceForge to `archives.boost.io` after finding that a SourceForge timeout in another PR was being read as a Boost incompatibility rather than an infrastructure failure
-    - Full verification pass before opening the final PRs:
-        * Both algorithms built clean against `pgrouting/develop`, not just against their own integration branches
-        * pgTap: 94/94 for `pgr_coreNumbers`, 76/76 for `pgr_planarFaces`, each run ten times consecutively with zero backend crashes
-        * docqueries passing, cpplint 0 findings, Sphinx `html-en` build succeeded with no warnings
-        * Checked the results independently of the test suite: `pgr_planarFaces` satisfies the documented `|V| - |E| + |F| = 2C` (17 - 18 + 7 = 6 = 2 x 3 components) and `pgr_coreNumbers` satisfies `core(v) <= degree(v)` with zero violations
+    - Boost proof of concept [#625](https://github.com/pgRouting/GSoC-pgRouting/pull/625) and [#636](https://github.com/pgRouting/GSoC-pgRouting/pull/636):
+        * Pinned `boost_minor` to `[55, 56, 57]` so 1.55 fails and proves 1.56 is the real floor, matching `BOOST_MINIMUM_VERSION`
+        * Switched the download to `archives.boost.io` after finding a SourceForge timeout was being read as a Boost incompatibility
+    - Verification before opening the final PRs:
+        * Built both against `pgrouting/develop` itself, not just their own branches
+        * pgTap 94/94 for coreNumbers and 76/76 for planarFaces, ten runs each with zero crashes; docqueries passing, cpplint clean, Sphinx no warnings
+        * Checked the maths independently: Euler holds (17 - 18 + 7 = 6 = 2 x 3 components) and `core(v) <= degree(v)` with zero violations
     - Final pull requests to `pgrouting/develop`:
-        * Filed the function request issues [pgrouting#3142](https://github.com/pgRouting/pgrouting/issues/3142) and [pgrouting#3143](https://github.com/pgRouting/pgrouting/issues/3143)
-        * Opened [pgrouting#3137](https://github.com/pgRouting/pgrouting/pull/3137) for `pgr_coreNumbers`: 25 files in 6 layer-scoped commits
-        * Opened [pgrouting#3138](https://github.com/pgRouting/pgrouting/pull/3138) for `pgr_planarFaces`: 28 files in 6 layer-scoped commits
+        * Filed issues [pgrouting#3142](https://github.com/pgRouting/pgrouting/issues/3142) and [pgrouting#3143](https://github.com/pgRouting/pgrouting/issues/3143)
+        * Opened [pgrouting#3137](https://github.com/pgRouting/pgrouting/pull/3137) for `pgr_coreNumbers` (25 files, 6 commits) and [pgrouting#3138](https://github.com/pgRouting/pgrouting/pull/3138) for `pgr_planarFaces` (28 files, 6 commits)
 
 - **PR links:**
   [#625](https://github.com/pgRouting/GSoC-pgRouting/pull/625),
@@ -129,7 +125,7 @@ Proposed: Final project polishing, retrospective cleanup, and post-review integr
   [pgrouting#3137](https://github.com/pgRouting/pgrouting/pull/3137),
   [pgrouting#3138](https://github.com/pgRouting/pgrouting/pull/3138)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-12-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154974)
 
 </details>
 
@@ -163,7 +159,7 @@ Proposed: Finalize merge-ready stabilization, rebasing, and review resolution.
   [#620](https://github.com/pgRouting/GSoC-pgRouting/pull/620),
   [#621](https://github.com/pgRouting/GSoC-pgRouting/pull/621)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-11-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154961)
 
 </details>
 
@@ -200,7 +196,7 @@ Proposed: Perform large-scale validation and review-driven stabilization for bot
   [#614](https://github.com/pgRouting/GSoC-pgRouting/pull/614),
   [#616](https://github.com/pgRouting/GSoC-pgRouting/pull/616)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-10-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154814)
 
 </details>
 
@@ -243,7 +239,7 @@ Proposed: Complete documentation, validation, and integration cleanup for both a
   [#611](https://github.com/pgRouting/GSoC-pgRouting/pull/611),
   [#615](https://github.com/pgRouting/GSoC-pgRouting/pull/615)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-9-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154762)
 
 </details>
 
@@ -282,7 +278,7 @@ Proposed: Stabilize `pgr_coreNumbers()` implementation with pgTap validation, be
   [#600](https://github.com/pgRouting/GSoC-pgRouting/pull/600),
   [#601](https://github.com/pgRouting/GSoC-pgRouting/pull/601)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-8-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154656)
 
 </details>
 
@@ -323,7 +319,7 @@ Proposed: Integrate PostgreSQL wrappers and SQL result pipeline for `pgr_coreNum
   [#595](https://github.com/pgRouting/GSoC-pgRouting/pull/595),
   [#596](https://github.com/pgRouting/GSoC-pgRouting/pull/596)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-7-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154471)
 
 </details>
 
@@ -353,7 +349,7 @@ Proposed: Expand user-facing documentation and documentation queries for both fu
   [#590](https://github.com/pgRouting/GSoC-pgRouting/pull/590),
   [#591](https://github.com/pgRouting/GSoC-pgRouting/pull/591)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-6-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154369)
 
 </details>
 
@@ -393,7 +389,7 @@ Proposed: Complete `pgr_coreNumbers` documentation and testing; polish `pgr_plan
   [#578](https://github.com/pgRouting/GSoC-pgRouting/pull/578),
   [#579](https://github.com/pgRouting/GSoC-pgRouting/pull/579)
 
-[Link to report mail]()
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-5-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154290)
 
 </details>
 
@@ -552,7 +548,7 @@ Study existing `pgr_isPlanar()` infrastructure and integrate Boyer–Myrvold emb
   [#555](https://github.com/pgRouting/GSoC-pgRouting/pull/555),
   [#556](https://github.com/pgRouting/GSoC-pgRouting/pull/556)
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-week-1-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/153953)
 
 </details>
 
@@ -585,7 +581,7 @@ Report:
 - [x] Studied pgRouting execution pipeline and Boost graph integration workflow
 - [x] Researched Batagelj–Zaversnik degree-peeling decomposition process
 
-[Link to report mail](TBD)
+[Link to report mail](https://discourse.osgeo.org/t/gsoc-2026-community-bonding-report-implement-planar-face-extraction-and-k-core-decomposition-algorithms-for-pgrouting/153876)
 
 
 ### Week -2 (May 11 ~ May 18)
@@ -630,8 +626,6 @@ Report:
 - [X] Proposal revision and implementation planning started
 - [X] Outer-face traversal behavior researched
 - [x] Third algorithm/stretch-goal research in progress
-
-[Link to report mail](TBD)
 
 </details>
 
@@ -681,13 +675,9 @@ Related function request issues: [pgrouting#3142](https://github.com/pgRouting/p
 | [#637](https://github.com/pgRouting/GSoC-pgRouting/pull/637) | Week 12: pgr_coreNumbers | August 17, 2026 | Merged |
 
 
-# Slides
-
-TBD
-
 # Final Report
 
-Report Mail - [[OSGeo Discourse]](TBD)
+Report Mail - [[OSGeo Discourse]](waiting for review of moderator)
 
 Hello everyone,
 
@@ -701,7 +691,8 @@ With GSoC coming to an end, I hereby present my final report of the work I have 
 
 * **Planar Face Extraction:** Given a planar undirected graph, it computes a planar embedding and performs a face traversal, identifying each face of the embedding and returning every edge-face incidence as a row indicating which face the edge borders and on which side. A face is a maximal connected region of the plane bounded by edges, which on a street network corresponds to the city blocks between the roads. Each edge separates exactly two faces once an embedding is fixed, so a graph with `|E|` edges yields `2|E|` rows. The number of faces obeys Euler's formula, `|V| - |E| + |F| = 2` on a connected planar graph, generalising to `|V| - |E| + |F| = 2C` on a graph with `C` components, with a time complexity of O(V + E), where V is the number of vertices and E is the number of edges. This implementation will enhance pgRouting's capabilities in topology extraction, benefiting polygon reconstruction and block identification problems.
 
-It is implemented in Boost Graph Library (BGL) as [`boost::planar_face_traversal`](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html) together with [`boost::boyer_myrvold_planarity_test`](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html).
+It is implemented in Boost Graph Library (BGL) as [`boost::planar_face_traversal`](https://www.boost.org/doc/libs/release/libs/graph/doc/planar_face_traversal.html) 
+together with [`boost::boyer_myrvold_planarity_test`](https://www.boost.org/doc/libs/release/libs/graph/doc/boyer_myrvold.html)
 
 * **K-Core Decomposition:** The core number of a vertex is the largest value `k` such that the vertex belongs to the k-core of the graph, where the k-core is the maximal subgraph in which every vertex has degree at least `k` within that subgraph. The decomposition repeatedly peels away vertices whose degree falls below `k`, raising `k` at each stage until none remain, assigning one core number to every vertex with a time complexity of O(E) and space complexity of O(V), where V is the number of vertices and E is the number of edges. On a road network, core `1` marks dead-ends and cul-de-sacs, core `2` marks corridors and cycles, and core `3` and above mark densely interconnected regions with redundant routes. This implementation will enhance pgRouting's capabilities in network resilience and graph degeneracy analysis.
 
@@ -721,8 +712,8 @@ It is implemented from scratch using the Batagelj-Zaversnik degree-peeling algor
 
 * **Pull Requests:**
   * **Final Pull Requests:** [(#3137)](https://github.com/pgRouting/pgrouting/pull/3137) Experimental Function - coreNumbers (https://github.com/pgRouting/pgrouting/pull/3137) and [(#3138)](https://github.com/pgRouting/pgrouting/pull/3138) Experimental Function - planarFaces (https://github.com/pgRouting/pgrouting/pull/3138).
-  * **Intermediate pull requests:** https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asakirr05
-* **Project Documentation (Wiki Page):** https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Planar-Face-Extraction-and-K%E2%80%90Core-Decomposition
+  * **Intermediate pull requests:** [link](https://github.com/pgRouting/GSoC-pgRouting/pulls?q=is%3Apr+author%3Asakirr05)
+* **Project Documentation (Wiki Page):** [link](https://github.com/pgRouting/pgrouting/wiki/GSoC-2026-Planar-Face-Extraction-and-K%E2%80%90Core-Decomposition)
 
 I am so grateful to be a part of the amazing GSoC and OSGeo communities. I have learned a lot during this program and it has helped me improve my existing knowledge of contributing to open source and also got me better at programming. Last but not the least, thank you to my mentors and the entire community for the continuous support, guidance and helpful communication!
 
