@@ -677,7 +677,7 @@ Related function request issues: [pgrouting#3142](https://github.com/pgRouting/p
 
 # Final Report
 
-Report Mail - [[OSGeo Discourse]](waiting for review of moderator)
+Report Mail - [[OSGeo Discourse]](https://discourse.osgeo.org/t/gsoc-2026-final-report-implementation-of-planar-face-extraction-and-k-core-decomposition-algorithms-to-pgrouting/154977)
 
 Hello everyone,
 
@@ -735,4 +735,4 @@ Md Sakir Ahmed
 
 6) [OSGeo GSoC Guidelines](https://wiki.osgeo.org/wiki/Google_Summer_of_Code)
 
-7) Diagram tools — Diagrams were created using Python (NetworkX + Matplotlib) and Draw.io
+7) Diagram tools - Diagrams were created using Python (NetworkX + Matplotlib) and Draw.io
