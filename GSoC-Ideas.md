@@ -1,4 +1,5 @@
 # GSoC Ideas for pgRouting
+* [[GSoC Ideas: 2027]]
 * [[GSoC Ideas: 2026]]
 * [[GSoC Ideas: 2025]]
 * [[GSoC Ideas: 2024]]
