@@ -30,7 +30,7 @@ Table of Contents
 # Proposal
 
 ## Brief Description
-This project aims to implement the Maximum Weighted Matching Algorithm from the Boost Graph Library into pgRouting, 
+This project aims to implement the Maximum Weighted Matching Algorithm from the Boost Graph Library into pgRouting. It 
 is an algorithm for finding an optimal set of independent
 edges in a weighted graph such that the sum of their weights is maximized. The algorithm
 generates an optimal pairing of vertices that maximizes the total relationship value,
