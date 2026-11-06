@@ -1,4 +1,10 @@
 For those who want to apply to GSoC 2027 for pgRouting:
+
+GSoC is a learning experience, we do not allow any use of AI, the exception is the coderabbitAI we use for automatic review of PR:
+- Do not use on PR comments
+- Do not use generating code
+- Do no use on Issue comments.
+
 - GSoC timeline for 2027 is not up yet: see the [timeline](https://developers.google.com/open-source/gsoc/timeline)
 - OSGeo has not applied yet to GSoC
 - pgRouting is under OSGeo, so we are not on GSoC yet
